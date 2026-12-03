@@ -1,0 +1,442 @@
+{
+ "id": "fisc-fed-02",
+ "cat": "fisc-fed",
+ "orden": 2,
+ "minutos": 15,
+ "titulo": "Autonomía fiscal de las provincias argentinas: transferencias sin criterios, empleo público y veto en el Senado",
+ "bajada": "Cuánto redistribuye la coparticipación y con qué arbitrariedad, quién aporta y quién recibe según el residuo fiscal neto, y por qué Capello liga ese diseño a provincias dependientes del empleo público que pueden frenar reformas en el Senado.",
+ "fuentes": [
+  1172,
+  1184
+ ],
+ "cita": "M. Capello (2020), «Autonomía fiscal de las provincias argentinas: ¿cómo mejorar para lograr un mayor crecimiento económico?», IERAL, Fundación Mediterránea",
+ "intro": "Marcelo Capello, del IERAL de la Fundación Mediterránea, escribe en julio de 2020 a partir de un episodio mendocino para discutir un problema viejo: cómo se financian las provincias argentinas y qué incentivos crea eso. Con datos de 2019 y del primer semestre de 2020 muestra que la coparticipación redistribuye mucho pero sin criterios explícitos y favorece a las provincias de baja densidad, que las transferencias discrecionales se reparten con disparidades enormes, que varias provincias financian más de 90 % de su gasto con recursos nacionales y que las diferencias de recursos por habitante después de transferencias siguen siendo de cuatro veces. Repasa las estimaciones del residuo fiscal neto, relaciona las transferencias con el empleo público y propone una hipótesis de economía política: las provincias chicas, sobrerrepresentadas en el Senado y dependientes del gasto, tienen pocos incentivos para aprobar reformas que bajen el gasto o favorezcan las exportaciones. Cierra con una agenda de mayor autonomía tributaria y transferencias regladas.",
+ "secciones": [
+  {
+   "t": "Tres motivos para reclamar autonomía",
+   "p": [
+    "El disparador fue coyuntural: un diputado nacional por Mendoza habló de independencia tras el freno a la obra Portezuelo del Viento y el reparto discrecional de fondos nacionales. Capello lo toma como excusa para discutir cuánta autonomía deberían tener las provincias dentro de una federación. Recuerda que en otros países los reclamos de autonomía nacen de diferencias históricas o culturales (Quebec, que aplica un IVA estadual junto al nacional; el País Vasco y Navarra, con régimen foral que recauda y paga un cupo al Estado central; Cataluña, que pide más) y que en Argentina, desde la unión consolidada en 1862, no hubo reclamos de ese tipo, aunque Córdoba y San Luis se manejaron a veces con más autonomía.",
+    "En Argentina los reclamos son fiscales y Capello los ordena en tres: provincias que cuestionan cuánto reciben de coparticipación frente a lo que sus habitantes pagan en impuestos nacionales; provincias que se sienten discriminadas en las transferencias discrecionales; y provincias que quieren más libertad para endeudarse u ordenar obras. El informe recorre los dos primeros con datos de la Dirección Nacional de Asuntos Provinciales y termina en una hipótesis de economía política sobre por qué el país no crece."
+   ]
+  },
+  {
+   "t": "Coparticipación: redistribuye mucho, sin criterios",
+   "eq": [
+    "\\Delta_i = \\left(\\frac{s^{T}_i}{s^{N}_i} - 1\\right)\\times 100"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\Delta_i\\): diferencia porcentual entre la participación de la provincia \\(i\\) en las transferencias automáticas y su participación en la población (o en el PIB, según el gráfico). La fórmula no está escrita en el informe; lectura propia: es la cuenta que reproduce cifras como «198 % mayor».",
+      "en": "\\(\\Delta_i\\): percentage difference between province \\(i\\)'s share in automatic transfers and its share in population (or in GDP, depending on the chart). The formula is not written in the report; our own reading: it is the calculation that reproduces figures such as «198% higher»."
+     },
+     {
+      "es": "\\(s^{T}_i\\): participación de la provincia \\(i\\) en el total de transferencias automáticas a provincias (en %).",
+      "en": "\\(s^{T}_i\\): province \\(i\\)'s share of total automatic transfers to provinces (in %)."
+     },
+     {
+      "es": "\\(s^{N}_i\\): participación de la provincia \\(i\\) en la población del país (o en el PIB nacional, en la comparación alternativa).",
+      "en": "\\(s^{N}_i\\): province \\(i\\)'s share of the country's population (or of national GDP, in the alternative comparison)."
+     }
+    ]
+   ],
+   "p": [
+    "La Ley 23.548, vigente desde 1989 y modificada tantas veces que Capello habla del «laberinto de la coparticipación», nunca explicitó criterios ni para la distribución primaria (entre Nación y provincias) ni para la secundaria (entre provincias). La primaria debería seguir el reparto objetivo de funciones de gasto y recaudación; la secundaria, las diferencias en capacidad o necesidad fiscal. En los hechos la primaria se movió con las urgencias del gobierno nacional: en las últimas dos décadas las transferencias automáticas a provincias tocaron un mínimo de 25,1 % de los recursos tributarios nacionales en 2008 y un máximo de 33,4 % en 2019, tras el Consenso Federal.",
+    "La secundaria redistribuye, y mucho. En la primera mitad de 2020 Buenos Aires recibió 22,4 % de las transferencias automáticas con 38,7 % de la población y 35,1 % del PIB. En el otro extremo, Tierra del Fuego recibe una participación 198 % mayor que la que tiene en la población y Catamarca 167 % mayor. Solo cuatro jurisdicciones reciben menos que su peso poblacional: Buenos Aires, CABA, Mendoza y Córdoba. Contra el PIB, Formosa recibe 627 % más de lo que aporta a la producción, Chaco 289 % y Santiago del Estero 276 %. La conclusión del autor: el sistema favorece a las provincias de baja densidad poblacional, sean ricas o pobres.",
+    "La historia de Buenos Aires ilustra la falta de criterio. Con la Ley 20.221, entre 1973 y 1983, recibía del orden de 27 % de la distribución secundaria; la Ley 23.548 le asignó 21,2 %; el Fondo del Conurbano la llevó a 25 % en 1995, el techo a ese fondo la bajó hasta 18 % en 2017 y el Consenso Federal la subió a 22,4 % en 2020. Capello agrega un matiz: la provincia, sobre todo el conurbano, fue a la vez beneficiada por los subsidios nacionales a las tarifas de servicios públicos, de modo que sus habitantes pagaron tarifas subsidiadas pero recibieron educación e infraestructura de menor calidad."
+   ]
+  },
+  {
+   "t": "Transferencias discrecionales y dependencia",
+   "eq": [
+    "d_i = \\frac{TA_i + TD_i}{RP_i + RG_i + TA_i + TD_i}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(d_i\\): grado de dependencia de la provincia \\(i\\): porción de sus recursos totales que viene de la Nación. El informe lo muestra en un gráfico sin escribir la fórmula; la notación es lectura propia.",
+      "en": "\\(d_i\\): degree of dependence of province \\(i\\): share of its total resources coming from the Nation. The report shows it in a chart without writing the formula; the notation is our own reading."
+     },
+     {
+      "es": "\\(TA_i\\): transferencias automáticas (coparticipación y otras regladas por ley); \\(TD_i\\): transferencias discrecionales, corrientes y de capital, que deciden funcionarios nacionales.",
+      "en": "\\(TA_i\\): automatic transfers (revenue sharing and others set by law); \\(TD_i\\): discretionary transfers, current and capital, decided by national officials."
+     },
+     {
+      "es": "\\(RP_i\\): recursos propios (impuestos provinciales); \\(RG_i\\): regalías, sobre todo de petróleo y gas.",
+      "en": "\\(RP_i\\): own resources (provincial taxes); \\(RG_i\\): royalties, mostly from oil and gas."
+     }
+    ]
+   ],
+   "p": [
+    "Las transferencias discrecionales no siguen criterios legales y, según Capello, suelen tener un componente político importante. Las corrientes cubren baches financieros y cajas de jubilaciones; las de capital financian obras. En el primer semestre de 2020, Santa Cruz recibió en promedio $1.399 mensuales por habitante en transferencias corrientes y Mendoza $297; Buenos Aires, quinta, $839, al menos el doble que CABA, Córdoba y Santa Fe. En capital lideró La Rioja con $1.057 por habitante y San Luis casi no recibió. Sumando ambas, arriba están La Rioja ($1.757), Santa Cruz ($1.406) y La Pampa ($1.023); abajo, Santa Fe ($332), San Luis ($342) y Mendoza ($349).",
+    "El resultado es una dependencia alta y desigual. Formosa obtiene de la Nación 94 % de sus recursos, La Rioja 92 % y Santiago del Estero 90 %; CABA y Neuquén solo 29 %, Chubut 43 % y Santa Cruz 47 %. Las más autónomas son las que cobran regalías o, en el caso de CABA, las de población de altos ingresos; Buenos Aires, Mendoza, Santa Fe y Córdoba dependen entre 53 % y 67 %. El argumento de incentivos es directo: una jurisdicción cuyo gasto pagan contribuyentes de otras no tiene muchos motivos para contenerlo ni para gastar con eficiencia.",
+    "Tampoco hay nivelación. Canadá iguala capacidad fiscal y Australia, además, necesidad fiscal, ambas calculadas sobre bases teóricas y no sobre lo efectivamente recaudado o gastado. En Argentina, después de las transferencias, la jurisdicción con más recursos por habitante (Tierra del Fuego) sigue teniendo cuatro veces los de la que menos tiene (Buenos Aires); antes del Consenso Federal de 2017 eran cinco veces. Dentro de una misma región hay diferencias de hasta 2,5 veces: en 2019 Tierra del Fuego contó con $181 mil por habitante y Río Negro con $82 mil; Catamarca con $114 mil y Salta con $59 mil; Formosa con $100 mil y Misiones y Corrientes alrededor de $62 mil. Cuyo es la región más pareja, con 60 % de diferencia entre San Luis y Mendoza."
+   ]
+  },
+  {
+   "t": "Quién aporta y quién recibe: el residuo fiscal neto",
+   "eq": [
+    "RFN_i = R_i - A_i, \\qquad \\sum_i RFN_i = 0",
+    "TRF_i = \\frac{R_i}{A_i}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(RFN_i\\): residuo fiscal neto de la provincia \\(i\\), también llamado saldo o balance fiscal; positivo si recibe más de lo que aporta («receptora neta»), negativo si aporta más («aportante neta»).",
+      "en": "\\(RFN_i\\): net fiscal residuum of province \\(i\\), also called fiscal balance; positive if it receives more than it contributes («net recipient»), negative if it contributes more («net contributor»)."
+     },
+     {
+      "es": "\\(R_i\\): recursos que la provincia recibe del gobierno central: transferencias automáticas y discrecionales, inversión nacional ejecutada en ella, resto del gasto nacional allí y beneficios de regímenes de promoción regional.",
+      "en": "\\(R_i\\): resources the province receives from central government: automatic and discretionary transfers, national investment carried out there, other national spending there and benefits from regional promotion schemes."
+     },
+     {
+      "es": "\\(A_i\\): impuestos nacionales que pagan los habitantes y empresas de la provincia.",
+      "en": "\\(A_i\\): national taxes paid by the province's residents and firms."
+     },
+     {
+      "es": "\\(\\sum_i\\): suma sobre todas las provincias; según el informe, en el agregado el RFN da cero porque son transferencias implícitas entre provincias.",
+      "en": "\\(\\sum_i\\): sum over all provinces; according to the report, the aggregate RFN is zero because these are implicit transfers among provinces."
+     }
+    ],
+    [
+     {
+      "es": "\\(TRF_i\\): tasa de retorno fiscal, el indicador del estudio de la Universidad Nacional de Chilecito: 1 es equilibrio, menos de 1 indica provincia aportante y más de 1 receptora. Escribirla como cociente es lectura propia, coherente con esa interpretación.",
+      "en": "\\(TRF_i\\): fiscal rate of return, the indicator in the Universidad Nacional de Chilecito study: 1 is balance, below 1 indicates a contributing province and above 1 a recipient. Writing it as a ratio is our own reading, consistent with that interpretation."
+     },
+     {
+      "es": "\\(R_i\\), \\(A_i\\): como en la ecuación anterior.",
+      "en": "\\(R_i\\), \\(A_i\\): as in the previous equation."
+     }
+    ]
+   ],
+   "p": [
+    "La coparticipación es solo una parte del intercambio fiscal. El concepto más completo es el residuo fiscal neto: lo que una provincia recibe del gobierno central por todas las vías menos lo que aporta en impuestos nacionales (ecuaciones de esta sección). Hay dos maneras de asignar el gasto nacional: por «beneficio», a quienes usan el bien público aunque el gasto se ejecute en otra parte, o por «gasto», donde efectivamente se ejecuta. El ejemplo de Capello es la defensa: beneficia a todos, pero los cuarteles están en pocas provincias.",
+    "Capello compara tres estimaciones. FIEL, para 1997 y con el criterio del beneficio, encuentra aportantes a CABA, Buenos Aires, Córdoba y Santa Fe. El IERAL, para 2003 y con el criterio del gasto e incluyendo la promoción regional, ubica como aportantes a Neuquén, Chubut, Santa Cruz, Santa Fe, Buenos Aires, Córdoba y Mendoza, y a CABA como receptora. El estudio de Chilecito, para 2014 y también con el criterio del gasto, da tasas menores a 1 para Santa Fe, Córdoba y Chubut, y prácticamente 1 para CABA, Buenos Aires y Neuquén. Lo robusto: Buenos Aires, Córdoba y Santa Fe son aportantes netas en todas; CABA depende del criterio.",
+    "El autor aclara que una federación no tiene por qué buscar residuos nulos, porque puede querer mejorar a quienes parten peor. Pero exige dos principios que, dice, no se cumplen: que la redistribución siga criterios objetivos y explícitos, y que las receptoras netas sean transparentes, gasten con eficiencia y usen esos recursos para acortar distancias de desarrollo."
+   ]
+  },
+  {
+   "t": "Empleo público, Senado y crecimiento",
+   "p": [
+    "La coparticipación es de libre disponibilidad y, según Capello, se usó sobre todo para crear empleo público. Córdoba tiene 35 empleados públicos cada 1000 habitantes; Tierra del Fuego 120, Neuquén 105, La Rioja y Catamarca 104 y Santa Cruz 102. Por regiones, Patagonia tiene 91, NOA 68 y la región Pampeana 51. En la mitad de las provincias el empleo público supera al privado formal: en Santa Cruz 21 % de la población tiene empleo público y 9 % empleo privado formal; en La Rioja 16 % y 8 %; en Córdoba y Buenos Aires 5 % y 14 %. Capello sugiere un fenómeno tipo enfermedad holandesa: las transferencias sostienen empleo público, elevan el salario de equilibrio local y desalientan la inversión privada en transables.",
+    "Por eso no espera convergencia de la coparticipación: redistribuye, pero sin criterios claros, trata distinto a provincias similares y no está diseñada para inducir desarrollo, para lo que harían falta transferencias específicas a educación, innovación e infraestructura.",
+    "El cierre es de economía política. Argentina sobrerrepresenta a las provincias chicas: igual número de senadores por provincia y un mínimo de diputados. Las 13 provincias menos pobladas reúnen 54 % de los votos del Senado con 16 % de la población, 17 % de las exportaciones, 24 % del gasto provincial y 25 % del empleo público provincial. Sin las dos que exportan hidrocarburos, las 11 restantes suman 46 % de los votos, 14 % de la población, 9 % de las exportaciones y 20 % del gasto. Como dependen del gasto y el empleo público, tendrían pocos incentivos para aprobar reformas que bajen gasto e impuestos o que empujen un modelo exportador, y podrían bloquearlas. Capello vincula así el federalismo fiscal con el fracaso exportador y las recurrentes faltas de reservas del BCRA."
+   ]
+  },
+  {
+   "t": "Qué propone",
+   "p": [
+    "No propone tocar la representación política sino el financiamiento: redistribuir potestades tributarias para que las provincias cobren algún impuesto hoy nacional y reciban menos transferencias, evitando asignarles impuestos sobre factores móviles; automatizar con criterios objetivos las transferencias hoy discrecionales, como las que hace ANSES a las cajas provinciales; fijar criterios explícitos de nivelación de capacidad o necesidad, con rendición de cuentas de quienes reciben subsidio implícito; y separar un sistema de nivelación de otro de desarrollo regional.",
+    "Concreta algunas ideas: pasar a las provincias la parte de Bienes Personales que grava bienes registrables; eliminar derechos de exportación compensando con el Inmobiliario Rural, para penalizar al que no produce; reemplazar Ingresos Brutos por una alícuota adicional del IVA en ventas a consumidor final, administrada por AFIP y fijada por cada provincia; y coordinar las tasas municipales. Cita la integración de los regímenes de pequeños contribuyentes de Córdoba y sus municipios con el Monotributo. Agrega dos requisitos: orden fiscal con reglas y fondos anticíclicos (en 2019, diez provincias tenían déficit primario y el consolidado era un superávit de 0,9 % del gasto) y economías privadas pujantes.",
+    "Lectura propia: el informe es descriptivo y su hipótesis central, que la sobrerrepresentación de provincias dependientes del gasto bloquea las reformas pro-exportadoras, se apoya en correlaciones y en trabajos citados, no en una estimación propia. También reconoce que cualquier reforma del financiamiento debe pasar por el mismo Congreso cuyos incentivos describe, lo que deja abierta la pregunta de cómo se rompería ese equilibrio."
+   ]
+  }
+ ],
+ "claves": [
+  "Los reclamos provinciales de autonomía en Argentina son fiscales: coparticipación, transferencias discrecionales y libertad para endeudarse u ordenar obras.",
+  "La Ley 23.548 nunca explicitó criterios de reparto primario ni secundario; la parte provincial osciló entre 25,1 % (2008) y 33,4 % (2019) de los recursos nacionales.",
+  "La coparticipación es muy redistributiva pero favorece a las provincias poco pobladas, ricas o pobres: Buenos Aires recibe 22,4 % con 38,7 % de la población.",
+  "Las transferencias discrecionales tienen componente político y dispersiones de varias veces por habitante entre provincias.",
+  "Formosa, La Rioja y Santiago del Estero financian 90 % o más de sus recursos con fondos nacionales; CABA y Neuquén, 29 %.",
+  "No hay nivelación de capacidad ni de necesidad: tras las transferencias, los recursos por habitante difieren cuatro veces.",
+  "Buenos Aires, Córdoba y Santa Fe son aportantes netas en todas las estimaciones del residuo fiscal neto; CABA depende del criterio.",
+  "Las 13 provincias menos pobladas tienen 54 % del Senado con 16 % de la población y podrían vetar reformas pro-exportadoras."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "Según Capello, ¿cuál es el defecto de fondo de la Ley 23.548 de coparticipación?",
+    "en": "According to Capello, what is the fundamental flaw of revenue-sharing Law 23,548?"
+   },
+   "op": {
+    "es": [
+     "Que no redistribuye entre provincias",
+     "Que nunca explicitó criterios para la distribución primaria ni para la secundaria",
+     "Que asigna a las provincias impuestos sobre factores móviles",
+     "Que obliga a nivelar la necesidad fiscal como en Australia"
+    ],
+    "en": [
+     "That it does not redistribute among provinces",
+     "That it never made explicit criteria for either the primary or the secondary distribution",
+     "That it assigns taxes on mobile factors to provinces",
+     "That it requires equalizing fiscal need as in Australia"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "La ley redistribuye, y mucho, pero sin criterios explícitos: la primaria debería seguir el reparto de funciones y la secundaria la capacidad o necesidad fiscal. Por eso la primaria se movió con las urgencias del gobierno nacional.",
+    "en": "The law redistributes a lot, but without explicit criteria: the primary split should follow the allocation of functions and the secondary one fiscal capacity or need. That is why the primary split moved with the national government's short-term needs."
+   },
+   "id": "fisc-fed-02-q1"
+  },
+  {
+   "q": {
+    "es": "¿Qué tipo de provincias favorece el reparto de transferencias automáticas, según el informe?",
+    "en": "What kind of provinces does the allocation of automatic transfers favour, according to the report?"
+   },
+   "op": {
+    "es": [
+     "Las de baja densidad poblacional, sean ricas o pobres",
+     "Las de mayor PIB por habitante",
+     "Las que más exportan",
+     "Las que tienen menor empleo público"
+    ],
+    "en": [
+     "Those with low population density, whether rich or poor",
+     "Those with the highest GDP per capita",
+     "Those that export the most",
+     "Those with the least public employment"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Tierra del Fuego recibe una participación 198 % mayor que su peso poblacional y Catamarca 167 %, mientras Buenos Aires recibe 22,4 % con 38,7 % de la población. Solo Buenos Aires, CABA, Mendoza y Córdoba reciben menos que su participación en la población.",
+    "en": "Tierra del Fuego receives a share 198% higher than its population weight and Catamarca 167%, while Buenos Aires receives 22.4% with 38.7% of the population. Only Buenos Aires, CABA, Mendoza and Córdoba receive less than their population share."
+   },
+   "id": "fisc-fed-02-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué indica un residuo fiscal neto positivo para una provincia?",
+    "en": "What does a positive net fiscal residuum indicate for a province?"
+   },
+   "op": {
+    "es": [
+     "Que tiene superávit primario",
+     "Que su tasa de retorno fiscal es menor que uno",
+     "Que recibe del gobierno central más de lo que aporta en impuestos nacionales",
+     "Que sus recursos propios superan a las transferencias"
+    ],
+    "en": [
+     "That it runs a primary surplus",
+     "That its fiscal rate of return is below one",
+     "That it receives more from central government than it pays in national taxes",
+     "That its own resources exceed transfers"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El residuo fiscal neto es el saldo entre lo que la provincia recibe por todas las vías (transferencias, inversión y gasto nacional, beneficios de promoción) y lo que aporta en impuestos nacionales. Positivo es receptora neta; en el agregado de provincias suma cero.",
+    "en": "The net fiscal residuum is the balance between what the province receives through all channels (transfers, national investment and spending, promotion benefits) and what it pays in national taxes. Positive means net recipient; across provinces it sums to zero."
+   },
+   "id": "fisc-fed-02-q3"
+  },
+  {
+   "q": {
+    "es": "¿Por qué la posición de CABA cambia entre las estimaciones del residuo fiscal neto?",
+    "en": "Why does CABA's position change across net fiscal residuum estimates?"
+   },
+   "op": {
+    "es": [
+     "Porque algunos estudios excluyen la coparticipación",
+     "Porque los estudios usan distintos años de población",
+     "Porque CABA no paga impuestos nacionales",
+     "Porque depende de si el gasto nacional se asigna por criterio del beneficio o del gasto"
+    ],
+    "en": [
+     "Because some studies exclude revenue sharing",
+     "Because studies use different population years",
+     "Because CABA does not pay national taxes",
+     "Because it depends on whether national spending is allocated by the benefit or the expenditure criterion"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Con el criterio del beneficio (FIEL, 1997) CABA es la mayor aportante neta; con el del gasto, que asigna el gasto donde se ejecuta, queda como receptora o en equilibrio. Capello aclara que además los estudios son de años y metodologías distintas.",
+    "en": "With the benefit criterion (FIEL, 1997) CABA is the largest net contributor; with the expenditure criterion, which assigns spending where it is executed, it appears as a recipient or in balance. Capello notes that the studies also differ in years and methods."
+   },
+   "id": "fisc-fed-02-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué hacen Canadá y Australia que, según Capello, el sistema argentino no hace?",
+    "en": "What do Canada and Australia do that, according to Capello, the Argentine system does not?"
+   },
+   "op": {
+    "es": [
+     "Prohíben las transferencias discrecionales",
+     "Nivelan capacidad fiscal y, en Australia, también necesidad fiscal, calculadas sobre bases teóricas",
+     "Coparticipan solo el IVA",
+     "Asignan todo el gasto nacional por criterio del beneficio"
+    ],
+    "en": [
+     "They ban discretionary transfers",
+     "They equalize fiscal capacity and, in Australia, also fiscal need, computed on theoretical bases",
+     "They share only VAT",
+     "They allocate all national spending by the benefit criterion"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Canadá transfiere para igualar ingresos por habitante según lo que cada estado debería recaudar; Australia además compensa lo que cada estado debería gastar por su población y territorio. En Argentina, tras las transferencias, los recursos por habitante siguen difiriendo cuatro veces entre Tierra del Fuego y Buenos Aires.",
+    "en": "Canada transfers to equalize revenue per capita based on what each state should collect; Australia also compensates what each state should spend given its population and territory. In Argentina, after transfers, resources per capita still differ fourfold between Tierra del Fuego and Buenos Aires."
+   },
+   "id": "fisc-fed-02-q5"
+  },
+  {
+   "q": {
+    "es": "¿Qué mecanismo tipo «enfermedad holandesa» sugiere Capello para las provincias más beneficiadas por las transferencias?",
+    "en": "What «Dutch disease»-type mechanism does Capello suggest for the provinces that benefit most from transfers?"
+   },
+   "op": {
+    "es": [
+     "Las transferencias aprecian el tipo de cambio nacional",
+     "Las regalías petroleras desplazan a la industria",
+     "Las transferencias financian empleo público, elevan el salario de equilibrio local y desalientan la inversión privada en transables",
+     "Las transferencias de capital encarecen la construcción"
+    ],
+    "en": [
+     "Transfers appreciate the national exchange rate",
+     "Oil royalties crowd out industry",
+     "Transfers fund public employment, raise the local equilibrium wage and discourage private investment in tradables",
+     "Capital transfers make construction more expensive"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Como la coparticipación es de libre disponibilidad y se usó sobre todo para empleo público, las provincias más beneficiadas tienen más empleados públicos (Tierra del Fuego 120 cada 1000 habitantes, Córdoba 35), lo que podría subir el salario de equilibrio y frenar la inversión en bienes transables.",
+    "en": "Because revenue sharing is unconditional and was used mostly for public employment, the most favoured provinces have more public employees (Tierra del Fuego 120 per 1000 inhabitants, Córdoba 35), which could raise the equilibrium wage and hold back investment in tradables."
+   },
+   "id": "fisc-fed-02-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué peso tienen en el Senado las 13 provincias menos pobladas, según el informe?",
+    "en": "What weight do the 13 least populous provinces have in the Senate, according to the report?"
+   },
+   "op": {
+    "es": [
+     "54 % de los votos con 16 % de la población",
+     "16 % de los votos con 54 % de la población",
+     "46 % de los votos con 25 % de la población",
+     "50 % de los votos con 50 % del gasto"
+    ],
+    "en": [
+     "54% of the votes with 16% of the population",
+     "16% of the votes with 54% of the population",
+     "46% of the votes with 25% of the population",
+     "50% of the votes with 50% of spending"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Esas 13 provincias reúnen 54 % de los votos con 16 % de la población, 17 % de las exportaciones, 24 % del gasto provincial y 25 % del empleo público provincial. Sin las dos hidrocarburíferas, las 11 restantes tienen 46 % de los votos con 14 % de la población.",
+    "en": "Those 13 provinces hold 54% of the votes with 16% of the population, 17% of exports, 24% of provincial spending and 25% of provincial public employment. Without the two hydrocarbon producers, the remaining 11 have 46% of the votes with 14% of the population."
+   },
+   "id": "fisc-fed-02-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué reforma tributaria propone Capello para reemplazar Ingresos Brutos?",
+    "en": "What tax reform does Capello propose to replace the gross-receipts tax (Ingresos Brutos)?"
+   },
+   "op": {
+    "es": [
+     "Un impuesto provincial a las ganancias",
+     "Eliminarlo y compensar con más coparticipación",
+     "Una tasa municipal única sobre la energía",
+     "Una alícuota adicional del IVA en ventas a consumidor final, administrada por AFIP y fijada por cada provincia"
+    ],
+    "en": [
+     "A provincial income tax",
+     "Abolishing it and compensating with more revenue sharing",
+     "A single municipal levy on energy",
+     "An additional VAT rate on final-consumer sales, administered by AFIP and set by each province"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Cada provincia fijaría su alícuota adicional y recibiría la recaudación de esas ventas, sin las retenciones y percepciones excesivas que hoy distorsionan Ingresos Brutos. Lo plantea como parte de una armonización tributaria, junto con coordinar las tasas municipales.",
+    "en": "Each province would set its additional rate and receive the revenue from those sales, without the excessive withholdings that distort the gross-receipts tax today. He frames it as part of tax harmonization, together with coordinating municipal levies."
+   },
+   "id": "fisc-fed-02-q8"
+  }
+ ],
+ "palabras": 1815,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué distingue la distribución primaria de la secundaria en un sistema de coparticipación?",
+    "en": "What distinguishes the primary from the secondary split in a revenue-sharing system?"
+   },
+   "a": {
+    "es": "La primaria reparte entre Nación y provincias y debería seguir las funciones de cada nivel; la secundaria reparte entre provincias y debería seguir capacidad o necesidad fiscal. Capello señala que la Ley 23.548 no explicitó criterios para ninguna.",
+    "en": "The primary split divides between the Nation and the provinces and should follow each level's functions; the secondary divides among provinces and should follow fiscal capacity or need. Capello notes that Law 23,548 made no criteria explicit for either."
+   },
+   "id": "fisc-fed-02-t1"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto redistribuye la coparticipación argentina entre provincias?",
+    "en": "How much does Argentine revenue sharing redistribute among provinces?"
+   },
+   "a": {
+    "es": "Mucho: según Capello, en 2020 Buenos Aires recibió 22,4 % con 38,7 % de la población, mientras Formosa recibió 627 % por encima de su peso en el PIB; el sistema favorece a las provincias poco pobladas.",
+    "en": "A lot: according to Capello, in 2020 Buenos Aires got 22.4% with 38.7% of the population, while Formosa got 627% above its GDP share; the system favours sparsely populated provinces."
+   },
+   "id": "fisc-fed-02-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué una alta dependencia de transferencias debilita la disciplina del gasto provincial?",
+    "en": "Why does high dependence on transfers weaken provincial spending discipline?"
+   },
+   "a": {
+    "es": "Porque el gasto lo pagan contribuyentes de otras jurisdicciones; Capello sostiene que esa provincia no tiene incentivos a contenerlo ni a gastar con eficiencia, y que más autonomía tributaria aumentaría el control ciudadano.",
+    "en": "Because spending is paid for by taxpayers in other jurisdictions; Capello argues such a province has no incentive to contain it or spend efficiently, and that more tax autonomy would increase citizen control."
+   },
+   "id": "fisc-fed-02-t3"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es el residuo fiscal neto de una provincia?",
+    "en": "What is a province's net fiscal residuum?"
+   },
+   "a": {
+    "es": "El saldo entre todo lo que recibe del gobierno central y lo que aporta en impuestos nacionales; Capello muestra que Buenos Aires, Córdoba y Santa Fe son aportantes netas en todas las estimaciones que revisa.",
+    "en": "The balance between everything it receives from central government and what it pays in national taxes; Capello shows that Buenos Aires, Córdoba and Santa Fe are net contributors in all the estimates he reviews."
+   },
+   "id": "fisc-fed-02-t4"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Cómo pueden las transferencias federales frenar la inversión privada en una provincia?",
+    "en": "How can federal transfers hold back private investment in a province?"
+   },
+   "a": {
+    "es": "Capello sugiere un efecto tipo enfermedad holandesa: las transferencias de libre disponibilidad financian empleo público, elevan el salario de equilibrio y desalientan la inversión en transables.",
+    "en": "Capello suggests a Dutch-disease-type effect: unconditional transfers finance public employment, raise the equilibrium wage and discourage investment in tradables."
+   },
+   "id": "fisc-fed-02-t5"
+  },
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Cómo se conecta el federalismo fiscal argentino con el bajo crecimiento exportador?",
+    "en": "How does Argentine fiscal federalism connect with weak export growth?"
+   },
+   "a": {
+    "es": "Capello plantea que las provincias chicas, sobrerrepresentadas en el Senado y dependientes del gasto y empleo público, tienen pocos incentivos para aprobar reformas que bajen el gasto o favorezcan un modelo exportador, y pueden vetarlas.",
+    "en": "Capello argues that small provinces, overrepresented in the Senate and dependent on public spending and employment, have few incentives to pass reforms that cut spending or favour an export model, and can veto them."
+   },
+   "id": "fisc-fed-02-t6"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Qué reformas darían más autonomía fiscal a las provincias sin aumentar las distorsiones?",
+    "en": "What reforms would give provinces more fiscal autonomy without increasing distortions?"
+   },
+   "a": {
+    "es": "Capello propone transferirles impuestos como la parte de Bienes Personales sobre bienes registrables, reemplazar Ingresos Brutos por una sobretasa provincial del IVA final administrada por AFIP y automatizar las transferencias discrecionales con criterios objetivos.",
+    "en": "Capello proposes transferring taxes such as the part of the personal wealth tax on registrable assets, replacing the gross-receipts tax with a provincial surcharge on final VAT administered by AFIP, and automating discretionary transfers with objective criteria."
+   },
+   "id": "fisc-fed-02-t7"
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "id": "fisc-sost-05",
+ "cat": "fisc-sost",
+ "orden": 4,
+ "minutos": 15,
+ "titulo": "El resultado fiscal estructural argentino, 1983-2010: lo que el ciclo escondía",
+ "bajada": "Cómo se limpia el superávit del ciclo y del precio de la soja, qué elasticidades de ingresos y gasto estima un VAR cointegrado, y por qué esa medida reescribe la historia fiscal de la Convertibilidad y de la posconvertibilidad.",
+ "fuentes": [
+  1292
+ ],
+ "cita": "A. Gay y M. Escudero (2010), «El resultado fiscal estructural en la Argentina: 1983-2010», Universidad Nacional de Córdoba",
+ "intro": "Alejandro Gay y Matías Escudero preguntan cuánto mejoró de verdad la situación fiscal argentina después de 2002 y si el deterioro que empezaba a verse en 2008 recordaba a los noventa. Para responder no alcanza el superávit observado, que sube y baja con el ciclo y con los precios de exportación. Calculan entonces el resultado primario estructural del sector público nacional entre 1983 y 2010 con tres insumos: las elasticidades producto de los ingresos y del gasto, que estiman por primera vez juntas con un VAR cointegrado con quiebres, y la brecha del producto, que sale de una función de producción. La medida destapa dos tendencias ocultas: un esfuerzo fiscal sistemático desde 1997 que no se materializó antes del colapso de la Convertibilidad, y un deterioro sistemático desde 2004 que el producto por encima del potencial disimuló hasta 2008. Cierran proponiendo una regla de superávit estructural de 2 % del PIB.",
+ "secciones": [
+  {
+   "t": "Por qué el resultado observado engaña",
+   "p": [
+    "El resultado fiscal que publica el gobierno mezcla dos cosas: lo que decide la política y lo que hace el ciclo. Cuando la economía produce por encima de su potencial la recaudación sube sola y el superávit parece sano; cuando cae, pasa lo contrario. Gay y Escudero, de la Universidad Nacional de Córdoba, calculan por eso el resultado fiscal estructural del Sector Público Nacional no Financiero argentino entre 1983 y 2010: el saldo hipotético que se observaría si el producto estuviera en su nivel potencial y los precios de exportación en su nivel de largo plazo.",
+    "Antes de corregir por el ciclo, los autores limpian la serie observada. Enumeran cinco problemas: el superávit primario no incluye intereses, que en los ochenta y noventa pesaban alrededor de 5 % y 2,5 % del PIB; durante la Convertibilidad hubo artilugios contables (pagos con bonos no registrados, gastos extrapresupuestarios, según Teijeiro); las privatizaciones aportaron ingresos de capital que inflaron el superávit de la primera mitad de los noventa; la serie de 2007 en adelante no es del todo compatible con la anterior por cambios legales; y en 2009 se computaron como ingresos corrientes los Derechos Especiales de Giro del FMI, la renta del Fondo de Garantía de Sustentabilidad y las utilidades contables del BCRA. El «superávit primario corregido» excluye privatizaciones y esos ingresos de 2009 que no consideran permanentes."
+   ]
+  },
+  {
+   "t": "La descomposición: ciclo, precios y estructura",
+   "eq": [
+    "SP_t = SCA_t + SC_t",
+    "T^{CA}_t = T_t \\left(\\frac{Y^*_t}{Y_t}\\right)^{\\varepsilon_T}, \\qquad G^{CA}_t = G_t \\left(\\frac{Y^*_t}{Y_t}\\right)^{\\varepsilon_G}, \\qquad GAP_t = \\frac{Y_t - Y^*_t}{Y^*_t}",
+    "SCA_t = T^{CA}_t - G^{CA}_t",
+    "T^{S}_{X,t} = T_{X,t}\\left(\\frac{P^*_t}{P_t}\\right)^{\\gamma}, \\qquad SE_t = SCA_t - \\left(T_{X,t} - T^{S}_{X,t}\\right)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(SP_t\\): superávit primario observado en el período \\(t\\) (ingresos menos gastos sin contar intereses).",
+      "en": "\\(SP_t\\): observed primary surplus in period \\(t\\) (revenue minus spending excluding interest)."
+     },
+     {
+      "es": "\\(SCA_t\\): superávit cíclicamente ajustado, el que habría con el producto en su potencial.",
+      "en": "\\(SCA_t\\): cyclically adjusted surplus, the one that would prevail with output at potential."
+     },
+     {
+      "es": "\\(SC_t\\): componente cíclico del superávit; positivo cuando el producto supera su potencial y negativo en caso contrario.",
+      "en": "\\(SC_t\\): cyclical component of the surplus; positive when output exceeds potential and negative otherwise."
+     }
+    ],
+    [
+     {
+      "es": "\\(T_t\\), \\(G_t\\): ingresos y gastos primarios observados del gobierno en \\(t\\).",
+      "en": "\\(T_t\\), \\(G_t\\): observed government revenue and primary spending in \\(t\\)."
+     },
+     {
+      "es": "\\(T^{CA}_t\\), \\(G^{CA}_t\\): ingresos y gastos cíclicamente ajustados, los que habría si el producto estuviera en su potencial.",
+      "en": "\\(T^{CA}_t\\), \\(G^{CA}_t\\): cyclically adjusted revenue and spending, those that would prevail with output at potential."
+     },
+     {
+      "es": "\\(Y_t\\): PIB real observado; \\(Y^*_t\\): producto potencial (de pleno empleo, sin presiones inflacionarias).",
+      "en": "\\(Y_t\\): observed real GDP; \\(Y^*_t\\): potential output (full employment, no inflationary pressure)."
+     },
+     {
+      "es": "\\(\\varepsilon_T\\), \\(\\varepsilon_G\\): elasticidades de los ingresos y del gasto respecto del producto: cuánto varían, en porcentaje, ante un cambio de 1 % del PIB.",
+      "en": "\\(\\varepsilon_T\\), \\(\\varepsilon_G\\): output elasticities of revenue and of spending: how much they change, in percent, when GDP changes by 1%."
+     },
+     {
+      "es": "\\(GAP_t\\): brecha del producto, la distancia del PIB a su potencial como proporción del potencial.",
+      "en": "\\(GAP_t\\): output gap, GDP's distance from potential as a share of potential."
+     }
+    ],
+    [
+     {
+      "es": "\\(SCA_t\\): superávit cíclicamente ajustado; \\(T^{CA}_t\\), \\(G^{CA}_t\\): como en la ecuación anterior.",
+      "en": "\\(SCA_t\\): cyclically adjusted surplus; \\(T^{CA}_t\\), \\(G^{CA}_t\\): as in the previous equation."
+     }
+    ],
+    [
+     {
+      "es": "\\(T_{X,t}\\): recaudación efectiva por derechos de exportación en \\(t\\); \\(T^{S}_{X,t}\\): su nivel estructural, el que habría con precios de largo plazo.",
+      "en": "\\(T_{X,t}\\): actual export-duty revenue in \\(t\\); \\(T^{S}_{X,t}\\): its structural level, the one that would prevail at long-run prices."
+     },
+     {
+      "es": "\\(P_t\\): precio efectivo del commodity (en el paper, la soja); \\(P^*_t\\): precio de largo plazo, un promedio móvil centrado de diez años.",
+      "en": "\\(P_t\\): actual commodity price (in the paper, soybeans); \\(P^*_t\\): long-run price, a ten-year centred moving average."
+     },
+     {
+      "es": "\\(\\gamma\\): sensibilidad de la recaudación por exportaciones al precio; los autores la fijan en uno, de modo que esa recaudación es proporcional al cociente de precios.",
+      "en": "\\(\\gamma\\): sensitivity of export revenue to the price; the authors set it to one, so that revenue is proportional to the price ratio."
+     },
+     {
+      "es": "\\(SE_t\\): superávit primario estructural: el cíclicamente ajustado menos el componente cíclico de los derechos de exportación.",
+      "en": "\\(SE_t\\): structural primary surplus: the cyclically adjusted one minus the cyclical component of export duties."
+     }
+    ]
+   ],
+   "p": [
+    "El cálculo sigue la metodología del FMI (Hagemann; Fedelino, Ivanova y Horton). El superávit observado se parte en un componente cíclico y uno cíclicamente ajustado (primera ecuación). Para obtener el segundo, ingresos y gastos se reescalan por el cociente entre producto potencial y observado, elevado a la elasticidad de cada uno (segunda ecuación). Si la brecha es positiva y las elasticidades también, ingresos y gastos observados están por encima de su nivel de equilibrio, y el superávit ajustado resulta menor que el observado.",
+    "La segunda etapa, pensada para economías exportadoras de materias primas, corrige la recaudación por commodities siguiendo a Vladkova-Hollar y Zettelmeyer y a Daude, Melguizo y Neut (cuarta ecuación). En Argentina casi toda esa recaudación son retenciones a la soja y sus derivados, así que el precio de referencia es el de la soja. Los autores aclaran que sumar maíz, trigo y derivados, ponderados por su peso exportador, casi no cambia el cociente de precios. El ajuste se aplica en 1983-1991 y 2002-2010; en la Convertibilidad los derechos de exportación eran prácticamente nulos.",
+    "El peso de esa recaudación justifica el esfuerzo: entre 1983 y 1991 promedió 1 % del PIB y 6 % de los ingresos corrientes; entre 2002 y 2010, alrededor de 2,5 % del PIB, con un pico de 4,3 % en el tercer trimestre de 2008, y 10,5 % de los ingresos corrientes."
+   ]
+  },
+  {
+   "t": "Las elasticidades: un VAR cointegrado con quiebres",
+   "eq": [
+    "X_t = \\left(\\ln Y_t,\\ \\ln T_t,\\ \\ln G_t\\right)'",
+    "\\Delta X_t = \\Pi X_{t-1} + \\Gamma_1 \\Delta X_{t-1} + \\dots + \\Gamma_{k-1}\\Delta X_{t-k+1} + \\Phi D_t + \\varepsilon_t, \\qquad \\Pi = \\alpha\\beta'"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(X_t\\): vector de tres variables en logaritmos: producto \\(Y_t\\), ingresos \\(T_t\\) y gastos \\(G_t\\) del sector público, en datos trimestrales.",
+      "en": "\\(X_t\\): vector of three variables in logs: output \\(Y_t\\), public revenue \\(T_t\\) and spending \\(G_t\\), quarterly data."
+     },
+     {
+      "es": "\\(\\ln\\): logaritmo natural; el apóstrofo indica que el vector se escribe como columna.",
+      "en": "\\(\\ln\\): natural logarithm; the prime indicates the vector is written as a column."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\Delta X_t\\): cambio trimestral de cada variable (\\(X_t - X_{t-1}\\)), es decir, su tasa de crecimiento aproximada.",
+      "en": "\\(\\Delta X_t\\): quarterly change in each variable (\\(X_t - X_{t-1}\\)), i.e., its approximate growth rate."
+     },
+     {
+      "es": "\\(\\Pi\\): matriz de largo plazo; su rango \\(r\\) es el número de relaciones de cointegración (relaciones estables entre variables no estacionarias).",
+      "en": "\\(\\Pi\\): long-run matrix; its rank \\(r\\) is the number of cointegrating relations (stable relations among non-stationary variables)."
+     },
+     {
+      "es": "\\(\\beta\\): matriz de vectores de cointegración: sus coeficientes dan las relaciones de largo plazo, de donde salen las elasticidades.",
+      "en": "\\(\\beta\\): matrix of cointegrating vectors: its coefficients give the long-run relations, from which the elasticities come."
+     },
+     {
+      "es": "\\(\\alpha\\): matriz de coeficientes de ajuste: cuánto corrige cada variable, por trimestre, un desvío respecto de esas relaciones.",
+      "en": "\\(\\alpha\\): matrix of adjustment coefficients: how much each variable corrects, per quarter, a deviation from those relations."
+     },
+     {
+      "es": "\\(\\Gamma_i\\): matrices de dinámica de corto plazo; \\(k\\): número de rezagos del VAR (aquí dos).",
+      "en": "\\(\\Gamma_i\\): short-run dynamics matrices; \\(k\\): number of VAR lags (here two)."
+     },
+     {
+      "es": "\\(D_t\\): componentes determinísticos (constante, tendencia, quiebres de tendencia, estacionales y dummies puntuales); \\(\\Phi\\): sus coeficientes.",
+      "en": "\\(D_t\\): deterministic components (constant, trend, trend breaks, seasonals and impulse dummies); \\(\\Phi\\): their coefficients."
+     },
+     {
+      "es": "\\(\\varepsilon_t\\): errores, supuestos independientes y normales con media cero.",
+      "en": "\\(\\varepsilon_t\\): errors, assumed independent and normal with zero mean."
+     }
+    ]
+   ],
+   "p": [
+    "La parte original del trabajo es cómo se estiman las elasticidades. Muchos estudios toman valores ad hoc o los rangos de la OCDE; Gay y Escudero estiman ambas a la vez en un modelo de corrección al equilibrio sobre producto, ingresos y gastos (Juselius), con el argumento de que las tres series comparten tendencias y no pueden tratarse por separado. La Dirección de Presupuesto de Chile usa un enfoque de cointegración parecido.",
+    "La muestra es trimestral, de 1983:1 a 2010:2, una historia de crisis y planes de estabilización. Por eso el modelo lleva una tendencia restringida al espacio de cointegración con seis quiebres (1985:1, 1988:1, 1990:3, 1995:3, 1999:3 y 2002:1, que asocian al Plan Austral, el Plan Primavera, la hiperinflación previa a la Convertibilidad, el Tequila, la devaluación del real y el colapso de la Convertibilidad), estacionales centradas y dummies puntuales en ocho trimestres. La prueba de reducción LR no rechaza dos rezagos y sí rechaza uno: el modelo es un VAR(2). Se estimó con CATS in RATS."
+   ]
+  },
+  {
+   "t": "Lo que se estimó",
+   "p": [
+    "La traza de Johansen, el análisis gráfico y las raíces del sistema apuntan a dos relaciones de cointegración. Los autores normalizan la primera en el gasto y la segunda en los ingresos, y restringen cada una a contener solo el producto y una variable fiscal; esas restricciones, junto con anular los quiebres no significativos, no se rechazan (estadístico chi cuadrado con 6 grados de libertad de 4,715, p-valor 0,581). Resultado: elasticidad producto de los ingresos de 1,14 y del gasto de 0,43.",
+    "La elasticidad de los ingresos coincide con la de Perry y Servén y cae en el rango de 0,80 a 1,35 en el que, según Vladkova-Hollar y Zettelmeyer, se ubica la mayoría de los países. La del gasto es la novedad: los autores dicen que es la primera estimación para Argentina, donde se suele suponer cero, y difiere en magnitud y signo de las de la OCDE, que la derivan de la respuesta del gasto al desempleo. Su explicación es que en Argentina no hay un seguro de desempleo que vuelva contracíclico al gasto: el gasto sigue a la actividad.",
+    "Dos detalles más. Los quiebres de tendencia no entran en la relación entre ingresos y producto pero sí todos en la del gasto, lo que los autores leen como dificultad para cambiar la tendencia de la recaudación y discrecionalidad del gasto. Y el coeficiente de ajuste del gasto a la primera relación es grande y muy significativo (−1,331, con estadístico t de −12,865): el gasto es la variable que más corrige los desvíos.",
+    "Para el producto potencial usan una función Cobb-Douglas con capital y trabajo ajustado por calidad, estimada por cointegración con datos anuales de 1900 a 2009, con participaciones de 0,60 para el capital y 0,40 para el trabajo. La productividad total de los factores sale como residuo y se suaviza con el filtro de Hodrick-Prescott; el trabajo se ajusta por la NAIRU; la serie anual se trimestraliza. La brecha muestra tres episodios con el producto más de 10 % debajo del potencial (tercer trimestre de 1985, la hiperinflación de 1989-1990 y la crisis de 2002-2003) y dos de exceso destacados: entre el tercer trimestre de 1997 y el de 1998, y 2008."
+   ]
+  },
+  {
+   "t": "La historia fiscal que aparece",
+   "eq": [
+    "IF_t = SE_t - SE_{t-1}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(IF_t\\): impulso fiscal en el período \\(t\\), medido en el paper como proporción del producto potencial.",
+      "en": "\\(IF_t\\): fiscal impulse in period \\(t\\), measured in the paper as a share of potential output."
+     },
+     {
+      "es": "\\(SE_t\\), \\(SE_{t-1}\\): superávit primario estructural en \\(t\\) y en el período anterior. Un valor positivo de \\(IF_t\\) es un fortalecimiento de la posición fiscal (menos presión sobre la demanda); uno negativo, un debilitamiento.",
+      "en": "\\(SE_t\\), \\(SE_{t-1}\\): structural primary surplus in \\(t\\) and in the previous period. A positive \\(IF_t\\) is a strengthening of the fiscal stance (less pressure on demand); a negative one, a weakening."
+     }
+    ]
+   ],
+   "p": [
+    "En los ochenta el estructural y el observado casi coinciden porque la brecha fue chica; el Plan Austral generó un superávit transitorio de 2 % del PIB que se esfumó con su derrumbe. En la primera mitad de la Convertibilidad hubo falta de disciplina: caen tanto el superávit neto de privatizaciones como el estructural, hasta que el observado casi desaparece en 1997.",
+    "La lectura que cambia es la de 1997-2001. El superávit observado se mantiene bajo, pero el estructural crece de forma sistemática: hubo un esfuerzo fiscal que no se veía porque la recaudación caía con la recesión y la brecha se ampliaba. Para los autores el problema de la Convertibilidad no fue el manejo fiscal de esos años sino la dinámica macro, los shocks externos y el atraso cambiario, y el trabajo aporta evidencia indirecta en ese sentido.",
+    "La posconvertibilidad empieza con bonanza: salida de la recesión y retenciones dan superávits observados cercanos a 4 % del PIB. Pero el estructural se deteriora sin pausa, de 4,5 % del PIB a apenas 0,5 % a mediados de 2010. El deterioro arranca a fines de 2004 y queda oculto hasta 2008 porque el PIB estaba por encima del potencial; cuando la crisis internacional lo alinea con el potencial, aflora. En cinco años se pierden 4 puntos del PIB de resultado primario, una dinámica similar a la de comienzos de los noventa con un punto de partida más alto gracias a las retenciones.",
+    "La medida de impulso fiscal (la ecuación de esta sección) confirma una política procíclica: expansiva en la primera mitad de la Convertibilidad y desde 2005, con la economía ya en pleno empleo. Los autores siguen a Philip y Janssen y a las críticas de Blanchard y Chalk: el indicador mide a lo sumo el efecto impacto, no el efecto final sobre la demanda, por eso solo interpretan la dirección de los impulsos, no su magnitud."
+   ]
+  },
+  {
+   "t": "La propuesta: una regla de superávit estructural",
+   "p": [
+    "Una regla fiscal ataca problemas de principal-agente, de cooperación entre grupos que pujan por recursos y de inconsistencia temporal (Braun y Gadano), pero la evidencia latinoamericana es poco concluyente: las leyes de responsabilidad fiscal de Perú, Argentina y Colombia no mostraron impacto, con Brasil como excepción. Los autores rescatan los requisitos de Kopits y Symansky (definición clara, transparencia, flexibilidad ante shocks, exigibilidad), de Milesi-Ferretti (interpretación estricta contra la contabilidad creativa) y de Braun y Gadano (solidez institucional y un supervisor independiente).",
+    "El modelo es Chile: desde 2000 una meta de superávit estructural de 1 % del gobierno central, ajustando por el ciclo y por los precios del cobre y el molibdeno, con la Ley 20.128 de 2006. La regla redujo la deuda bruta desde 2002, bajó el riesgo soberano y dio grado de inversión; la meta se relajó a 0,5 % en 2008 y a equilibrio en 2009, y en 2010 se propuso bajar el déficit estructural de 3,1 % a 1 % en cuatro años.",
+    "Para Argentina proponen un superávit primario estructural de 2 % del PIB, más que el chileno, porque en las tres décadas previas el superávit primario necesario para mantener constante la deuda pública neta sobre el PIB habría rondado ese valor (Albrieu y Fanelli). Citan a Amado, Cerro y Meloni: en numerosas crisis argentinas un déficit superior a 4,4 % del PIB fue el componente excluyente. Un fondo de estabilización ahorraría en la bonanza y mitigaría la enfermedad holandesa ligada a los altos precios de la soja. Advierten que sin estadísticas creíbles y sin cambios institucionales la regla puede ser contraproducente.",
+    "Lectura propia: el resultado estructural depende de tres insumos no observables (el potencial, las elasticidades y el precio de largo plazo) y cada uno tiene incertidumbre que el trabajo no propaga a la serie final; con quiebres de tendencia elegidos por episodios conocidos, parte de la historia queda dentro del modelo. Además, una elasticidad del gasto positiva implica que, ajustado por el ciclo, el gasto en un boom luce más bajo de lo que es; vale la pena preguntarse si una regla debería tratar como cíclico un gasto que la ley no hace cíclico."
+   ]
+  }
+ ],
+ "claves": [
+  "El resultado estructural es el saldo que habría con el producto en su potencial y los precios de exportación en su nivel de largo plazo.",
+  "Ingresos y gastos se ajustan por el cociente entre producto potencial y observado elevado a su elasticidad; las retenciones, por el cociente entre el precio de largo plazo de la soja y el efectivo.",
+  "Un VAR cointegrado con seis quiebres de tendencia estima a la vez una elasticidad producto de 1,14 para los ingresos y de 0,43 para el gasto.",
+  "La del gasto es positiva porque, sin seguro de desempleo, el gasto argentino sigue a la actividad; suele suponerse cero.",
+  "Entre 1997 y 2001 el superávit estructural creció: hubo esfuerzo fiscal que la recesión y el atraso cambiario no dejaron ver.",
+  "Desde fines de 2004 el estructural cayó de 4,5 % a 0,5 % del PIB, oculto hasta 2008 por un producto sobre el potencial.",
+  "El impulso fiscal muestra una política procíclica: expansiva en la primera mitad de la Convertibilidad y desde 2005.",
+  "Proponen una regla de superávit primario estructural de 2 % del PIB, con fondo anticíclico y estadísticas creíbles."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Qué mide el resultado fiscal estructural según Gay y Escudero?",
+    "en": "What does the structural fiscal balance measure according to Gay and Escudero?"
+   },
+   "op": {
+    "es": [
+     "El resultado financiero incluidos los intereses de la deuda",
+     "El saldo hipotético con el producto en su potencial y los precios de exportación en su nivel de largo plazo",
+     "El promedio del resultado observado a lo largo de un ciclo completo",
+     "El resultado observado neto de las transferencias a provincias"
+    ],
+    "en": [
+     "The overall balance including debt interest",
+     "The hypothetical balance with output at potential and export prices at their long-run level",
+     "The average observed balance over a full cycle",
+     "The observed balance net of transfers to provinces"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Es el saldo que se observaría en pleno empleo, filtrando además el efecto de los precios de los commodities sobre las retenciones. Así aísla la posición fiscal que depende de las decisiones de política.",
+    "en": "It is the balance that would be observed at full employment, also filtering out the effect of commodity prices on export duties. This isolates the fiscal stance that depends on policy decisions."
+   },
+   "id": "fisc-sost-05-q1"
+  },
+  {
+   "q": {
+    "es": "Si el producto está por encima de su potencial y las elasticidades son positivas, ¿cómo se compara el superávit cíclicamente ajustado con el observado?",
+    "en": "If output is above potential and elasticities are positive, how does the cyclically adjusted surplus compare with the observed one?"
+   },
+   "op": {
+    "es": [
+     "Es igual, porque el ajuste solo afecta a los gastos",
+     "Es mayor, porque el boom reduce la recaudación",
+     "Depende solo del precio de la soja",
+     "Es menor, porque parte del superávit observado se debe al ciclo"
+    ],
+    "en": [
+     "It is the same, because the adjustment only affects spending",
+     "It is larger, because the boom reduces revenue",
+     "It depends only on the soybean price",
+     "It is smaller, because part of the observed surplus is due to the cycle"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Con brecha positiva, ingresos y gastos observados están por encima de su nivel de equilibrio; los autores señalan que entonces el componente ajustado es menor que el observado. Cuánto menor depende también de la relación entre las dos elasticidades.",
+    "en": "With a positive gap, observed revenue and spending are above their equilibrium levels; the authors note that the adjusted component is then smaller than the observed one. How much smaller also depends on the relation between the two elasticities."
+   },
+   "id": "fisc-sost-05-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué elasticidades producto estiman los autores para los ingresos y el gasto?",
+    "en": "What output elasticities do the authors estimate for revenue and spending?"
+   },
+   "op": {
+    "es": [
+     "1,14 para los ingresos y 0,43 para el gasto",
+     "0,43 para los ingresos y 1,14 para el gasto",
+     "1 para los ingresos y 0 para el gasto",
+     "1,35 para los ingresos y 0,80 para el gasto"
+    ],
+    "en": [
+     "1.14 for revenue and 0.43 for spending",
+     "0.43 for revenue and 1.14 for spending",
+     "1 for revenue and 0 for spending",
+     "1.35 for revenue and 0.80 for spending"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Salen de las dos relaciones de cointegración del VAR. La de ingresos coincide con Perry y Servén; la del gasto es, según los autores, la primera estimada para Argentina, donde suele suponerse nula. El rango de 0,80 a 1,35 es el que reportan Vladkova-Hollar y Zettelmeyer para ingresos.",
+    "en": "They come from the VAR's two cointegrating relations. The revenue one matches Perry and Servén; the spending one is, according to the authors, the first estimated for Argentina, where it is usually assumed to be zero. The 0.80 to 1.35 range is the one Vladkova-Hollar and Zettelmeyer report for revenue."
+   },
+   "id": "fisc-sost-05-q3"
+  },
+  {
+   "q": {
+    "es": "¿Por qué, según los autores, la elasticidad del gasto argentino es positiva y no negativa como en la OCDE?",
+    "en": "Why, according to the authors, is the Argentine spending elasticity positive rather than negative as in the OECD?"
+   },
+   "op": {
+    "es": [
+     "Porque el gasto en intereses sube con el PIB",
+     "Porque el modelo excluye las retenciones",
+     "Porque no hay un seguro de desempleo que vuelva contracíclico al gasto",
+     "Porque la muestra termina antes de la crisis de 2008"
+    ],
+    "en": [
+     "Because interest spending rises with GDP",
+     "Because the model excludes export duties",
+     "Because there is no unemployment insurance that makes spending countercyclical",
+     "Because the sample ends before the 2008 crisis"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La OCDE deriva la elasticidad del gasto de su respuesta al desempleo. En Argentina no existe una estructura de seguro de desempleo que actúe contracíclicamente, y el gasto aparece influido por el nivel de actividad.",
+    "en": "The OECD derives the spending elasticity from its response to unemployment. In Argentina there is no unemployment-insurance structure acting countercyclically, and spending appears driven by the level of activity."
+   },
+   "id": "fisc-sost-05-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué muestra el superávit estructural para 1997-2001?",
+    "en": "What does the structural surplus show for 1997-2001?"
+   },
+   "op": {
+    "es": [
+     "Un deterioro oculto por el auge del producto",
+     "Un esfuerzo fiscal sistemático que no se reflejaba en el observado por la recesión",
+     "Un superávit estable igual al observado",
+     "Un déficit causado por las privatizaciones"
+    ],
+    "en": [
+     "A deterioration hidden by an output boom",
+     "A systematic fiscal effort that did not show in the observed balance because of the recession",
+     "A stable surplus equal to the observed one",
+     "A deficit caused by privatizations"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El estructural crece en esos años mientras el observado se mantiene bajo, porque la recaudación caía con la recesión y la brecha se ampliaba. Los autores lo leen como evidencia indirecta de que el colapso de la Convertibilidad no fue de origen fiscal sino cambiario y de competitividad.",
+    "en": "The structural balance rises in those years while the observed one stays low, because revenue fell with the recession and the gap widened. The authors read this as indirect evidence that the collapse of Convertibility was not fiscal in origin but due to the exchange rate and competitiveness."
+   },
+   "id": "fisc-sost-05-q5"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el deterioro fiscal iniciado hacia fines de 2004 quedó oculto hasta 2008?",
+    "en": "Why did the fiscal deterioration that began in late 2004 stay hidden until 2008?"
+   },
+   "op": {
+    "es": [
+     "Porque las privatizaciones aportaban ingresos de capital",
+     "Porque el BCRA transfería utilidades desde 2004",
+     "Porque las retenciones se eliminaron en 2005",
+     "Porque el producto estaba por encima de su potencial y generaba recaudación adicional"
+    ],
+    "en": [
+     "Because privatizations provided capital revenue",
+     "Because the central bank transferred profits from 2004",
+     "Because export duties were eliminated in 2005",
+     "Because output was above potential and generated additional revenue"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Con brecha positiva, la recaudación cíclica disimulaba la caída del estructural, de 4,5 % a 0,5 % del PIB hacia mediados de 2010. Cuando la crisis internacional alineó el producto con el potencial, el deterioro se hizo visible.",
+    "en": "With a positive gap, cyclical revenue masked the fall in the structural balance, from 4.5% to 0.5% of GDP by mid-2010. When the international crisis brought output back to potential, the deterioration became visible."
+   },
+   "id": "fisc-sost-05-q6"
+  },
+  {
+   "q": {
+    "es": "¿Por qué los autores interpretan solo la dirección del impulso fiscal y no su magnitud?",
+    "en": "Why do the authors interpret only the direction of the fiscal impulse and not its size?"
+   },
+   "op": {
+    "es": [
+     "Porque el impulso mide a lo sumo el efecto impacto, y el mismo impulso puede tener efectos distintos según las condiciones macro",
+     "Porque los datos trimestrales no permiten medir magnitudes",
+     "Porque el impulso se mide en pesos corrientes",
+     "Porque la elasticidad del gasto es cero"
+    ],
+    "en": [
+     "Because the impulse measures at most the impact effect, and the same impulse can have different effects depending on macro conditions",
+     "Because quarterly data do not allow measuring magnitudes",
+     "Because the impulse is measured in current pesos",
+     "Because the spending elasticity is zero"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Siguiendo a Blanchard, Chalk y Philip y Janssen, el cambio del resultado estructural no capta el efecto final sobre la demanda, que depende de la política monetaria, el régimen cambiario y otras condiciones. Por eso impulsos iguales en distintos momentos no tienen por qué tener el mismo impacto.",
+    "en": "Following Blanchard, Chalk and Philip and Janssen, the change in the structural balance does not capture the final effect on demand, which depends on monetary policy, the exchange-rate regime and other conditions. So equal impulses at different times need not have the same impact."
+   },
+   "id": "fisc-sost-05-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué regla proponen Gay y Escudero para Argentina y cómo la justifican?",
+    "en": "What rule do Gay and Escudero propose for Argentina and how do they justify it?"
+   },
+   "op": {
+    "es": [
+     "Equilibrio estructural, porque así lo hizo Chile en 2009",
+     "Superávit financiero de 4,4 % del PIB, el umbral de las crisis",
+     "Superávit primario estructural de 2 % del PIB, el necesario en las tres décadas previas para estabilizar la deuda neta",
+     "Superávit estructural de 1 % del PIB, igual al chileno"
+    ],
+    "en": [
+     "Structural balance, because Chile did so in 2009",
+     "Overall surplus of 4.4% of GDP, the crisis threshold",
+     "Structural primary surplus of 2% of GDP, the one needed over the previous three decades to stabilize net debt",
+     "Structural surplus of 1% of GDP, the same as Chile's"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Proponen 2 % del PIB, por encima del 1 % chileno, porque según Albrieu y Fanelli ese habría sido aproximadamente el superávit primario necesario para mantener constante la deuda pública neta sobre el PIB. El 4,4 % es el déficit que Amado, Cerro y Meloni asocian a las crisis.",
+    "en": "They propose 2% of GDP, above Chile's 1%, because according to Albrieu and Fanelli that would roughly have been the primary surplus needed to keep net public debt to GDP constant. The 4.4% is the deficit Amado, Cerro and Meloni associate with crises."
+   },
+   "id": "fisc-sost-05-q8"
+  }
+ ],
+ "palabras": 1816,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Por qué el superávit observado no sirve, por sí solo, para evaluar la política fiscal?",
+    "en": "Why is the observed surplus not enough, on its own, to assess fiscal policy?"
+   },
+   "a": {
+    "es": "Porque mezcla decisiones discrecionales con efectos automáticos del ciclo y de los precios de exportación; Gay y Escudero lo corrigen con el resultado estructural, que filtra ambos.",
+    "en": "Because it mixes discretionary decisions with automatic effects of the cycle and export prices; Gay and Escudero correct it with the structural balance, which filters out both."
+   },
+   "id": "fisc-sost-05-t1"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Cómo se ajusta la recaudación por retenciones a la exportación en una economía exportadora de commodities?",
+    "en": "How is export-duty revenue adjusted in a commodity-exporting economy?"
+   },
+   "a": {
+    "es": "Se multiplica por el cociente entre el precio de largo plazo y el efectivo; Gay y Escudero usan la soja, con un promedio móvil centrado de diez años como precio de largo plazo.",
+    "en": "It is multiplied by the ratio of the long-run price to the actual price; Gay and Escudero use soybeans, with a ten-year centred moving average as the long-run price."
+   },
+   "id": "fisc-sost-05-t2"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Por qué estimar las elasticidades de ingresos y gasto en un mismo sistema cointegrado?",
+    "en": "Why estimate the revenue and spending elasticities in a single cointegrated system?"
+   },
+   "a": {
+    "es": "Porque producto, ingresos y gastos comparten tendencias y se influyen entre sí; Gay y Escudero usan un VAR(2) con seis quiebres de tendencia y obtienen 1,14 y 0,43.",
+    "en": "Because output, revenue and spending share trends and affect each other; Gay and Escudero use a VAR(2) with six trend breaks and obtain 1.14 and 0.43."
+   },
+   "id": "fisc-sost-05-t3"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Fue fiscal el origen del colapso de la Convertibilidad?",
+    "en": "Was the collapse of Convertibility fiscal in origin?"
+   },
+   "a": {
+    "es": "Gay y Escudero encuentran que el superávit estructural creció entre 1997 y 2001, lo que consideran evidencia indirecta de que el problema fue la recesión inducida por el atraso cambiario y no el manejo fiscal de esos años.",
+    "en": "Gay and Escudero find that the structural surplus rose between 1997 and 2001, which they see as indirect evidence that the problem was the recession induced by exchange-rate overvaluation, not fiscal management in those years."
+   },
+   "id": "fisc-sost-05-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué escondió el producto por encima del potencial en 2005-2008?",
+    "en": "What did output above potential hide in 2005-2008?"
+   },
+   "a": {
+    "es": "Según Gay y Escudero, un deterioro sistemático del resultado estructural, de 4,5 % a 0,5 % del PIB, que solo afloró cuando la crisis de 2008 alineó el producto con el potencial.",
+    "en": "According to Gay and Escudero, a systematic deterioration of the structural balance, from 4.5% to 0.5% of GDP, which only surfaced when the 2008 crisis brought output back to potential."
+   },
+   "id": "fisc-sost-05-t5"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es el impulso fiscal y qué limitación tiene?",
+    "en": "What is the fiscal impulse and what is its limitation?"
+   },
+   "a": {
+    "es": "Es el cambio del resultado estructural entre dos períodos; Gay y Escudero advierten, con Blanchard, que mide a lo sumo el efecto impacto, por lo que solo interpretan su dirección.",
+    "en": "It is the change in the structural balance between two periods; Gay and Escudero warn, with Blanchard, that it measures at most the impact effect, so they only interpret its direction."
+   },
+   "id": "fisc-sost-05-t6"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Qué meta de resultado estructural sería razonable para Argentina?",
+    "en": "What structural balance target would be reasonable for Argentina?"
+   },
+   "a": {
+    "es": "Gay y Escudero proponen un superávit primario estructural de 2 % del PIB, con un fondo de estabilización y estadísticas creíbles, inspirándose en la regla chilena de 1 %.",
+    "en": "Gay and Escudero propose a structural primary surplus of 2% of GDP, with a stabilization fund and credible statistics, inspired by Chile's 1% rule."
+   },
+   "id": "fisc-sost-05-t7"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Cuál es el punto débil de un resultado estructural como guía de política?",
+    "en": "What is the weak point of a structural balance as a policy guide?"
+   },
+   "a": {
+    "es": "Lectura propia: depende de insumos no observables (potencial, elasticidades, precio de largo plazo) cuya incertidumbre el trabajo de Gay y Escudero no propaga a la serie final; ellos mismos piden técnica y transparencia para que la regla funcione.",
+    "en": "Our own reading: it depends on unobservable inputs (potential, elasticities, long-run price) whose uncertainty Gay and Escudero's paper does not carry into the final series; they themselves call for technical capacity and transparency for the rule to work."
+   },
+   "id": "fisc-sost-05-t8"
+  }
+ ]
+}
