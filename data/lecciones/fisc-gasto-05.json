@@ -1,0 +1,517 @@
+{
+ "id": "fisc-gasto-05",
+ "cat": "fisc-gasto",
+ "orden": 5,
+ "minutos": 15,
+ "titulo": "¿La reforma de 1996 cortó la herencia de la asistencia social? Hartley, Lamarche y Ziliak",
+ "bajada": "Con pares madre-hija del PSID y la generosidad de los subsidios estatales como instrumento, Hartley, Lamarche y Ziliak encuentran que tener una madre en AFDC/TANF sube unos 27 puntos la participación de la hija adulta, que la reforma de 1996 recortó esa transmisión a la mitad o más, y que las hijas no quedaron mejor: se pasaron a los cupones de comida y a la asistencia por discapacidad.",
+ "fuentes": [
+  1145
+ ],
+ "cita": "R. P. Hartley, C. Lamarche y J. P. Ziliak (2022), «Welfare Reform and the Intergenerational Transmission of Dependence», Journal of Political Economy, 130 (3), 523-565",
+ "intro": "La reforma de la asistencia social de 1996 en Estados Unidos tenía un objetivo declarado: terminar con la dependencia de las familias pobres de la ayuda estatal. Detrás había una creencia, la de una «cultura del bienestar» que pasa de padres a hijos por conocimiento y valores. Pero que las hijas de madres asistidas también reciban asistencia no prueba nada por sí solo: puede ser una trampa de pobreza, en la que ambas generaciones son pobres y por eso califican, y no una trampa del bienestar, en la que la ayuda misma genera la dependencia. Hartley, Lamarche y Ziliak usan pares madre-hija del Panel Study of Income Dynamics (PSID) entre 1968 y 2013 para medir si la reforma cortó esa transmisión. Su respuesta tiene dos caras. En el programa reformado, AFDC/TANF, la transmisión cayó a la mitad o más. Pero en la red de protección completa, que incluye los cupones de comida y la asistencia por discapacidad, la transmisión no cambió, y las hijas que crecieron con asistencia no mejoraron en educación, empleo ni ingresos.",
+ "secciones": [
+  {
+   "t": "Qué cambió en 1996",
+   "p": [
+    "El programa Aid to Families with Dependent Children (AFDC) nació en 1935 como una sociedad entre el gobierno federal y los estados para dar efectivo a familias de bajos ingresos con hijos. Las reglas eran casi todas federales: los estados fijaban el beneficio máximo y los límites de ingreso. Por las restricciones para familias con dos padres, más del 90% de los casos eran de madres solas. Aunque la mediana de duración en el programa era menor a un año, una minoría tenía episodios de varios años, y algunos legisladores temían que esa exposición prolongada llevara a los hijos a elegir la maternidad sola y la asistencia en su adultez.",
+    "Desde comienzos de los noventa los estados pidieron permisos (waivers) para introducir requisitos de trabajo, límites de tiempo y sanciones; para 1996 los tenían 43 estados. La ley PRWORA de 1996 los volvió norma y reemplazó AFDC por Temporary Assistance for Needy Families (TANF), financiado con un monto fijo por estado y que ya no es un derecho. Los beneficiarios, que habían pasado de unos 3 millones en 1960 a 10 millones una década después, cayeron 67% hacia 2012. Pero otros dos programas siguieron bajo control federal: el de cupones de comida (SNAP) y la asistencia por discapacidad sin requisito de historia laboral (SSI). Ambos crecieron después de la reforma. Entre el 80% y el 90% de los beneficiarios de AFDC también tomaba los cupones de comida."
+   ]
+  },
+  {
+   "t": "Las correlaciones: menos AFDC heredado, igual red heredada",
+   "eq": [
+    "y_i^d = \\zeta + \\rho\\, y_i^m + \\nu_i^d"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(y_i^d\\): resultado de la hija \\(d\\) del par \\(i\\) en su adultez (entre los 19 y los 27 años): estar bajo la línea de pobreza, tener ingreso menor al doble de esa línea, el logaritmo del ingreso familiar o participar en asistencia.",
+      "en": "\\(y_i^d\\): outcome of daughter \\(d\\) in pair \\(i\\) as an adult (ages 19 to 27): being below the poverty line, having income below twice that line, log family income, or welfare participation."
+     },
+     {
+      "es": "\\(y_i^m\\): la misma variable para la madre \\(m\\), medida durante la infancia de la hija.",
+      "en": "\\(y_i^m\\): the same variable for mother \\(m\\), measured during the daughter's childhood."
+     },
+     {
+      "es": "\\(\\rho\\): coeficiente de correlación intergeneracional; cuanto más alto, más se parecen madre e hija y menos movilidad hay entre generaciones. Con logaritmos de ingreso es una elasticidad.",
+      "en": "\\(\\rho\\): intergenerational correlation coefficient; the higher it is, the more mother and daughter resemble each other and the less mobility there is across generations. With log income it is an elasticity."
+     },
+     {
+      "es": "\\(\\zeta\\): constante; \\(\\nu_i^d\\): término de error de la hija. Lectura propia: la extracción del PDF desordena las letras griegas de esta ecuación; la lectura \\(\\zeta\\), \\(\\rho\\), \\(\\nu\\) sigue la notación del texto, que llama al coeficiente «correlation coefficient».",
+      "en": "\\(\\zeta\\): constant; \\(\\nu_i^d\\): daughter's error term. Own reading: the PDF extraction scrambles the Greek letters in this equation; reading them as \\(\\zeta\\), \\(\\rho\\), \\(\\nu\\) follows the text, which calls the coefficient the «correlation coefficient»."
+     }
+    ]
+   ],
+   "p": [
+    "El PSID empezó en 1968 con 4.800 familias y siguió a sus hijos y nietos cuando formaron hogares propios; hoy tiene más de 10.000 familias y 24.000 personas. Cerca del 60% de las familias originales venía de una muestra representativa y el 40% de una sobremuestra de hogares de bajos ingresos y minorías, por lo que los autores usan ponderadores.",
+    "Estimando la ecuación año por año con cohortes móviles, la movilidad de ingresos de las hijas cayó mucho entre fines de los setenta y 2000: la elasticidad del ingreso de la hija respecto del de la madre más que se duplicó, de 0,22 en 1980 a 0,55 en 2000, y la probabilidad de tener ingreso bajo el doble de la línea de pobreza si la madre también lo tenía pasó de alrededor de 0,20 a 0,40. Desde 2000 se estabilizó. La correlación en la participación en AFDC subió durante las dos décadas previas a la reforma hasta 0,37 a fines de los noventa, el doble que a fines de los setenta, y después cayó en picada a niveles de comienzos de los ochenta. Pero si la participación de la hija se define ampliada, incluyendo SNAP o SSI, la correlación queda estable después de la reforma, igual que la de ingresos."
+   ]
+  },
+  {
+   "t": "Comparar dentro de cada régimen",
+   "eq": [
+    "y_{isr}^d = \\alpha_r + \\delta_r\\, y_{isr}^m + \\beta_r' x_{isr}^d + \\mu_{sr}^m + \\mu_{sr}^d + \\nu_{isr}^d"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(r\\): régimen, antes o después de la reforma (la fecha la da el primer permiso estatal entre 1992 y 1996 o TANF en 1997); \\(s\\): estado; \\(i\\): par madre-hija.",
+      "en": "\\(r\\): regime, before or after reform (dated by the first state waiver in 1992-1996 or TANF in 1997); \\(s\\): state; \\(i\\): mother-daughter pair."
+     },
+     {
+      "es": "\\(y_{isr}^d\\): participación promedio de la hija en asistencia entre los 19 y los 27 años.",
+      "en": "\\(y_{isr}^d\\): daughter's average welfare participation between ages 19 and 27."
+     },
+     {
+      "es": "\\(y_{isr}^m\\): vale 1 si la madre participó en AFDC/TANF algún año cuando la hija tenía entre 12 y 18 años.",
+      "en": "\\(y_{isr}^m\\): equals 1 if the mother participated in AFDC/TANF in any year when the daughter was 12 to 18."
+     },
+     {
+      "es": "\\(\\delta_r\\): correlación intergeneracional dentro del régimen \\(r\\), el parámetro de interés.",
+      "en": "\\(\\delta_r\\): intergenerational correlation within regime \\(r\\), the parameter of interest."
+     },
+     {
+      "es": "\\(x_{isr}^d\\): controles (edad de la madre y su cuadrado; beneficio máximo de AFDC/TANF, crédito tributario EITC, pobreza, desempleo y tasa de beneficiarios del estado de la hija); \\(\\beta_r\\): sus coeficientes.",
+      "en": "\\(x_{isr}^d\\): controls (mother's age and its square; AFDC/TANF maximum benefit, EITC credit, poverty, unemployment and recipiency rate in the daughter's state); \\(\\beta_r\\): their coefficients."
+     },
+     {
+      "es": "\\(\\mu_{sr}^m\\), \\(\\mu_{sr}^d\\): efectos fijos del estado de la madre y del de la hija; \\(\\alpha_r\\): constante; \\(\\nu_{isr}^d\\): error.",
+      "en": "\\(\\mu_{sr}^m\\), \\(\\mu_{sr}^d\\): fixed effects for the mother's and the daughter's state; \\(\\alpha_r\\): constant; \\(\\nu_{isr}^d\\): error."
+     }
+    ]
+   ],
+   "p": [
+    "Las correlaciones por año mezclan pares que cruzan los dos regímenes: una madre que participó antes de la reforma y una hija que llega a la adultez después. Así, la caída podría ser mecánica, porque simplemente bajó la participación de todos. Para descartarlo, los autores usan pares observados enteros en un solo régimen.",
+    "Antes de la reforma, si la madre había participado en AFDC, la hija tenía 21 puntos porcentuales más de probabilidad de participar (0,210); después, unos 8 (0,078). La reducción es de unos 0,13 puntos del coeficiente, un 63% en niveles, significativa. Con la definición ampliada, la correlación no cambia entre regímenes. La identificación descansa en 1.254 pares antes de la reforma y 476 después. Restringiendo a madres con secundaria o menos, o pobres, la caída en AFDC/TANF sigue superando el 50%.",
+    "Una tabulación muestra la sustitución: la proporción de hijas que no crecieron con asistencia y participan solo en SNAP o SSI pasa de un 6% antes de la reforma a un 22% después, y entre las hijas de madres en AFDC/TANF más del 35% del aumento en SNAP o SSI se asocia con la caída en AFDC/TANF."
+   ]
+  },
+  {
+   "t": "El modelo causal: diferencias en diferencias",
+   "eq": [
+    "y_{ist}^d = \\alpha + \\delta\\, y_{is,\\forall j<t}^m + \\gamma R_{st}^m + \\theta R_{st}^m\\, y_{is,\\forall j<t}^m + \\beta' x_{ist}^d + \\mu_s^m + \\mu_s^d + \\kappa_t^d + \\upsilon_{ist}^d"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(y_{ist}^d\\): vale 1 si la hija \\(i\\), en el estado \\(s\\), participa en asistencia en el año adulto \\(t\\).",
+      "en": "\\(y_{ist}^d\\): equals 1 if daughter \\(i\\) in state \\(s\\) participates in welfare in adult year \\(t\\)."
+     },
+     {
+      "es": "\\(y_{is,\\forall j<t}^m\\): vale 1 si la madre participó en la infancia de la hija o en cualquier período previo \\(j = 1, \\dots, t-1\\) de su adultez; una vez que se enciende, queda encendido.",
+      "en": "\\(y_{is,\\forall j<t}^m\\): equals 1 if the mother participated during the daughter's childhood or in any prior period \\(j = 1, \\dots, t-1\\) of her adulthood; once on, it stays on."
+     },
+     {
+      "es": "\\(R_{st}^m\\): vale 1 desde que el estado de residencia de la madre implementa la reforma (permiso o TANF).",
+      "en": "\\(R_{st}^m\\): equals 1 from the moment the mother's state of residence implements reform (waiver or TANF)."
+     },
+     {
+      "es": "\\(\\delta\\): efecto intergeneracional de la participación de la madre antes de la reforma; \\(\\delta + \\theta\\): el efecto después. Si la reforma redujo la transmisión, \\(\\theta < 0\\).",
+      "en": "\\(\\delta\\): intergenerational effect of the mother's participation before reform; \\(\\delta + \\theta\\): the effect after. If reform reduced transmission, \\(\\theta < 0\\)."
+     },
+     {
+      "es": "\\(\\gamma\\): cambio de nivel en la participación de la hija tras la reforma.",
+      "en": "\\(\\gamma\\): shift in the daughter's participation level after reform."
+     },
+     {
+      "es": "\\(x_{ist}^d\\): controles (edades de hija y madre y sus cuadrados, y las variables de política y economía del estado de la hija); \\(\\beta\\): sus coeficientes.",
+      "en": "\\(x_{ist}^d\\): controls (daughter's and mother's ages and squares, and policy and economic variables of the daughter's state); \\(\\beta\\): their coefficients."
+     },
+     {
+      "es": "\\(\\mu_s^m\\), \\(\\mu_s^d\\): efectos fijos de estado de la madre (el modal entre los 12 y los 18 años de la hija) y de la hija; \\(\\kappa_t^d\\): efectos fijos de año; \\(\\alpha\\): constante; \\(\\upsilon_{ist}^d\\): error.",
+      "en": "\\(\\mu_s^m\\), \\(\\mu_s^d\\): state fixed effects for the mother (her modal state when the daughter was 12-18) and the daughter; \\(\\kappa_t^d\\): year fixed effects; \\(\\alpha\\): constant; \\(\\upsilon_{ist}^d\\): error."
+     }
+    ]
+   ],
+   "p": [
+    "El marco es el modelo dinástico de Becker y Tomes: el padre valora el ingreso del hijo y reparte recursos entre su consumo y la inversión en el capital humano del hijo, lo que lleva a regresar el resultado del hijo sobre el del padre. La novedad es tratarlo como diferencias en diferencias: distintos estados adoptaron la reforma en distintos momentos desde comienzos de los noventa, y el indicador de reforma se enciende cuando el estado de la madre la implementa. Ahora se usan observaciones repetidas de cada hija, lo que permite controlar efectos de año.",
+    "Medir la participación de la madre como «alguna vez antes» tiene dos ventajas según los autores: lo aprendido no se desaprende y una ventana más larga atenúa el error de medición. También captura a la madre que entra a la asistencia cuando la hija ya es adulta, porque tiene hijos menores en casa, lo que abre un canal de transmisión de boca en boca."
+   ]
+  },
+  {
+   "t": "Dos amenazas: selección y respuestas falsas",
+   "eq": [
+    "P\\left(y_{ist}^d = 1 \\mid y_{is,\\forall j<t}^m = 1, \\cdot\\right) - P\\left(y_{ist}^d = 1 \\mid y_{is,\\forall j<t}^m = 0, \\cdot\\right) = (1 - \\tau_{0t} - \\tau_{1t})(\\delta + \\theta R_{st}^m)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(P(\\cdot \\mid \\cdot)\\): probabilidad observada de que la hija declare participar, según la madre haya participado o no; \\(\\cdot\\) representa los demás controles.",
+      "en": "\\(P(\\cdot \\mid \\cdot)\\): observed probability that the daughter reports participating, depending on whether the mother participated; \\(\\cdot\\) stands for the other controls."
+     },
+     {
+      "es": "\\(\\tau_{0t}\\): tasa de falsos positivos en el año \\(t\\) (declara recibir y no recibe); los autores la fijan en 0.",
+      "en": "\\(\\tau_{0t}\\): false-positive rate in year \\(t\\) (reports receiving but does not); the authors set it to 0."
+     },
+     {
+      "es": "\\(\\tau_{1t}\\): tasa de falsos negativos en el año \\(t\\) (recibe y declara que no), tomada de las tasas de declaración del PSID estimadas por Meyer, Mok y Sullivan.",
+      "en": "\\(\\tau_{1t}\\): false-negative rate in year \\(t\\) (receives but reports not), taken from PSID reporting rates estimated by Meyer, Mok and Sullivan."
+     },
+     {
+      "es": "\\(\\delta + \\theta R_{st}^m\\): efecto verdadero de la participación de la madre, antes (\\(R = 0\\)) o después (\\(R = 1\\)) de la reforma. El efecto observado es una fracción \\((1 - \\tau_{0t} - \\tau_{1t})\\) del verdadero.",
+      "en": "\\(\\delta + \\theta R_{st}^m\\): true effect of the mother's participation, before (\\(R = 0\\)) or after (\\(R = 1\\)) reform. The observed effect is a fraction \\((1 - \\tau_{0t} - \\tau_{1t})\\) of the true one."
+     }
+    ]
+   ],
+   "p": [
+    "La primera amenaza es la selección: madre e hija pueden compartir baja productividad o poca inversión en capital humano, y entonces la correlación refleja una trampa de pobreza. Los autores instrumentan la participación de la madre (y su interacción con la reforma) con el beneficio máximo real de AFDC/TANF de su estado, promedio y máximo para familias de dos, tres y cuatro o más personas, medido cuando la hija tenía entre 12 y 18 años. Un beneficio más alto vuelve más atractiva la asistencia para la madre, y como el modelo tiene efectos fijos de estado y año y controla los beneficios que enfrenta la hija, el instrumento aprovecha cambios transitorios de política durante la infancia. El supuesto es que esos beneficios no afectan la decisión adulta de la hija salvo por la participación de la madre.",
+    "La segunda es el error de clasificación: en las encuestas, la mayoría de los errores son falsos negativos, y empeoraron con el tiempo. Además de la ventana larga (las madres se siguen al menos 13 años en promedio y las hijas 24), la ecuación muestra que el error sesga el efecto hacia cero en proporción a las tasas de falsos reportes; los autores reescalan los regresores por uno menos la tasa estimada de falsos negativos, lo que es compatible con variables instrumentales."
+   ]
+  },
+  {
+   "t": "Los resultados: 27 puntos antes, la mitad o menos después",
+   "eq": [
+    "\\text{Cambio sobre la base} = \\frac{a}{b} - 1"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(a\\): efecto posreforma (\\(\\hat\\delta + \\hat\\theta\\)) reescalado por la tasa de participación promedio posterior a la reforma.",
+      "en": "\\(a\\): post-reform effect (\\(\\hat\\delta + \\hat\\theta\\)) rescaled by the average post-reform participation rate."
+     },
+     {
+      "es": "\\(b\\): efecto prerreforma (\\(\\hat\\delta\\)) reescalado por la participación promedio de todo el período. El cociente menos uno da el cambio porcentual relativo a la base de participación de cada régimen.",
+      "en": "\\(b\\): pre-reform effect (\\(\\hat\\delta\\)) rescaled by average participation over the whole period. The ratio minus one gives the percent change relative to each regime's participation baseline."
+     }
+    ]
+   ],
+   "p": [
+    "Con 2.961 hijas y 56.068 observaciones, la estimación por MCO del efecto de la madre es 0,145. La de variables instrumentales es 0,268 (error estándar 0,049): si la madre participó en AFDC, la hija tiene 27 puntos más de probabilidad de participar de adulta, casi el doble que MCO. Después de la reforma el efecto cae 68%, a 0,085 (0,268 menos 0,183); reescalado por las tasas de participación de cada período, la reducción es del 44%. Corrigiendo además el error de clasificación, el efecto previo sube a 0,425 y la caída posterior sigue siendo grande y significativa, del 51%. El test de Kleibergen-Paap rechaza instrumentos débiles y el de Hansen no rechaza las restricciones de sobreidentificación.",
+    "Como la participación en AFDC/TANF cayó dos tercios, los autores concluyen que la mitad o más de esa caída entre las hijas viene de la menor transmisión generacional. Que MCO dé menos que VI lo atribuyen a efectos heterogéneos: el instrumento mueve a madres pobres, que son las de mayor transmisión, mientras la muestra incluye madres siempre por encima de la línea de pobreza.",
+    "El contraste aparece con la red ampliada (AFDC/TANF, SNAP o SSI): la participación de la madre en AFDC/TANF sube la de la hija entre 23 y 37 puntos antes de la reforma, y no hay evidencia de que la reforma haya cambiado esa transmisión. Un estudio de eventos no muestra efectos previos y sí una caída nítida en AFDC/TANF después de la reforma, robusta a tendencias lineales y cuadráticas por estado. Los resultados también resisten ventanas de edad iguales para madres e hijas (caída de alrededor del 47%), el ajuste de ciclo de vida de Lee y Solon, la restricción a hijas que nunca se mudan y la corrección por desgaste de la muestra."
+   ]
+  },
+  {
+   "t": "Mecanismos: la reforma tocó el canal de boca en boca",
+   "p": [
+    "Las hijas expuestas a AFDC/TANF tienen peores resultados adultos según las estimaciones VI: 14 puntos más de probabilidad de períodos sin empleo, 35 puntos más de ingresos laborales bajo la línea de pobreza en un año dado, 39 puntos más de estar sin pareja y 3 puntos menos de mudarse de estado. En la adolescencia, 55 puntos más de terminar con secundaria o menos y 72 puntos más de tener un hijo a los 19 años o antes. La reforma no cambió ninguno de estos lazos.",
+    "Restringiendo la exposición a los años en que la hija vivía con la madre, la transmisión es mayor antes de la reforma y cae 67% después, a 0,096 (0,293 menos 0,197), parecido a la caída base. La exposición larga (más de 5 años) transmite más que la corta, y la reforma la redujo más, hasta igualarlas. Con efectos fijos por hija, que identifican el canal de boca en boca cuando la madre entra a la asistencia después de que la hija se fue de casa, el efecto directo es un 26% del base, y después de la reforma el efecto neto es negativo, de unos 5,5 puntos (0,071 menos 0,126). Los autores lo leen como madres con experiencia en la asistencia que desalientan a sus hijas de pedir TANF, porque el costo de participar supera al beneficio, y no como un aumento de la autosuficiencia: de ahí el cambio de programa."
+   ]
+  },
+  {
+   "t": "Lectura propia: qué enseña para la política social",
+   "p": [
+    "Lectura propia: el paper separa dos preguntas que el debate suele mezclar. Si el objetivo era bajar la participación en un programa, la reforma funcionó, y en buena medida por la vía generacional. Si el objetivo era la autosuficiencia, no hay evidencia de logro: la dependencia migró a programas que siguieron bajo control federal. Para cualquier reforma que endurezca un solo programa de una red con varios, la lección es mirar el conjunto. También vale recordar el alcance del instrumento: identifica la transmisión entre madres pobres cuya participación responde al beneficio, no la de todas las familias, y los propios autores advierten que no pueden dar conclusiones definitivas sobre los mecanismos."
+   ]
+  }
+ ],
+ "claves": [
+  "Una correlación intergeneracional en el uso de la asistencia puede reflejar una trampa de pobreza y no una trampa del bienestar.",
+  "Hartley, Lamarche y Ziliak combinan la adopción escalonada de la reforma por estado (diferencias en diferencias) con el beneficio máximo estatal durante la adolescencia de la hija como instrumento.",
+  "Antes de la reforma, que la madre participara en AFDC subía unos 27 puntos la participación adulta de la hija (VI), casi el doble que MCO.",
+  "La reforma de 1996 redujo esa transmisión entre 51% y 68% según la especificación, y explica la mitad o más de la caída de TANF entre las hijas.",
+  "En la red ampliada (AFDC/TANF, SNAP o SSI) la transmisión no cambió: hubo sustitución de programas entre generaciones.",
+  "Las hijas expuestas tienen peor educación, más maternidad adolescente y menos empleo, y la reforma no cambió esos lazos.",
+  "El canal que la reforma desactivó es el de boca en boca: después de 1996 la experiencia de la madre desalienta a la hija a pedir TANF."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "Según los autores, ¿por qué una correlación positiva entre la asistencia de la madre y la de la hija no prueba una «cultura del bienestar»?",
+    "en": "According to the authors, why does a positive correlation between the mother's and the daughter's welfare use not prove a «welfare culture»?"
+   },
+   "op": {
+    "es": [
+     "Porque la asistencia social no se mide en el PSID",
+     "Porque ambas pueden participar solo por compartir la pobreza, por la baja movilidad de ingresos entre generaciones",
+     "Porque las hijas nunca viven en el mismo estado que sus madres",
+     "Porque AFDC no tenía límites de ingreso"
+    ],
+    "en": [
+     "Because welfare is not measured in the PSID",
+     "Because both may participate only because they share poverty, given low income mobility across generations",
+     "Because daughters never live in the same state as their mothers",
+     "Because AFDC had no income limits"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Los autores distinguen la trampa de pobreza, en la que madre e hija participan por ser pobres, de la trampa del bienestar, en la que la asistencia misma genera la dependencia.",
+    "en": "The authors distinguish a poverty trap, where mother and daughter participate because they are poor, from a welfare trap, where welfare itself creates dependence."
+   },
+   "id": "fisc-gasto-05-q1"
+  },
+  {
+   "q": {
+    "es": "¿Qué variable usan como instrumento de la participación de la madre?",
+    "en": "What variable do they use as an instrument for the mother's participation?"
+   },
+   "op": {
+    "es": [
+     "La tasa de desempleo del condado cuando la hija tiene 25 años",
+     "La asignación aleatoria de jueces de apelación",
+     "El beneficio máximo real de AFDC/TANF del estado cuando la hija tenía entre 12 y 18 años",
+     "El nivel educativo de la abuela"
+    ],
+    "en": [
+     "The county unemployment rate when the daughter is 25",
+     "Random assignment of appeal judges",
+     "The state's real AFDC/TANF maximum benefit when the daughter was 12 to 18",
+     "The grandmother's education"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Un beneficio más alto hace más atractiva la asistencia para la madre; medido en la adolescencia de la hija y con efectos fijos de estado y año, aprovecha cambios transitorios de política que no deberían afectar la decisión adulta de la hija salvo por la madre.",
+    "en": "A higher benefit makes welfare more attractive to the mother; measured in the daughter's adolescence and with state and year fixed effects, it exploits transitory policy changes that should not affect the daughter's adult choice except through the mother."
+   },
+   "id": "fisc-gasto-05-q2"
+  },
+  {
+   "q": {
+    "es": "En la ecuación de diferencias en diferencias, ¿qué mide \\(\\delta + \\theta\\)?",
+    "en": "In the difference-in-differences equation, what does \\(\\delta + \\theta\\) measure?"
+   },
+   "op": {
+    "es": [
+     "El efecto de la reforma sobre hijas de madres que nunca participaron",
+     "La tendencia de la participación en todo el país",
+     "El sesgo por falsos negativos",
+     "El efecto de la participación de la madre sobre la de la hija después de la reforma"
+    ],
+    "en": [
+     "The effect of reform on daughters of mothers who never participated",
+     "The nationwide participation trend",
+     "The false-negative bias",
+     "The effect of the mother's participation on the daughter's after reform"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "\\(\\delta\\) es la transmisión antes de la reforma y \\(\\theta\\) el cambio que introduce la reforma; su suma es la transmisión posterior. Con VI, 0,268 menos 0,183 da 0,085.",
+    "en": "\\(\\delta\\) is transmission before reform and \\(\\theta\\) the change reform introduces; their sum is post-reform transmission. With IV, 0.268 minus 0.183 gives 0.085."
+   },
+   "id": "fisc-gasto-05-q3"
+  },
+  {
+   "q": {
+    "es": "¿Cuánto cae la transmisión en AFDC/TANF después de la reforma en la estimación VI que además corrige el error de clasificación?",
+    "en": "How much does AFDC/TANF transmission fall after reform in the IV estimate that also corrects misclassification?"
+   },
+   "op": {
+    "es": [
+     "51%",
+     "10%",
+     "No cambia",
+     "Más del 100%"
+    ],
+    "en": [
+     "51%",
+     "10%",
+     "It does not change",
+     "More than 100%"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Con la corrección, el efecto previo sube a 0,425 y la caída posterior es del 51%, grande y significativa; sin corrección, la caída VI es del 68%.",
+    "en": "With the correction, the pre-reform effect rises to 0.425 and the post-reform fall is 51%, large and significant; without it, the IV fall is 68%."
+   },
+   "id": "fisc-gasto-05-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué pasa con la transmisión cuando la participación de la hija incluye SNAP o SSI?",
+    "en": "What happens to transmission when the daughter's participation includes SNAP or SSI?"
+   },
+   "op": {
+    "es": [
+     "Desaparece incluso antes de la reforma",
+     "Es similar antes de la reforma y no cambia después",
+     "Cae más que en AFDC/TANF",
+     "Se vuelve negativa"
+    ],
+    "en": [
+     "It disappears even before reform",
+     "It is similar before reform and does not change afterwards",
+     "It falls more than for AFDC/TANF",
+     "It turns negative"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "La participación de la madre sube entre 23 y 37 puntos la de la hija en la red ampliada, y los autores no encuentran cambio tras la reforma: las hijas sustituyeron programas.",
+    "en": "The mother's participation raises the daughter's broad-safety-net participation by 23 to 37 points, and the authors find no change after reform: daughters substituted programs."
+   },
+   "id": "fisc-gasto-05-q5"
+  },
+  {
+   "q": {
+    "es": "Si en una encuesta los beneficiarios a veces declaran no recibir asistencia (falsos negativos), ¿qué le pasa al efecto estimado de la madre?",
+    "en": "If survey recipients sometimes report not receiving welfare (false negatives), what happens to the estimated mother effect?"
+   },
+   "op": {
+    "es": [
+     "Se infla por encima del verdadero",
+     "No se ve afectado porque el error es aleatorio",
+     "Se atenúa hacia cero, en proporción a uno menos las tasas de falsos reportes",
+     "Cambia de signo siempre"
+    ],
+    "en": [
+     "It is inflated above the true effect",
+     "It is unaffected because the error is random",
+     "It is attenuated toward zero, in proportion to one minus the misreporting rates",
+     "It always changes sign"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El efecto observado es \\((1 - \\tau_{0t} - \\tau_{1t})\\) veces el verdadero; por eso las estimaciones corregidas son mayores que las sin corregir.",
+    "en": "The observed effect is \\((1 - \\tau_{0t} - \\tau_{1t})\\) times the true one; that is why corrected estimates are larger than uncorrected ones."
+   },
+   "id": "fisc-gasto-05-q6"
+  },
+  {
+   "q": {
+    "es": "¿Cómo explican los autores que la estimación VI sea mayor que la de MCO?",
+    "en": "How do the authors explain that the IV estimate is larger than OLS?"
+   },
+   "op": {
+    "es": [
+     "Por efectos heterogéneos: el instrumento mueve a madres pobres, con más transmisión",
+     "Porque MCO tiene sesgo de variable omitida positivo",
+     "Porque los instrumentos son débiles",
+     "Porque la muestra de VI es más chica"
+    ],
+    "en": [
+     "Heterogeneous effects: the instrument moves poor mothers, with more transmission",
+     "Because OLS has positive omitted-variable bias",
+     "Because the instruments are weak",
+     "Because the IV sample is smaller"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La muestra incluye madres siempre por encima de la línea de pobreza que el instrumento no mueve; los autores atribuyen la brecha a efectos heterogéneos. El test de Kleibergen-Paap rechaza instrumentos débiles.",
+    "en": "The sample includes mothers always above the poverty line that the instrument does not move; the authors attribute the gap to heterogeneous effects. The Kleibergen-Paap test rejects weak instruments."
+   },
+   "id": "fisc-gasto-05-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué canal de transmisión parece haber desactivado la reforma?",
+    "en": "Which transmission channel does reform appear to have switched off?"
+   },
+   "op": {
+    "es": [
+     "La exposición durante la convivencia en la adolescencia",
+     "La herencia de riqueza",
+     "La migración entre estados",
+     "La transmisión de boca en boca de la madre a la hija adulta"
+    ],
+    "en": [
+     "Exposure while living together in adolescence",
+     "Wealth inheritance",
+     "Migration across states",
+     "Word-of-mouth transmission from mother to adult daughter"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Con efectos fijos por hija, el efecto neto de boca en boca pasa a ser negativo tras la reforma (unos 5,5 puntos), mientras la transmisión por convivencia cae en proporción similar a la base pero no desaparece.",
+    "en": "With daughter fixed effects, the net word-of-mouth effect turns negative after reform (about 5.5 points), while coresidence transmission falls in proportion to the baseline but does not disappear."
+   },
+   "id": "fisc-gasto-05-q8"
+  }
+ ],
+ "palabras": 1834,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Redujo la reforma de la asistencia social de 1996 la transmisión de la dependencia de madres a hijas?",
+    "en": "Did the 1996 welfare reform reduce the transmission of dependence from mothers to daughters?"
+   },
+   "a": {
+    "es": "Según Hartley, Lamarche y Ziliak, en AFDC/TANF sí, a la mitad o más; en la red completa con cupones de comida y asistencia por discapacidad, no.",
+    "en": "According to Hartley, Lamarche and Ziliak, for AFDC/TANF yes, by half or more; for the full safety net including food stamps and disability assistance, no."
+   },
+   "id": "fisc-gasto-05-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿En qué se diferencia una trampa de pobreza de una trampa del bienestar?",
+    "en": "How does a poverty trap differ from a welfare trap?"
+   },
+   "a": {
+    "es": "Para Hartley, Lamarche y Ziliak, en la primera madre e hija usan la asistencia porque ambas son pobres; en la segunda, la asistencia de la madre afecta directamente el capital humano, el conocimiento del programa o las normas de la hija.",
+    "en": "For Hartley, Lamarche and Ziliak, in the first mother and daughter use welfare because both are poor; in the second, the mother's welfare directly affects the daughter's human capital, program knowledge or norms."
+   },
+   "id": "fisc-gasto-05-t2"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se identifica el efecto causal de la asistencia de la madre sobre la de la hija?",
+    "en": "How is the causal effect of the mother's welfare on the daughter's identified?"
+   },
+   "a": {
+    "es": "Hartley, Lamarche y Ziliak instrumentan la participación de la madre con el beneficio máximo de AFDC/TANF de su estado durante la adolescencia de la hija y usan la adopción escalonada de la reforma por estado como diferencias en diferencias.",
+    "en": "Hartley, Lamarche and Ziliak instrument the mother's participation with her state's AFDC/TANF maximum benefit during the daughter's adolescence and use staggered state adoption of reform as difference-in-differences."
+   },
+   "id": "fisc-gasto-05-t3"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto sube la probabilidad de que una hija use AFDC si su madre lo usó?",
+    "en": "How much does the probability that a daughter uses AFDC rise if her mother did?"
+   },
+   "a": {
+    "es": "Hartley, Lamarche y Ziliak estiman unos 27 puntos porcentuales antes de la reforma con variables instrumentales, y entre 27 y 43 según la especificación.",
+    "en": "Hartley, Lamarche and Ziliak estimate about 27 percentage points before reform with instrumental variables, and between 27 and 43 depending on the specification."
+   },
+   "id": "fisc-gasto-05-t4"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Qué hace el error de clasificación en encuestas con una variable dependiente binaria de participación?",
+    "en": "What does misclassification in surveys do to a binary participation outcome?"
+   },
+   "a": {
+    "es": "Según Hartley, Lamarche y Ziliak, atenúa el efecto observado por el factor uno menos las tasas de falsos positivos y falsos negativos; ellos fijan los falsos positivos en cero y reescalan con tasas de declaración del PSID.",
+    "en": "According to Hartley, Lamarche and Ziliak, it attenuates the observed effect by one minus the false-positive and false-negative rates; they set false positives to zero and rescale using PSID reporting rates."
+   },
+   "id": "fisc-gasto-05-t5"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué endurecer un solo programa puede no reducir la dependencia total?",
+    "en": "Why can tightening a single program fail to reduce total dependence?"
+   },
+   "a": {
+    "es": "Hartley, Lamarche y Ziliak muestran que tras 1996 las hijas que crecieron con AFDC sustituyeron TANF por SNAP y SSI, programas que siguieron bajo control federal y crecieron.",
+    "en": "Hartley, Lamarche and Ziliak show that after 1996 daughters who grew up on AFDC substituted TANF with SNAP and SSI, programs that stayed under federal control and grew."
+   },
+   "id": "fisc-gasto-05-t6"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Mejoró la reforma de 1996 la educación y el empleo de las hijas que crecieron con asistencia?",
+    "en": "Did the 1996 reform improve education and employment of daughters who grew up on welfare?"
+   },
+   "a": {
+    "es": "No según Hartley, Lamarche y Ziliak: la exposición sigue asociada a menos educación, más maternidad adolescente, más períodos sin empleo e ingresos bajo la pobreza, y la reforma no cambió esos lazos.",
+    "en": "No, according to Hartley, Lamarche and Ziliak: exposure remains linked to less education, more teen births, more nonemployment and earnings below poverty, and reform did not change those links."
+   },
+   "id": "fisc-gasto-05-t7"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué límite tiene un instrumento basado en la generosidad del subsidio estatal?",
+    "en": "What limitation does an instrument based on state benefit generosity have?"
+   },
+   "a": {
+    "es": "Lectura propia sobre Hartley, Lamarche y Ziliak: identifica la transmisión entre madres pobres cuya participación responde al beneficio, un efecto local, y no la de todas las familias; los autores lo interpretan en ese espíritu.",
+    "en": "Own reading on Hartley, Lamarche and Ziliak: it identifies transmission among poor mothers whose participation responds to the benefit, a local effect, not that of all families; the authors interpret it in that spirit."
+   },
+   "id": "fisc-gasto-05-t8"
+  }
+ ]
+}

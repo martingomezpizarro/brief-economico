@@ -1,0 +1,503 @@
+{
+ "id": "fisc-gasto-06",
+ "cat": "fisc-gasto",
+ "orden": 6,
+ "minutos": 15,
+ "titulo": "Qué hacen las empresas cuando se abarata el trabajo de bajos ingresos: los mini-jobs según Galassi",
+ "bajada": "La reforma alemana de 2003 eximió de aportes e impuesto a los empleos de hasta 400 euros. Con un panel de establecimientos, Galassi muestra que los más expuestos crecieron y contrataron más trabajadores de salario alto, que los menos expuestos sumaron mini-jobs, y que el efecto escala y el efecto sustitución explican el patrón, con una posible pérdida de producto.",
+ "fuentes": [
+  1142
+ ],
+ "cita": "G. Galassi (2021), «Labor Demand Response to Labor Supply Incentives: Lessons from the German Mini-Job Reform», documento de trabajo (Bank of Canada e IZA), versión del 24 de marzo de 2021",
+ "intro": "Los beneficios tributarios para trabajadores de bajos ingresos, como el crédito EITC de Estados Unidos, se diseñan para estimular la oferta de trabajo, y la literatura muestra que lo logran. Mucho menos se sabe de lo que hacen las empresas. Si los trabajadores beneficiados aceptan salarios brutos más bajos, para la empresa se abarata un insumo, y eso cambia su demanda de todos los tipos de trabajo, no solo del subsidiado. Gabriela Galassi estudia ese lado de la demanda con la reforma alemana de los mini-jobs de 2003. Su hallazgo central es que los establecimientos con más trabajadores de bajos ingresos antes de la reforma crecieron más que el resto, pero sobre todo en trabajadores de ingresos altos, a los que la política no apuntaba, mientras que los establecimientos con pocos trabajadores de bajos ingresos los sumaron sin crecer al mismo ritmo. La teoría clásica de la demanda derivada de factores, con un efecto escala y un efecto sustitución, explica ese patrón.",
+ "secciones": [
+  {
+   "t": "La reforma de los mini-jobs",
+   "eq": [
+    "400 = 506{,}33 \\times (1 - 0{,}21)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "400: límite de ingresos de un mini-job después de la reforma, en euros mensuales netos de aportes; es el umbral que la autora usa para clasificar a un trabajador como de bajos ingresos.",
+      "en": "400: post-reform mini-job earnings limit, in euros per month net of contributions; it is the threshold the author uses to classify a worker as low-earning."
+     },
+     {
+      "es": "506,33: ingreso bruto mensual equivalente bajo las reglas previas a la reforma, en euros.",
+      "en": "506.33: equivalent gross monthly earnings under pre-reform rules, in euros."
+     },
+     {
+      "es": "0,21: tasa de aportes a la seguridad social previa a la reforma para empleos regulares (21%).",
+      "en": "0.21: pre-reform social security contribution rate for regular jobs (21%)."
+     }
+    ]
+   ],
+   "p": [
+    "La reforma de los mini-jobs fue parte de las reformas Hartz, aplicadas entre 2003 y 2005 para bajar el desempleo y ganar competitividad. Desde abril de 2003, los trabajadores con ingresos brutos mensuales de hasta 400 euros quedaron exentos de aportes a la seguridad social y del impuesto a la renta, y se eliminó el tope de horas. Entre 400 y 800 euros se creó una franja de transición, los midi-jobs, con aportes del trabajador que suben linealmente. El aporte patronal de un mini-job pasó al 25%, apenas por encima del 21% de un empleo regular, pero la cuña tributaria total cayó mucho. Además, un segundo empleo con otro empleador podía ser un mini-job aunque el trabajador ganara bien en el principal.",
+    "Los mini-jobs pasaron de unos 4 millones en 2002 a 7 millones en 2004, y su peso en el empleo asalariado privado subió de alrededor del 13% al 19%; con los midi-jobs, más del 20% de los trabajadores privados tiene empleos con beneficios tributarios, una cobertura comparable al EITC. En la distribución de ingresos hay un pico en el umbral, que se mudó de 325 a 400 euros el mismo año de la reforma, lo que sugiere que no hubo anticipación.",
+    "Los mini-jobbers son otro tipo de trabajador: el 90% trabaja a tiempo parcial (contra 16,4% de los regulares), un tercio no completó el Abitur (contra 13%), tres de cada cuatro son mujeres y más de la mitad son menores de 30 o mayores de 55. Hacen más tareas manuales e interactivas no rutinarias y menos tareas cognitivas. Para la autora, son sustitutos imperfectos de los trabajadores regulares: algunos puestos se pueden partir en turnos, pero muchos no."
+   ]
+  },
+  {
+   "t": "La estrategia: exposición previa y diferencias en diferencias",
+   "eq": [
+    "y_{kt} = \\alpha_k + \\lambda_t + \\beta_t\\, Exp_k + \\varepsilon_{kt}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(y_{kt}\\): resultado del establecimiento \\(k\\) en el año \\(t\\) (empleo total, de tiempo completo o parcial, salarios, flujos de trabajadores, inversión).",
+      "en": "\\(y_{kt}\\): outcome of establishment \\(k\\) in year \\(t\\) (total, full-time or part-time employment, wages, worker flows, investment)."
+     },
+     {
+      "es": "\\(Exp_k\\): exposición, la fracción de trabajadores del establecimiento que en 2002 estaba por debajo del umbral posterior de los mini-jobs; va de 0 a 1.",
+      "en": "\\(Exp_k\\): exposure, the share of the establishment's workers who in 2002 were below the post-reform mini-job threshold; it ranges from 0 to 1."
+     },
+     {
+      "es": "\\(\\beta_t\\): coeficiente de interés, uno por año (la exposición interactúa con dummies de año); mide cuánto se aparta la trayectoria de los establecimientos más expuestos respecto de 2002.",
+      "en": "\\(\\beta_t\\): coefficient of interest, one per year (exposure interacted with year dummies); it measures how far the path of more exposed establishments departs relative to 2002."
+     },
+     {
+      "es": "\\(\\alpha_k\\): efecto fijo del establecimiento (rama, productividad y otros rasgos fijos); \\(\\lambda_t\\): efecto fijo de año (shocks macro comunes); \\(\\varepsilon_{kt}\\): error, con errores estándar agrupados por establecimiento.",
+      "en": "\\(\\alpha_k\\): establishment fixed effect (industry, productivity and other fixed traits); \\(\\lambda_t\\): year fixed effect (common macro shocks); \\(\\varepsilon_{kt}\\): error, with standard errors clustered by establishment."
+     }
+    ]
+   ],
+   "p": [
+    "Los datos son administrativos del Instituto de Investigación del Empleo alemán (IAB): un panel de establecimientos de 2000 a 2007, vinculado con los registros de la seguridad social de todos sus trabajadores. La muestra tiene 3.770 establecimientos y 1,1 millones de trabajadores. Como los registros no tienen horas, la autora construye empleo equivalente a tiempo completo, dando menos peso al tiempo parcial.",
+    "La identificación supone tendencias paralelas: sin la reforma, el empleo habría evolucionado al mismo ritmo en establecimientos con distinta exposición. Los coeficientes de los años previos no difieren de cero. Hay variación suficiente: cerca del 35% de los establecimientos tenía entre 0% y 5% de trabajadores de bajos ingresos, la mitad tenía más del 21% y el 28%, más de la mitad. La exposición no es monótona en tamaño, edad o educación, y los establecimientos muy expuestos están en todas las ramas, de modo que el coeficiente capta variación dentro de cada industria. La autora llama «muy expuestos» a los que están sobre la mediana y «no expuestos» a los que están debajo."
+   ]
+  },
+  {
+   "t": "Los resultados: crecen los expuestos, y con trabajo caro",
+   "p": [
+    "Después de la reforma, los establecimientos muy expuestos aumentan su empleo total respecto de los no expuestos: hacia el segundo año, el efecto equivale a un 4% del tamaño medio de 2002 y a un 8% del de los establecimientos sobre la mediana. En empleo equivalente a tiempo completo es un 7% del inicial y un 22% del de los muy expuestos. La brecha se cierra desde 2006, cuando el aporte patronal de los mini-jobs subió al 30% y el de los empleos regulares bajó al 19,5%.",
+    "Lo llamativo es la composición. En los muy expuestos, la tasa de crecimiento de los trabajadores de ingresos altos es relativamente mayor (44 puntos porcentuales en 2003) y la de los de bajos ingresos, relativamente menor (78 puntos menos en 2003 y 61 en 2005). Como el total de trabajadores de bajos ingresos crecía, los no expuestos tuvieron que sumar esos trabajadores.",
+    "El cambio pasa por horas y por calificación. En 2004, los muy expuestos tienen 0,8 trabajadores menos a tiempo parcial y 1,6 más a tiempo completo que los no expuestos (20% y 35% de la base), y 0,6 trabajadores más con educación media (3%). Su inversión en capital físico, más complementario del trabajo calificado, sube unos 32 mil euros más en 2004. También crecen más sus salarios diarios medianos, abren más vacantes, contratan más por encima del umbral y bajan menos ingresos a sus trabajadores. En tareas, los muy expuestos se inclinan hacia trabajos analíticos y manuales no rutinarios, y los no expuestos hacia tareas interactivas y cognitivas rutinarias, de menor complejidad."
+   ]
+  },
+  {
+   "t": "La explicación: efecto escala y efecto sustitución",
+   "eq": [
+    "\\frac{d\\ln N_1}{d\\ln w_1} = -\\left[s_1 \\eta + (1 - s_1)\\sigma\\right]",
+    "\\frac{d\\ln N_2}{d\\ln w_1} = -\\left[s_1 \\eta - s_1 \\sigma\\right]"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(N_1\\): empleo de bajos ingresos (tiempo parcial y baja educación); \\(w_1\\): su salario antes de impuestos, que es el que cae con la reforma.",
+      "en": "\\(N_1\\): low-earning employment (part-time and low-educated); \\(w_1\\): its before-tax wage, the one that falls with reform."
+     },
+     {
+      "es": "\\(s_1\\): participación del trabajo de bajos ingresos en el costo laboral total de la firma; es lo que mide la exposición.",
+      "en": "\\(s_1\\): share of low-earning labor in the firm's total labor cost; it is what exposure measures."
+     },
+     {
+      "es": "\\(\\eta\\): valor absoluto de la elasticidad precio de la demanda del producto.",
+      "en": "\\(\\eta\\): absolute value of the price elasticity of product demand."
+     },
+     {
+      "es": "\\(\\sigma\\): elasticidad de sustitución entre trabajo de bajos y de altos ingresos en una función de producción CES.",
+      "en": "\\(\\sigma\\): elasticity of substitution between low- and high-earning labor in a CES production function."
+     },
+     {
+      "es": "\\(s_1\\eta\\): efecto escala, común a las dos ecuaciones; \\((1 - s_1)\\sigma\\): efecto sustitución sobre \\(N_1\\).",
+      "en": "\\(s_1\\eta\\): scale effect, common to both equations; \\((1 - s_1)\\sigma\\): substitution effect on \\(N_1\\)."
+     }
+    ],
+    [
+     {
+      "es": "\\(N_2\\): empleo de altos ingresos (tiempo completo o más educado), cuyo salario \\(w_2\\) se supone constante.",
+      "en": "\\(N_2\\): high-earning employment (full-time or more educated), whose wage \\(w_2\\) is assumed constant."
+     },
+     {
+      "es": "\\(s_1\\eta\\): efecto escala: el abaratamiento total del trabajo expande la producción y la demanda de \\(N_2\\).",
+      "en": "\\(s_1\\eta\\): scale effect: the overall cheapening of labor expands output and demand for \\(N_2\\)."
+     },
+     {
+      "es": "\\(s_1\\sigma\\): efecto sustitución: \\(N_2\\) se volvió relativamente caro y la firma lo reemplaza. \\(s_1\\), \\(\\eta\\) y \\(\\sigma\\) significan lo mismo que en la ecuación anterior.",
+      "en": "\\(s_1\\sigma\\): substitution effect: \\(N_2\\) became relatively expensive and the firm replaces it. \\(s_1\\), \\(\\eta\\) and \\(\\sigma\\) mean the same as in the previous equation."
+     }
+    ]
+   ],
+   "p": [
+    "La autora usa las reglas de Hicks-Marshall de la demanda derivada, siguiendo a Hamermesh, bajo maximización de beneficios, mercados competitivos y libre entrada. Cuando cae \\(w_1\\), dos fuerzas actúan. El efecto escala abarata la producción y aumenta la demanda de los dos tipos de trabajo. El efecto sustitución empuja hacia el trabajo de bajos ingresos y en contra del de altos ingresos. La clave es que ambos dependen de la participación del trabajo barato en el costo, \\(s_1\\): en una firma muy expuesta domina el efecto escala; en una poco expuesta, el efecto sustitución pesa más sobre \\(N_1\\).",
+    "Los datos descartan los casos extremos. Si solo hubiera sustitución (\\(\\sigma\\) infinita), el empleo de altos ingresos debería caer más en los muy expuestos, y el coeficiente estimado sería negativo: es positivo. Si solo hubiera escala (\\(\\sigma = 0\\)), los dos tipos de empleo crecerían más en los muy expuestos, y el coeficiente del empleo de bajos ingresos es negativo. Lo que se observa calza con escala en los expuestos y sustitución en los no expuestos.",
+    "Una sutileza: no hay grupo de control puro, porque los no expuestos también reciben el incentivo a sustituir. Por eso la autora lee la diferencia en el empleo total como una estimación conservadora del efecto. Las fricciones de búsqueda pueden amplificar o mitigar el efecto, pero según la autora no lo revierten."
+   ]
+  },
+  {
+   "t": "Robustez y heterogeneidad",
+   "p": [
+    "Los resultados no cambian al definir el bajo ingreso con el umbral de 800 euros, al usar una exposición binaria sobre la mediana, al excluir a jóvenes y mayores, o al medir exposición con trabajadores de tiempo parcial y baja educación (este último caso, con menos precisión). Tampoco cambian con los 3.494 establecimientos que sobreviven hasta 2007 (murió un 7%), con tendencias cuadráticas por industria o por quintil de exposición, ni controlando la proporción de trabajadores de bajos ingresos de la misma industria en otras zonas y de la misma zona en otras industrias. En primeras diferencias, con tendencias propias de cada establecimiento, los coeficientes son menores y menos precisos. Con un panel dinámico estimado por GMM, los signos se mantienen pero se pierde precisión, salvo en el cambio entre tiempo parcial y completo.",
+    "Por grupos, los efectos son mayores en establecimientos de más de 20 años, en los grandes y en los que tienen convenio colectivo. Como los convenios limitan las rebajas salariales, la autora lo toma como señal del efecto expansivo de la reforma sobre la demanda.",
+    "Hay indicios de convergencia: en 2007 hay más establecimientos con exposición intermedia que en 2002, y en los mercados laborales locales la correlación entre la proporción inicial de trabajadores de bajos ingresos y su variación es negativa (-0,33 entre 2002 y 2004 y -0,71 entre 2002 y 2007). Servicios y comercio minorista pasan del 60,5% al 62,8% de los establecimientos."
+   ]
+  },
+  {
+   "t": "El modelo de equilibrio: más horas, menos producto",
+   "eq": [
+    "\\max_{c,n}\\; U(c,n) = c - \\alpha^{-\\frac{1}{\\varepsilon}} \\frac{n^{1+\\frac{1}{\\varepsilon}}}{1+\\frac{1}{\\varepsilon}} - \\beta\\, I\\{n>0\\}",
+    "Y_k = A\\left[\\theta_k N_{1k}^{\\frac{\\sigma-1}{\\sigma}} + (1-\\theta_k) N_{2k}^{\\frac{\\sigma-1}{\\sigma}}\\right]^{\\frac{\\sigma}{\\sigma-1}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(c\\): consumo; \\(n\\): horas de trabajo en unidades de eficiencia.",
+      "en": "\\(c\\): consumption; \\(n\\): hours of work in efficiency units."
+     },
+     {
+      "es": "\\(\\alpha\\): gusto por el trabajo, distinto entre trabajadores (con distribución \\(F(\\alpha)\\)). Ojo: no es el efecto fijo \\(\\alpha_k\\) de la regresión.",
+      "en": "\\(\\alpha\\): taste for work, heterogeneous across workers (distributed as \\(F(\\alpha)\\)). Note: not the regression fixed effect \\(\\alpha_k\\)."
+     },
+     {
+      "es": "\\(\\varepsilon\\): elasticidad constante de la oferta de trabajo respecto del salario; la utilidad cuasilineal implica que no hay efecto ingreso.",
+      "en": "\\(\\varepsilon\\): constant elasticity of labor supply with respect to the wage; quasi-linear utility implies no income effects."
+     },
+     {
+      "es": "\\(\\beta\\): costo fijo de trabajar; \\(I\\{n>0\\}\\): indicador que vale 1 si la persona trabaja. Ojo: no es el \\(\\beta_t\\) de la regresión.",
+      "en": "\\(\\beta\\): fixed cost of working; \\(I\\{n>0\\}\\): indicator equal to 1 if the person works. Note: not the regression \\(\\beta_t\\)."
+     },
+     {
+      "es": "La restricción presupuestaria (no escrita aquí) da \\(c = b + tr\\) sin trabajo, \\(c = (1-\\tau_2)w_2 n + tr\\) en un empleo regular y \\(c = (1-\\tau_1)w_1 n + tr\\) en uno de bajos ingresos si \\(w_1 n \\le K\\); \\(b\\): ingreso sin empleo; \\(tr\\): transferencia de suma fija; \\(\\tau_1 < \\tau_2\\): alícuotas sobre el ingreso bruto; \\(K\\): tope de ingresos del beneficio.",
+      "en": "The budget constraint (not written here) gives \\(c = b + tr\\) without work, \\(c = (1-\\tau_2)w_2 n + tr\\) in a regular job and \\(c = (1-\\tau_1)w_1 n + tr\\) in a low-earning one if \\(w_1 n \\le K\\); \\(b\\): non-employment income; \\(tr\\): lump-sum transfer; \\(\\tau_1 < \\tau_2\\): tax rates on gross earnings; \\(K\\): earnings cap for the benefit."
+     }
+    ],
+    [
+     {
+      "es": "\\(Y_k\\): producto de la firma \\(k \\in \\{H, L\\}\\): \\(H\\), muy expuesta al trabajo de bajos ingresos; \\(L\\), no expuesta.",
+      "en": "\\(Y_k\\): output of firm \\(k \\in \\{H, L\\}\\): \\(H\\), highly exposed to low-earning labor; \\(L\\), non-exposed."
+     },
+     {
+      "es": "\\(N_{1k}\\), \\(N_{2k}\\): empleo de bajos y de altos ingresos en la firma \\(k\\).",
+      "en": "\\(N_{1k}\\), \\(N_{2k}\\): low- and high-earning employment in firm \\(k\\)."
+     },
+     {
+      "es": "\\(\\theta_k\\): parámetro de distribución, el peso del trabajo de bajos ingresos en la producción; \\(\\theta_H > \\theta_L\\), así que \\(H\\) tiene ventaja comparativa en trabajo barato.",
+      "en": "\\(\\theta_k\\): distribution parameter, the weight of low-earning labor in production; \\(\\theta_H > \\theta_L\\), so \\(H\\) has a comparative advantage in cheap labor."
+     },
+     {
+      "es": "\\(A\\): productividad total de los factores (el texto admite que difiera por firma, \\(A_k\\)); \\(\\sigma\\): elasticidad de sustitución entre los dos tipos de trabajo, la misma que en las reglas de Hicks-Marshall.",
+      "en": "\\(A\\): total factor productivity (the text allows it to differ by firm, \\(A_k\\)); \\(\\sigma\\): elasticity of substitution between the two types of labor, the same as in the Hicks-Marshall rules."
+     }
+    ]
+   ],
+   "p": [
+    "Las diferencias en diferencias comparan firmas entre sí, pero no dicen qué pasó con el empleo y el producto totales. Para eso la autora arma un modelo de equilibrio general como prueba de concepto, no como evaluación cuantitativa. Los trabajadores eligen si trabajar y cuántas horas; si el salario neto del empleo con beneficio supera al del regular, algunos se amontonan justo en el tope de ingresos. Hay dos firmas competitivas que producen bienes diferenciados, y un gobierno que cobra aportes, paga el ingreso de quienes no trabajan y reparte el resto como transferencia.",
+    "La reforma se simula subiendo el tope \\(K\\) a 400, con alícuotas de 20% para el empleo de bajos ingresos y 35% para el regular. Con \\(\\sigma = 2{,}5\\) y \\(\\kappa = 10\\) el modelo reproduce el signo de las diferencias en diferencias. Lectura propia: en el texto principal \\(\\kappa\\) no se define; por el apéndice, es el parámetro de la agregación CES de la demanda de los dos bienes. En la firma muy expuesta el empleo total sube 9% (46% las horas de bajos ingresos y 5% las de altos); en la no expuesta cae 1%, porque las horas de altos ingresos bajan 2% y eso pesa más que el aumento de 36% en las de bajos ingresos, que son pocas. El salario bruto de bajos ingresos cae 12% y el de altos no cambia: los empleadores se quedan con parte del beneficio. Las horas totales suben levemente, pero el producto cae un 0,1%, porque la producción se muda de la firma más productiva a la menos productiva. Si la elasticidad de sustitución fuera mucho mayor, el modelo predeciría lo contrario de lo observado."
+   ]
+  },
+  {
+   "t": "Lectura propia: qué aporta y qué falta",
+   "p": [
+    "Lectura propia: el paper completa el que Galassi escribió sobre la incidencia de la misma reforma, que mostraba que los empleadores se apropian de parte de la rebaja. Aquí se ve qué hacen con ese ahorro: lo usan para crecer y, sorprendentemente, para contratar trabajo no subsidiado. La lección para el diseño de beneficios focalizados, y para el debate sobre el empleo atípico, es que el efecto sobre trabajadores no alcanzados puede ser grande y de signo positivo. La advertencia es que el costo en eficiencia sale de un modelo calibrado para reproducir signos, no de una estimación directa, y que la caída de producto que predice es pequeña. También es un documento de trabajo, cuyas cifras podrían cambiar en la versión publicada."
+   ]
+  }
+ ],
+ "claves": [
+  "Los beneficios tributarios para empleos de bajos ingresos abaratan un insumo para las empresas cuando los trabajadores comparten el beneficio con salarios brutos más bajos.",
+  "Galassi compara establecimientos alemanes según su proporción de trabajadores de bajos ingresos en 2002, con diferencias en diferencias y tendencias previas nulas.",
+  "Los muy expuestos crecen más en empleo total (8% de su tamaño al segundo año) y sobre todo en trabajadores de tiempo completo y educación media.",
+  "Los no expuestos suman trabajadores de bajos ingresos sin crecer al mismo ritmo.",
+  "Las reglas de Hicks-Marshall lo explican: el efecto escala domina donde el trabajo barato pesa mucho en el costo y la sustitución donde pesa poco.",
+  "Un modelo de equilibrio predice caída del salario bruto de bajos ingresos, más horas totales y un leve descenso del producto por reasignación hacia firmas menos productivas.",
+  "El diseño de beneficios focalizados debe considerar los derrames sobre trabajadores no alcanzados."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Por qué una rebaja de impuestos a los trabajadores de bajos ingresos afecta la demanda de trabajo de las empresas?",
+    "en": "Why does a tax cut for low-earning workers affect firms' labor demand?"
+   },
+   "op": {
+    "es": [
+     "Porque la reforma obligó a contratar mini-jobbers",
+     "Porque el aporte patronal de los mini-jobs bajó a cero",
+     "Porque al expandirse la oferta los salarios brutos caen y el trabajo de bajos ingresos se abarata para la firma",
+     "Porque los mini-jobs no tienen protección contra el despido"
+    ],
+    "en": [
+     "Because the reform required hiring mini-jobbers",
+     "Because employer contributions for mini-jobs fell to zero",
+     "Because the supply expansion lowers gross wages and low-earning labor becomes cheaper for the firm",
+     "Because mini-jobs have no dismissal protection"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Según Galassi, los empleadores comparten el beneficio vía salarios brutos más bajos; el aporte patronal de los mini-jobs incluso subió al 25%, pero la cuña total cayó.",
+    "en": "According to Galassi, employers share the benefit through lower gross wages; the employer contribution for mini-jobs actually rose to 25%, but the total wedge fell."
+   },
+   "id": "fisc-gasto-06-q1"
+  },
+  {
+   "q": {
+    "es": "En la regresión de diferencias en diferencias, ¿qué mide \\(Exp_k\\)?",
+    "en": "In the difference-in-differences regression, what does \\(Exp_k\\) measure?"
+   },
+   "op": {
+    "es": [
+     "La fracción de trabajadores del establecimiento bajo el umbral de mini-jobs en 2002",
+     "La tasa de crecimiento del empleo en 2003",
+     "Si el establecimiento tiene convenio colectivo",
+     "La inversión en capital físico"
+    ],
+    "en": [
+     "The share of the establishment's workers below the mini-job threshold in 2002",
+     "The employment growth rate in 2003",
+     "Whether the establishment has a collective agreement",
+     "Investment in physical capital"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La exposición es la proporción previa de trabajadores que la reforma volvería elegibles, medida en el año anterior a la reforma; actúa como intensidad del tratamiento.",
+    "en": "Exposure is the pre-reform share of workers the reform would make eligible, measured the year before reform; it acts as treatment intensity."
+   },
+   "id": "fisc-gasto-06-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué hicieron los establecimientos muy expuestos respecto de los no expuestos después de la reforma?",
+    "en": "What did highly exposed establishments do relative to non-exposed ones after reform?"
+   },
+   "op": {
+    "es": [
+     "Redujeron su empleo total y despidieron trabajadores de tiempo completo",
+     "Crecieron en empleo total, con sesgo hacia trabajadores de ingresos altos y tiempo completo",
+     "Reemplazaron todos sus empleos regulares por mini-jobs",
+     "No cambiaron su comportamiento"
+    ],
+    "en": [
+     "Cut total employment and dismissed full-time workers",
+     "Grew in total employment, tilted toward high-earning, full-time workers",
+     "Replaced all regular jobs with mini-jobs",
+     "Did not change their behavior"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Galassi encuentra más empleo total, más trabajadores de tiempo completo y de educación media, y un crecimiento relativo menor de los de bajos ingresos en los muy expuestos.",
+    "en": "Galassi finds more total employment, more full-time and medium-educated workers, and relatively slower growth of low-earning workers in the highly exposed."
+   },
+   "id": "fisc-gasto-06-q3"
+  },
+  {
+   "q": {
+    "es": "En las reglas de Hicks-Marshall, ¿qué término representa el efecto escala?",
+    "en": "In the Hicks-Marshall rules, which term represents the scale effect?"
+   },
+   "op": {
+    "es": [
+     "\\((1 - s_1)\\sigma\\)",
+     "\\(s_1\\sigma\\)",
+     "\\(\\sigma\\) sola",
+     "\\(s_1\\eta\\)"
+    ],
+    "en": [
+     "\\((1 - s_1)\\sigma\\)",
+     "\\(s_1\\sigma\\)",
+     "\\(\\sigma\\) alone",
+     "\\(s_1\\eta\\)"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "\\(s_1\\eta\\) aparece en las dos ecuaciones: el abaratamiento del trabajo expande la producción y la demanda de ambos tipos. Crece con la participación del trabajo barato en el costo.",
+    "en": "\\(s_1\\eta\\) appears in both equations: cheaper labor expands output and demand for both types. It grows with the cost share of cheap labor."
+   },
+   "id": "fisc-gasto-06-q4"
+  },
+  {
+   "q": {
+    "es": "Si solo existiera efecto sustitución (\\(\\sigma\\) muy grande), ¿qué signo debería tener el coeficiente del empleo de altos ingresos?",
+    "en": "If there were only a substitution effect (very large \\(\\sigma\\)), what sign should the high-earning employment coefficient have?"
+   },
+   "op": {
+    "es": [
+     "Positivo, igual al observado",
+     "Negativo, lo que contradice lo observado",
+     "Cero siempre",
+     "Indeterminado sin datos de horas"
+    ],
+    "en": [
+     "Positive, as observed",
+     "Negative, which contradicts what is observed",
+     "Always zero",
+     "Undetermined without hours data"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Con solo sustitución, los muy expuestos deberían reducir más el empleo de altos ingresos; el coeficiente estimado es positivo, así que hay efecto escala.",
+    "en": "With substitution only, the highly exposed should cut high-earning employment more; the estimated coefficient is positive, so there is a scale effect."
+   },
+   "id": "fisc-gasto-06-q5"
+  },
+  {
+   "q": {
+    "es": "¿Por qué la autora considera conservadora la estimación del efecto sobre el empleo total?",
+    "en": "Why does the author consider the total employment estimate conservative?"
+   },
+   "op": {
+    "es": [
+     "Porque los no expuestos también reciben el incentivo a sustituir, así que no hay un grupo de control intacto",
+     "Porque los datos no tienen salarios",
+     "Porque excluye a los establecimientos de servicios",
+     "Porque usa una exposición binaria"
+    ],
+    "en": [
+     "Because the non-exposed also get the incentive to substitute, so there is no untouched control group",
+     "Because the data have no wages",
+     "Because it excludes service establishments",
+     "Because it uses a binary exposure"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "No se cumple el supuesto de que unas unidades no son afectadas: si los no expuestos también crecen, la diferencia subestima el efecto total.",
+    "en": "The assumption that some units are unaffected fails: if the non-exposed also grow, the difference understates the total effect."
+   },
+   "id": "fisc-gasto-06-q6"
+  },
+  {
+   "q": {
+    "es": "En la simulación del modelo, ¿qué pasa con el salario bruto de los trabajadores de bajos ingresos?",
+    "en": "In the model simulation, what happens to the gross wage of low-earning workers?"
+   },
+   "op": {
+    "es": [
+     "Sube 12%",
+     "No cambia",
+     "Cae 12% mientras el de altos ingresos no cambia",
+     "Cae lo mismo que el de altos ingresos"
+    ],
+    "en": [
+     "It rises 12%",
+     "It does not change",
+     "It falls 12% while the high-earning wage does not change",
+     "It falls as much as the high-earning wage"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La oferta de trabajo de bajos ingresos crece más que su demanda, así que su salario bruto cae: el beneficio se reparte con los empleadores.",
+    "en": "Low-earning labor supply grows more than demand, so its gross wage falls: the benefit is shared with employers."
+   },
+   "id": "fisc-gasto-06-q7"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el modelo predice una leve caída del producto aunque suban las horas totales?",
+    "en": "Why does the model predict a slight output fall even though total hours rise?"
+   },
+   "op": {
+    "es": [
+     "Porque el gobierno gasta más en transferencias",
+     "Porque cae la productividad de todas las firmas",
+     "Porque baja la oferta de trabajo total",
+     "Porque la producción se reasigna de la firma más productiva a la menos productiva"
+    ],
+    "en": [
+     "Because the government spends more on transfers",
+     "Because every firm's productivity falls",
+     "Because total labor supply falls",
+     "Because production is reallocated from the more productive firm to the less productive one"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La firma muy expuesta, con ventaja en trabajo barato pero menor productividad total, se expande y la no expuesta se contrae: el producto cae un 0,1% en la simulación.",
+    "en": "The highly exposed firm, with an advantage in cheap labor but lower total productivity, expands while the non-exposed contracts: output falls 0.1% in the simulation."
+   },
+   "id": "fisc-gasto-06-q8"
+  }
+ ],
+ "palabras": 1745,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Los beneficios tributarios para empleos de bajos ingresos afectan también a trabajadores no alcanzados?",
+    "en": "Do tax benefits for low-earning jobs also affect workers they do not target?"
+   },
+   "a": {
+    "es": "Sí, según Galassi: tras la reforma alemana de los mini-jobs, los establecimientos más expuestos contrataron relativamente más trabajadores de ingresos altos, a los que la política no apuntaba.",
+    "en": "Yes, according to Galassi: after the German mini-job reform, the most exposed establishments hired relatively more high-earning workers, whom the policy did not target."
+   },
+   "id": "fisc-gasto-06-t1"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se mide el efecto de una política que cambia el costo de un tipo de trabajo cuando todas las firmas la enfrentan?",
+    "en": "How do you measure the effect of a policy that changes the cost of one type of labor when every firm faces it?"
+   },
+   "a": {
+    "es": "Galassi usa la exposición previa, la proporción de trabajadores bajo el umbral en 2002, interactuada con efectos de año en una regresión con efectos fijos de establecimiento y de año.",
+    "en": "Galassi uses pre-reform exposure, the share of workers below the threshold in 2002, interacted with year effects in a regression with establishment and year fixed effects."
+   },
+   "id": "fisc-gasto-06-t2"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿De qué depende que una baja del salario de un tipo de trabajo aumente la demanda del otro?",
+    "en": "What determines whether a lower wage for one type of labor raises demand for the other?"
+   },
+   "a": {
+    "es": "De que el efecto escala (participación en el costo por elasticidad de la demanda del producto) supere al de sustitución (participación por elasticidad de sustitución), como aplica Galassi con las reglas de Hicks-Marshall.",
+    "en": "On whether the scale effect (cost share times product-demand elasticity) exceeds the substitution effect (cost share times elasticity of substitution), as Galassi applies with the Hicks-Marshall rules."
+   },
+   "id": "fisc-gasto-06-t3"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué una firma con pocos trabajadores de bajos ingresos responde distinto a un abaratamiento de ese trabajo?",
+    "en": "Why does a firm with few low-earning workers respond differently to cheaper low-earning labor?"
+   },
+   "a": {
+    "es": "Según Galassi, porque su costo total casi no baja (efecto escala chico) pero su trabajo caro se volvió relativamente más caro, así que sustituye hacia trabajo barato.",
+    "en": "According to Galassi, because its total cost barely falls (small scale effect) but its expensive labor became relatively pricier, so it substitutes toward cheap labor."
+   },
+   "id": "fisc-gasto-06-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto creció el empleo de los establecimientos alemanes muy expuestos a los mini-jobs después de 2003?",
+    "en": "How much did employment grow in German establishments highly exposed to mini-jobs after 2003?"
+   },
+   "a": {
+    "es": "Galassi estima que al segundo año el efecto equivale a un 8% del tamaño de los establecimientos sobre la mediana de exposición, y a un 22% en empleo equivalente a tiempo completo.",
+    "en": "Galassi estimates that by the second year the effect equals 8% of the size of above-median-exposure establishments, and 22% in full-time-equivalent employment."
+   },
+   "id": "fisc-gasto-06-t5"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es un mini-job en Alemania después de 2003?",
+    "en": "What is a mini-job in Germany after 2003?"
+   },
+   "a": {
+    "es": "Según Galassi, un empleo de hasta 400 euros brutos mensuales exento de aportes del trabajador e impuesto a la renta, sin tope de horas, con aporte patronal del 25%; puede ser un segundo empleo.",
+    "en": "According to Galassi, a job paying up to 400 euros gross per month exempt from worker contributions and income tax, with no hours cap, and a 25% employer contribution; it can be a second job."
+   },
+   "id": "fisc-gasto-06-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Puede un beneficio que sube el empleo bajar el producto?",
+    "en": "Can a benefit that raises employment lower output?"
+   },
+   "a": {
+    "es": "En el modelo de Galassi, sí: la producción se reasigna hacia firmas con ventaja en trabajo barato y menor productividad; lectura propia: la caída simulada es pequeña (0,1%) y sale de un modelo calibrado para reproducir signos.",
+    "en": "In Galassi's model, yes: production shifts toward firms with an advantage in cheap labor and lower productivity; own reading: the simulated fall is small (0.1%) and comes from a model calibrated to match signs."
+   },
+   "id": "fisc-gasto-06-t7"
+  }
+ ]
+}
