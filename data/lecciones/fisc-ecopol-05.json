@@ -1,0 +1,432 @@
+{
+ "id": "fisc-ecopol-05",
+ "cat": "fisc-ecopol",
+ "orden": 5,
+ "minutos": 15,
+ "titulo": "¿Votan los argentinos con el bolsillo? Crecimiento, desigualdad y ATN en las presidenciales 1989-1999",
+ "bajada": "Un panel de 24 provincias y tres elecciones presidenciales muestra que el oficialismo gana votos donde la economía creció durante todo el mandato, donde la distribución no empeoró y donde llegaron más ATN: los votantes argentinos tienen memoria larga.",
+ "fuentes": [
+  1164
+ ],
+ "cita": "E. Abuelafia y O. Meloni, «Determinantes económicos de los resultados electorales en la Argentina. Evidencia a partir de datos en panel», Universidad Nacional de Tucumán (sin fecha en el texto; las referencias llegan a 2000)",
+ "intro": "Que la economía influya en el voto parece obvio, pero medirlo no lo es, y saber qué parte de la economía mira el votante importa para la política fiscal: si solo recuerda el último año, el gobierno tiene incentivos para estimular la economía justo antes de votar; si recuerda todo el mandato, ese ciclo oportunista rinde poco. Emanuel Abuelafia y Osvaldo Meloni, de la Universidad Nacional de Tucumán, estudian las elecciones presidenciales argentinas de 1989, 1995 y 1999 con un panel de las 24 provincias y efectos fijos. Relacionan el porcentaje de votos del oficialismo en cada provincia con variables políticas (si el gobernador es del mismo partido, si las elecciones coinciden, si el presidente o el gobernador buscan la reelección) y económicas (crecimiento del PBI per cápita, desempleo, desigualdad y los Aportes del Tesoro Nacional que el Ejecutivo reparte discrecionalmente). Encuentran que pesan el crecimiento de todo el mandato, la distribución del ingreso y los ATN, que el desempleo no resulta significativo y que un gobernador que busca su propia reelección le resta votos al candidato presidencial de su partido.",
+ "secciones": [
+  {
+   "t": "Un laboratorio de 16 años",
+   "p": [
+    "Emanuel Abuelafia y Osvaldo Meloni, de la Universidad Nacional de Tucumán, parten de una observación: entre 1983 y 1999 la Argentina fue un «extraordinario laboratorio» de cambios políticos y económicos. Volvió la democracia, se reformó la Constitución en 1994, se pasó de la inflación a la hiperinflación y a la estabilidad con la convertibilidad de 1991, y hubo fases de estancamiento, de crecimiento vigoroso y de desempleo alto y persistente. Como esos cambios no golpearon igual a todas las provincias, cabe esperar que los votantes de cada una premien o castiguen al partido oficialista según cómo les fue.",
+    "El trabajo tiene dos objetivos. El primero es saber si un conjunto de indicadores macroeconómicos provinciales influyó en las elecciones presidenciales de 1989, 1995 y 1999, con un panel de los 24 distritos electorales. La de 1983 queda afuera porque no había un partido oficialista identificable. El segundo es saber si la «memoria» de los votantes argentinos es larga, si evalúan todo el mandato, o corta, si solo miran su último tramo. La pregunta tiene peso en un país con una democracia joven y con un orden democrático interrumpido muchas veces desde 1930."
+   ]
+  },
+  {
+   "t": "Votantes racionales que castigan y premian",
+   "p": [
+    "Siguiendo a Haynes y Stone (1990), la idea de que la política macroeconómica influye en el electorado es una de las tres ecuaciones de un modelo de ciclo político-económico; las otras dos dicen que la política responde a las preferencias del votante y que la economía responde a la política de un modo que permite a los gobernantes influir en su electorado. Los modelos modernos suponen votantes racionales que maximizan su propio bienestar esperado, evalúan el desempeño pasado y presente de los partidos con la información disponible y votan en consecuencia. Que esos votantes convivan con ciclos políticos deja de ser una contradicción si hay información asimétrica, ignorancia racional o incertidumbre sobre el resultado electoral (Rogoff y Sibert, Alesina y Sachs).",
+    "Salvo excepciones como Stigler (1973) y Levernier (1992), la evidencia apoya que los votantes hacen responsables a presidentes y gobernadores por la economía. Abrams y Butkiewicz (1995), con los 50 estados de Estados Unidos, encuentran que un aumento de 1% en el desempleo de 1992 respecto de 1988 restó 0,68% a los votos de Bush, y que un aumento de 1% del ingreso real per cápita en el año previo sumó 0,98%. Peltzman (1987), con elecciones de gobernador entre 1949 y 1984, muestra que la economía nacional pesa cuando presidente y gobernador son del mismo partido, y Fair (1978), con presidenciales entre 1892 y 1976, que el crecimiento y el desempleo afectan el resultado. En Estados Unidos la conclusión general es de «memoria corta»: solo pesa el año previo a la elección.",
+    "En América Latina la evidencia es otra. Panzer y Paredes (1991) encuentran que el desempleo contribuyó a la derrota de Pinochet en el plebiscito chileno de 1988, y que también eran significativos los promedios de dos y tres años: «buena memoria», lo que deja pocos incentivos para manipular la economía antes de votar. Meloni (1997) concluye que en la presidencial argentina de 1995 los votantes miraron todo el mandato, que los Aportes del Tesoro Nacional (ATN) ayudaron a la reelección de Menem y que, contra lo esperado, los gobiernos provinciales afectaron negativamente el voto oficialista. Porto y Porto (1999), con municipios bonaerenses, muestran que tras un aprendizaje los vecinos votan mirando el desempeño fiscal del intendente."
+   ]
+  },
+  {
+   "t": "El modelo y sus variables",
+   "eq": [
+    "VO_{it} = \\alpha_i + \\beta_1 GOB_{it} + \\beta_2 DATE_{it} + \\beta_3 REGOB_{it} + \\beta_4 RE_{it} + \\beta_5 DESI_{it} + \\beta_6 PBI_{it} + \\beta_7 ATN_{it} + \\varepsilon_{it}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Notación de lectura propia: el trabajo escribe el modelo en general como «porcentaje de votos del oficialismo = F(variables políticas; variables económicas)» y presenta los coeficientes en una tabla, sin escribir la ecuación.",
+      "en": "Own-reading notation: the paper writes the model generally as «incumbent vote share = F(political variables; economic variables)» and reports the coefficients in a table without writing the equation."
+     },
+     {
+      "es": "\\(i\\): provincia o distrito electoral (24); \\(t\\): elección presidencial (1989, 1995 o 1999).",
+      "en": "\\(i\\): province or electoral district (24); \\(t\\): presidential election (1989, 1995 or 1999)."
+     },
+     {
+      "es": "\\(VO_{it}\\): votos del partido oficialista en la provincia \\(i\\) y la elección \\(t\\) como proporción de los votos válidos emitidos, incluidos los votos en blanco.",
+      "en": "\\(VO_{it}\\): votes for the incumbent party in province \\(i\\) and election \\(t\\) as a share of valid votes cast, including blank votes."
+     },
+     {
+      "es": "\\(\\alpha_i\\): efecto fijo de la provincia, que capta factores e instituciones propios de cada una que las otras variables no miden.",
+      "en": "\\(\\alpha_i\\): province fixed effect, capturing each province's own factors and institutions not measured by the other variables."
+     },
+     {
+      "es": "\\(GOB_{it}\\): vale 1 si el gobernador es del partido del presidente.",
+      "en": "\\(GOB_{it}\\): equals 1 if the governor belongs to the president's party."
+     },
+     {
+      "es": "\\(DATE_{it}\\): vale 1 si la elección de gobernador coincide con la presidencial.",
+      "en": "\\(DATE_{it}\\): equals 1 if the governor's election coincides with the presidential one."
+     },
+     {
+      "es": "\\(REGOB_{it}\\): vale 1 si el gobernador es del partido del presidente y busca la reelección en una votación coincidente; signo esperado ambiguo.",
+      "en": "\\(REGOB_{it}\\): equals 1 if the governor belongs to the president's party and seeks re-election in a coinciding vote; expected sign ambiguous."
+     },
+     {
+      "es": "\\(RE_{it}\\): vale 1 si el presidente busca la reelección.",
+      "en": "\\(RE_{it}\\): equals 1 if the president seeks re-election."
+     },
+     {
+      "es": "\\(DESI_{it}\\): diferencia entre el último y el primer año del mandato en un indicador de desigualdad que el texto define como el cociente entre el estrato I (40% más pobre) y el estrato III (20% más rico).",
+      "en": "\\(DESI_{it}\\): difference between the last and first year of the term in an inequality indicator the paper defines as the ratio of stratum I (poorest 40%) to stratum III (richest 20%)."
+     },
+     {
+      "es": "\\(PBI_{it}\\): crecimiento del PBI per cápita de la provincia entre el inicio y el fin del mandato, la variable de «memoria larga».",
+      "en": "\\(PBI_{it}\\): growth of provincial per capita GDP between the start and end of the term, the «long memory» variable."
+     },
+     {
+      "es": "\\(ATN_{it}\\): porcentaje de los Aportes del Tesoro Nacional recibido por la provincia en el año previo a la elección.",
+      "en": "\\(ATN_{it}\\): share of the National Treasury Contributions received by the province in the year before the election."
+     },
+     {
+      "es": "\\(\\beta_1\\) a \\(\\beta_7\\): efectos de cada variable sobre la proporción de votos; \\(\\varepsilon_{it}\\): término de error.",
+      "en": "\\(\\beta_1\\) to \\(\\beta_7\\): effects of each variable on the vote share; \\(\\varepsilon_{it}\\): error term."
+     }
+    ]
+   ],
+   "p": [
+    "Todos los trabajos empíricos estiman, en general, el porcentaje de votos del oficialismo como función de variables políticas y económicas. La primera decisión es la variable dependiente. Stigler, Fair y Peltzman usan los votos del oficialismo sobre el total de los dos partidos mayoritarios, pero eso no se ajusta a la Argentina: en las elecciones estudiadas los dos partidos más votados sacaron menos del 80% de los votos emitidos. Por eso los autores usan la proporción sobre los votos válidos, incluidos los blancos.",
+    "Las variables políticas intentan captar el peso de las estructuras partidarias provinciales, potenciado si el gobernador es del partido del presidente o si las elecciones coinciden; el efecto de un gobernador que busca su propia reelección, cuyos intereses pueden no coincidir con los del partido nacional; el de un presidente que busca la reelección, que evita problemas de principal y agente; y la información sobre candidatos que ya se presentaron. Se espera signo positivo para GOB, DATE y RE. REGOB es ambiguo: el gobernador puede volcar recursos que ayudan al candidato presidencial o priorizar su propia candidatura.",
+    "Las variables económicas son las que caracterizan el contexto provincial, afectan los intereses de la gente y dependen del plan de gobierno nacional: crecimiento del PBI per cápita, desempleo y desigualdad. Quedan afuera las que dependen de la política local, como delincuencia, deserción escolar o mortalidad infantil. El crecimiento entra de dos formas: a lo largo del mandato (PBI, memoria larga) y en su último año (PBICP, memoria corta). El desempleo, igual: la diferencia entre el inicio y el final del mandato (U) y entre octubre del año previo y mayo del año electoral (UCP), ambos con signo esperado negativo. Los ATN, transferencias discrecionales del Poder Ejecutivo vía el Ministerio del Interior, deberían tener signo positivo."
+   ]
+  },
+  {
+   "t": "Los datos",
+   "p": [
+    "Los resultados electorales salen de la Dirección Nacional de Estadísticas Electorales y de Fraga (1989); el desempleo y la desigualdad, de la Encuesta Permanente de Hogares del INDEC, que releva aglomerados urbanos y no provincias, por lo que en Buenos Aires y Santa Fe se ponderan varios aglomerados por su población económicamente activa; los PBI provinciales, de Mirabella y Nanni (1998, 2000); y los ATN, del Ministerio de Economía. La desigualdad no está disponible para todas las provincias y los ATN solo para 1995 y 1999: por eso esas variables tienen 46 observaciones, contra 72 de las demás (24 distritos por 3 elecciones).",
+    "Según el texto, el oficialismo obtuvo en promedio el 41,7% de los votos, con un máximo de 76,2% (Menem en La Rioja en 1995) y un mínimo de 22,6% (Duhalde en Mendoza en 1999); la tabla de estadísticas descriptivas da una media de 0,4290. El crecimiento del PBI per cápita del mandato va de −5,52 a 8,45, con media de 1,9131 y un desvío de 2,92: hay mucha variación entre provincias y elecciones para identificar efectos."
+   ]
+  },
+  {
+   "t": "Resultados: crecimiento, desigualdad, ATN y partido",
+   "p": [
+    "La estimación es por mínimos cuadrados generalizados con ponderaciones por corte transversal y efectos fijos por provincia. Hay dos modelos. El Modelo 1 usa las tres elecciones (66 observaciones, 22 jurisdicciones): la reelección presidencial suma 0,10 (t de 6,91), el crecimiento del PBI 0,01 (t de 5,16), el cambio en la desigualdad resta 0,01 (t de −3,67) y la reelección del gobernador en elecciones coincidentes resta 0,03 (t de −2,56). El R² es 63,74 y el ajustado 41,08.",
+    "El Modelo 2 se limita a 1995 y 1999 (46 observaciones, 23 jurisdicciones) para poder incluir los ATN. Allí el gobernador del mismo partido suma 0,17 (t de 6,63), la coincidencia de elecciones 0,06 (t de 15,96), los ATN 1,30 (t de 6,66) y el crecimiento 0,03 (t de 7,92); la reelección del gobernador resta 0,05 (t de −3,35) y la desigualdad 0,03 (t de −7,67). El R² sube a 90,23 y el ajustado a 74,15. Todos los signos son los esperados y todas las variables son significativas al 1%, salvo REGOB al 5% en el Modelo 1; los coeficientes cambian poco entre modelos.",
+    "Las variables de desempleo, de corto y de largo plazo, no resultaron significativas y a veces tuvieron el signo contrario al esperado, por lo que no aparecen en la tabla. Los autores sugieren que el mal humor que genera el desempleo queda captado por el empeoramiento de la distribución del ingreso.",
+    "Los autores leen los coeficientes como pequeños, a diferencia de los de Estados Unidos: harían falta cambios grandes en las variables para mover mucho el voto, aunque la historia argentina reciente tuvo justamente fluctuaciones grandes. También advierten que, sobre todo en el Modelo 1, queda mucha variación sin explicar."
+   ]
+  },
+  {
+   "t": "Memoria larga y el gobernador que compite",
+   "p": [
+    "La conclusión central es que los votantes argentinos tienen «memoria larga»: el crecimiento que importa es el de todo el mandato, no el del último año, como había encontrado Meloni (1997) con un solo corte para 1995 y como Panzer y Paredes para Chile, y a diferencia de la memoria corta estadounidense. Eso reduce el atractivo de los ciclos oportunistas que estimulan la economía justo antes de votar. Las variables económicas que pesan son el crecimiento del PBI per cápita provincial y la evolución de la distribución del ingreso.",
+    "Hay coincidencias y diferencias con Meloni (1997). Coinciden en que los ATN, que el Poder Ejecutivo reparte de forma discrecional, se asocian con más votos para el oficialismo. Difieren en el gobierno provincial: aquí tener un gobernador del mismo partido suma votos, porque la estructura partidaria local se potencia. Y queda una sorpresa: un gobernador oficialista que busca su reelección en elecciones simultáneas le resta votos al candidato presidencial de su propio partido, como si priorizara su carrera.",
+    "Los propios autores reconocen que el voto responde también a factores difíciles de medir, como la corrupción, la libertad de expresión o la independencia judicial, y que el modelo debe mejorarse."
+   ]
+  },
+  {
+   "t": "Qué mirar con cuidado",
+   "p": [
+    "Lectura propia: la magnitud de los coeficientes depende de unidades que el texto no aclara. Si, como sugieren las estadísticas descriptivas, el voto está en proporción (media de 0,4290) y el crecimiento en puntos porcentuales (media de 1,91), el 0,03 del Modelo 2 equivale a unos 3 puntos de votos por cada punto de crecimiento, y el 0,17 de GOB a 17 puntos: no parecen efectos pequeños. Del mismo modo, con los ATN medidos como proporción del total (media de 0,042), un punto porcentual más de ATN se asociaría con 1,3 puntos más de votos.",
+    "Lectura propia: el signo de la desigualdad merece atención. Si el indicador fuera el cociente pobres sobre ricos, un aumento sería una mejora y el signo negativo diría que mejorar la distribución resta votos, lo contrario de lo que concluyen los autores. Pero los valores de la variable (de −5,76 a 2,67) son demasiado grandes para cambios en un cociente de ese tipo y encajan mejor con un cociente ricos sobre pobres, que sí haría coherente la conclusión; el texto no permite saberlo con certeza.",
+    "Lectura propia: los ATN son discrecionales, y el gobierno puede dirigirlos a donde espera ganar o a donde necesita apoyo, así que su coeficiente no es necesariamente causal. Con tres elecciones y efectos fijos, la identificación descansa en pocas variaciones dentro de cada provincia; RE vale 1 en una sola elección y se confunde con todo lo que tuvo de particular 1995, y el Modelo 1 informa 66 observaciones pese a incluir una variable de desigualdad que tiene 46. Ninguna de estas reservas anula el hallazgo de memoria larga, pero lo vuelven una regularidad descriptiva más que un efecto medido con precisión."
+   ]
+  }
+ ],
+ "claves": [
+  "Pregunta doble: si la economía provincial influye en el voto presidencial y si la memoria del votante argentino es larga o corta.",
+  "Variable dependiente: votos del oficialismo sobre los votos válidos, porque en la Argentina los dos partidos mayores sacaron menos del 80%.",
+  "Panel de 24 distritos y tres elecciones (1989, 1995, 1999), estimado por mínimos cuadrados generalizados con efectos fijos por provincia.",
+  "Pesan el crecimiento del PBI per cápita de todo el mandato y la distribución del ingreso; el desempleo no resulta significativo.",
+  "Memoria larga, como en Chile y en Meloni (1997), y a diferencia de la memoria corta que se encuentra en Estados Unidos.",
+  "Los ATN, transferencias discrecionales, se asocian con más votos para el oficialismo (coeficiente 1,30 en el Modelo 2).",
+  "Gobernador del mismo partido y elecciones coincidentes suman; el gobernador oficialista que busca su reelección resta votos al presidente.",
+  "Lectura propia: los coeficientes no son tan chicos si el voto está en proporción, y los ATN pueden ser endógenos al voto esperado."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Qué significa que los votantes tengan «memoria larga»?",
+    "en": "What does it mean for voters to have «long memory»?"
+   },
+   "op": {
+    "es": [
+     "Que recuerdan elecciones anteriores a 1983",
+     "Que evalúan el desempeño económico de todo el mandato y no solo del último año",
+     "Que siempre votan al mismo partido",
+     "Que castigan el desempleo de largo plazo"
+    ],
+    "en": [
+     "That they remember elections before 1983",
+     "That they evaluate economic performance over the whole term, not just the last year",
+     "That they always vote for the same party",
+     "That they punish long-term unemployment"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "La memoria larga se capta con el crecimiento entre el inicio y el fin del mandato; la corta, con el del último año.",
+    "en": "Long memory is captured by growth between the start and end of the term; short memory by growth in the last year."
+   },
+   "id": "fisc-ecopol-05-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué los autores no usan, como Stigler, Fair o Peltzman, la proporción de votos sobre los dos partidos mayoritarios?",
+    "en": "Why don't the authors use, like Stigler, Fair or Peltzman, the vote share over the two main parties?"
+   },
+   "op": {
+    "es": [
+     "Porque no hay datos por partido",
+     "Porque los votos en blanco son ilegales",
+     "Porque en las elecciones estudiadas los dos partidos mayores sacaron menos del 80%: no hay un bipartidismo como el estadounidense",
+     "Porque el oficialismo no fue uno de los dos mayores"
+    ],
+    "en": [
+     "Because there are no data by party",
+     "Because blank votes are illegal",
+     "Because in the elections studied the two main parties got less than 80%: there is no US-style two-party system",
+     "Because the incumbent was not one of the two largest"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Usan los votos del oficialismo sobre los votos válidos emitidos, incluidos los blancos.",
+    "en": "They use incumbent votes over valid votes cast, including blank votes."
+   },
+   "id": "fisc-ecopol-05-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué encontraron Abrams y Butkiewicz (1995) para Estados Unidos, según el repaso del trabajo?",
+    "en": "What did Abrams and Butkiewicz (1995) find for the United States, according to the paper's review?"
+   },
+   "op": {
+    "es": [
+     "Que un aumento de 1% en el desempleo respecto de 1988 restó 0,68% a los votos de Bush en 1992",
+     "Que el ingreso no influye en el voto",
+     "Que los votantes tienen memoria larga",
+     "Que las transferencias federales deciden la elección"
+    ],
+    "en": [
+     "That a 1% rise in unemployment relative to 1988 cut Bush's 1992 vote by 0.68%",
+     "That income does not influence the vote",
+     "That voters have long memory",
+     "That federal transfers decide the election"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "También hallaron que un 1% más de ingreso real per cápita en el año previo sumó 0,98% de votos; la evidencia estadounidense suele indicar memoria corta.",
+    "en": "They also found that 1% more real per capita income in the previous year added 0.98% of the vote; US evidence usually indicates short memory."
+   },
+   "id": "fisc-ecopol-05-q3"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el signo esperado de REGOB es ambiguo?",
+    "en": "Why is the expected sign of REGOB ambiguous?"
+   },
+   "op": {
+    "es": [
+     "Porque casi nunca vale 1",
+     "Porque el gobernador puede ayudar al candidato presidencial con recursos o priorizar su propia candidatura",
+     "Porque está mal medida",
+     "Porque se confunde con el efecto fijo"
+    ],
+    "en": [
+     "Because it almost never equals 1",
+     "Because the governor may help the presidential candidate with resources or prioritize his own candidacy",
+     "Because it is badly measured",
+     "Because it is confounded with the fixed effect"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El resultado es negativo: la carrera del gobernador por su reelección le resta votos al candidato presidencial de su partido.",
+    "en": "The result is negative: the governor's re-election race costs his party's presidential candidate votes."
+   },
+   "id": "fisc-ecopol-05-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué pasó con las variables de desempleo?",
+    "en": "What happened with the unemployment variables?"
+   },
+   "op": {
+    "es": [
+     "Fueron las más significativas",
+     "Solo fueron significativas en 1999",
+     "Tuvieron signo positivo y significativo",
+     "No resultaron significativas y a veces tuvieron el signo contrario al esperado"
+    ],
+    "en": [
+     "They were the most significant",
+     "They were significant only in 1999",
+     "They had a positive and significant sign",
+     "They were not significant and sometimes had the opposite sign to the one expected"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Los autores sugieren que el mal humor por el desempleo queda captado por el empeoramiento de la distribución del ingreso.",
+    "en": "The authors suggest that discontent over unemployment is captured by the worsening income distribution."
+   },
+   "id": "fisc-ecopol-05-q5"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el Modelo 2 solo usa las elecciones de 1995 y 1999?",
+    "en": "Why does Model 2 use only the 1995 and 1999 elections?"
+   },
+   "op": {
+    "es": [
+     "Porque en 1989 no hubo oficialismo",
+     "Porque en 1989 no hubo elecciones de gobernador",
+     "Porque los ATN solo están disponibles para esas dos elecciones",
+     "Porque la Constitución cambió en 1994"
+    ],
+    "en": [
+     "Because there was no incumbent in 1989",
+     "Because there were no governor elections in 1989",
+     "Because ATN data are only available for those two elections",
+     "Because the Constitution changed in 1994"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Con ese recorte el R² ajustado sube de 41,08 a 74,15, aunque con menos observaciones.",
+    "en": "With that restriction the adjusted R² rises from 41.08 to 74.15, though with fewer observations."
+   },
+   "id": "fisc-ecopol-05-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué relación encuentran entre el gobernador del partido del presidente y el voto oficialista?",
+    "en": "What relationship do they find between a governor from the president's party and the incumbent vote?"
+   },
+   "op": {
+    "es": [
+     "Negativa, como en Meloni (1997)",
+     "Nula",
+     "Solo importa si las elecciones no coinciden",
+     "Positiva: la estructura partidaria provincial suma votos (0,17 en el Modelo 2)"
+    ],
+    "en": [
+     "Negative, as in Meloni (1997)",
+     "Zero",
+     "It only matters if elections do not coincide",
+     "Positive: the provincial party machine adds votes (0.17 in Model 2)"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Es una diferencia con Meloni (1997), que había hallado un efecto negativo de los gobiernos provinciales en 1995.",
+    "en": "This differs from Meloni (1997), who had found a negative effect of provincial governments in 1995."
+   },
+   "id": "fisc-ecopol-05-q7"
+  },
+  {
+   "q": {
+    "es": "Lectura propia: ¿por qué el coeficiente de los ATN puede no ser causal?",
+    "en": "Own reading: why might the ATN coefficient not be causal?"
+   },
+   "op": {
+    "es": [
+     "Porque los ATN son discrecionales y el gobierno puede dirigirlos a donde espera ganar o necesita apoyo",
+     "Porque se miden en pesos corrientes",
+     "Porque no son significativos",
+     "Porque los recibe solo la provincia de Buenos Aires"
+    ],
+    "en": [
+     "Because ATN are discretionary and the government can direct them where it expects to win or needs support",
+     "Because they are measured in current pesos",
+     "Because they are not significant",
+     "Because only Buenos Aires province receives them"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Si el reparto responde al voto esperado, la correlación entre ATN y votos mezcla el efecto del dinero con la elección del destino.",
+    "en": "If the allocation responds to expected votes, the correlation between ATN and votes mixes the effect of the money with the choice of destination."
+   },
+   "id": "fisc-ecopol-05-q8"
+  }
+ ],
+ "palabras": 1978,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Influye la economía provincial en el voto presidencial argentino?",
+    "en": "Does the provincial economy influence the Argentine presidential vote?"
+   },
+   "a": {
+    "es": "Sí: entre 1989 y 1999 el oficialismo obtuvo más votos en las provincias donde creció más el PBI per cápita durante el mandato y donde la distribución del ingreso no empeoró. Abuelafia y Meloni, elecciones presidenciales argentinas 1989-1999.",
+    "en": "Yes: between 1989 and 1999 the incumbent won more votes in provinces where per capita GDP grew more over the term and where income distribution did not worsen. Abuelafia and Meloni, Argentine presidential elections 1989-1999."
+   },
+   "id": "fisc-ecopol-05-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué distingue la memoria larga de la memoria corta del votante?",
+    "en": "What distinguishes voters' long memory from short memory?"
+   },
+   "a": {
+    "es": "Con memoria larga el votante evalúa todo el mandato; con memoria corta, solo el último tramo. La memoria larga reduce el rédito de estimular la economía justo antes de votar. Abuelafia y Meloni, elecciones presidenciales argentinas 1989-1999.",
+    "en": "With long memory the voter evaluates the whole term; with short memory, only its last stretch. Long memory reduces the payoff of stimulating the economy right before the vote. Abuelafia and Meloni, Argentine presidential elections 1989-1999."
+   },
+   "id": "fisc-ecopol-05-t2"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se estima el efecto de la economía sobre el voto con datos provinciales?",
+    "en": "How is the effect of the economy on the vote estimated with provincial data?"
+   },
+   "a": {
+    "es": "Con un panel de 24 distritos y tres elecciones, por mínimos cuadrados generalizados con ponderaciones por corte transversal y efectos fijos por provincia, con variables políticas y económicas como regresores. Abuelafia y Meloni, elecciones presidenciales argentinas 1989-1999.",
+    "en": "With a panel of 24 districts and three elections, by generalized least squares with cross-section weights and province fixed effects, using political and economic variables as regressors. Abuelafia and Meloni, Argentine presidential elections 1989-1999."
+   },
+   "id": "fisc-ecopol-05-t3"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué efecto tienen las transferencias discrecionales del Tesoro sobre el voto oficialista?",
+    "en": "What effect do discretionary Treasury transfers have on the incumbent vote?"
+   },
+   "a": {
+    "es": "Un porcentaje mayor de Aportes del Tesoro Nacional en el año previo se asocia con más votos para el oficialismo (coeficiente 1,30, t de 6,66, en 1995 y 1999). Abuelafia y Meloni, elecciones presidenciales argentinas 1989-1999.",
+    "en": "A larger share of National Treasury Contributions in the previous year is associated with more votes for the incumbent (coefficient 1.30, t of 6.66, in 1995 and 1999). Abuelafia and Meloni, Argentine presidential elections 1989-1999."
+   },
+   "id": "fisc-ecopol-05-t4"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Cómo influye la política provincial en el voto presidencial?",
+    "en": "How does provincial politics influence the presidential vote?"
+   },
+   "a": {
+    "es": "Un gobernador del partido del presidente y elecciones coincidentes suman votos al oficialismo, pero un gobernador oficialista que busca su reelección en la misma votación le resta votos al candidato presidencial. Abuelafia y Meloni, elecciones presidenciales argentinas 1989-1999.",
+    "en": "A governor from the president's party and coinciding elections add incumbent votes, but an incumbent-party governor seeking re-election in the same vote costs the presidential candidate votes. Abuelafia and Meloni, Argentine presidential elections 1989-1999."
+   },
+   "id": "fisc-ecopol-05-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Castigan los votantes argentinos el desempleo en las presidenciales?",
+    "en": "Do Argentine voters punish unemployment in presidential elections?"
+   },
+   "a": {
+    "es": "No de forma medible: las variables de desempleo de corto y largo plazo no resultaron significativas; los autores sugieren que el malestar queda captado por la desigualdad. Abuelafia y Meloni, elecciones presidenciales argentinas 1989-1999.",
+    "en": "Not measurably: short- and long-term unemployment variables were not significant; the authors suggest the discontent is captured by inequality. Abuelafia and Meloni, Argentine presidential elections 1989-1999."
+   },
+   "id": "fisc-ecopol-05-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué límites tiene medir el voto económico con tres elecciones y efectos fijos?",
+    "en": "What are the limits of measuring economic voting with three elections and fixed effects?"
+   },
+   "a": {
+    "es": "Lectura propia sobre Abuelafia y Meloni: hay pocas variaciones dentro de cada provincia, la reelección presidencial ocurre en una sola elección, las unidades de los coeficientes no están claras y los ATN pueden ir a donde el gobierno espera votos.",
+    "en": "Own reading of Abuelafia and Meloni: there is little within-province variation, presidential re-election happens in a single election, coefficient units are unclear and ATN may go where the government expects votes."
+   },
+   "id": "fisc-ecopol-05-t7"
+  }
+ ]
+}

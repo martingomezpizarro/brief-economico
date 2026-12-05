@@ -1,0 +1,574 @@
+{
+ "id": "fisc-fed-03",
+ "cat": "fisc-fed",
+ "orden": 4,
+ "minutos": 15,
+ "titulo": "Bienes públicos locales y efecto flypaper: los municipios de Córdoba bajo dos coparticipaciones",
+ "bajada": "Un modelo de votante mediano para el gasto municipal, por qué un peso de transferencia debería valer lo mismo que un peso de ingreso, y la evidencia de 1992 y 1996 de que en los pueblos cordobeses las transferencias se quedan pegadas al gasto y al empleo municipal.",
+ "fuentes": [
+  1183
+ ],
+ "cita": "S. Barone y M. Capello (2000), «Finanzas públicas en los municipios cordobeses bajo dos sistemas de coparticipación provincial», XXXIII Jornadas de Finanzas Públicas, FCE-UNC (la unidad 8 del Resumen de Finanzas Públicas remite a este trabajo)",
+ "intro": "¿Qué pasa con el gasto de un municipio cuando recibe un peso más de la provincia? La teoría del gobierno benevolente responde que lo mismo que si sus vecinos ganaran un peso más: la transferencia es ingreso que llega por otra vía y debería devolverse como menos impuestos o como bienes públicos en la proporción que los vecinos prefieran. Marcelo Capello y Sergio Barone ponen esa respuesta a prueba con los municipios de Córdoba en los noventa, aprovechando que la provincia cambió en 1996 su ley de coparticipación municipal. Arman un modelo de demanda de bienes públicos locales desde el votante mediano, describen con detalle cómo se financian y en qué gastan los municipios según su tamaño y desarrollo, y estiman qué determina el gasto corriente por habitante. El resultado central es el efecto flypaper: el gasto responde mucho más a las transferencias que al ingreso, sobre todo en los pueblos chicos y bajo la ley vieja, y esas transferencias terminan en más empleados municipales. De ahí sale una propuesta de reforma: más impuestos propios para los municipios y transferencias de igualación que miren la capacidad tributaria.",
+ "secciones": [
+  {
+   "t": "Qué bien público y qué nivel de gobierno",
+   "p": [
+    "Marcelo Capello y Sergio Barone presentan en agosto de 2000, en las XXXIII Jornadas de Finanzas Públicas de la Universidad Nacional de Córdoba, un trabajo con una pregunta concreta: qué determina el gasto de los municipios cordobeses y cómo cambió cuando la provincia reemplazó, desde 1996, la Ley 7535 de coparticipación municipal por la Ley 8524, basada sobre todo en la población. La pregunta de fondo es si el gasto financiado con transferencias se comporta como predice la teoría del consumidor aplicada a un gobierno benevolente.",
+    "El punto de partida es teórico. Ante bienes públicos puros (consumo conjunto, imposibilidad de exclusión) el Estado debe intervenir, pero hay que decidir qué nivel de gobierno lo hace, y eso depende del alcance territorial del bien. Hay bienes públicos locales, consumidos por la población de un área, como los semáforos y los parques; otros de alcance intermedio, como los caminos rurales; y otros nacionales, como la defensa o las relaciones exteriores.",
+    "Los autores repasan tres enfoques. Los clubs son «organizaciones voluntarias establecidas para proveer bienes públicos susceptibles de exclusión» (Mueller): sirven para bienes con algo de congestión y exclusión barata, como parques o recolección de residuos, y su tamaño óptimo equilibra la congestión que agrega cada socio con la baja del costo unitario que trae. En teoría habría tantos clubs como alcances territoriales; en la práctica hay pocos niveles de gobierno, habitualmente no más de tres. Tiebout (1956) agrega que, para los bienes locales, la gente puede «votar caminando»: elige dónde vivir según el residuo fiscal neto (beneficio de los bienes públicos menos impuestos) y, con muchas comunidades, eso lleva a asignaciones Pareto óptimas. El votante mediano, con preferencias unimodales, un solo tema y mayoría simple, determina el resultado electoral, de modo que conociendo sus características se puede estimar el gasto que la comunidad demanda. Ese último enfoque es el que el trabajo lleva a los datos."
+   ]
+  },
+  {
+   "t": "La oferta: cuánto cuesta producir el bien público local",
+   "eq": [
+    "Z = L^{\\theta} K^{1-\\theta}",
+    "\\min_{L,K}\\; wL + rK \\quad \\text{s.a.} \\quad Z = L^{\\theta}K^{1-\\theta} \\;\\Rightarrow\\; w = \\lambda\\theta\\frac{Z}{L}, \\qquad r = \\lambda(1-\\theta)\\frac{Z}{K}",
+    "\\lambda = \\left(\\frac{w}{\\theta}\\right)^{\\theta}\\left(\\frac{r}{1-\\theta}\\right)^{1-\\theta} = C\\,w^{\\theta}, \\qquad C = \\left(\\frac{1}{\\theta}\\right)^{\\theta}\\left(\\frac{r}{1-\\theta}\\right)^{1-\\theta}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(Z\\): cantidad del bien público local que provee el municipio (en la parte empírica se mide con el gasto corriente municipal per cápita).",
+      "en": "\\(Z\\): quantity of the local public good the municipality provides (in the empirical part it is measured by per capita municipal current spending)."
+     },
+     {
+      "es": "\\(L\\): trabajo empleado por el municipio.",
+      "en": "\\(L\\): labour employed by the municipality."
+     },
+     {
+      "es": "\\(K\\): capital empleado por el municipio.",
+      "en": "\\(K\\): capital employed by the municipality."
+     },
+     {
+      "es": "\\(\\theta\\): participación del trabajo en la tecnología Cobb-Douglas, entre 0 y 1; \\(1-\\theta\\) es la del capital.",
+      "en": "\\(\\theta\\): labour share in the Cobb-Douglas technology, between 0 and 1; \\(1-\\theta\\) is the capital share."
+     }
+    ],
+    [
+     {
+      "es": "\\(w\\): salario que paga el municipio, que varía entre municipios.",
+      "en": "\\(w\\): wage paid by the municipality, which varies across municipalities."
+     },
+     {
+      "es": "\\(r\\): costo del capital, igual para todos los municipios porque son tomadores de precios en ese mercado.",
+      "en": "\\(r\\): cost of capital, the same for all municipalities because they are price takers in that market."
+     },
+     {
+      "es": "\\(wL + rK\\): costo total de producir \\(Z\\), que el municipio minimiza.",
+      "en": "\\(wL + rK\\): total cost of producing \\(Z\\), which the municipality minimizes."
+     },
+     {
+      "es": "\\(\\lambda\\): multiplicador de Lagrange; los autores muestran que es \\(\\Delta CT/\\Delta Z\\), el costo marginal del bien público.",
+      "en": "\\(\\lambda\\): Lagrange multiplier; the authors show it equals \\(\\Delta CT/\\Delta Z\\), the marginal cost of the public good."
+     },
+     {
+      "es": "\\(Z, L, K, \\theta\\): como en la ecuación anterior.",
+      "en": "\\(Z, L, K, \\theta\\): as in the previous equation."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\lambda\\): costo marginal de \\(Z\\), que por la regla precio = costo marginal es el precio que debería cobrarse por el bien público.",
+      "en": "\\(\\lambda\\): marginal cost of \\(Z\\), which by the price = marginal cost rule is the price that should be charged for the public good."
+     },
+     {
+      "es": "\\(w\\): salario que paga el municipio, que varía entre municipios.",
+      "en": "\\(w\\): wage paid by the municipality, which varies across municipalities."
+     },
+     {
+      "es": "\\(r\\): costo del capital, igual para todos los municipios porque son tomadores de precios en ese mercado.",
+      "en": "\\(r\\): cost of capital, the same for all municipalities because they are price takers in that market."
+     },
+     {
+      "es": "\\(\\theta\\): participación del trabajo en la tecnología Cobb-Douglas, entre 0 y 1; \\(1-\\theta\\) es la del capital.",
+      "en": "\\(\\theta\\): labour share in the Cobb-Douglas technology, between 0 and 1; \\(1-\\theta\\) is the capital share."
+     },
+     {
+      "es": "\\(C\\): constante que agrupa \\(\\theta\\) y \\(r\\); es igual para todos los municipios, de modo que el costo marginal solo difiere por el salario.",
+      "en": "\\(C\\): constant grouping \\(\\theta\\) and \\(r\\); it is the same for all municipalities, so marginal cost differs only through the wage."
+     }
+    ]
+   ],
+   "p": [
+    "El modelo, basado en Ponce, Capello y Nimmermann (1997), empieza por el lado de la oferta. El municipio produce un bien público local con trabajo y capital, con una tecnología Cobb-Douglas de retornos constantes a escala, y elige la combinación que minimiza el costo. De las condiciones de primer orden salen las demandas de factores: el trabajo contratado es proporcional a la producción y al costo marginal, e inversamente proporcional al salario; lo mismo el capital respecto de su costo.",
+    "Reemplazando esas demandas en la función de producción se despeja el costo marginal, que con retornos constantes no depende de la cantidad producida. Por la regla de precio igual a costo marginal, ese es el precio que debería cobrarse por el bien. El supuesto clave es que cada municipio es tomador de precios en el mercado de capital pero el salario varía de un municipio a otro: por eso el precio del bien público se resume en una constante por el salario elevado a la participación del trabajo."
+   ]
+  },
+  {
+   "t": "La demanda: lo que quiere el votante mediano",
+   "eq": [
+    "\\max_{x,Z}\\; U(x, Z) \\quad \\text{s.a.} \\quad y = x + \\frac{C\\,w^{\\theta} Z}{N} - g",
+    "\\frac{U_Z}{U_x} = \\frac{C\\,w^{\\theta}}{N}",
+    "U(x,Z) = \\ln x + \\gamma \\ln Z \\;\\Rightarrow\\; Z = \\frac{\\gamma}{1+\\gamma}\\,\\frac{(y+g)\\,N}{C\\,w^{\\theta}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(U(x, Z)\\): utilidad del votante mediano.",
+      "en": "\\(U(x, Z)\\): utility of the median voter."
+     },
+     {
+      "es": "\\(x\\): consumo de bienes privados; con su precio normalizado a 1, es también el ingreso disponible para gastarlos.",
+      "en": "\\(x\\): consumption of private goods; with its price normalized to 1 it is also the income available to spend on them."
+     },
+     {
+      "es": "\\(y\\): ingreso monetario del votante mediano.",
+      "en": "\\(y\\): money income of the median voter."
+     },
+     {
+      "es": "\\(N\\): población del municipio; \\(C w^{\\theta} Z/N\\) es el impuesto per cápita, el costo total del bien público repartido entre los habitantes.",
+      "en": "\\(N\\): population of the municipality; \\(C w^{\\theta} Z/N\\) is the per capita tax, the total cost of the public good shared among residents."
+     },
+     {
+      "es": "\\(g\\): transferencia per cápita, \\(G/N\\), con \\(G\\) la transferencia total que recibe el municipio según su número de habitantes; con gobierno benevolente se traslada entera como menor impuesto.",
+      "en": "\\(g\\): per capita transfer, \\(G/N\\), with \\(G\\) the total transfer the municipality receives according to its population; with a benevolent government it is passed through entirely as a lower tax."
+     },
+     {
+      "es": "\\(C, w, \\theta, Z\\): como en la sección anterior.",
+      "en": "\\(C, w, \\theta, Z\\): as in the previous section."
+     }
+    ],
+    [
+     {
+      "es": "\\(U_Z, U_x\\): utilidades marginales del bien público y del bien privado.",
+      "en": "\\(U_Z, U_x\\): marginal utilities of the public and the private good."
+     },
+     {
+      "es": "\\(C w^{\\theta}/N\\): precio por habitante de una unidad más del bien público, su «precio impositivo».",
+      "en": "\\(C w^{\\theta}/N\\): price per resident of one more unit of the public good, its «tax price»."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\gamma\\): peso del bien público en la utilidad, mayor que cero.",
+      "en": "\\(\\gamma\\): weight of the public good in utility, greater than zero."
+     },
+     {
+      "es": "\\(\\gamma/(1+\\gamma)\\): fracción del ingreso total del votante, \\(y+g\\), que se destina al bien público.",
+      "en": "\\(\\gamma/(1+\\gamma)\\): share of the voter's total income, \\(y+g\\), devoted to the public good."
+     },
+     {
+      "es": "\\(y, g, N, C, w, \\theta\\): como antes.",
+      "en": "\\(y, g, N, C, w, \\theta\\): as above."
+     }
+    ]
+   ],
+   "p": [
+    "Por el lado de la demanda, el gobierno local maximiza la utilidad del votante mediano, que reparte su ingreso entre bienes privados y su obligación tributaria neta de transferencias. El sistema impositivo que se supone es un impuesto de suma fija cobrado por el gobierno central más un régimen de transferencias que asigna a cada municipio un monto según su población. El impuesto que paga cada vecino es el costo total del bien público dividido por el número de habitantes, menos la transferencia per cápita.",
+    "La condición de primer orden es la regla conocida de eficiencia en la provisión de bienes públicos: la relación entre las utilidades marginales del bien público y del privado debe igualar el precio por habitante del bien público. Con una utilidad logarítmica se obtiene una demanda explícita: el votante destina al bien público una fracción fija de su ingreso total, que incluye la transferencia, y la cantidad crece con la población (que reparte el costo) y cae con el salario municipal (que lo encarece). En general, la demanda del bien público local depende del ingreso, del precio por la vía del salario, de la transferencia per cápita y de la población."
+   ]
+  },
+  {
+   "t": "Estática comparativa y el efecto flypaper",
+   "eq": [
+    "\\frac{\\partial Z}{\\partial y} = \\frac{\\partial Z}{\\partial g} = \\frac{\\gamma}{1+\\gamma}\\,\\frac{N}{C\\,w^{\\theta}} > 0, \\qquad \\frac{\\partial Z}{\\partial N} = \\frac{\\gamma}{1+\\gamma}\\,\\frac{y+g}{C\\,w^{\\theta}} > 0, \\qquad \\frac{\\partial Z}{\\partial w} = -\\theta\\,\\frac{\\gamma}{1+\\gamma}\\,\\frac{(y+g)\\,N}{C\\,w^{\\theta+1}} < 0",
+    "\\text{flypaper:}\\quad \\frac{\\partial Z}{\\partial g} > \\frac{\\partial Z}{\\partial y}",
+    "\\ln Z = \\alpha_0 + \\alpha_1 \\ln w^{\\theta} + \\alpha_2 \\ln y + \\alpha_3 \\ln g + \\alpha_4 \\ln N"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\partial Z/\\partial y\\): cuánto sube la demanda del bien público si aumenta en una unidad el ingreso del votante mediano; \\(\\partial Z/\\partial g\\), lo mismo ante una unidad más de transferencia per cápita.",
+      "en": "\\(\\partial Z/\\partial y\\): how much demand for the public good rises if the median voter's income rises by one unit; \\(\\partial Z/\\partial g\\), the same for one more unit of per capita transfer."
+     },
+     {
+      "es": "\\(\\partial Z/\\partial N\\): efecto de un habitante más, que baja el precio por habitante; \\(\\partial Z/\\partial w\\), efecto de un salario municipal más alto, que encarece el bien.",
+      "en": "\\(\\partial Z/\\partial N\\): effect of one more resident, which lowers the price per resident; \\(\\partial Z/\\partial w\\), effect of a higher municipal wage, which makes the good dearer."
+     },
+     {
+      "es": "\\(\\gamma, N, C, w, \\theta, y, g\\): como en la sección anterior.",
+      "en": "\\(\\gamma, N, C, w, \\theta, y, g\\): as in the previous section."
+     }
+    ],
+    [
+     {
+      "es": "La desigualdad define el efecto flypaper («papel engomado»): el gasto local responde más a las transferencias que al ingreso, cuando el modelo de gobierno benevolente predice que ambas derivadas son iguales.",
+      "en": "The inequality defines the flypaper effect: local spending responds more to transfers than to income, whereas the benevolent-government model predicts both derivatives are equal."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\ln\\): logaritmo natural; todas las variables entran en logaritmos, de modo que cada \\(\\alpha\\) es una elasticidad.",
+      "en": "\\(\\ln\\): natural logarithm; all variables enter in logs, so each \\(\\alpha\\) is an elasticity."
+     },
+     {
+      "es": "\\(Z\\): en la estimación, gasto corriente municipal per cápita.",
+      "en": "\\(Z\\): in the estimation, per capita municipal current spending."
+     },
+     {
+      "es": "\\(w^{\\theta}\\): salario promedio municipal, que aproxima el precio del bien público.",
+      "en": "\\(w^{\\theta}\\): average municipal wage, a proxy for the price of the public good."
+     },
+     {
+      "es": "\\(y\\): ingreso per cápita, aproximado con el Índice de Desarrollo Municipal (promedio ponderado de viviendas corregidas por calidad y automóviles per cápita), porque no hay producto bruto municipal.",
+      "en": "\\(y\\): per capita income, proxied by the Municipal Development Index (a weighted average of quality-adjusted dwellings and cars per capita), because there is no municipal gross product."
+     },
+     {
+      "es": "\\(g\\): transferencias per cápita; \\(N\\): población.",
+      "en": "\\(g\\): per capita transfers; \\(N\\): population."
+     },
+     {
+      "es": "\\(\\alpha_0\\): constante; \\(\\alpha_1\\) a \\(\\alpha_4\\): elasticidades del gasto respecto del salario, el ingreso, las transferencias y la población. Hay flypaper si \\(\\alpha_3 > \\alpha_2\\).",
+      "en": "\\(\\alpha_0\\): constant; \\(\\alpha_1\\) to \\(\\alpha_4\\): elasticities of spending with respect to the wage, income, transfers and population. There is flypaper if \\(\\alpha_3 > \\alpha_2\\)."
+     }
+    ]
+   ],
+   "p": [
+    "La demanda explícita da signos claros. Un habitante más reduce el precio que paga cada vecino y aumenta la cantidad demandada; si en los datos aparece lo contrario, los autores lo leen como costos de congestión que superan esa baja de precio. Un salario más alto encarece el bien y reduce la demanda. Y, como el bien público es normal, un peso más de ingreso del votante y un peso más de transferencia per cápita deberían tener exactamente el mismo efecto: para el gobierno benevolente, la transferencia es ingreso del vecino que llega por otra vía.",
+    "El efecto flypaper es la observación de que eso no se cumple: el gasto local responde más a las transferencias incondicionales que al ingreso de la comunidad, como si el dinero se quedara «pegado» donde cae. Para llevarlo a los datos, la demanda general se estima en forma log-lineal y el flypaper se verifica si la elasticidad respecto de las transferencias supera a la del ingreso.",
+    "Las explicaciones se dividen entre demanda y oferta. Del lado de la demanda, la ilusión fiscal de Oates (1979): votantes y funcionarios perciben el precio del gasto local en su forma media y no marginal, así que la transferencia incondicional tiene efecto ingreso y también efecto sustitución; es un problema de información del votante. Del lado de la oferta, Filimon (1980): el gasto lo deciden burócratas que maximizan el presupuesto, gastan los impuestos locales según los deseos del votante mediano y además gastan una parte (o el total) de las transferencias según cuánta asimetría de información haya. En términos de principal y agente, el votante enfrenta riesgo moral: conoce solo una parte de las transferencias y el resto el burócrata lo gasta sin respetar sus preferencias."
+   ]
+  },
+  {
+   "t": "Dos leyes de coparticipación municipal",
+   "p": [
+    "La Ley 7535, vigente hasta 1995, repartía la distribución secundaria entre municipios con seis indicadores: 40,3% según población urbana, 3,2% en forma inversa al crecimiento poblacional, 18,2% en partes iguales, 20% según la recaudación propia de la contribución sobre actividades comerciales, industriales y de servicios, 3,2% según la variación de la recaudación del impuesto automotor y 15% según gastos en personal. Población, partes iguales y gasto en personal buscaban nivelar: garantizar un mínimo de servicios por habitante, compensar las deseconomías de escala de los municipios chicos y reconocer el gasto efectivo. El indicador de personal fue muy criticado porque incentivaba ese gasto. Los dos de recaudación buscaban premiar el esfuerzo propio, pero el del automotor, al no ponderar por tamaño, terminó premiando a los municipios chicos más que a los eficientes.",
+    "Con datos poco confiables para los prorrateadores, el sistema repartía recursos per cápita de forma muy desequilibrada sin criterio que lo justificara. En 1992 un municipio de 350 habitantes recibía $786 por habitante y otro de 363 recibía $1135; uno de 835 recibía $681 y otro de 838, $451. Desde 1996 la Ley 8524 simplificó todo: 79% según población y 21% en partes iguales.",
+    "La comparación con otras provincias (Buenos Aires, Entre Ríos, Mendoza y Santa Fe) muestra que solo Córdoba y Santa Fe no tienen indicadores que compensen la débil capacidad tributaria de algunos municipios. Para los autores esa es la falla de la nueva ley: es demasiado simple, y los municipios con menos riqueza o ingreso gastan menos, lo que puede crear residuos fiscales netos distintos entre localidades e incentivar migraciones ineficientes, justo el canal de Tiebout funcionando al revés."
+   ]
+  },
+  {
+   "t": "Los números de los municipios cordobeses",
+   "p": [
+    "La parte descriptiva compara 1992 y 1996, dos años de estabilidad macroeconómica bajo regímenes distintos, con ejecuciones presupuestarias de 137 de los 249 municipios de la provincia (917.876 habitantes urbanos en 1996), sin la ciudad de Córdoba. Los municipios se clasifican por desarrollo, de Escaso Desarrollo (ED, los departamentos del noroeste) o de Mayor Desarrollo (MD), y por tamaño: localidades pequeñas (LP, hasta 1999 habitantes), medianas (LM, 2000 a 9999), ciudades pequeñas y medianas (CPyM, 10000 a 44999) y ciudades grandes (CG, más de 45000). Las LP son el 46% de los municipios pero el 6% de la población; las CG, el 3% de los municipios y el 35% de la población.",
+    "A menor tamaño, más ingresos por habitante: en 1996 los recursos son un 146% mayores en las LP que en las CG. Entre 1992 y 1996 los ingresos municipales reales cayeron un 9%, con subas en las ciudades (20% en las CG). La participación fiscal por habitante (coparticipación más impuesto automotor) era en 1996 3,5 veces mayor en las LP que en las CG. La nueva ley moderó las disparidades: el coeficiente de variación de la participación fiscal por habitante bajó del 65% al 57%, y entre las localidades de menos de 2000 habitantes el rango pasó de $179-$1573 a $224-$1087. Perdieron recursos por habitante las LP (22% las MD, 17% las ED), las LM de MD (12%) y las CG (9%); ganaron las LM de ED (53%) y las CPyM (5% las MD, 45% las ED). Es decir, el sistema viejo perjudicaba a los municipios medianos.",
+    "Los ingresos extrajurisdiccionales pasaron del 54% al 49% de los ingresos totales y pierden peso con el tamaño (57% en las LP, 32% en las CG); el desequilibrio vertical promedio, recursos extrajurisdiccionales sobre erogaciones, se mantuvo cerca del 60%. Hay municipios de viabilidad fiscal dudosa: uno de 530 habitantes de ED recaudó $15 por habitante en tasas en 1996, lo que equivale al costo anual de un empleado de $615 brutos mensuales. Del lado del gasto, las erogaciones corrientes son en promedio el 77% del total (75% en las LP); en 1992 las LP invertían $280 por habitante y las CG $30, y en 1996, $202 y $70. El gasto en personal y los empleados cada mil habitantes siguen el mismo patrón que la participación fiscal, una asociación entre transferencias y gasto que anticipa el flypaper. El sistema nivela el gasto por habitante a favor de los chicos, pero no compensa la menor capacidad de recaudar de los municipios del noroeste."
+   ]
+  },
+  {
+   "t": "La regresión: transferencias que se convierten en gasto",
+   "p": [
+    "La estimación es por mínimos cuadrados ordinarios del gasto corriente per cápita, con la especificación log-lineal, para 108 municipios en 1992 y en 1996 (90 de menos de 10.000 habitantes y 18 ciudades mayores), con significatividad evaluada con errores de White. Con todos los municipios, el R² es 0,856 en 1992 y 0,809 en 1996. La elasticidad del gasto a las transferencias es 0,644 en 1992 (t de 10,5) y 0,547 en 1996; la del ingreso, 0,084 (no significativa) y 0,208 (significativa). Hay flypaper en ambos años, pero la brecha pasa de «extremadamente alta» a un valor más razonable con el nuevo régimen.",
+    "En las localidades de menos de 10.000 habitantes el flypaper se exacerba en 1992: la elasticidad a las transferencias es 0,949, y los autores lo resumen diciendo que cada peso adicional de transferencias se convirtió en aproximadamente un peso más de gasto. En 1996 baja a 0,403. En las ciudades de 10.000 o más no hay flypaper: en 1992 las transferencias no son significativas y en 1996 su elasticidad (0,050) queda por debajo de la del ingreso (0,693). El bien público es normal en todas las estimaciones. La población es significativa con signo positivo en las chicas en 1992 (0,186) y negativo en las grandes en 1992 (−0,304), lo que sugiere congestión en las ciudades; el salario suele tener signo positivo, que los autores leen como una elasticidad de la demanda al salario menor que uno.",
+    "Una regresión adicional muestra que las transferencias explican significativamente la cantidad de empleados municipales en 1996: si son automáticas y permanentes, se traducen en más contratación. Como varios resultados contradicen el modelo de demanda, los autores concluyen que las decisiones fiscales locales se describirían mejor con modelos de oferta."
+   ]
+  },
+  {
+   "t": "Qué proponen y qué queda abierto",
+   "p": [
+    "Las conclusiones son tres: en las localidades chicas no hay problemas importantes de congestión y el flypaper es enorme; el ingreso del votante mediano solo pesa en las ciudades de más de 10.000 habitantes, donde el desequilibrio vertical es menor; y las transferencias altas parecen ir a contratar personal, algo difícil de justificar con las demandas de factores del modelo. Proponen descentralizar a los municipios el impuesto automotor y el inmobiliario (hoy duplicado entre provincia y municipio) y reemplazar la contribución municipal sobre actividades por adicionales sobre Ingresos Brutos; con más autonomía perderían peso las transferencias y con ellas el flypaper. Y un nuevo sistema de igualación que combine un mínimo de servicios por habitante (población y viviendas), una compensación por deseconomías de escala (partes iguales) y un indicador inverso a la riqueza o directo a la pobreza, como el porcentaje de población con NBI.",
+    "Lectura propia: el texto y la Tabla 2 no siempre coinciden. Para 1992 el texto dice que la población es significativa, pero la tabla la marca como no significativa (0,030, t de 0,874); en 1996 las localidades chicas tienen un coeficiente de población negativo y significativo (−0,188), contra la afirmación de que, cuando es significativo, es positivo en ellas; y el error estándar de 0,749 para las transferencias de 1996 no cuadra con su t de 8,470. Además, el modelo predice que el efecto de un peso de transferencia y el de un peso de ingreso son iguales, mientras que el test compara elasticidades: con efectos en pesos iguales, las dos elasticidades solo coinciden si la transferencia per cápita es igual al ingreso per cápita, de modo que una elasticidad a las transferencias mayor que la del ingreso no prueba por sí sola el flypaper. Leer una elasticidad de 0,949 como «un peso por peso» exige esa misma conversión. Y con dos cortes transversales, el ingreso aproximado por viviendas y autos, y transferencias que dependen de la población, la separación entre el efecto de las transferencias y el de la población es frágil. La evidencia descriptiva, en cambio, es sólida y sigue siendo útil para pensar cualquier coparticipación municipal."
+   ]
+  }
+ ],
+ "claves": [
+  "Los bienes públicos locales los consumen los habitantes de un área; Tiebout agrega que la gente vota caminando según el residuo fiscal neto.",
+  "Con Cobb-Douglas y capital a precio común, el costo marginal del bien público municipal no depende de la cantidad producida y solo varía entre municipios por el salario.",
+  "El votante mediano paga el costo dividido por la población menos la transferencia per cápita; con utilidad logarítmica gasta una fracción fija de su ingreso más la transferencia.",
+  "El modelo predice que un peso de transferencia y uno de ingreso tienen el mismo efecto; el flypaper es que la transferencia pesa más.",
+  "La Ley 8524 (79% población, 21% partes iguales) moderó las disparidades de la 7535, pero no compensa la menor capacidad tributaria del noroeste.",
+  "Elasticidad del gasto a las transferencias: 0,644 en 1992 y 0,547 en 1996, contra 0,084 y 0,208 del ingreso; 0,949 en los pueblos en 1992.",
+  "En las ciudades de 10.000 habitantes o más no hay flypaper, y la población entra con signo negativo: congestión.",
+  "Las transferencias explican el empleo municipal; los autores proponen descentralizar automotor e inmobiliario y transferencias de igualación."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "En el modelo de Capello y Barone, ¿de qué depende el costo marginal del bien público local entre municipios?",
+    "en": "In Capello and Barone's model, what does the marginal cost of the local public good depend on across municipalities?"
+   },
+   "op": {
+    "es": [
+     "De la población del municipio",
+     "Solo del salario municipal, porque el costo del capital es común",
+     "De la transferencia per cápita",
+     "De la cantidad producida, por rendimientos decrecientes"
+    ],
+    "en": [
+     "On the municipality's population",
+     "Only on the municipal wage, because the cost of capital is common",
+     "On the per capita transfer",
+     "On the quantity produced, because of decreasing returns"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Con retornos constantes y capital a precio común, el costo marginal no depende de la cantidad ni de la población y solo difiere por el salario municipal.",
+    "en": "With constant returns and a common capital price, marginal cost depends neither on quantity nor on population and differs only through the municipal wage."
+   },
+   "id": "fisc-fed-03-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué un habitante más aumenta la demanda del bien público en el modelo?",
+    "en": "Why does one more resident raise demand for the public good in the model?"
+   },
+   "op": {
+    "es": [
+     "Porque aumenta la transferencia total en la misma proporción",
+     "Porque sube el ingreso del votante mediano",
+     "Porque el bien público es inferior",
+     "Porque reparte el costo entre más personas y baja el precio que paga cada vecino"
+    ],
+    "en": [
+     "Because the total transfer rises proportionally",
+     "Because the median voter's income rises",
+     "Because the public good is inferior",
+     "Because it spreads the cost among more people and lowers the price each resident pays"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El precio por habitante es el costo marginal dividido por la población; con más habitantes baja. Si en los datos el signo es negativo, los autores lo leen como congestión.",
+    "en": "The price per resident is marginal cost divided by population; with more residents it falls. If the data show a negative sign, the authors read it as congestion."
+   },
+   "id": "fisc-fed-03-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué es el efecto flypaper?",
+    "en": "What is the flypaper effect?"
+   },
+   "op": {
+    "es": [
+     "Que el gasto local responde más a las transferencias incondicionales que al ingreso de los vecinos",
+     "Que las transferencias reducen el gasto local",
+     "Que los vecinos se mudan a municipios con más transferencias",
+     "Que el gasto local no responde al salario"
+    ],
+    "en": [
+     "That local spending responds more to unconditional transfers than to residents' income",
+     "That transfers reduce local spending",
+     "That residents move to municipalities with more transfers",
+     "That local spending does not respond to the wage"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El gobierno benevolente debería tratar igual un peso de transferencia que uno de ingreso; el flypaper es que el primero se queda «pegado» al gasto.",
+    "en": "A benevolent government should treat a peso of transfers like a peso of income; flypaper means the former «sticks» to spending."
+   },
+   "id": "fisc-fed-03-q3"
+  },
+  {
+   "q": {
+    "es": "¿Cuál es la explicación del flypaper que propone Filimon (1980), según el trabajo?",
+    "en": "What explanation of flypaper does Filimon (1980) propose, according to the paper?"
+   },
+   "op": {
+    "es": [
+     "Votantes que perciben el precio medio y no el marginal",
+     "Congestión en las ciudades grandes",
+     "Burócratas que maximizan el presupuesto y gastan transferencias que el votante no conoce del todo",
+     "Rendimientos crecientes en la producción del bien público"
+    ],
+    "en": [
+     "Voters who perceive the average rather than the marginal price",
+     "Congestion in large cities",
+     "Budget-maximizing bureaucrats who spend transfers the voter does not fully know about",
+     "Increasing returns in producing the public good"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Es una explicación por el lado de la oferta, de principal y agente con riesgo moral; la del precio medio es la ilusión fiscal de Oates, por el lado de la demanda.",
+    "en": "It is a supply-side, principal-agent explanation with moral hazard; the average-price one is Oates's fiscal illusion, on the demand side."
+   },
+   "id": "fisc-fed-03-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué critican los autores de la Ley 8524 de 1996?",
+    "en": "What do the authors criticize about Law 8524 of 1996?"
+   },
+   "op": {
+    "es": [
+     "Que premia el gasto en personal",
+     "Que no compensa las diferencias de capacidad tributaria entre municipios",
+     "Que reparte demasiado en partes iguales",
+     "Que depende de datos poco confiables de los municipios"
+    ],
+    "en": [
+     "That it rewards spending on staff",
+     "That it does not compensate for differences in tax capacity across municipalities",
+     "That it distributes too much in equal shares",
+     "That it relies on unreliable data from municipalities"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Con 79% por población y 21% en partes iguales resolvió los problemas de la 7535, pero los municipios pobres del noroeste siguen gastando menos por habitante.",
+    "en": "With 79% by population and 21% in equal shares it solved Law 7535's problems, but the poor north-western municipalities still spend less per resident."
+   },
+   "id": "fisc-fed-03-q5"
+  },
+  {
+   "q": {
+    "es": "En la estimación para todos los municipios, ¿qué muestran las elasticidades del gasto a transferencias e ingreso?",
+    "en": "In the estimation for all municipalities, what do the spending elasticities to transfers and income show?"
+   },
+   "op": {
+    "es": [
+     "Flypaper solo en 1996",
+     "Que el ingreso pesa más que las transferencias",
+     "Flypaper en ambos años, más moderado en 1996 (0,547 contra 0,208) que en 1992 (0,644 contra 0,084)",
+     "Que ninguna de las dos es significativa"
+    ],
+    "en": [
+     "Flypaper only in 1996",
+     "That income weighs more than transfers",
+     "Flypaper in both years, milder in 1996 (0.547 vs 0.208) than in 1992 (0.644 vs 0.084)",
+     "That neither is significant"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La respuesta a las transferencias supera a la del ingreso en los dos años, y la brecha se achica con el nuevo régimen.",
+    "en": "The response to transfers exceeds the response to income in both years, and the gap narrows under the new regime."
+   },
+   "id": "fisc-fed-03-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué pasa en las ciudades de 10.000 habitantes o más?",
+    "en": "What happens in cities of 10,000 or more residents?"
+   },
+   "op": {
+    "es": [
+     "No hay flypaper: en 1996 la elasticidad al ingreso (0,693) supera a la de transferencias (0,050)",
+     "El flypaper es mayor que en los pueblos",
+     "El bien público resulta inferior",
+     "La población tiene siempre signo positivo"
+    ],
+    "en": [
+     "There is no flypaper: in 1996 the income elasticity (0.693) exceeds the transfer elasticity (0.050)",
+     "Flypaper is larger than in small towns",
+     "The public good turns out to be inferior",
+     "Population always has a positive sign"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Con menor desequilibrio vertical, el ingreso de los vecinos pesa más; la población negativa en 1992 sugiere congestión.",
+    "en": "With a smaller vertical imbalance, residents' income weighs more; the negative population sign in 1992 suggests congestion."
+   },
+   "id": "fisc-fed-03-q7"
+  },
+  {
+   "q": {
+    "es": "Lectura propia: ¿por qué comparar la elasticidad del gasto a las transferencias con la del ingreso no es exactamente el test del modelo?",
+    "en": "Own reading: why is comparing the spending elasticity to transfers with the income elasticity not exactly the model's test?"
+   },
+   "op": {
+    "es": [
+     "Porque el modelo no tiene transferencias",
+     "Porque MCO no permite logaritmos",
+     "Porque el salario está omitido",
+     "Porque el modelo iguala los efectos en pesos, y eso no implica elasticidades iguales salvo que transferencia e ingreso per cápita coincidan"
+    ],
+    "en": [
+     "Because the model has no transfers",
+     "Because OLS does not allow logarithms",
+     "Because the wage is omitted",
+     "Because the model equates effects in pesos, which does not imply equal elasticities unless per capita transfer and income coincide"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La elasticidad es el efecto en pesos multiplicado por el cociente entre la variable y el gasto; con efectos iguales, las elasticidades difieren si la transferencia per cápita y el ingreso difieren.",
+    "en": "The elasticity is the effect in pesos times the ratio of the variable to spending; with equal effects, elasticities differ if the per capita transfer and income differ."
+   },
+   "id": "fisc-fed-03-q8"
+  }
+ ],
+ "palabras": 2488,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué son los bienes públicos locales y quién debería proveerlos?",
+    "en": "What are local public goods and who should provide them?"
+   },
+   "a": {
+    "es": "Bienes públicos cuyo beneficio se limita a un área geográfica, como semáforos y parques, consumidos por la población de esa área; por su alcance territorial corresponde proveerlos al gobierno local. Capello y Barone (2000), municipios de Córdoba.",
+    "en": "Public goods whose benefit is limited to a geographic area, such as traffic lights and parks, consumed by that area's population; their territorial scope assigns them to local government. Capello and Barone (2000), Córdoba municipalities."
+   },
+   "id": "fisc-fed-03-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se determina la demanda de un bien público local con el votante mediano?",
+    "en": "How is demand for a local public good determined with the median voter?"
+   },
+   "a": {
+    "es": "El gobierno maximiza la utilidad del votante mediano, que paga el costo del bien dividido por la población menos la transferencia per cápita; con utilidad logarítmica destina al bien público una fracción fija de su ingreso más la transferencia, y la cantidad crece con la población y cae con el salario municipal. Capello y Barone (2000), municipios de Córdoba.",
+    "en": "The government maximizes the median voter's utility; the voter pays the good's cost divided by population minus the per capita transfer; with log utility the voter devotes a fixed share of income plus transfer to the public good, and the quantity rises with population and falls with the municipal wage. Capello and Barone (2000), Córdoba municipalities."
+   },
+   "id": "fisc-fed-03-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué, en teoría, un peso de transferencia debería tener el mismo efecto sobre el gasto local que un peso de ingreso de los vecinos?",
+    "en": "Why, in theory, should a peso of transfers have the same effect on local spending as a peso of residents' income?"
+   },
+   "a": {
+    "es": "Porque un gobierno benevolente traslada toda transferencia como menor impuesto, así que para el votante es ingreso que llega por otra vía; el efecto de un peso más de ingreso y el de un peso más de transferencia son iguales. Capello y Barone (2000), municipios de Córdoba.",
+    "en": "Because a benevolent government passes every transfer through as a lower tax, so for the voter it is income arriving another way; the effect of one more peso of income and of one more peso of transfers are equal. Capello and Barone (2000), Córdoba municipalities."
+   },
+   "id": "fisc-fed-03-t3"
+  },
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Qué es el efecto flypaper y cómo se explica?",
+    "en": "What is the flypaper effect and how is it explained?"
+   },
+   "a": {
+    "es": "Que el gasto local responde más a las transferencias incondicionales que al ingreso; se explica por ilusión fiscal del votante (Oates) o por burócratas que gastan transferencias que el votante no conoce del todo (Filimon). Capello y Barone (2000), municipios de Córdoba.",
+    "en": "Local spending responds more to unconditional transfers than to income; it is explained by voter fiscal illusion (Oates) or by bureaucrats spending transfers the voter does not fully know about (Filimon). Capello and Barone (2000), Córdoba municipalities."
+   },
+   "id": "fisc-fed-03-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué tan fuerte fue el flypaper en los municipios chicos de Córdoba?",
+    "en": "How strong was flypaper in Córdoba's small municipalities?"
+   },
+   "a": {
+    "es": "En las localidades de menos de 10.000 habitantes la elasticidad del gasto a las transferencias fue 0,949 en 1992, que los autores resumen como un peso más de gasto por cada peso de transferencia; bajó a 0,403 con la nueva ley. Capello y Barone (2000), municipios de Córdoba.",
+    "en": "In towns under 10,000 residents the spending elasticity to transfers was 0.949 in 1992, which the authors summarize as one more peso of spending per peso of transfers; it fell to 0.403 under the new law. Capello and Barone (2000), Córdoba municipalities."
+   },
+   "id": "fisc-fed-03-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿En qué terminan las transferencias automáticas a los municipios?",
+    "en": "Where do automatic transfers to municipalities end up?"
+   },
+   "a": {
+    "es": "En más empleo público: las transferencias explican significativamente la cantidad de empleados municipales en 1996, algo difícil de justificar con las demandas de factores del modelo. Capello y Barone (2000), municipios de Córdoba.",
+    "en": "In more public employment: transfers significantly explain the number of municipal employees in 1996, hard to justify with the model's factor demands. Capello and Barone (2000), Córdoba municipalities."
+   },
+   "id": "fisc-fed-03-t6"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Cómo debería diseñarse una coparticipación municipal de igualación?",
+    "en": "How should an equalizing municipal revenue-sharing system be designed?"
+   },
+   "a": {
+    "es": "Con tres componentes: un mínimo de servicios por habitante (población y viviendas), una compensación por deseconomías de escala (partes iguales) y un indicador inverso a la riqueza o directo a la pobreza; más impuestos propios como automotor e inmobiliario. Capello y Barone (2000), municipios de Córdoba.",
+    "en": "With three components: a minimum of services per resident (population and dwellings), compensation for diseconomies of scale (equal shares) and an indicator inverse to wealth or direct to poverty; plus own taxes such as vehicle and property taxes. Capello and Barone (2000), Córdoba municipalities."
+   },
+   "id": "fisc-fed-03-t7"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué limita la evidencia de flypaper basada en comparar elasticidades?",
+    "en": "What limits flypaper evidence based on comparing elasticities?"
+   },
+   "a": {
+    "es": "Lectura propia sobre Capello y Barone (2000): el modelo iguala derivadas en niveles, no elasticidades; además el ingreso se aproxima con viviendas y autos, hay solo dos cortes y la transferencia depende de la población, lo que dificulta separar sus efectos.",
+    "en": "Own reading of Capello and Barone (2000): the model equates derivatives in levels, not elasticities; income is proxied by dwellings and cars, there are only two cross-sections and the transfer depends on population, making their effects hard to separate."
+   },
+   "id": "fisc-fed-03-t8"
+  }
+ ]
+}
