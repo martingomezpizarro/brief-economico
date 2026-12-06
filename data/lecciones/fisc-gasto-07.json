@@ -1,0 +1,420 @@
+{
+ "id": "fisc-gasto-07",
+ "cat": "fisc-gasto",
+ "orden": 7,
+ "minutos": 15,
+ "titulo": "La Asignación Universal por Hijo a dos años: diseño, cobertura y comparación regional según ANSES",
+ "bajada": "Cómo la AUH extendió las asignaciones familiares a los hijos de desocupados e informales, por qué retiene el 20% hasta acreditar salud y escuela, a quiénes llegaba en 2011 (3,5 millones de chicos, 28,4% de los menores de 18) y cómo se compara con los programas de transferencias condicionadas de la región.",
+ "fuentes": [
+  1171
+ ],
+ "cita": "ANSES (2012), «La Asignación Universal por Hijo para Protección Social en perspectiva. La política pública como restauradora de derechos», documento de la Administración Nacional de la Seguridad Social, abril de 2012",
+ "intro": "Este documento de la ANSES, publicado en abril de 2012, hace un balance de la Asignación Universal por Hijo para Protección Social (AUH) a poco más de dos años de su creación por el Decreto 1.602/09. Tiene tres partes: el marco teórico y normativo, que ubica a la AUH dentro de un piso de protección social y de la familia de los programas de transferencias condicionadas; una caracterización de beneficiarios, cobertura y distribución territorial a diciembre de 2011, que incluye la Asignación por Embarazo creada en 2011; y una comparación con programas similares de América Latina. No es una evaluación de impacto: no estima qué habría pasado sin el programa ni separa su efecto del de otras políticas. Es un documento institucional, escrito desde un «enfoque de derechos» que el propio texto reivindica, y su valor está en el detalle del diseño y en las cifras administrativas de cobertura.",
+ "secciones": [
+  {
+   "t": "De un sistema contributivo a un piso de protección social",
+   "p": [
+    "El documento parte de la historia del sistema argentino. La seguridad social se armó sobre un modelo bismarckiano, contributivo: el derecho a obra social, asignaciones familiares, seguro de desempleo o jubilación se derivaba de los aportes previos del trabajador y de su empleador. El empleo formal funcionaba como elemento integrador. Entre 1976 y 2002, según el texto, la caída del empleo y la reducción del rol del Estado dejaron a esas redes sin capacidad de dar una protección amplia, en un contexto de más desempleo e informalidad.",
+    "Las asignaciones familiares son el ejemplo más claro. La Ley 24.714 de 1996 las organizó con alcance nacional, pero la asignación por hijo solo llegaba a asalariados registrados, a beneficiarios de riesgos del trabajo y del seguro de desempleo, y por el lado no contributivo a jubilados y pensionados por invalidez. Los hijos de desocupados, de trabajadoras del servicio doméstico o de trabajadores informales quedaban afuera, justamente los más vulnerables.",
+    "A partir de 2003, dice el documento, se fue construyendo un piso de protección social en el sentido de la OIT: un conjunto básico de derechos, servicios e infraestructuras con los que toda persona debería contar. La AUH es su pieza para la niñez. El texto le atribuye tres significados: reconoce el derecho de los chicos a un estándar básico de vida, extiende la universalidad de las asignaciones a quienes participan del mercado de trabajo sin estar registrados, y adapta la protección social a un mercado laboral con alta informalidad. El decreto mismo aclara que la solución estructural de la pobreza sigue estando en el crecimiento y la creación de empleo."
+   ]
+  },
+  {
+   "t": "Qué es un programa de transferencias condicionadas",
+   "p": [
+    "La AUH pertenece a la familia de los programas de transferencias condicionadas (PTC): transferencias no contributivas a las personas más pobres y vulnerables, con el objetivo de facilitar su acceso a servicios sociales y fortalecer el capital humano. Se apoyan en dos criterios. La condicionalidad son metas, casi siempre controles de salud y asistencia escolar, cuyo incumplimiento compromete pagos futuros; puede abarcar toda la transferencia o solo una parte, como en la AUH. La transferencia directa significa que el pago llega al titular sin grandes estructuras de intermediación, lo que según la CEPAL reduce errores y limita prácticas clientelares; el pago bancarizado de la AUH es un ejemplo.",
+    "El documento enmarca el auge de los PTC en América Latina como respuesta a las reformas de los noventa, que según su lectura redujeron el Estado de bienestar y reconvirtieron la política social hacia transferencias focalizadas. Los objetivos compartidos por la mayoría son aumentar la escolaridad y la salud, reducir la pobreza y el trabajo infantil y cortar la transmisión intergeneracional de la pobreza."
+   ]
+  },
+  {
+   "t": "El diseño: quiénes, cuánto y con qué condiciones",
+   "eq": [
+    "P^{mensual} = 0{,}8\\,M, \\qquad P^{anual\\,diferido} = 12 \\times 0{,}2\\,M \\;\\; \\text{si se acredita salud y escuela}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(M\\): monto mensual de la prestación por hijo; $180 al inicio (noviembre de 2009), $220 desde octubre de 2010 y $270 desde septiembre de 2011 (por hijo con discapacidad, $720, $880 y $1.080).",
+      "en": "\\(M\\): monthly benefit per child; $180 at launch (November 2009), $220 from October 2010 and $270 from September 2011 (per disabled child, $720, $880 and $1,080)."
+     },
+     {
+      "es": "\\(P^{mensual}\\): parte que el adulto responsable cobra cada mes por depósito en una cuenta bancaria: el 80% del monto.",
+      "en": "\\(P^{mensual}\\): part the responsible adult receives each month by bank deposit: 80% of the amount."
+     },
+     {
+      "es": "\\(P^{anual\\,diferido}\\): suma del 20% que se reserva todos los meses y se cobra una vez al año, cuando la Libreta Nacional de Seguridad Social, Salud y Educación acredita escolaridad, controles sanitarios y vacunación. Escribirlo como suma de doce meses a un monto constante es una simplificación propia: si el monto cambia durante el año, se suma lo retenido en cada mes.",
+      "en": "\\(P^{anual\\,diferido}\\): the 20% withheld every month and paid once a year, when the National Social Security, Health and Education Booklet certifies schooling, health check-ups and vaccination. Writing it as twelve months at a constant amount is our simplification: if the amount changes during the year, each month's withholding is added up."
+     }
+    ]
+   ],
+   "p": [
+    "Reciben la AUH los menores de 18 años, o sin límite de edad si tienen discapacidad, que no cobren otra asignación familiar y cuyos padres, tutores o parientes hasta tercer grado sean desocupados, trabajadores no registrados o del servicio doméstico que ganen menos que el salario mínimo vital y móvil, trabajadores de temporada en los meses de reserva del puesto, o monotributistas sociales. Se paga como máximo por cinco hijos, se exige DNI y, para extranjeros, tres años de residencia legal.",
+    "La condicionalidad está en la retención. El 80% se cobra mensualmente; el 20% restante se acumula y se libera una vez al año contra la libreta firmada por la escuela y el centro de salud. Los menores de 6 años deben inscribirse en el Plan Nacer y cumplir el calendario de vacunación; los de 6 a 18, los controles y vacunas de su edad y la condición de alumno regular. Así la condicionalidad no corta el ingreso corriente, pero pone un precio a no cumplir.",
+    "La AUH es incompatible con otras prestaciones contributivas o no contributivas de cualquier jurisdicción. Por eso los beneficiarios del Plan Jefes y Jefas de Hogar Desocupados y del Plan Familias que cumplían los requisitos pasaron a la AUH y, según el documento, mejoraron su ingreso, porque la nueva asignación se paga por hijo y no por hogar. Entre noviembre de 2009 y septiembre de 2011 el monto por hijo subió de $180 a $270, un aumento acumulado del 50%; el texto no lo compara con la inflación del período."
+   ]
+  },
+  {
+   "t": "Por qué transferir a estos hogares: los objetivos",
+   "p": [
+    "El documento enumera varios objetivos. Para los padres con trabajo informal la asignación refuerza un salario que es, en promedio, menor que el formal: en el segundo trimestre de 2011 el ingreso medio de los ocupados plenos registrados era de $3.750 y el de los no registrados de $2.095. Para los desocupados es un piso que aleja a la familia de la indigencia. Como el núcleo de la pobreza está formado sobre todo por mujeres y niños, también busca reducir la infantilización y feminización de la pobreza.",
+    "El objetivo de largo plazo es el vínculo de las familias pobres con la educación y la salud. El texto describe el mecanismo: ir a la escuela o al médico implica gastos de traslado, útiles, ropa y remedios, y la falta de ingresos estables produce ausencias, abandono y tratamientos interrumpidos; en los adolescentes, la deserción se asocia a la necesidad de trabajar o de cuidar hermanos. Una transferencia estable con condiciones ataca a la vez la restricción de ingreso y el incentivo a dejar la escuela, y por esa vía apunta a la erradicación del trabajo infantil y a romper la pobreza intergeneracional.",
+    "Como evidencia de avance, el documento cita que entre 2009 y 2010 la tasa de abandono interanual en el ciclo orientado del secundario bajó de 21,4% a 16,8%, y que desde el lanzamiento se inscribieron 1.543.192 chicos en el Plan Nacer. Atribuye esos cambios a la AUH «junto a otras políticas públicas», sin separar su efecto."
+   ]
+  },
+  {
+   "t": "La cobertura a diciembre de 2011",
+   "eq": [
+    "c = \\dfrac{B}{N_{<18}} = \\dfrac{3.507.223}{12.333.747} \\approx 28{,}4\\%"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(c\\): tasa de cobertura de la AUH sobre la población menor de 18 años, en porcentaje.",
+      "en": "\\(c\\): AUH coverage rate over the population under 18, in percent."
+     },
+     {
+      "es": "\\(B\\): número de beneficiarios a diciembre de 2011, según registros de ANSES. Por razones metodológicas incluye a los beneficiarios con discapacidad de cualquier edad y a los que cumplieron 18 años ese mes.",
+      "en": "\\(B\\): number of beneficiaries in December 2011, from ANSES records. For methodological reasons it includes disabled beneficiaries of any age and those who turned 18 that month."
+     },
+     {
+      "es": "\\(N_{<18}\\): población menor de 18 años según el Censo 2010 del INDEC. Con la población total (40.117.096 habitantes) en el denominador la cobertura es de 8,7%. Escribirla como cociente es lectura propia; el documento da las cifras.",
+      "en": "\\(N_{<18}\\): population under 18 according to INDEC's 2010 Census. With total population (40,117,096) as denominator coverage is 8.7%. Writing it as a ratio is our own reading; the paper gives the figures."
+     }
+    ]
+   ],
+   "p": [
+    "La incorporación fue masiva desde el inicio: en noviembre de 2009, el primer mes de pago, los beneficiarios ya eran 3,3 millones; el máximo se alcanzó en mayo de 2010 con casi 3,7 millones, y a diciembre de 2011 eran 3.507.223, un 5,9% más que al comienzo. Los beneficiarios con discapacidad eran 20.457, entre 0,2% y 0,6% del total. El documento espera que el número deje de crecer porque la lucha contra el trabajo no registrado achicaría la población objetivo.",
+    "El 49,2% de los beneficiarios son niñas, igual que en la población infantil, y la edad más frecuente es 2 años: 888.332 tienen menos de 4 (25,3%). Por etapa educativa según la edad, el 39% estaría en el nivel primario, el 24% en el secundario, el 25% en edad de maternal y el 12% en jardín.",
+    "Los titulares son más de 1,8 millones de familias; el 48,9% tiene un solo hijo a cargo y el promedio es cercano a dos. El 94,4% son mujeres, contra 78% al inicio, en parte porque una resolución de ANSES da prioridad a la madre cuando la tenencia es compartida. Por situación laboral, el 94,0% de los beneficiarios tiene titulares desocupados o no registrados (96,9% al comienzo), el 3,9% monotributistas sociales y el 2,1% empleadas del servicio doméstico registradas."
+   ]
+  },
+  {
+   "t": "Dónde llega: la geografía de la AUH",
+   "p": [
+    "En números absolutos manda la población: la provincia de Buenos Aires tiene 1.218.294 beneficiarios, seguida por Córdoba (273.289) y Santa Fe (256.814). Pero la cobertura sobre los menores de 18 muestra otra cosa. Chaco (52,3%), Santiago del Estero (49,8%) y Formosa (47,6%) son las provincias con mayor cobertura, provincias donde, dice el documento, la pobreza y la vulnerabilidad estuvieron históricamente presentes. En el otro extremo están la Ciudad de Buenos Aires (10,5%), Tierra del Fuego (11,5%) y Santa Cruz (13,3%).",
+    "Por regiones, Centro y Buenos Aires concentra el 55,4% de los beneficiarios, más de 1,9 millones, con una cobertura de 24,1%. El NOA (555.676 beneficiarios) y el NEA (524.609) tienen las coberturas más altas, 39,5% y 46,4%; Nuevo Cuyo llega a 30,2% y la Patagonia a 21,5%. La conclusión del texto es que las regiones más vulnerables son las que más se benefician."
+   ]
+  },
+  {
+   "t": "La Asignación por Embarazo y la comparación regional",
+   "p": [
+    "En abril de 2011 el Decreto 446/11 extendió la prestación a embarazadas desde la semana 12 de gestación, con los mismos requisitos de situación laboral, la obligación de inscribirse en el Plan Nacer y el mismo esquema 80/20: el 20% se cobra al terminar el embarazo si se acreditan los controles. En embarazos múltiples se paga una sola asignación. El objetivo declarado es reducir la mortalidad materna, perinatal, neonatal e infantil. Las beneficiarias pasaron de 5.170 en mayo de 2011 a 68.580 en diciembre; el 95,4% estaba desocupada o en la informalidad. Al final de un embarazo a término, una mujer acumula unos US$384.",
+    "En la región, según la CEPAL que cita el documento, los PTC pasaron de cubrir el 5,7% de la población en 2000 al 19,3% en 2010: más de 25 millones de familias y 113 millones de personas, con un costo del 0,4% del PIB. El Bono de Desarrollo Humano de Ecuador cubría al 44% de la población; Bolsa Família de Brasil, a 52 millones de personas, casi la mitad de los beneficiarios regionales. Solo Bolivia y Jamaica, además de la Argentina, tienen transferencias cuyas beneficiarias directas son las embarazadas.",
+    "El documento destaca que la AUH usa una focalización sencilla, basada en la situación laboral del adulto y no en índices de pobreza o geográficos, y argumenta que cuanto más simples son los mecanismos, más fácil es ampliar la cobertura. Discute los dos errores posibles: de inclusión (participan familias que no cumplen los criterios) y de exclusión (quedan afuera familias que sí los cumplen), y sostiene que desde una perspectiva de derechos el segundo es más grave. Con esa focalización, la cobertura de la AUH sobre la población pobre pasó de 56,8% en diciembre de 2009 a 82,0% en marzo de 2011."
+   ]
+  },
+  {
+   "t": "Cómo leer este balance",
+   "p": [
+    "Lectura propia. El documento describe bien el diseño y la cobertura, pero no evalúa impactos. La caída del abandono escolar o las inscripciones en el Plan Nacer coinciden con la AUH, pero también con el crecimiento y con otras políticas que el propio texto menciona; para atribuirle efectos haría falta un contrafáctico, como en las evaluaciones con discontinuidades o con grupos de control que se ven en otros briefs de esta ruta.",
+    "Lectura propia. Que la elegibilidad dependa de la informalidad del adulto tiene un costo que el documento no discute: quien se formaliza pierde la AUH y pasa a la asignación contributiva, cuyo monto y topes son distintos, y eso puede afectar los incentivos a registrarse. También conviene notar que la tasa de 28,4% incluye en el numerador a beneficiarios con discapacidad de cualquier edad, y que el aumento acumulado de 50% en el monto es nominal."
+   ]
+  }
+ ],
+ "claves": [
+  "La AUH (Decreto 1.602/09) incorporó un subsistema no contributivo al régimen de asignaciones familiares de la Ley 24.714 para los hijos de desocupados, informales, empleadas domésticas con salario menor al mínimo y monotributistas sociales.",
+  "Es una transferencia condicionada: el 80% se cobra por mes y el 20% se retiene hasta acreditar escolaridad, controles de salud y vacunación con la Libreta Nacional.",
+  "El monto por hijo pasó de $180 a $270 entre noviembre de 2009 y septiembre de 2011, un 50% nominal.",
+  "A diciembre de 2011 cubría a 3.507.223 chicos: 28,4% de los menores de 18 y 8,7% de la población; el 94,4% de los titulares son mujeres.",
+  "La cobertura es mayor donde hay más pobreza: Chaco 52,3%, NEA 46,4% y NOA 39,5%, contra 10,5% en la Ciudad de Buenos Aires.",
+  "La Asignación por Embarazo (2011) llegaba a 68.580 mujeres en diciembre de 2011; solo Bolivia y Jamaica tenían algo parecido en la región.",
+  "Lectura propia: es un balance de cobertura, no una evaluación de impacto."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Qué problema del régimen de asignaciones familiares vino a cubrir la AUH?",
+    "en": "What gap in the family allowance system did the AUH fill?"
+   },
+   "op": {
+    "es": [
+     "La falta de asignaciones para jubilados",
+     "Que se pagaba por hogar y no por hijo",
+     "Que los montos no se actualizaban por inflación",
+     "Que la asignación por hijo dependía del empleo formal y dejaba afuera a hijos de desocupados e informales"
+    ],
+    "en": [
+     "The lack of allowances for retirees",
+     "That it was paid per household rather than per child",
+     "That amounts were not indexed to inflation",
+     "That the child allowance depended on formal employment and excluded children of the unemployed and informal workers"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La Ley 24.714 daba la asignación por hijo a asalariados registrados y a algunos beneficiarios de la seguridad social; desocupados, trabajadores informales y del servicio doméstico quedaban fuera. La AUH extendió el derecho a ellos.",
+    "en": "Law 24,714 granted the child allowance to registered employees and some social security beneficiaries; the unemployed, informal and domestic workers were left out. The AUH extended the right to them."
+   },
+   "id": "fisc-gasto-07-q1"
+  },
+  {
+   "q": {
+    "es": "¿Cómo opera la condicionalidad de la AUH?",
+    "en": "How does the AUH's conditionality work?"
+   },
+   "op": {
+    "es": [
+     "Se suspende todo el pago si un mes falta un control",
+     "Solo se exige la condición a los mayores de 6 años",
+     "Se paga el 80% por mes y el 20% retenido se libera una vez al año al acreditar escolaridad, salud y vacunación",
+     "La condición se verifica antes del primer pago y nunca más"
+    ],
+    "en": [
+     "The entire payment is suspended if a check-up is missed in a month",
+     "The condition only applies to children over 6",
+     "80% is paid monthly and the withheld 20% is released once a year upon proof of schooling, health and vaccination",
+     "The condition is checked before the first payment and never again"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La condicionalidad es parcial: no corta el ingreso corriente, pero el 20% acumulado se cobra solo contra la Libreta Nacional de Seguridad Social, Salud y Educación.",
+    "en": "Conditionality is partial: it does not cut current income, but the accumulated 20% is paid only against the National Social Security, Health and Education Booklet."
+   },
+   "id": "fisc-gasto-07-q2"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el pase de beneficiarios del Plan Jefes y Jefas y del Plan Familias a la AUH aumentó su ingreso, según el documento?",
+    "en": "Why did moving beneficiaries from the Jefes y Jefas and Familias plans to the AUH raise their income, according to the paper?"
+   },
+   "op": {
+    "es": [
+     "Porque la AUH se paga por hijo y no por hogar",
+     "Porque se podían cobrar los tres programas a la vez",
+     "Porque la AUH no tiene condicionalidades",
+     "Porque la AUH paga el doble que el salario mínimo"
+    ],
+    "en": [
+     "Because the AUH is paid per child rather than per household",
+     "Because the three programmes could be collected at once",
+     "Because the AUH has no conditions",
+     "Because the AUH pays double the minimum wage"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La AUH es incompatible con otras prestaciones, así que no se acumulaban; la ganancia venía de que el beneficio se asigna por cada hijo, hasta cinco.",
+    "en": "The AUH is incompatible with other benefits, so they could not be combined; the gain came from the benefit being granted per child, up to five."
+   },
+   "id": "fisc-gasto-07-q3"
+  },
+  {
+   "q": {
+    "es": "A diciembre de 2011, ¿cuál era la cobertura de la AUH sobre los menores de 18 años?",
+    "en": "In December 2011, what was the AUH's coverage of the population under 18?"
+   },
+   "op": {
+    "es": [
+     "28,4%",
+     "8,7%",
+     "52,3%",
+     "82,0%"
+    ],
+    "en": [
+     "28.4%",
+     "8.7%",
+     "52.3%",
+     "82.0%"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "3.507.223 beneficiarios sobre 12.333.747 menores de 18 dan 28,4%. El 8,7% es sobre la población total, 52,3% es la cobertura en Chaco y 82,0% la cobertura sobre la población pobre en marzo de 2011.",
+    "en": "3,507,223 beneficiaries over 12,333,747 under-18s give 28.4%. 8.7% is over total population, 52.3% is coverage in Chaco and 82.0% coverage of the poor population in March 2011."
+   },
+   "id": "fisc-gasto-07-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué patrón territorial muestra la cobertura de la AUH?",
+    "en": "What territorial pattern does AUH coverage show?"
+   },
+   "op": {
+    "es": [
+     "Es igual en todas las provincias",
+     "Es mayor en la Ciudad de Buenos Aires y la Patagonia",
+     "Es mayor en el NEA y el NOA, las regiones más vulnerables",
+     "Sigue exactamente la población total"
+    ],
+    "en": [
+     "It is the same in all provinces",
+     "It is highest in Buenos Aires City and Patagonia",
+     "It is highest in the Northeast and Northwest, the most vulnerable regions",
+     "It exactly tracks total population"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El NEA tiene 46,4% de cobertura y el NOA 39,5%, contra 24,1% en Centro y Buenos Aires y 21,5% en la Patagonia; la Ciudad de Buenos Aires tiene 10,5%. En números absolutos, en cambio, manda la provincia de Buenos Aires.",
+    "en": "The Northeast has 46.4% coverage and the Northwest 39.5%, against 24.1% in Centre and Buenos Aires and 21.5% in Patagonia; Buenos Aires City has 10.5%. In absolute numbers, however, Buenos Aires province dominates."
+   },
+   "id": "fisc-gasto-07-q5"
+  },
+  {
+   "q": {
+    "es": "El documento sostiene que la focalización de la AUH es sencilla. ¿En qué se basa?",
+    "en": "The paper argues the AUH's targeting is simple. What is it based on?"
+   },
+   "op": {
+    "es": [
+     "En un índice de necesidades básicas insatisfechas por zona",
+     "En la situación laboral del adulto responsable (desocupado, informal, doméstico, monotributista social)",
+     "En una prueba de medios con verificación de patrimonio",
+     "En validación comunitaria de listas"
+    ],
+    "en": [
+     "On an index of unmet basic needs by area",
+     "On the labour status of the responsible adult (unemployed, informal, domestic worker, social monotributista)",
+     "On a means test with asset verification",
+     "On community validation of lists"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "A diferencia de programas con índices geográficos o de pobreza, como Tekoporâ u Oportunidades, la AUH usa la condición laboral del adulto, con el tope del salario mínimo para informales y domésticas.",
+    "en": "Unlike programmes with geographic or poverty indices, such as Tekoporâ or Oportunidades, the AUH uses the adult's labour status, with the minimum-wage cap for informal and domestic workers."
+   },
+   "id": "fisc-gasto-07-q6"
+  },
+  {
+   "q": {
+    "es": "Según el documento, ¿qué error de focalización es más grave desde una perspectiva de derechos?",
+    "en": "According to the paper, which targeting error is more serious from a rights perspective?"
+   },
+   "op": {
+    "es": [
+     "El de inclusión, porque desperdicia recursos",
+     "Ninguno, porque se compensan",
+     "El de medición del ingreso",
+     "El de exclusión, porque deja desprotegidas a personas que necesitan atención"
+    ],
+    "en": [
+     "Inclusion error, because it wastes resources",
+     "Neither, because they offset each other",
+     "Income measurement error",
+     "Exclusion error, because it leaves people in need unprotected"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El texto critica que las técnicas sofisticadas buscan minimizar el error de inclusión sin considerar que excluir a quien lo necesita puede ser más grave.",
+    "en": "The text criticises sophisticated techniques for minimising inclusion error without considering that excluding those in need may be more serious."
+   },
+   "id": "fisc-gasto-07-q7"
+  },
+  {
+   "q": {
+    "es": "¿Cuál es la principal limitación del documento para juzgar si la AUH mejoró la escolaridad?",
+    "en": "What is the paper's main limitation for judging whether the AUH improved schooling?"
+   },
+   "op": {
+    "es": [
+     "No informa el número de beneficiarios",
+     "Usa datos de otro país",
+     "No tiene un contrafáctico: atribuye la caída del abandono a la AUH junto a otras políticas, sin separar su efecto",
+     "Solo mira a los mayores de 18"
+    ],
+    "en": [
+     "It does not report the number of beneficiaries",
+     "It uses data from another country",
+     "It has no counterfactual: it attributes the drop in dropout to the AUH together with other policies, without isolating its effect",
+     "It only looks at people over 18"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Lectura propia: la caída del abandono de 21,4% a 16,8% coincide con la AUH, pero el texto la atribuye a la AUH «junto a otras políticas» y no compara con un grupo de control.",
+    "en": "Our own reading: the drop in dropout from 21.4% to 16.8% coincides with the AUH, but the text attributes it to the AUH 'together with other policies' and does not compare with a control group."
+   },
+   "id": "fisc-gasto-07-q8"
+  }
+ ],
+ "palabras": 1890,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Qué cambió la Asignación Universal por Hijo en el sistema de protección social argentino?",
+    "en": "What did the Universal Child Allowance change in Argentina's social protection system?"
+   },
+   "a": {
+    "es": "Según ANSES (2012), llevó la asignación por hijo, antes ligada al empleo formal, a los hijos de desocupados, informales, domésticas y monotributistas sociales, acercando el sistema a un piso de protección universal.",
+    "en": "According to ANSES (2012), it extended the child allowance, previously tied to formal employment, to children of the unemployed, informal and domestic workers and social monotributistas, moving the system toward a universal protection floor."
+   },
+   "id": "fisc-gasto-07-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué define a un programa de transferencias condicionadas?",
+    "en": "What defines a conditional cash transfer programme?"
+   },
+   "a": {
+    "es": "ANSES (2012) lo describe como una transferencia no contributiva a hogares vulnerables, pagada en forma directa y sujeta a metas de salud y escolaridad cuyo incumplimiento compromete pagos futuros, total o parcialmente.",
+    "en": "ANSES (2012) describes it as a non-contributory transfer to vulnerable households, paid directly and subject to health and schooling goals whose non-fulfilment compromises future payments, wholly or partly."
+   },
+   "id": "fisc-gasto-07-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Cómo puede una transferencia condicionada reducir el abandono escolar en hogares pobres?",
+    "en": "How can a conditional transfer reduce school dropout in poor households?"
+   },
+   "a": {
+    "es": "ANSES (2012) argumenta que ir a la escuela tiene costos de traslado, útiles y ropa, y que los adolescentes dejan para trabajar o cuidar hermanos; un ingreso estable, con parte retenida hasta acreditar asistencia, ataca la restricción y el incentivo a abandonar.",
+    "en": "ANSES (2012) argues that schooling has costs for transport, supplies and clothing, and that teenagers drop out to work or care for siblings; a stable income, with part withheld until attendance is certified, tackles both the constraint and the incentive to drop out."
+   },
+   "id": "fisc-gasto-07-t3"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se diseña una condicionalidad que no corte el ingreso corriente del hogar?",
+    "en": "How can conditionality be designed without cutting the household's current income?"
+   },
+   "a": {
+    "es": "En la AUH, según ANSES (2012), el 80% se paga cada mes y el 20% se retiene y se libera una vez al año contra la Libreta Nacional que certifica escuela, controles y vacunas.",
+    "en": "In the AUH, according to ANSES (2012), 80% is paid monthly and 20% is withheld and released once a year against the National Booklet certifying school, check-ups and vaccines."
+   },
+   "id": "fisc-gasto-07-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿A cuántos chicos llegaba la AUH a fines de 2011 y dónde tenía más cobertura?",
+    "en": "How many children did the AUH reach at end-2011 and where was coverage highest?"
+   },
+   "a": {
+    "es": "Según ANSES (2012), a 3.507.223, el 28,4% de los menores de 18; la cobertura era mayor en el NEA (46,4%) y el NOA (39,5%), y en Chaco llegaba al 52,3%.",
+    "en": "According to ANSES (2012), 3,507,223, 28.4% of under-18s; coverage was highest in the Northeast (46.4%) and Northwest (39.5%), reaching 52.3% in Chaco."
+   },
+   "id": "fisc-gasto-07-t5"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Qué ventaja tiene focalizar una transferencia por la situación laboral del adulto en vez de por un índice de pobreza?",
+    "en": "What is the advantage of targeting a transfer by the adult's labour status rather than a poverty index?"
+   },
+   "a": {
+    "es": "ANSES (2012) sostiene que los mecanismos simples facilitan ampliar la cobertura y reducen el error de exclusión: la cobertura de la AUH sobre la población pobre subió de 56,8% a 82,0% entre 2009 y 2011.",
+    "en": "ANSES (2012) argues simple mechanisms make it easier to expand coverage and reduce exclusion error: AUH coverage of the poor rose from 56.8% to 82.0% between 2009 and 2011."
+   },
+   "id": "fisc-gasto-07-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Alcanza un balance de cobertura para concluir que un programa social funciona?",
+    "en": "Is a coverage report enough to conclude that a social programme works?"
+   },
+   "a": {
+    "es": "Lectura propia sobre ANSES (2012): no. El documento muestra a quiénes llega la AUH, pero sin contrafáctico no puede separar su efecto sobre escolaridad o salud del de otras políticas, ni analiza el incentivo a no registrarse que crea ligar la elegibilidad a la informalidad.",
+    "en": "Our own reading of ANSES (2012): no. The paper shows whom the AUH reaches, but without a counterfactual it cannot separate its effect on schooling or health from other policies, nor does it analyse the incentive not to register created by tying eligibility to informality."
+   },
+   "id": "fisc-gasto-07-t7"
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "id": "fisc-dist-14",
+ "cat": "fisc-dist",
+ "orden": 9,
+ "minutos": 15,
+ "titulo": "¿Quién gana y quién paga con la política social? Gasto, impuestos y subsidio neto en la Argentina de 1997",
+ "bajada": "Con la Encuesta Nacional de Gastos de los Hogares, el Ministerio de Economía midió de una vez el gasto social y los impuestos que lo financian: el gasto es levemente propobre y muy progresivo, los impuestos son algo regresivos, y el Gini del ingreso disponible pasa de 0,548 a 0,435.",
+ "fuentes": [
+  1159
+ ],
+ "cita": "Dirección de Gastos Sociales Consolidados (2002), «El impacto distributivo de la política social en la Argentina. Análisis basado en la Encuesta Nacional de Gastos de los Hogares», Documento de Trabajo GP/12, Secretaría de Política Económica, Ministerio de Economía; coordinación de Damián Bonari y Leonardo Gasparini",
+ "intro": "Este documento de trabajo de la Dirección de Gastos Sociales Consolidados, publicado en julio de 2002, se propone responder una pregunta simple de formular y difícil de medir: quiénes se benefician del gasto público social consolidado (Nación, provincias y municipios) y quiénes soportan los impuestos que lo financian. Su aporte principal, según el propio texto, es mirar los dos lados de la ecuación fiscal con la misma fuente y el mismo método. Para el gasto hace un estudio de incidencia propio; para los impuestos resume el estudio de Santiere, Gómez Sabaini y Rossignolo (2000). Ambos usan la Encuesta Nacional de Gastos de los Hogares (ENGH) del INDEC de 1996-1997 e información fiscal de 1997 y 1998. Al combinarlos calcula el subsidio neto que recibe cada quintil. El resultado es claro: el gasto social es levemente propobre y fuertemente progresivo, el sistema tributario es ligeramente regresivo, y la política social en su conjunto baja el coeficiente de Gini del ingreso disponible de 0,5480 a 0,4345 en 1997.",
+ "secciones": [
+  {
+   "t": "Qué se mide y con qué datos",
+   "p": [
+    "El trabajo arranca de una idea de manual de finanzas públicas: mediante gastos e impuestos el Estado modifica el bienestar de las personas, y como los beneficios y las cargas no se reparten de manera pareja, la política fiscal cambia la distribución del ingreso. Lo que hace falta, dicen los autores, es identificar a los beneficiarios y a los financiadores netos para diseñar y evaluar bien las políticas.",
+    "La mayoría de los estudios previos miraban un solo lado, el gasto o los impuestos, tomando el otro como dado. Acá se analizan los dos con la misma encuesta. La ENGH tiene tres ventajas que el documento destaca: al ser una encuesta de consumo permite estimar mejor la incidencia de los impuestos sobre bienes y servicios; tiene cobertura nacional, mientras que casi todos los estudios anteriores solo representaban al Gran Buenos Aires; y pregunta en detalle por el uso de servicios sociales, lo que mejora la asignación del gasto.",
+    "El gasto público social (GPS) considerado suma $35.424 millones en 1997, el 12,1% del PBI, y se divide en Sectores Sociales (educación, cultura y ciencia y técnica; atención pública de la salud; agua potable; vivienda; promoción y asistencia social; otros servicios urbanos), que son el 69,8%, y Seguros Sociales (obras sociales e INSSJyP, seguro de desempleo y asignaciones familiares). Quedan afuera dos rubros: los programas de empleo, porque la encuesta no permite asignarlos, y la previsión social, porque la distribución de sus beneficiarios depende de quiénes fueron asalariados en el pasado y el Estado tiene poco margen para cambiarla. El propio documento reconoce que incluir las jubilaciones cambiaría mucho los resultados, dado su peso en el gasto."
+   ]
+  },
+  {
+   "t": "Ordenar a las personas: ingreso equivalente y quintiles de personas",
+   "eq": [
+    "y^{eq}_h = \\dfrac{Y^{aj}_h}{\\left(AE_h\\right)^{\\theta}}, \\qquad \\theta = 0{,}8"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(y^{eq}_h\\): ingreso equivalente del hogar \\(h\\), la medida de nivel de vida que se asigna a cada miembro del hogar, en pesos por año.",
+      "en": "\\(y^{eq}_h\\): equivalent income of household \\(h\\), the living-standard measure assigned to each household member, in pesos per year."
+     },
+     {
+      "es": "\\(Y^{aj}_h\\): ingreso total del hogar \\(h\\) corregido por subdeclaración, según la fuente de ingreso y el quintil de cada perceptor.",
+      "en": "\\(Y^{aj}_h\\): total income of household \\(h\\) corrected for under-reporting, by income source and quintile of each earner."
+     },
+     {
+      "es": "\\(AE_h\\): número de adultos equivalentes del hogar, calculado con la escala oficial del INDEC según edad y sexo.",
+      "en": "\\(AE_h\\): number of adult equivalents in the household, computed with INDEC's official scale by age and sex."
+     },
+     {
+      "es": "\\(\\theta\\): parámetro de economías de escala internas al hogar; el documento usa 0,8, que implica economías de escala moderadas (con \\(\\theta=1\\) no habría economías de escala). Escribir el ajuste como una potencia es lectura propia: el texto solo dice que se divide por los adultos equivalentes «ajustados por economías de escala» con un coeficiente de 0,8.",
+      "en": "\\(\\theta\\): parameter of economies of scale within the household; the paper uses 0.8, which implies moderate economies of scale (with \\(\\theta=1\\) there would be none). Writing the adjustment as a power is our own reading: the text only says income is divided by adult equivalents 'adjusted for economies of scale' with a coefficient of 0.8."
+     }
+    ]
+   ],
+   "p": [
+    "Todo estudio de incidencia empieza por ordenar a la población según algún indicador de bienestar. El trabajo critica el criterio que usaba la propia dirección en 1999, el ingreso per cápita familiar agrupado en quintiles de hogares, por cuatro motivos: las necesidades difieren por edad y sexo, existen economías de escala dentro del hogar, los ingresos se subdeclaran y el bienestar social depende de las personas, no de las familias.",
+    "Por eso hace tres ajustes. Primero corrige la subdeclaración con coeficientes por fuente de ingreso (asalariado, cuenta propia, empleador, rentista y jubilado) que salen de comparar con Cuentas Nacionales, distribuidos por quintil según cálculos de la CEPAL; las transferencias y el autoconsumo no se ajustan. Segundo, divide el ingreso del hogar por los adultos equivalentes ajustados por economías de escala, como muestra la ecuación. Tercero, arma quintiles con igual número de personas, no de hogares.",
+    "El último punto importa más de lo que parece. Los hogares pobres tienen más miembros, así que el 20% más pobre de las personas vive en apenas el 14,7% de los hogares, y el 20% más rico en el 24,8%. Si se usaran quintiles de hogares, el primer quintil tendría más gente y parecería recibir más gasto del que recibe por persona: el documento dice que este criterio evita sobreestimar la concentración de gastos e impuestos en los estratos bajos. Con estos ajustes, el primer quintil reúne solo el 3,1% del ingreso disponible y el quinto el 61,3%."
+   ]
+  },
+  {
+   "t": "Cómo se reparte el gasto",
+   "eq": [
+    "G_{p,q} = G_p \\cdot \\dfrac{N_{p,q}}{N_p}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(G_{p,q}\\): beneficio del programa \\(p\\) imputado al quintil \\(q\\), en millones de pesos.",
+      "en": "\\(G_{p,q}\\): benefit of programme \\(p\\) imputed to quintile \\(q\\), in millions of pesos."
+     },
+     {
+      "es": "\\(G_p\\): gasto total del programa \\(p\\) según las cuentas de gasto social consolidado.",
+      "en": "\\(G_p\\): total spending on programme \\(p\\) according to consolidated social spending accounts."
+     },
+     {
+      "es": "\\(N_{p,q}\\): número de beneficiarios del programa \\(p\\) que pertenecen al quintil \\(q\\), según la ENGH.",
+      "en": "\\(N_{p,q}\\): number of beneficiaries of programme \\(p\\) who belong to quintile \\(q\\), according to the household survey."
+     },
+     {
+      "es": "\\(N_p\\): número total de beneficiarios del programa; el cociente es el porcentaje de beneficiarios que cae en cada quintil.",
+      "en": "\\(N_p\\): total number of programme beneficiaries; the ratio is the share of beneficiaries falling in each quintile."
+     },
+     {
+      "es": "\\(q\\): quintil de personas, de 1 (más pobre) a 5 (más rico). La notación es lectura propia; el documento lo describe en palabras.",
+      "en": "\\(q\\): quintile of persons, from 1 (poorest) to 5 (richest). The notation is ours; the paper describes it in words."
+     }
+    ]
+   ],
+   "p": [
+    "El método es el clásico de incidencia de beneficios: el impacto de un programa sobre un quintil es el gasto total del programa multiplicado por el porcentaje de sus beneficiarios que pertenece a ese quintil. Implícitamente, cada peso gastado vale un peso para quien lo recibe; por eso el documento repite la cautela «asumiendo ausencia de ineficiencias». Hay un ajuste particular en educación: como no hay datos de los subsidios a la educación privada, se supone que disminuyen a medida que crece lo que las familias pagan en matrículas y aranceles.",
+    "En 1997 el primer quintil recibe $7.455 millones, el 21,0% del gasto, y el quinto $6.981 millones, el 19,7%. Por persona es casi lo mismo: $1.045 contra $979 al año. Pero en relación con el ingreso la diferencia es enorme: para una persona del primer quintil el gasto equivale al 142,7% de su ingreso disponible; para una del quinto, al 6,7%.",
+    "Detrás de ese total casi plano hay dos componentes que van en direcciones opuestas. El gasto en Sectores Sociales es propobre: el primer quintil recibe el 26,0% y el quinto el 15,5%, y por persona el beneficio cae de $901 a $539, un 40,2% menos. Los Seguros Sociales son prorricos: el primer quintil recibe el 9,6% y el quinto el 29,3%, de $144 a $440 por persona, porque las obras sociales y las asignaciones familiares acompañan al empleo formal. Dentro de los Sectores, salud pública y promoción y asistencia social son muy propobres, educación lo es apenas, y agua, vivienda y otros servicios urbanos son prorricos. Los programas propobres pesan el 82,4% del gasto en Sectores, y eso define el carácter del total."
+   ]
+  },
+  {
+   "t": "Concentración y progresividad: dos preguntas distintas",
+   "eq": [
+    "K_g = G - C_g",
+    "K_t = C_t - G"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(K_g\\): índice de progresividad de Kakwani del gasto; positivo si el beneficio como proporción del ingreso es mayor en los estratos pobres.",
+      "en": "\\(K_g\\): Kakwani progressivity index of spending; positive if the benefit as a share of income is larger for poor strata."
+     },
+     {
+      "es": "\\(G\\): coeficiente de Gini del ingreso disponible antes de la política social; va de 0 (igualdad perfecta) a 1, y en 1997 vale 0,5480.",
+      "en": "\\(G\\): Gini coefficient of disposable income before social policy; it ranges from 0 (perfect equality) to 1, and in 1997 it is 0.5480."
+     },
+     {
+      "es": "\\(C_g\\): índice de concentración del gasto; se calcula como un Gini pero sobre la curva que acumula el gasto ordenando a las personas por ingreso. Negativo si el gasto es propobre, es decir, si en términos absolutos crece hacia los estratos bajos.",
+      "en": "\\(C_g\\): concentration index of spending; computed like a Gini but on the curve that cumulates spending with people ranked by income. Negative if spending is pro-poor, i.e. if in absolute terms it rises toward lower strata."
+     }
+    ],
+    [
+     {
+      "es": "\\(K_t\\): índice de Kakwani de los impuestos; positivo si el sistema es progresivo, negativo si es regresivo.",
+      "en": "\\(K_t\\): Kakwani index of taxes; positive if the system is progressive, negative if regressive."
+     },
+     {
+      "es": "\\(C_t\\): índice de concentración de la carga tributaria; cuanto mayor, más concentrada está la carga en los estratos de mayor ingreso.",
+      "en": "\\(C_t\\): concentration index of the tax burden; the higher it is, the more the burden is concentrated in higher-income strata."
+     },
+     {
+      "es": "\\(G\\): el mismo Gini del ingreso antes de la política social. Todos los índices se calculan con la distribución en deciles.",
+      "en": "\\(G\\): the same pre-policy income Gini. All indices are computed on the decile distribution."
+     }
+    ]
+   ],
+   "p": [
+    "El documento separa dos ideas que suelen mezclarse. Un gasto es propobre si los pobres reciben más pesos que los ricos; eso lo mide el índice de concentración. Un gasto es progresivo si los pobres reciben más en proporción a su ingreso; eso lo mide el índice de Kakwani. Como el ingreso de los ricos es mucho mayor, un gasto puede ser prorrico en pesos y progresivo a la vez: alcanza con que se reparta de manera menos desigual que el ingreso. Y todo gasto progresivo financiado con impuestos proporcionales o progresivos mejora la distribución.",
+    "Para el GPS total, \\(C_g\\) es −0,0071 (apenas propobre, casi un reparto igual por persona) y \\(K_g\\) es 0,5551 (muy progresivo). Promoción y asistencia social es lo más propobre (\\(C_g\\) = −0,5138, con un Kakwani de 1,0618, mayor que uno justamente porque la concentración es negativa), seguida por la salud pública (−0,2099). Del otro lado, la salud de las obras sociales tiene \\(C_g\\) = 0,2550 y los Seguros Sociales en conjunto 0,2106: prorricos, pero aun así progresivos, con un Kakwani de 0,3375. La conclusión del cuadro es que todas las funciones del gasto social son progresivas, incluso las que favorecen a los ricos en pesos.",
+    "Un detalle de redacción conviene leerlo con cuidado. Para los impuestos, el documento dice que un índice de concentración positivo indica una estructura «pro-pobre», en el sentido de que la carga crece al subir en la escala de ingreso; no es una afirmación sobre progresividad, que depende del Kakwani."
+   ]
+  },
+  {
+   "t": "Los impuestos: más pesos de los ricos, más proporción de los pobres",
+   "eq": [
+    "PT_q = \\dfrac{T_q}{Y_q}, \\qquad PTD_q = \\dfrac{PT_q}{T/Y}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(PT_q\\): presión tributaria del quintil \\(q\\), en porcentaje de su ingreso disponible.",
+      "en": "\\(PT_q\\): tax pressure on quintile \\(q\\), as a percentage of its disposable income."
+     },
+     {
+      "es": "\\(T_q\\): impuestos asignados al quintil \\(q\\) según los criterios de traslación de Santiere, Gómez Sabaini y Rossignolo, en millones de pesos.",
+      "en": "\\(T_q\\): taxes assigned to quintile \\(q\\) under Santiere, Gómez Sabaini and Rossignolo's shifting assumptions, in millions of pesos."
+     },
+     {
+      "es": "\\(Y_q\\): ingreso disponible del quintil \\(q\\).",
+      "en": "\\(Y_q\\): disposable income of quintile \\(q\\)."
+     },
+     {
+      "es": "\\(T/Y\\): presión tributaria promedio del sistema, recaudación asignada sobre ingreso disponible total (35,2% en 1997).",
+      "en": "\\(T/Y\\): average tax pressure of the system, assigned revenue over total disposable income (35.2% in 1997)."
+     },
+     {
+      "es": "\\(PTD_q\\): presión tributaria diferencial del quintil; 100% en un sistema proporcional, más de 100% si el quintil paga proporcionalmente más que el promedio.",
+      "en": "\\(PTD_q\\): differential tax pressure of the quintile; 100% in a proportional system, above 100% if the quintile pays proportionally more than average."
+     }
+    ]
+   ],
+   "p": [
+    "La incidencia de los impuestos no sale de simulaciones teóricas, como en trabajos previos, sino de la estimación para 1997 de Santiere, Gómez Sabaini y Rossignolo, que reparte cada tributo según criterios de traslación basados en elasticidades de demanda, sustitución entre capital y trabajo, participación de los factores y propensión a consumir. Ganancias de personas físicas, por ejemplo, se asigna en un 87,44% al quinto quintil; el IVA, en un 57,52%. La recaudación de los tres niveles de gobierno es de $72.021 millones, el 24,6% del PBI, y el IVA bruto aporta por sí solo el 28,4%.",
+    "Se excluyen los aportes previsionales, en paralelo con la exclusión de las jubilaciones del lado del gasto. La presión tributaria promedio da 35,2%, bastante más que en estudios previos porque se mide sobre el ingreso disponible y no sobre el PBI, y porque el PBI se había recalculado a la baja con el cambio de base.",
+    "El primer quintil paga solo el 3,7% de lo recaudado y el quinto el 60,9%, pero la presión sobre el primero es de 41,9% de su ingreso, contra 34,9% en el quinto: una presión diferencial de 119,2%. El documento da dos razones: en las encuestas de gasto los hogares pobres declaran consumir más que su ingreso monetario corriente, y la estructura tributaria argentina descansa mucho en impuestos al consumo. El resultado es un índice de concentración de 0,5374 y un Kakwani de −0,0106: los ricos pagan más en pesos pero ligeramente menos en proporción a su ingreso, así que el sistema es apenas regresivo. Con los aportes a la previsión incluidos, aclara el texto, sería algo más regresivo."
+   ]
+  },
+  {
+   "t": "El subsidio neto y el Gini después de la política social",
+   "eq": [
+    "SN_q = G_q - \\dfrac{GPS}{T}\\, T_q, \\qquad \\sum_q SN_q = 0"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(SN_q\\): subsidio neto del quintil \\(q\\): gasto social recibido menos los impuestos pagados para financiarlo, en millones de pesos.",
+      "en": "\\(SN_q\\): net subsidy of quintile \\(q\\): social spending received minus taxes paid to finance it, in millions of pesos."
+     },
+     {
+      "es": "\\(G_q\\): gasto público social total imputado al quintil \\(q\\).",
+      "en": "\\(G_q\\): total public social spending imputed to quintile \\(q\\)."
+     },
+     {
+      "es": "\\(GPS\\): gasto público social total ($35.424 millones en 1997).",
+      "en": "\\(GPS\\): total public social spending ($35,424 million in 1997)."
+     },
+     {
+      "es": "\\(T\\): recaudación total asignada a los quintiles ($59.774 millones en 1997); \\(GPS/T\\) es la fracción de cada peso de impuesto que financia gasto social.",
+      "en": "\\(T\\): total revenue assigned to quintiles ($59,774 million in 1997); \\(GPS/T\\) is the fraction of each tax peso that finances social spending."
+     },
+     {
+      "es": "\\(T_q\\): impuestos asignados al quintil \\(q\\). La fórmula es lectura propia: el documento la describe en palabras y los números del Cuadro 4.1 se reproducen con ella (para el primer quintil, 7.455 − 0,593 × 2.191 ≈ 6.157).",
+      "en": "\\(T_q\\): taxes assigned to quintile \\(q\\). The formula is our own reading: the paper describes it in words and the figures in Table 4.1 are reproduced with it (for the first quintile, 7,455 − 0.593 × 2,191 ≈ 6,157)."
+     }
+    ]
+   ],
+   "p": [
+    "Los impuestos financian también defensa, administración, servicios económicos y deuda, así que restar toda la recaudación al gasto social exageraría la carga. El documento supone entonces que el gasto social se financia íntegramente con impuestos y le resta a cada quintil solo la parte de sus impuestos que lo financia. Así el ingreso disponible total no cambia y los subsidios netos suman cero: unos estratos ganan lo que otros pagan.",
+    "En 1997 los cuatro primeros quintiles reciben subsidio neto positivo y el quinto lo financia. El primero recibe $6.157 millones, el 117,8% de su ingreso disponible: la política social más que duplica su ingreso. El quinto aporta $14.583 millones netos, el 14,0% de su ingreso. La participación del primer quintil en el ingreso pasa de 3,1% a 6,7% y la del quinto de 61,3% a 52,8%. Si solo se aplicaran los impuestos, el primer quintil bajaría a 2,9%; si solo el gasto, subiría a 6,2%.",
+    "El Gini cae de 0,5480 a 0,4345 en 1997 y a 0,4302 en 1998, con resultados casi idénticos entre ambos años (Kakwani del gasto de 0,5565 y de los impuestos de −0,0064 en 1998). Las conclusiones del documento son tres: el gasto social mejora la distribución aun en los rubros prorricos, la presión tributaria es muy alta sobre el primer quintil y el efecto igualador del gasto se ve algo atenuado por un sistema tributario levemente regresivo."
+   ]
+  },
+  {
+   "t": "Qué tener en cuenta al usar estos números",
+   "p": [
+    "Lectura propia. El ejercicio es contable, no de equilibrio general: supone que nadie cambia su comportamiento por la presencia del gasto o de los impuestos, que un servicio vale para quien lo usa lo que cuesta producirlo y que los criterios de traslación de cada impuesto son correctos. El documento lo admite a medias con su «asumiendo ausencia de ineficiencias». Un peso de gasto en salud o educación de baja calidad probablemente valga menos que un peso para el beneficiario, y entonces el 142,7% del ingreso del primer quintil es una cota superior.",
+    "Lectura propia. La exclusión de la previsión social es decisiva. Es el rubro más grande del gasto social y está ligado al empleo formal pasado; los autores la sacan con un argumento razonable (el Estado tiene poco margen para cambiar su distribución), pero el resultado describe la política social sin jubilaciones, no el Estado social completo.",
+    "Lectura propia. La alta presión sobre el primer quintil depende en parte de que en la encuesta los pobres declaran consumir más de lo que ganan, lo que puede reflejar subdeclaración de ingresos, desahorro transitorio o ingresos informales. Medir la carga sobre el consumo en lugar del ingreso podría cambiar el diagnóstico de regresividad."
+   ]
+  }
+ ],
+ "claves": [
+  "El documento mide a la vez gasto social e impuestos con la misma fuente, la ENGH 1996-1997 del INDEC, y calcula el subsidio neto por quintil para 1997 y 1998.",
+  "Ordena a las personas por ingreso equivalente corregido por subdeclaración, con adultos equivalentes y economías de escala de 0,8, y arma quintiles de personas, no de hogares.",
+  "El gasto social total es casi neutro en pesos por persona (índice de concentración −0,0071) pero muy progresivo (Kakwani 0,5551): equivale al 142,7% del ingreso del primer quintil y al 6,7% del quinto.",
+  "Sectores Sociales son propobres y Seguros Sociales prorricos; aun así, todas las funciones resultan progresivas.",
+  "Los impuestos son levemente regresivos (Kakwani −0,0106): presión de 41,9% en el primer quintil contra 34,9% en el quinto, por el peso del consumo.",
+  "Con el subsidio neto, el primer quintil pasa de 3,1% a 6,7% del ingreso y el Gini cae de 0,5480 a 0,4345.",
+  "Lectura propia: es incidencia contable sin respuestas de comportamiento y sin previsión social."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Cuál es el principal avance que el documento se atribuye respecto de la literatura argentina previa?",
+    "en": "What is the main advance the paper claims over previous Argentine literature?"
+   },
+   "op": {
+    "es": [
+     "Analizar gasto e impuestos a la vez, con la misma fuente y el mismo método",
+     "Estimar un modelo de equilibrio general de la política fiscal",
+     "Usar datos administrativos de ANSES en lugar de encuestas",
+     "Incluir el gasto en previsión social por primera vez"
+    ],
+    "en": [
+     "Analysing spending and taxes together, with the same source and method",
+     "Estimating a general equilibrium model of fiscal policy",
+     "Using ANSES administrative data instead of surveys",
+     "Including pension spending for the first time"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El documento dice que la mayoría de los estudios se concentraban en un solo lado de la ecuación fiscal; acá ambos lados se estudian con la ENGH y la misma metodología. La previsión social, al contrario, se excluye.",
+    "en": "The paper says most studies looked at only one side of the fiscal equation; here both sides are studied with the household expenditure survey and the same method. Pensions, by contrast, are excluded."
+   },
+   "id": "fisc-dist-14-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el trabajo arma quintiles con igual número de personas y no de hogares?",
+    "en": "Why does the paper build quintiles with equal numbers of persons rather than households?"
+   },
+   "op": {
+    "es": [
+     "Porque la ENGH no identifica hogares",
+     "Porque los hogares pobres son más numerosos y los quintiles de hogares sobrestiman la concentración del gasto y los impuestos en los estratos bajos",
+     "Para que el Gini dé más bajo",
+     "Porque así lo exige la escala oficial del INDEC"
+    ],
+    "en": [
+     "Because the survey does not identify households",
+     "Because poor households are larger, and household quintiles overstate the concentration of spending and taxes in lower strata",
+     "So that the Gini comes out lower",
+     "Because INDEC's official scale requires it"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El 20% más pobre de las personas vive en el 14,7% de los hogares. Con quintiles de hogares, el primer quintil tendría más personas y parecería recibir más gasto e impuestos de los que le tocan por persona.",
+    "en": "The poorest 20% of persons live in 14.7% of households. With household quintiles, the first quintile would contain more people and appear to receive more spending and taxes than it gets per person."
+   },
+   "id": "fisc-dist-14-q2"
+  },
+  {
+   "q": {
+    "es": "En el ajuste del ingreso equivalente, ¿qué implica un coeficiente de economías de escala de 0,8?",
+    "en": "In the equivalent-income adjustment, what does an economies-of-scale coefficient of 0.8 imply?"
+   },
+   "op": {
+    "es": [
+     "Que no hay economías de escala dentro del hogar",
+     "Que el ingreso se reparte solo entre los adultos",
+     "Que se corrige un 20% de subdeclaración",
+     "Economías de escala moderadas: el costo de vida del hogar crece menos que proporcionalmente con los adultos equivalentes"
+    ],
+    "en": [
+     "That there are no economies of scale within the household",
+     "That income is shared only among adults",
+     "That 20% under-reporting is corrected",
+     "Moderate economies of scale: the household's cost of living rises less than proportionally with adult equivalents"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El documento aplica a los adultos equivalentes un coeficiente de 0,8 que, según dice, implica economías de escala moderadas; con 1 no habría economías de escala.",
+    "en": "The paper applies a coefficient of 0.8 to adult equivalents, which it says implies moderate economies of scale; with 1 there would be none."
+   },
+   "id": "fisc-dist-14-q3"
+  },
+  {
+   "q": {
+    "es": "El gasto en Seguros Sociales tiene un índice de concentración de 0,2106 y un Kakwani de 0,3375. ¿Cómo se interpreta?",
+    "en": "Social insurance spending has a concentration index of 0.2106 and a Kakwani of 0.3375. How should this be read?"
+   },
+   "op": {
+    "es": [
+     "Es propobre y regresivo",
+     "Es neutral en ambas dimensiones",
+     "Es prorrico en pesos pero progresivo en relación con el ingreso",
+     "Es regresivo porque la concentración es positiva"
+    ],
+    "en": [
+     "It is pro-poor and regressive",
+     "It is neutral on both counts",
+     "It is pro-rich in pesos but progressive relative to income",
+     "It is regressive because concentration is positive"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La concentración positiva indica que los ricos reciben más pesos (de $144 a $440 por persona), pero como se reparte de manera menos desigual que el ingreso (Gini 0,5480), el beneficio pesa más en el ingreso de los pobres: Kakwani positivo.",
+    "en": "Positive concentration means the rich get more pesos ($144 to $440 per person), but since it is distributed less unequally than income (Gini 0.5480), the benefit weighs more in poor people's income: positive Kakwani."
+   },
+   "id": "fisc-dist-14-q4"
+  },
+  {
+   "q": {
+    "es": "Con Kakwani del gasto igual a G − C_g, ¿por qué promoción y asistencia social tiene un Kakwani mayor que uno (1,0618)?",
+    "en": "With the spending Kakwani equal to G − C_g, why does social assistance have a Kakwani above one (1.0618)?"
+   },
+   "op": {
+    "es": [
+     "Porque su índice de concentración es muy negativo (−0,5138) y se suma al Gini de 0,5480",
+     "Por un error de cálculo del documento",
+     "Porque incluye las jubilaciones",
+     "Porque está medido en deciles y no en quintiles"
+    ],
+    "en": [
+     "Because its concentration index is very negative (−0.5138) and adds to the Gini of 0.5480",
+     "Because of a calculation error in the paper",
+     "Because it includes pensions",
+     "Because it is measured in deciles rather than quintiles"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "0,5480 − (−0,5138) = 1,0618. Un gasto muy concentrado en los pobres tiene concentración negativa, y restarla al Gini da un Kakwani mayor que el propio Gini y, en este caso, mayor que uno.",
+    "en": "0.5480 − (−0.5138) = 1.0618. Spending highly concentrated among the poor has negative concentration, and subtracting it from the Gini yields a Kakwani above the Gini itself and, here, above one."
+   },
+   "id": "fisc-dist-14-q5"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el primer quintil enfrenta una presión tributaria de 41,9% de su ingreso, más que el quinto?",
+    "en": "Why does the first quintile face a tax pressure of 41.9% of its income, more than the fifth?"
+   },
+   "op": {
+    "es": [
+     "Porque paga impuesto a las ganancias",
+     "Porque se mide sobre el PBI",
+     "Porque se le asignan los aportes previsionales",
+     "Porque los pobres declaran consumir más que su ingreso y la estructura tributaria descansa en impuestos al consumo"
+    ],
+    "en": [
+     "Because it pays income tax",
+     "Because it is measured against GDP",
+     "Because pension contributions are assigned to it",
+     "Because the poor report consuming more than their income and the tax structure relies on consumption taxes"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El documento da esas dos razones: un rasgo común de las encuestas de gasto y la preponderancia de los impuestos al consumo. Los aportes previsionales están excluidos y la presión se mide sobre el ingreso disponible.",
+    "en": "The paper gives those two reasons: a common feature of expenditure surveys and the dominance of consumption taxes. Pension contributions are excluded and pressure is measured on disposable income."
+   },
+   "id": "fisc-dist-14-q6"
+  },
+  {
+   "q": {
+    "es": "¿Cómo construye el documento el subsidio neto de cada quintil?",
+    "en": "How does the paper build each quintile's net subsidy?"
+   },
+   "op": {
+    "es": [
+     "Restando al gasto recibido toda la recaudación asignada al quintil",
+     "Usando el déficit fiscal como fuente de financiamiento",
+     "Suponiendo que el gasto social se financia íntegramente con impuestos y restando solo la parte de los impuestos que lo financia, de modo que los subsidios netos suman cero",
+     "Restando las contribuciones previsionales"
+    ],
+    "en": [
+     "Subtracting all revenue assigned to the quintile from spending received",
+     "Using the fiscal deficit as the financing source",
+     "Assuming social spending is fully tax-financed and subtracting only the share of taxes that finances it, so net subsidies sum to zero",
+     "Subtracting pension contributions"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Como los impuestos financian también otras finalidades, restarlos todos exageraría la carga. Con la hipótesis del documento el ingreso total no cambia: en 1997 los cuatro primeros quintiles reciben y el quinto aporta $14.583 millones.",
+    "en": "Since taxes also finance other functions, subtracting all of them would overstate the burden. Under the paper's assumption total income does not change: in 1997 the first four quintiles receive and the fifth contributes $14,583 million."
+   },
+   "id": "fisc-dist-14-q7"
+  },
+  {
+   "q": {
+    "es": "¿Cuánto cambia el Gini del ingreso disponible por la política social en 1997?",
+    "en": "How much does the disposable income Gini change because of social policy in 1997?"
+   },
+   "op": {
+    "es": [
+     "De 0,5480 a 0,5374",
+     "De 0,5480 a 0,4345",
+     "De 0,4345 a 0,4302",
+     "No cambia, porque los impuestos compensan al gasto"
+    ],
+    "en": [
+     "From 0.5480 to 0.5374",
+     "From 0.5480 to 0.4345",
+     "From 0.4345 to 0.4302",
+     "It does not change, because taxes offset spending"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El Gini cae unos 11 puntos, de 0,5480 a 0,4345 (y a 0,4302 en 1998). 0,5374 es el índice de concentración de los impuestos, no un Gini; el efecto regresivo de los impuestos es leve.",
+    "en": "The Gini falls about 11 points, from 0.5480 to 0.4345 (and to 0.4302 in 1998). 0.5374 is the tax concentration index, not a Gini; the regressive effect of taxes is small."
+   },
+   "id": "fisc-dist-14-q8"
+  }
+ ],
+ "palabras": 1913,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Cuánto redistribuye la política social argentina cuando se miran juntos gasto e impuestos?",
+    "en": "How much does Argentine social policy redistribute when spending and taxes are viewed together?"
+   },
+   "a": {
+    "es": "Según la Dirección de Gastos Sociales Consolidados (2002), en 1997 bajaba el Gini del ingreso disponible de 0,5480 a 0,4345: un gasto social muy progresivo apenas atenuado por impuestos levemente regresivos.",
+    "en": "According to the Directorate of Consolidated Social Spending (2002), in 1997 it lowered the disposable income Gini from 0.5480 to 0.4345: highly progressive social spending only slightly offset by mildly regressive taxes."
+   },
+   "id": "fisc-dist-14-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué diferencia hay entre un gasto propobre y un gasto progresivo?",
+    "en": "What is the difference between pro-poor and progressive spending?"
+   },
+   "a": {
+    "es": "Para la DGSC (2002), propobre significa que los pobres reciben más pesos (índice de concentración negativo); progresivo, que reciben más en proporción a su ingreso (Kakwani positivo). Un gasto prorrico en pesos puede ser progresivo.",
+    "en": "For the DGSC (2002), pro-poor means the poor receive more pesos (negative concentration index); progressive means they receive more relative to their income (positive Kakwani). Spending that is pro-rich in pesos can still be progressive."
+   },
+   "id": "fisc-dist-14-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué conviene usar quintiles de personas y no de hogares en un estudio de incidencia?",
+    "en": "Why use quintiles of persons rather than households in an incidence study?"
+   },
+   "a": {
+    "es": "La DGSC (2002) señala que los hogares pobres tienen más miembros: el 20% más pobre de las personas vive en el 14,7% de los hogares. Los quintiles de hogares sobrestiman la concentración de gastos e impuestos en los estratos bajos.",
+    "en": "The DGSC (2002) notes poor households are larger: the poorest 20% of persons live in 14.7% of households. Household quintiles overstate the concentration of spending and taxes in lower strata."
+   },
+   "id": "fisc-dist-14-t3"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se calcula el subsidio neto de un estrato cuando los impuestos financian más que el gasto social?",
+    "en": "How is a stratum's net subsidy computed when taxes finance more than social spending?"
+   },
+   "a": {
+    "es": "La DGSC (2002) supone que todo el gasto social se financia con impuestos y resta a cada quintil solo la parte proporcional de sus impuestos; así los subsidios netos suman cero y el ingreso total no cambia.",
+    "en": "The DGSC (2002) assumes all social spending is tax-financed and subtracts from each quintile only the proportional share of its taxes; net subsidies then sum to zero and total income is unchanged."
+   },
+   "id": "fisc-dist-14-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué componentes del gasto social argentino favorecen a los pobres y cuáles a los ricos en pesos?",
+    "en": "Which components of Argentine social spending favour the poor and which the rich in pesos?"
+   },
+   "a": {
+    "es": "Según la DGSC (2002), los Sectores Sociales (sobre todo asistencia social y salud pública) son propobres; los Seguros Sociales, ligados al empleo formal, son prorricos: de $144 por persona en el primer quintil a $440 en el quinto.",
+    "en": "According to the DGSC (2002), social sectors (above all social assistance and public health) are pro-poor; social insurance, tied to formal employment, is pro-rich: from $144 per person in the first quintile to $440 in the fifth."
+   },
+   "id": "fisc-dist-14-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Es progresivo el sistema tributario argentino?",
+    "en": "Is the Argentine tax system progressive?"
+   },
+   "a": {
+    "es": "Según la DGSC (2002), con datos de Santiere, Gómez Sabaini y Rossignolo, no: su Kakwani es −0,0106. El primer quintil paga 41,9% de su ingreso y el quinto 34,9%, por el peso de los impuestos al consumo.",
+    "en": "According to the DGSC (2002), using Santiere, Gómez Sabaini and Rossignolo's data, no: its Kakwani is −0.0106. The first quintile pays 41.9% of its income and the fifth 34.9%, due to the weight of consumption taxes."
+   },
+   "id": "fisc-dist-14-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué límites tiene un estudio de incidencia de beneficios del gasto social?",
+    "en": "What are the limits of a benefit incidence study of social spending?"
+   },
+   "a": {
+    "es": "Lectura propia sobre la DGSC (2002): supone que un peso de gasto vale un peso para el beneficiario, ignora respuestas de comportamiento y, en este caso, excluye la previsión social, que el propio documento admite que cambiaría mucho los resultados.",
+    "en": "Our own reading of the DGSC (2002): it assumes a peso of spending is worth a peso to the beneficiary, ignores behavioural responses and, here, excludes pensions, which the paper itself admits would change results substantially."
+   },
+   "id": "fisc-dist-14-t7"
+  }
+ ]
+}
