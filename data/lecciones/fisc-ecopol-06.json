@@ -1,0 +1,495 @@
+{
+ "id": "fisc-ecopol-06",
+ "cat": "fisc-ecopol",
+ "orden": 7,
+ "minutos": 15,
+ "titulo": "¿Gastan más los gobernadores antes de votar? Ciclos presupuestarios en las provincias argentinas, 1983-2002",
+ "bajada": "Un panel de provincias muestra que el gasto sube en los años electorales, más el de capital que el corriente, pero no encuentra evidencia de que los votantes premien ese gasto: hay ciclo, pero no se prueba que la manipulación funcione.",
+ "fuentes": [
+  1161
+ ],
+ "cita": "B. Alvarez y M. Delgado Cordomí (2006), «Manipulación electoral del gasto público: evidencia empírica en las provincias argentinas (1983-2002)»",
+ "intro": "Que los gobernantes gasten más antes de las elecciones es una sospecha antigua, pero para hablar de manipulación electoral hacen falta dos cosas: que el gobernante use una herramienta para agradar al electorado y que los votantes respondan a ella. Beatriz Alvarez y Mariana Delgado Cordomí estudian las dos partes con datos de las provincias argentinas entre 1983 y 2002. Primero buscan ciclos presupuestarios políticos, es decir, aumentos sistemáticos del gasto en los años electorales, en el gasto total, en su clasificación económica (corriente y de capital) y en su clasificación por finalidad y función. Después miden si la proporción de votos del partido gobernante responde a ese gasto. Encuentran ciclos en el gasto total y en sus dos componentes económicos, más marcados en el de capital, ninguno claro en los rubros por finalidad salvo administración gubernamental y servicios sociales, y ninguna evidencia de que el votante premie o castigue la expansión preelectoral.",
+ "secciones": [
+  {
+   "t": "Dos condiciones para hablar de manipulación",
+   "p": [
+    "El trabajo parte de una definición exigente. La manipulación electoral del gasto es un proceso que requiere dos elementos: que el incumbente use alguna herramienta para agradar al electorado, y que la conducta del votante sea sensible a esa herramienta cuando decide a quién votar. La herramienta más estudiada es la política fiscal expansiva, en particular los aumentos del gasto público.",
+    "La Argentina ofrece un terreno propicio: las autoras destacan que el país acumula 22 años de democracia ininterrumpida, condición necesaria para que exista la competencia electoral que el análisis supone. Al mirar las series provinciales con las elecciones de gobernador superpuestas, ven que en muchos casos el gasto sube antes de votar, pero en otros no. Eso no prueba que no haya manipulación: el gobernador puede subir algunos rubros y bajar otros sin mover el total. Por eso miran también la relación entre gastos corrientes y de capital, que en general cae cerca de las elecciones, y los rubros por finalidad, que el ciudadano identifica mejor que la distinción entre consumo e inversión."
+   ]
+  },
+  {
+   "t": "De Nordhaus a Rogoff: la literatura",
+   "p": [
+    "Las autoras recorren la literatura de ciclos políticos desde Schumpeter (1939) y Kalecki (1943), que fue el primero en plantear que los gobernantes alteran las políticas ante las elecciones. De allí salen dos ramas: la oportunista, en la que la presión electoral lleva a mejorar la economía antes de votar a costa de empeorarla después, y la partidaria, en la que las fluctuaciones surgen de la alternancia de partidos con ideologías distintas. En los años setenta los modelos (Nordhaus, Hibbs, Tufte, Fair) usaban expectativas adaptativas y la curva de Phillips, y predecían ciclos en el crecimiento, el desempleo y la inflación. En los ochenta, con expectativas racionales, Rogoff, Rogoff y Sibert, y Persson y Tabellini racionalizaron el ciclo oportunista con información imperfecta sobre la competencia del gobernante, y predijeron ciclos en las políticas fiscales más que en los resultados reales.",
+    "Siguiendo a Eslava, la literatura reciente se divide en dos. Una examina las preferencias fiscales de los votantes y suele concluir que los gobernantes no ganan votos estimulando el gasto, como si los votantes fueran conservadores fiscales (Peltzman, Brender). La otra busca cambios sistemáticos de la política fiscal en torno a las elecciones: la evidencia de aumentos del gasto total y del déficit es, en el mejor de los casos, ambigua, pero Kneebone y McKenzie y González encuentran que la manipulación se concentra en algunas categorías del gasto, sobre todo de capital. Las dos ramas parecen contradictorias, pero Eslava y Drazen las combinan: primero estudian si cambia la composición del gasto antes de votar y luego si el voto responde a ese cambio. Ese es el enfoque que adoptan las autoras."
+   ]
+  },
+  {
+   "t": "Dos modelos: visibilidad y gastos preferidos",
+   "p": [
+    "Usan dos modelos de ciclo presupuestario político con la misma estructura: agentes racionales, información asimétrica que genera equilibrios de confusión y de separación, y una parte del gasto que entra de forma distinta en la utilidad del votante y en la del político. Difieren en cómo dividen el gasto.",
+    "En el modelo de Rogoff el gobernante quiere señalar que es competente y lo hace aumentando el gasto visible para el votante; el gasto no visible, la inversión, rinde frutos recién en el período siguiente. La clasificación es ex ante, y las autoras la asocian con la clasificación económica: gasto visible igual a gasto corriente y no visible igual a gasto de capital. La predicción es que antes de las elecciones suba el corriente y no el de capital.",
+    "En el modelo de Eslava y Drazen, de dos períodos, el incumbente no puede cambiar el gasto total, los impuestos ni el déficit, porque los votantes son adversos al déficit. Solo puede cambiar la composición: atraer votos con un rubro exige recortar otro. Qué rubros son preferidos (targeted) y cuáles no se define ex post, con los datos. Las autoras lo aplican a la clasificación por finalidad y función. El modelo tiene una segunda predicción: los votantes responden a esos cambios de composición."
+   ]
+  },
+  {
+   "t": "La ecuación del gasto y su estimación",
+   "eq": [
+    "g_{it} = \\alpha_i + \\beta\\, g_{i,t-1} + \\sum_k \\gamma_k\\, x_{k,it} + \\delta\\, \\mathit{dumele}_{it} + \\varepsilon_{it}",
+    "\\Delta g_{it} = \\beta\\, \\Delta g_{i,t-1} + \\sum_k \\gamma_k\\, \\Delta x_{k,it} + \\delta\\, \\Delta \\mathit{dumele}_{it} + u_{it}, \\qquad u_{it} = \\Delta \\varepsilon_{it}",
+    "E(\\varepsilon_{it}\\, g_{i,t-s}) = 0 \\;\\; (s \\geq 1), \\qquad E(\\varepsilon_{it}\\, \\mathit{dumele}_{iv}) = 0 \\;\\; \\forall v, \\qquad E(\\varepsilon_{it}\\, x_{i,t-w}) = 0 \\;\\; (w \\geq \\underline{w})"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(i\\): provincia; \\(t\\): año (1983-2002 para el gasto total y la clasificación económica, 1991-2002 para la clasificación por finalidad).",
+      "en": "\\(i\\): province; \\(t\\): year (1983-2002 for total spending and the economic classification, 1991-2002 for the functional classification)."
+     },
+     {
+      "es": "\\(g_{it}\\): logaritmo del tipo de gasto estudiado (total, corriente, de capital, cociente corriente/capital o un rubro por finalidad) de la provincia \\(i\\) en el año \\(t\\), en pesos constantes de abril de 1991.",
+      "en": "\\(g_{it}\\): log of the type of spending studied (total, current, capital, current/capital ratio or a functional item) of province \\(i\\) in year \\(t\\), in constant April 1991 pesos."
+     },
+     {
+      "es": "\\(\\alpha_i\\): efecto fijo de la provincia: características propias que no cambian en el tiempo.",
+      "en": "\\(\\alpha_i\\): province fixed effect: its own time-invariant characteristics."
+     },
+     {
+      "es": "\\(\\beta\\): inercia del gasto, cuánto del gasto de este año se explica por el del año anterior \\(g_{i,t-1}\\).",
+      "en": "\\(\\beta\\): spending inertia, how much of this year's spending is explained by last year's \\(g_{i,t-1}\\)."
+     },
+     {
+      "es": "\\(x_{k,it}\\): variable de control \\(k\\) (PBG per cápita, población, desempleo, déficit, índice de dependencia fiscal, votos previos del incumbente, coincidencia partidaria con el presidente), rezagada respecto del gasto; \\(\\gamma_k\\): su efecto.",
+      "en": "\\(x_{k,it}\\): control variable \\(k\\) (per capita provincial GDP, population, unemployment, deficit, fiscal dependence index, incumbent's previous votes, party match with the president), lagged relative to spending; \\(\\gamma_k\\): its effect."
+     },
+     {
+      "es": "\\(\\mathit{dumele}_{it}\\): vale 1 en año electoral y 0 si no; es el año de la elección de gobernador si esta cae en la segunda mitad del año, y el anterior si cae en la primera mitad.",
+      "en": "\\(\\mathit{dumele}_{it}\\): equals 1 in an election year and 0 otherwise; it is the year of the governor election if it falls in the second half of the year, and the previous year if it falls in the first half."
+     },
+     {
+      "es": "\\(\\delta\\): el coeficiente de interés: cuánto cambia el gasto (en logaritmos, aproximadamente en proporción) en un año electoral.",
+      "en": "\\(\\delta\\): the coefficient of interest: how much spending changes (in logs, approximately proportionally) in an election year."
+     },
+     {
+      "es": "\\(\\varepsilon_{it}\\): término de error.",
+      "en": "\\(\\varepsilon_{it}\\): error term."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\Delta\\): primera diferencia, el valor de un año menos el del año anterior; al diferenciar desaparece \\(\\alpha_i\\).",
+      "en": "\\(\\Delta\\): first difference, one year's value minus the previous year's; differencing removes \\(\\alpha_i\\)."
+     },
+     {
+      "es": "\\(\\beta,\\ \\gamma_k,\\ \\delta\\): los mismos coeficientes de la ecuación en niveles.",
+      "en": "\\(\\beta,\\ \\gamma_k,\\ \\delta\\): the same coefficients as in the levels equation."
+     },
+     {
+      "es": "\\(u_{it} = \\Delta\\varepsilon_{it}\\): error diferenciado; contiene \\(\\varepsilon_{i,t-1}\\), correlacionado con \\(\\Delta g_{i,t-1}\\), por eso hace falta instrumentar.",
+      "en": "\\(u_{it} = \\Delta\\varepsilon_{it}\\): differenced error; it contains \\(\\varepsilon_{i,t-1}\\), correlated with \\(\\Delta g_{i,t-1}\\), hence the need for instruments."
+     }
+    ],
+    [
+     {
+      "es": "\\(E(\\cdot)\\): valor esperado; cada igualdad a cero dice que el error no está correlacionado con esa variable, lo que la habilita como instrumento.",
+      "en": "\\(E(\\cdot)\\): expected value; each zero equality says the error is uncorrelated with that variable, which makes it a valid instrument."
+     },
+     {
+      "es": "\\(g_{i,t-s}\\) con \\(s \\geq 1\\): gastos pasados, no correlacionados con el error de hoy.",
+      "en": "\\(g_{i,t-s}\\) with \\(s \\geq 1\\): past spending, uncorrelated with today's error."
+     },
+     {
+      "es": "\\(\\mathit{dumele}_{iv}\\): la variable electoral en cualquier año \\(v\\): el calendario electoral se supone exógeno.",
+      "en": "\\(\\mathit{dumele}_{iv}\\): the election variable in any year \\(v\\): the electoral calendar is assumed exogenous."
+     },
+     {
+      "es": "\\(x_{i,t-w}\\) y \\(\\underline{w}\\): controles rezagados \\(w\\) períodos; el piso \\(\\underline{w}\\) es 0 para controles no correlacionados con el error del mismo año y 1 en el caso contrario.",
+      "en": "\\(x_{i,t-w}\\) and \\(\\underline{w}\\): controls lagged \\(w\\) periods; the floor \\(\\underline{w}\\) is 0 for controls uncorrelated with the same-year error and 1 otherwise."
+     }
+    ]
+   ],
+   "p": [
+    "La primera regresión explica el gasto con su propio rezago, que representa la inercia de la asignación presupuestaria, un grupo de controles y la variable electoral. La forma autorregresiva es habitual en esta literatura como representación parsimoniosa, a falta de un modelo estructural de la política fiscal. Como estimar por separado el efecto de cada provincia es difícil, la ecuación se estima en primeras diferencias. Diferenciar introduce endogeneidad, porque el error diferenciado contiene el error del año anterior, correlacionado con el rezago del gasto. Por eso la estimación es por el Método Generalizado de los Momentos con el procedimiento de Arellano y Bond, usando los niveles rezagados dos y tres períodos como instrumentos de las diferencias.",
+    "Si \\(\\delta\\) es positivo, el rubro sube en los años electorales: es un gasto visible en el sentido de Rogoff o preferido en el de Eslava y Drazen. Según Rogoff, se esperaría \\(\\delta\\) positivo para los gastos corrientes y negativo para los de capital; para los rubros por finalidad el modelo no predice signo, aunque las autoras esperan, por intuición, uno positivo en servicios sociales y uno negativo en deuda pública.",
+    "Los controles son el PBG per cápita, para captar la actividad; la población, para quitar la tendencia; el desempleo, como indicador de necesidades a falta de un índice de pobreza; el déficit, por las restricciones financieras; el índice de dependencia fiscal, transferencias de la Nación sobre recursos totales; la proporción de votos que obtuvo el incumbente en la elección anterior, como medida de reputación; y una variable que indica si el gobernador es del partido del presidente. Todos entran rezagados. Se excluyen Tierra del Fuego y la Ciudad de Buenos Aires, que eligen gobernador recién desde 1991 y 1996, y los valores de 1983, año en que no había gobernadores incumbentes."
+   ]
+  },
+  {
+   "t": "Resultado 1: hay ciclo, y es más fuerte en el gasto de capital",
+   "p": [
+    "En el gasto total, las seis especificaciones dan un coeficiente electoral de entre 0,0666 y 0,0754, con estadísticos t de entre 7,04 y 8,37. Las autoras lo leen como un efecto significativo pero chico: en ningún caso supera el 10%, es decir que los ciclos presupuestarios políticos no son pronunciados. El rezago del gasto da entre 0,29 y 0,36, señal de inercia; la población y el PBG per cápita tienen elasticidades positivas y menores que uno (alrededor de 0,37 a 0,45 y 0,39 a 0,44). La coincidencia con el partido del presidente resta alrededor de 0,05: con el apoyo de la Nación, el gobernador necesita manipular menos. El índice de dependencia fiscal suma, como se esperaba: con más recursos de la Nación se puede gastar con menos disciplina. El desempleo y los votos previos no son significativos.",
+    "En la clasificación económica, el coeficiente electoral es significativo en ambos rubros, pero de distinta magnitud: entre 0,050 y 0,055 en los gastos corrientes y entre 0,15 y 0,17 en los de capital. La elasticidad del gasto de capital respecto del PBG per cápita supera la unidad (alrededor de 1,03 a 1,13), mientras que la del corriente ronda 0,2: la actividad económica alienta más la inversión que el consumo público.",
+    "Para saber qué componente es más sensible a las elecciones estiman la misma ecuación con el cociente entre gastos corrientes y de capital. El coeficiente electoral es negativo, entre −0,084 y −0,109: antes de votar el gasto de capital sube más que el corriente. Es lo contrario de lo que predice Rogoff. La interpretación de las autoras es que tanto el gasto corriente como el de capital mezclan erogaciones visibles y no visibles, y que en las cuentas provinciales argentinas el de capital contiene más gasto visible, como obras. Eslava ya había encontrado algo parecido en Colombia, donde los puentes, las escuelas y las plantas de agua figuran como inversión.",
+    "En los rubros por finalidad, con datos desde 1991 y un panel más chico, el ajuste empeora. El coeficiente electoral es significativo solo en administración gubernamental (entre 0,11 y 0,21) y en servicios sociales (entre 0,096 y 0,16); en servicios económicos y de seguridad los t son mayores que uno pero no significativos, y en deuda pública ni siquiera llegan a uno. Las autoras no pueden establecer un patrón para esos tres rubros."
+   ]
+  },
+  {
+   "t": "Resultado 2: el votante no parece responder al gasto",
+   "eq": [
+    "\\mathit{votos}_{pit} = \\alpha + \\beta\\, \\mathit{votos}_{pi,t-1} + \\Big(\\gamma\\, \\mathit{pref}_{it} + \\delta\\, \\mathit{nopref}_{it} + \\sum_k \\theta_k\\, x_{k,it}\\Big)\\cdot \\mathit{inc}_{pi,t-1} + \\upsilon_{pit}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(p\\): partido, el incumbente \\(I\\) o el opositor \\(O\\); \\(i\\): provincia; \\(t\\): año de elección de gobernador.",
+      "en": "\\(p\\): party, the incumbent \\(I\\) or the opposition \\(O\\); \\(i\\): province; \\(t\\): governor election year."
+     },
+     {
+      "es": "\\(\\mathit{votos}_{pit}\\): proporción de votos obtenida por el partido \\(p\\) en la provincia \\(i\\) en la elección \\(t\\).",
+      "en": "\\(\\mathit{votos}_{pit}\\): vote share obtained by party \\(p\\) in province \\(i\\) in election \\(t\\)."
+     },
+     {
+      "es": "\\(\\mathit{votos}_{pi,t-1}\\): votos del partido en la elección anterior (en la estimación, vent_1: lo que sacó el incumbente actual en la elección previa, en general cuatro años antes); \\(\\beta\\): su efecto (aquí \\(\\beta\\) ya no es la inercia del gasto).",
+      "en": "\\(\\mathit{votos}_{pi,t-1}\\): the party's votes in the previous election (in the estimation, vent_1: what the current incumbent got in the previous election, usually four years earlier); \\(\\beta\\): its effect (here \\(\\beta\\) is no longer spending inertia)."
+     },
+     {
+      "es": "\\(\\mathit{pref}_{it}\\) y \\(\\mathit{nopref}_{it}\\): logaritmos de los gastos que en la primera regresión resultaron preferidos (visibles) y no preferidos (no visibles); en la práctica, gasto corriente y de capital, o la proporción del gasto de capital en el total.",
+      "en": "\\(\\mathit{pref}_{it}\\) and \\(\\mathit{nopref}_{it}\\): logs of the spending items that the first regression found preferred (visible) and non-preferred (non-visible); in practice, current and capital spending, or the capital share of total spending."
+     },
+     {
+      "es": "\\(\\gamma\\) y \\(\\delta\\): ventaja (o desventaja) electoral que obtiene el incumbente sobre el opositor por aumentar cada tipo de gasto (aquí \\(\\delta\\) ya no es el efecto del año electoral).",
+      "en": "\\(\\gamma\\) and \\(\\delta\\): electoral advantage (or disadvantage) the incumbent gets over the opposition by raising each type of spending (here \\(\\delta\\) is no longer the election-year effect)."
+     },
+     {
+      "es": "\\(x_{k,it}\\) y \\(\\theta_k\\): condiciones económicas y fiscales del mandato (crecimiento del PBG, déficit, población, desempleo, dependencia fiscal, coincidencia con el presidente) y la ventaja que dan al incumbente.",
+      "en": "\\(x_{k,it}\\) and \\(\\theta_k\\): economic and fiscal conditions during the term (provincial GDP growth, deficit, population, unemployment, fiscal dependence, match with the president) and the advantage they give the incumbent."
+     },
+     {
+      "es": "\\(\\mathit{inc}_{pi,t-1}\\): vale 1 si el partido \\(p\\) gobernaba antes de la elección y −1 si no: lo que favorece al incumbente perjudica al opositor.",
+      "en": "\\(\\mathit{inc}_{pi,t-1}\\): equals 1 if party \\(p\\) governed before the election and −1 otherwise: what favors the incumbent hurts the opposition."
+     },
+     {
+      "es": "\\(\\alpha\\): constante; \\(\\upsilon_{pit}\\): parte del voto que el político no puede predecir, supuesta ortogonal a sus decisiones fiscales.",
+      "en": "\\(\\alpha\\): constant; \\(\\upsilon_{pit}\\): the part of the vote the politician cannot predict, assumed orthogonal to fiscal decisions."
+     }
+    ]
+   ],
+   "p": [
+    "La segunda regresión, tomada de Eslava y Drazen y aplicada también al modelo de Rogoff, explica la proporción de votos con las decisiones de gasto del incumbente. Se estima por mínimos cuadrados ordinarios sobre un pool de años electorales, que no coinciden entre provincias. Las variables, salvo los votos previos, son contemporáneas a la elección.",
+    "El ajuste es pobre: en las ocho especificaciones el R² va de 0,246 a 0,316 y el ajustado de 0,1996 a 0,2358. Las autoras señalan que Eslava y Drazen obtuvieron valores parecidos en los municipios colombianos. Los votos previos son significativos en todas las especificaciones (coeficientes entre 0,26 y 0,45), pero no deben leerse como inercia: miden lo que sacó el incumbente en la elección anterior, haya ganado o no, aunque como el justicialismo ganó casi dos tercios de las elecciones de gobernador desde 1983, en buena medida funcionan como un rezago.",
+    "Lo central: los gastos corriente y de capital, y la proporción del gasto de capital en el total, no son significativos. Para estos datos, el aumento del gasto no cambia la decisión del votante. Sí aparecen con t mayores que uno, aunque no significativos al 5%, la dependencia fiscal (coeficientes de 19,6 a 25,2, con t de 1,40 a 1,87) y la coincidencia con el presidente (3,46 a 4,09, con t de 1,65 a 1,75). Las autoras sugieren que el votante mira las restricciones financieras y políticas del gobernador como señal de lo que podrá lograr en el mandato siguiente: quien consiguió más transferencias de la Nación o tiene el apoyo del presidente promete más."
+   ]
+  },
+  {
+   "t": "Conclusión: ciclo sí, manipulación eficaz no probada",
+   "p": [
+    "Hay evidencia de ciclos presupuestarios políticos en el gasto total y en sus dos componentes económicos, con el gasto de capital como el más sensible a la cercanía de las elecciones, al revés de lo que predice Rogoff. No hay evidencia de ciclos en los rubros por finalidad, salvo administración gubernamental y servicios sociales, aunque las autoras no los descartan porque la muestra es corta y sospechan discrecionalidad en cómo cada provincia imputa sus erogaciones. Y como el voto no responde de forma significativa al gasto, no pueden afirmar que la manipulación sea efectiva: el electorado ni premia ni castiga, con certeza estadística, la expansión preelectoral."
+   ]
+  },
+  {
+   "t": "Qué mirar con cuidado",
+   "p": [
+    "Lectura propia: el trabajo interpreta la prueba de autocorrelación de segundo orden de Arellano y Bond al revés de su uso habitual. En la nota 54 dice que la hipótesis nula es que existe autocorrelación y que un valor p chico indica estimadores más consistentes; en la formulación estándar la nula es la ausencia de autocorrelación de segundo orden, y rechazarla invalida los instrumentos. Con esa lectura, los valores p del gasto total, entre 0,0108 y 0,0441, serían una señal de alarma y no de consistencia, y los del gasto corriente y de capital, en torno a 0,06 a 0,16, resultarían más tranquilizadores.",
+    "Lectura propia: con el gasto en logaritmos, un coeficiente de 0,07 equivale aproximadamente a un gasto 7% mayor en el año electoral, y uno de 0,16 en el gasto de capital a cerca de 17%, que no es poco para un rubro de un año. El texto describe el efecto de capital como de entre 15 y 20%, pero la tabla muestra coeficientes de 0,15 a 0,17.",
+    "Lectura propia: la segunda regresión tiene pocos grados de libertad, mide la ventaja del incumbente con el partido y no con la persona, y no controla por variables políticas como el voto cautivo, algo que las propias autoras reconocen. La ausencia de efecto del gasto sobre el voto puede reflejar falta de potencia más que indiferencia del votante."
+   ]
+  }
+ ],
+ "claves": [
+  "Manipulación electoral del gasto exige dos cosas: que el gobernante use el gasto para agradar y que el voto responda a ese gasto.",
+  "Panel de provincias argentinas, 1983-2002 (1991-2002 para los rubros por finalidad), estimado por GMM de Arellano y Bond en primeras diferencias.",
+  "El gasto total sube en los años electorales: coeficiente de 0,067 a 0,075, significativo pero chico según las autoras.",
+  "El gasto de capital es más sensible que el corriente (0,15-0,17 contra 0,05-0,055), al revés de lo que predice Rogoff.",
+  "Explicación de las autoras: en las cuentas provinciales el gasto de capital contiene más erogaciones visibles, como obras.",
+  "Por finalidad, solo administración gubernamental y servicios sociales muestran ciclo significativo.",
+  "En la regresión de votos, el gasto no es significativo: no se puede afirmar que el votante premie o castigue la expansión preelectoral.",
+  "Lectura propia: la prueba de autocorrelación de segundo orden se interpreta al revés de lo habitual, lo que debilita la validez de los instrumentos en el gasto total."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Qué dos elementos exigen las autoras para hablar de manipulación electoral del gasto?",
+    "en": "What two elements do the authors require to speak of electoral manipulation of spending?"
+   },
+   "op": {
+    "es": [
+     "Déficit fiscal y endeudamiento antes de votar",
+     "Que el incumbente use una herramienta para agradar al electorado y que el voto sea sensible a esa herramienta",
+     "Que el gasto total suba y que el gobernador sea reelecto",
+     "Que haya democracia ininterrumpida y alternancia de partidos"
+    ],
+    "en": [
+     "A fiscal deficit and borrowing before the vote",
+     "That the incumbent uses a tool to please the electorate and that the vote is sensitive to that tool",
+     "That total spending rises and the governor is re-elected",
+     "Uninterrupted democracy and party alternation"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Por eso el trabajo tiene dos etapas: buscar ciclos en el gasto y luego medir si los votos responden a él.",
+    "en": "That is why the paper has two stages: looking for cycles in spending and then measuring whether votes respond to it."
+   },
+   "id": "fisc-ecopol-06-q1"
+  },
+  {
+   "q": {
+    "es": "En el modelo de Rogoff, ¿qué gasto debería subir antes de las elecciones?",
+    "en": "In Rogoff's model, which spending should rise before elections?"
+   },
+   "op": {
+    "es": [
+     "El de inversión, porque dura más",
+     "El servicio de la deuda",
+     "El visible para el votante, que las autoras asocian con el gasto corriente",
+     "Ninguno: el modelo predice ciclos solo en la inflación"
+    ],
+    "en": [
+     "Investment, because it lasts longer",
+     "Debt service",
+     "Spending visible to voters, which the authors associate with current spending",
+     "None: the model predicts cycles only in inflation"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El gasto no visible, la inversión, rinde frutos recién en el período siguiente, así que no sirve como señal de competencia antes de votar.",
+    "en": "Non-visible spending, investment, pays off only in the next period, so it does not work as a signal of competence before the vote."
+   },
+   "id": "fisc-ecopol-06-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué supone el modelo de Eslava y Drazen sobre el margen de maniobra del gobernante?",
+    "en": "What does the Eslava and Drazen model assume about the ruler's room for manoeuvre?"
+   },
+   "op": {
+    "es": [
+     "Que solo puede cambiar la composición del gasto, porque los votantes son adversos al déficit",
+     "Que puede elevar libremente el gasto total",
+     "Que controla la política monetaria",
+     "Que los votantes no observan el gasto"
+    ],
+    "en": [
+     "That it can only change the composition of spending, because voters dislike deficits",
+     "That it can freely raise total spending",
+     "That it controls monetary policy",
+     "That voters do not observe spending"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Atraer votos con un rubro exige recortar otro; qué rubros son preferidos se define ex post con los datos.",
+    "en": "Attracting votes with one item requires cutting another; which items are preferred is defined ex post with the data."
+   },
+   "id": "fisc-ecopol-06-q3"
+  },
+  {
+   "q": {
+    "es": "¿Por qué la ecuación del gasto se estima en diferencias con GMM de Arellano y Bond?",
+    "en": "Why is the spending equation estimated in differences with Arellano-Bond GMM?"
+   },
+   "op": {
+    "es": [
+     "Porque el gasto no tiene tendencia",
+     "Porque así se puede usar R² como medida de ajuste",
+     "Porque las elecciones son endógenas al gasto",
+     "Porque diferenciar elimina el efecto fijo provincial, pero el error diferenciado queda correlacionado con el rezago del gasto y hay que instrumentarlo"
+    ],
+    "en": [
+     "Because spending has no trend",
+     "Because that allows R² as a fit measure",
+     "Because elections are endogenous to spending",
+     "Because differencing removes the provincial fixed effect, but the differenced error is correlated with lagged spending and must be instrumented"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Los niveles rezagados dos y tres períodos sirven como instrumentos de las diferencias.",
+    "en": "Levels lagged two and three periods serve as instruments for the differences."
+   },
+   "id": "fisc-ecopol-06-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué muestra el cociente entre gasto corriente y de capital en los años electorales?",
+    "en": "What does the ratio of current to capital spending show in election years?"
+   },
+   "op": {
+    "es": [
+     "Sube, porque el gasto corriente es el más visible",
+     "Baja (coeficiente de −0,084 a −0,109): el gasto de capital es más sensible a las elecciones",
+     "No cambia",
+     "Solo cambia en las provincias del partido del presidente"
+    ],
+    "en": [
+     "It rises, because current spending is the most visible",
+     "It falls (coefficient −0.084 to −0.109): capital spending is more sensitive to elections",
+     "It does not change",
+     "It changes only in provinces of the president's party"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Es lo contrario de la predicción de Rogoff; las autoras lo atribuyen a que el gasto de capital provincial contiene más erogaciones visibles.",
+    "en": "This is the opposite of Rogoff's prediction; the authors attribute it to provincial capital spending containing more visible outlays."
+   },
+   "id": "fisc-ecopol-06-q5"
+  },
+  {
+   "q": {
+    "es": "¿Qué signo tiene la coincidencia partidaria con el presidente en la ecuación del gasto total y cómo lo interpretan?",
+    "en": "What sign does party match with the president have in the total spending equation and how is it interpreted?"
+   },
+   "op": {
+    "es": [
+     "Positivo: los aliados reciben más fondos y gastan más",
+     "Nulo: no hay relación",
+     "Negativo: con el apoyo de la Nación el gobernador necesita manipular menos",
+     "Positivo solo en años no electorales"
+    ],
+    "en": [
+     "Positive: allies get more funds and spend more",
+     "Zero: no relation",
+     "Negative: with national support the governor needs to manipulate less",
+     "Positive only in non-election years"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El coeficiente ronda −0,05 y es significativo en las especificaciones en que aparece.",
+    "en": "The coefficient is around −0.05 and significant in the specifications where it appears."
+   },
+   "id": "fisc-ecopol-06-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué encuentran en la regresión de votos sobre el gasto?",
+    "en": "What do they find in the regression of votes on spending?"
+   },
+   "op": {
+    "es": [
+     "Que el gasto de capital suma muchos votos",
+     "Que el gasto corriente resta votos",
+     "Que el desempleo explica casi todo el voto",
+     "Que el gasto no es significativo, con R² de 0,25 a 0,32: no se puede afirmar que el votante premie o castigue"
+    ],
+    "en": [
+     "That capital spending adds many votes",
+     "That current spending costs votes",
+     "That unemployment explains almost all of the vote",
+     "That spending is not significant, with R² of 0.25 to 0.32: it cannot be said that voters reward or punish it"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Solo la dependencia fiscal y la coincidencia con el presidente muestran t mayores que uno, sin llegar a ser significativos al 5%.",
+    "en": "Only fiscal dependence and match with the president show t-statistics above one, without being significant at 5%."
+   },
+   "id": "fisc-ecopol-06-q7"
+  },
+  {
+   "q": {
+    "es": "Lectura propia: ¿por qué preocupa la interpretación de la prueba de autocorrelación de segundo orden?",
+    "en": "Own reading: why is the interpretation of the second-order autocorrelation test a concern?"
+   },
+   "op": {
+    "es": [
+     "Porque en la prueba estándar la nula es la ausencia de autocorrelación de segundo orden, y rechazarla, como pasa en el gasto total, invalida los instrumentos",
+     "Porque la prueba solo sirve con datos de corte transversal",
+     "Porque no se informó ningún valor p",
+     "Porque la prueba mide la heterocedasticidad"
+    ],
+    "en": [
+     "Because in the standard test the null is no second-order autocorrelation, and rejecting it, as happens for total spending, invalidates the instruments",
+     "Because the test only works with cross-section data",
+     "Because no p-value was reported",
+     "Because the test measures heteroskedasticity"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El trabajo lee los valores p chicos (0,0108 a 0,0441 en el gasto total) como señal de consistencia; con la lectura estándar serían una alarma.",
+    "en": "The paper reads small p-values (0.0108 to 0.0441 for total spending) as a sign of consistency; under the standard reading they would be a warning."
+   },
+   "id": "fisc-ecopol-06-q8"
+  }
+ ],
+ "palabras": 2093,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Suben los gobernadores argentinos el gasto antes de las elecciones?",
+    "en": "Do Argentine governors raise spending before elections?"
+   },
+   "a": {
+    "es": "Sí, pero poco: entre 1983 y 2002 el gasto total provincial fue alrededor de 7% mayor en los años electorales, y el de capital cerca de 15 a 17%. Alvarez y Delgado Cordomí (2006).",
+    "en": "Yes, but modestly: between 1983 and 2002 total provincial spending was about 7% higher in election years, and capital spending about 15 to 17%. Alvarez and Delgado Cordomí (2006)."
+   },
+   "id": "fisc-ecopol-06-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es un ciclo presupuestario político?",
+    "en": "What is a political budget cycle?"
+   },
+   "a": {
+    "es": "Un aumento sistemático del gasto, o de algunos de sus rubros, en los períodos preelectorales. Puede darse en la composición sin que se mueva el total. Alvarez y Delgado Cordomí, siguiendo a Rogoff y a Eslava y Drazen.",
+    "en": "A systematic increase in spending, or in some of its items, in pre-election periods. It can occur in the composition without the total moving. Alvarez and Delgado Cordomí, following Rogoff and Eslava and Drazen."
+   },
+   "id": "fisc-ecopol-06-t2"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Por qué un gobernante racional aumentaría el gasto visible antes de votar?",
+    "en": "Why would a rational ruler raise visible spending before the vote?"
+   },
+   "a": {
+    "es": "Porque con información imperfecta sobre su competencia, el gasto visible funciona como señal de que administra bien; la inversión rinde después y no sirve como señal. Modelo de Rogoff, aplicado por Alvarez y Delgado Cordomí.",
+    "en": "Because with imperfect information about competence, visible spending works as a signal of good management; investment pays off later and is no use as a signal. Rogoff's model, applied by Alvarez and Delgado Cordomí."
+   },
+   "id": "fisc-ecopol-06-t3"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se estima el efecto de las elecciones sobre el gasto con un panel de provincias?",
+    "en": "How is the effect of elections on spending estimated with a panel of provinces?"
+   },
+   "a": {
+    "es": "Con una ecuación autorregresiva del logaritmo del gasto y una variable de año electoral, estimada en primeras diferencias por GMM de Arellano y Bond con niveles rezagados como instrumentos. Alvarez y Delgado Cordomí (2006).",
+    "en": "With an autoregressive equation for log spending and an election-year dummy, estimated in first differences by Arellano-Bond GMM with lagged levels as instruments. Alvarez and Delgado Cordomí (2006)."
+   },
+   "id": "fisc-ecopol-06-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué tipo de gasto es más sensible a las elecciones en las provincias argentinas?",
+    "en": "Which type of spending is most sensitive to elections in Argentine provinces?"
+   },
+   "a": {
+    "es": "El de capital: el cociente entre gasto corriente y de capital cae en los años electorales, al revés de lo que predice Rogoff. Las autoras lo atribuyen a que la obra pública es visible. Alvarez y Delgado Cordomí (2006).",
+    "en": "Capital spending: the current-to-capital ratio falls in election years, the opposite of Rogoff's prediction. The authors attribute it to public works being visible. Alvarez and Delgado Cordomí (2006)."
+   },
+   "id": "fisc-ecopol-06-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Premian los votantes provinciales el gasto preelectoral?",
+    "en": "Do provincial voters reward pre-election spending?"
+   },
+   "a": {
+    "es": "No se puede afirmar: en la regresión de votos, el gasto corriente y el de capital no son significativos. Hay ciclo, pero no se prueba que la manipulación sea eficaz. Alvarez y Delgado Cordomí (2006).",
+    "en": "It cannot be said: in the vote regression, current and capital spending are not significant. There is a cycle, but manipulation is not shown to work. Alvarez and Delgado Cordomí (2006)."
+   },
+   "id": "fisc-ecopol-06-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué limita la evidencia sobre ciclos en los rubros por finalidad y función?",
+    "en": "What limits the evidence on cycles in functional spending items?"
+   },
+   "a": {
+    "es": "La serie homogénea empieza recién en 1991, lo que achica el panel, y cada provincia puede imputar sus erogaciones con discrecionalidad. Solo administración gubernamental y servicios sociales muestran ciclo. Alvarez y Delgado Cordomí (2006).",
+    "en": "The homogeneous series starts only in 1991, shrinking the panel, and each province may assign its outlays with discretion. Only government administration and social services show a cycle. Alvarez and Delgado Cordomí (2006)."
+   },
+   "id": "fisc-ecopol-06-t7"
+  }
+ ]
+}

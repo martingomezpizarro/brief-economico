@@ -1,0 +1,479 @@
+{
+ "id": "fisc-trib-02",
+ "cat": "fisc-trib",
+ "orden": 3,
+ "minutos": 15,
+ "titulo": "Ganancias sin ajuste por inflación: más presión y menos progresividad para los asalariados, 1998-2009",
+ "bajada": "Si los salarios siguen a la inflación pero las deducciones y las escalas del impuesto a las ganancias no, el asalariado paga más con el mismo poder de compra, y los que más pierden en proporción son los de ingresos más bajos.",
+ "fuentes": [
+  1178
+ ],
+ "cita": "M. Capello, S. Alvarez, G. Diarte y M. Cohen Arazi, «Impuesto a las ganancias de personas físicas: aumento de la presión fiscal y pérdida de progresividad en el contexto inflacionario post-convertibilidad para trabajadores en relación de dependencia», IERAL de Fundación Mediterránea y FCE-UNC (sin fecha en el texto; analiza 1998-2009 y comenta las reformas de 2010)",
+ "intro": "Un impuesto a la renta con montos fijos en pesos se vuelve otro impuesto cuando hay inflación. Marcelo Capello, Sebastián Alvarez, Gustavo Diarte y Marcos Cohen Arazi, del IERAL de Fundación Mediterránea y la Universidad Nacional de Córdoba, estudian qué le pasó al impuesto a las ganancias de los trabajadores en relación de dependencia (la cuarta categoría) entre 1998 y 2009. Los salarios se ajustaban por convenio, a veces más de una vez al año; las deducciones personales del artículo 23 se movían cada tanto, por ley; y la escala de alícuotas del artículo 90 estaba congelada desde 2000. El resultado son recategorizaciones implícitas: con el mismo salario real, el contribuyente pasa a tramos más altos y paga más. Los autores lo cuantifican con asalariados tipo y comparan lo que pagaron con lo que habrían pagado si los parámetros se hubieran ajustado por inflación. Concluyen que subió la presión fiscal para igual capacidad contributiva y que el sistema perdió progresividad, porque el golpe proporcional fue mayor en los tramos bajos.",
+ "secciones": [
+  {
+   "t": "Capacidad contributiva y un ajuste que dejó de aplicarse",
+   "p": [
+    "El punto de partida es el principio de capacidad contributiva: el impuesto a las ganancias debe gravar el bienestar económico de cada persona, medido por su ingreso, pero considerando también sus necesidades. Las deducciones personales cumplen ese papel: el mínimo no imponible, las cargas de familia y la deducción especial de la cuarta categoría representan la parte del ingreso que la ley no presume ganancia gravable porque sostiene un nivel mínimo de vida.",
+    "La ley previó el problema. La ley 21.894 incorporó el ajuste por inflación y la 23.260 lo reformó dentro del título VI de la ley de ganancias (ley 20.628), con coeficientes mensuales fijados por la DGI sobre la base del índice de precios al por mayor. La convertibilidad prohibió indexar, la administración tributaria dejó de publicar los coeficientes y en la práctica el régimen se consideró derogado tácitamente o suspendido. Con precios estables eso no importaba. Tras la devaluación de 2002 sí: los parámetros siguieron actualizándose solo por cambios espasmódicos de la ley, como antes de julio de 2010, cuando la modificación previa databa de 2008. Los autores advierten además que, para personas, el IPC sería un índice más adecuado que el mayorista."
+   ]
+  },
+  {
+   "t": "Cómo se liquida el impuesto",
+   "eq": [
+    "\\mathit{GNSI} = \\mathit{GB} - \\mathit{DG} - \\mathit{DP}",
+    "\\mathit{IG} = F_j + a_j\\,(\\mathit{GNSI} - L_j), \\qquad L_j \\le \\mathit{GNSI} < L_{j+1}",
+    "\\mathit{TE} = \\frac{\\mathit{IG}}{W}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Notación de lectura propia: el trabajo describe la liquidación en palabras y en un esquema, sin escribir la ecuación.",
+      "en": "Own-reading notation: the paper describes the assessment in words and in a diagram, without writing the equation."
+     },
+     {
+      "es": "\\(\\mathit{GNSI}\\): ganancia neta sujeta a impuesto, la base imponible, en pesos por año.",
+      "en": "\\(\\mathit{GNSI}\\): net income subject to tax, the tax base, in pesos per year."
+     },
+     {
+      "es": "\\(\\mathit{GB}\\): ganancia bruta del trabajador: salario bruto y demás remuneraciones laborales.",
+      "en": "\\(\\mathit{GB}\\): the worker's gross income: gross wage and other labor earnings."
+     },
+     {
+      "es": "\\(\\mathit{DG}\\): deducciones generales: aportes personales, seguros de vida, servicio doméstico y otras que indica la ley.",
+      "en": "\\(\\mathit{DG}\\): general deductions: personal social security contributions, life insurance, domestic service and others set by law."
+     },
+     {
+      "es": "\\(\\mathit{DP}\\): deducciones personales del artículo 23: ganancia no imponible, cónyuge, hijos y deducción especial de la cuarta categoría; montos fijos en pesos, los que la inflación erosiona.",
+      "en": "\\(\\mathit{DP}\\): personal deductions under article 23: non-taxable income, spouse, children and the special fourth-category deduction; fixed peso amounts, which inflation erodes."
+     }
+    ],
+    [
+     {
+      "es": "Notación de lectura propia, a partir de la nota 1 del trabajo: se suma al importe fijo de la categoría la alícuota aplicada sobre el excedente del límite inferior del tramo.",
+      "en": "Own-reading notation, based on footnote 1 of the paper: the bracket's fixed amount plus the rate applied to the excess over the bracket's lower limit."
+     },
+     {
+      "es": "\\(\\mathit{IG}\\): impuesto a las ganancias a pagar en el año, en pesos.",
+      "en": "\\(\\mathit{IG}\\): income tax payable in the year, in pesos."
+     },
+     {
+      "es": "\\(j\\): tramo de la escala del artículo 90 (siete desde 2000, del 9% al 35%; ocho en 1998-1999, con el primero al 6%).",
+      "en": "\\(j\\): bracket of the article 90 schedule (seven since 2000, from 9% to 35%; eight in 1998-1999, with the first at 6%)."
+     },
+     {
+      "es": "\\(L_j\\) y \\(L_{j+1}\\): límites inferior y superior del tramo \\(j\\), en pesos nominales, congelados desde 2000.",
+      "en": "\\(L_j\\) and \\(L_{j+1}\\): lower and upper limits of bracket \\(j\\), in nominal pesos, frozen since 2000."
+     },
+     {
+      "es": "\\(F_j\\): importe fijo acumulado por los tramos anteriores; \\(a_j\\): alícuota marginal del tramo \\(j\\).",
+      "en": "\\(F_j\\): fixed amount accumulated over lower brackets; \\(a_j\\): marginal rate of bracket \\(j\\)."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\mathit{TE}\\): tasa efectiva de ganancias, la carga que realmente soporta el trabajador.",
+      "en": "\\(\\mathit{TE}\\): effective income tax rate, the burden the worker actually bears."
+     },
+     {
+      "es": "\\(W\\): salario bruto anual del trabajador, en pesos.",
+      "en": "\\(W\\): the worker's annual gross wage, in pesos."
+     }
+    ]
+   ],
+   "p": [
+    "El impuesto se retiene en la fuente: el empleador, como agente de retención, lo descuenta mensualmente del salario. De la ganancia bruta se restan las deducciones generales y luego las personales; lo que queda es la base imponible, que se ubica en un tramo de la escala para aplicar la alícuota marginal sobre el excedente. Hay dos parámetros fijados en pesos que la inflación erosiona: las deducciones personales y los límites de los tramos. Si los salarios nominales suben con los precios y esos parámetros no, la base imponible crece más que el salario y además salta de tramo.",
+    "Para el análisis toman asalariados tipo, solteros sin hijos o casados con dos hijos, con salarios que son múltiplos del salario promedio de los trabajadores formales de la EPH (807 pesos mensuales en 1998 y 2.528 en 2009), o con ganancias en el punto medio de cada tramo de la escala de 1998, y ajustan su salario por inflación para mantener constante su poder de compra. Comparan lo que pagaron según la ley vigente cada año con lo que habrían pagado si las deducciones y las escalas se hubieran ajustado por inflación."
+   ]
+  },
+  {
+   "t": "Deducciones que corren detrás de los precios",
+   "p": [
+    "Entre 1998 y 2009 la inflación acumulada fue de 206,5%. Los topes de las deducciones se ajustaron de forma muy dispar: la ganancia no imponible pasó de 4.800 a 9.000 pesos anuales (87,5%); las deducciones por cónyuge, de 2.400 a 10.000, y por hijo, de 1.200 a 5.000 (316,7% ambas); y la deducción especial de la cuarta categoría, de 18.000 a 43.200 (140%). Para un casado con dos hijos el total deducible subió de 27.600 a 72.200 pesos, 161,6%, unos 45 puntos por debajo de la inflación; para un soltero, de 22.800 a 52.200, apenas 128,9%, porque no le tocan los dos conceptos que más subieron.",
+    "La comparación punta a punta oculta la dinámica. Las deducciones fueron siempre detrás de los precios; las modificaciones de 2007 y 2008 las pusieron en línea con la inflación acumulada hasta entonces, pero antes y después hubo rezagos persistentes. Sin los cambios de la Resolución General 2.866 de AFIP y con una inflación supuesta de 20% para 2010, la brecha habría llegado a 106 puntos porcentuales para el casado con dos hijos y a 140 para el soltero. Los ajustes favorecieron más a los empleados con familia que a los solteros.",
+    "La consecuencia más visible es que baja, en términos reales, el salario mínimo que paga ganancias. Entre 2002 y 2005, salarios con un poder de compra 40% inferior al mínimo que pagaba en 1998 empezaron a pagar el impuesto: trabajadores con menor capacidad contributiva quedaron alcanzados. En los primeros meses de 2010 el piso era de 6.700 pesos brutos mensuales para el casado con dos hijos y de 4.845 para el soltero. Medido contra el salario formal promedio, el mínimo que paga ganancias pasó de 3,2 veces ese promedio en 1998 a 2 veces en 2009, y en 2005 ya tributaba un trabajador que ganaba 50% más que el promedio."
+   ]
+  },
+  {
+   "t": "Escalas congeladas: recategorizaciones implícitas",
+   "eq": [
+    "\\text{suba relativa de la alícuota} = \\frac{a_{\\text{nuevo}} - a_{\\text{inicial}}}{a_{\\text{inicial}}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Notación de lectura propia: el trabajo calcula este cociente en el texto y en el gráfico 4 sin escribir la fórmula.",
+      "en": "Own-reading notation: the paper computes this ratio in the text and in chart 4 without writing the formula."
+     },
+     {
+      "es": "\\(a_{\\text{inicial}}\\): alícuota marginal del tramo que ocupaba el contribuyente en 2000.",
+      "en": "\\(a_{\\text{inicial}}\\): marginal rate of the bracket the taxpayer occupied in 2000."
+     },
+     {
+      "es": "\\(a_{\\text{nuevo}}\\): alícuota del tramo al que llega en 2010 con el mismo ingreso real, solo porque su ingreso nominal subió con la inflación.",
+      "en": "\\(a_{\\text{nuevo}}\\): rate of the bracket reached in 2010 with the same real income, only because nominal income rose with inflation."
+     }
+    ]
+   ],
+   "p": [
+    "La escala del artículo 90 va del 9% para ganancias netas de hasta 10.000 pesos anuales al 35% para las que superan 120.000, y no se modificó desde 2000. Con la inflación, un contribuyente con ganancia real constante sube de tramo: es una recategorización implícita. El efecto es menos progresivo porque los tramos altos tienen poco o ningún lugar adonde subir: quien ya está en el último sigue pagando 35%.",
+    "Para mostrarlo, los autores toman un contribuyente en el punto medio de cada tramo en 2000, ajustan su renta por la inflación hasta 2010 y miran dónde queda. Los del tercer y cuarto tramo suben tres escalones, los del quinto dos, los del sexto uno y los del séptimo ninguno. En proporción, el golpe es mayor abajo. Pasar del segundo al cuarto tramo lleva la alícuota de 14% a 23%, una suba que el texto cifra en 60%; pasar del quinto al séptimo, de 27% a 35%, es una suba de 29,6%; el sexto tramo sufre un aumento de apenas 13% y el séptimo, ninguno. Aunque los tramos altos sigan con alícuotas mayores, el sistema pierde progresividad."
+   ]
+  },
+  {
+   "t": "Cuánto subió la tasa efectiva y por qué",
+   "p": [
+    "Con salarios iguales a varios múltiplos del promedio formal, y para solteros sin hijos, el trabajo compara 1998, 2009 con la ley vigente y 2009 con los parámetros ajustados. Quien ganaba 3 veces el promedio pagaba una tasa efectiva de 0,6% en 1998 (primer tramo); en 2009 pagó 4,2% (tercer tramo), cuando con ajuste habría pagado 1,1% y seguido en el primero: la tasa efectiva fue 284,3% mayor que con ajuste. Para 4 veces el promedio, 1,9% en 1998, 8,4% en 2009 (cuarto tramo) contra 3,3% con ajuste (segundo), una diferencia de 153,3%. Para 5 veces, 3,2%, 12,2% (sexto tramo) contra 5,9% (tercero), 107,6%. Quien ganaba 2,5 veces el promedio no pagaba en 1998, pagó 2,1% en 2009 y no habría pagado nada con ajuste. Las diferencias decrecen con el ingreso.",
+    "El caso del soltero con 3 salarios promedio permite separar las causas. De su tasa efectiva de 4,2% en 2009, tres cuartas partes (3,1 puntos) se deben a las recategorizaciones por falta de ajuste y el cuarto restante (1,1 puntos) a la suba de su ganancia real. En promedio del período, el 64% de la carga efectiva vino de los retrasos y solo el 36% de la evolución real. Sin el efecto inflacionario, su tasa efectiva habría rondado el 1%, entre 0,6% y 1,8%, y cero en 2002 y 2003; la real promedió 3%, con máximos de 5,3% en 2005 y 2006. Es una carga tres veces mayor que la que habría soportado con parámetros ajustados.",
+    "El caso de 2002 y 2003 es el más claro. El salario real de ese trabajador estaba 15% por debajo del de 1998 y, con parámetros ajustados, no habría pagado ganancias. Sin embargo tributó con alícuotas legales de 14% y 9%, contra el 6% de 1998, y soportó tasas efectivas de 2,8% y 2,2%. En 2009 su alícuota legal fue de 19% (tercer tramo) contra el 9% del primero que le habría correspondido; 90% de esa suba se explica por el retraso de las deducciones personales y 10% por la escala congelada. En pesos, pagó 4.128 contra 1.074: de la diferencia, 97% se debe a las deducciones y 3% a las escalas, y equivale al 40% de su salario bruto mensual. La desactualización de la «tablita de Machinea», que recortaba deducciones a salarios altos (desde 3.600 pesos brutos mensuales en 2000 y desde 8.200 en 2008, año en que se derogó), pesó poco en este caso, salvo en 2005 y 2006."
+   ]
+  },
+  {
+   "t": "Por tramo: quién pierde más pesos y quién más en proporción",
+   "eq": [
+    "\\varepsilon_{IG,W} = \\frac{\\%\\Delta \\mathit{IG}}{\\%\\Delta W}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\varepsilon_{IG,W}\\): elasticidad impuesto-ingreso: cuánto sube porcentualmente el pago de ganancias por cada 1% de aumento del salario.",
+      "en": "\\(\\varepsilon_{IG,W}\\): tax-income elasticity: by how much the income tax payment rises in percent for each 1% wage increase."
+     },
+     {
+      "es": "\\(\\%\\Delta \\mathit{IG}\\): variación porcentual del impuesto pagado; \\(\\%\\Delta W\\): variación porcentual del salario bruto.",
+      "en": "\\(\\%\\Delta \\mathit{IG}\\): percentage change in tax paid; \\(\\%\\Delta W\\): percentage change in the gross wage."
+     },
+     {
+      "es": "Una elasticidad mayor que 1 indica un impuesto progresivo respecto del ingreso nominal; el trabajo la promedia para 1998-2009 en cada tramo.",
+      "en": "An elasticity above 1 indicates a tax that is progressive with respect to nominal income; the paper averages it over 1998-2009 for each bracket."
+     }
+    ]
+   ],
+   "p": [
+    "Repitiendo el ejercicio para solteros ubicados en el punto medio de cada tramo de 1998, con salario real constante, todos pagaron mucho más que con ajuste. Medido en salarios brutos mensuales perdidos en el acumulado 1998-2009, el primer tramo perdió 3, el segundo 6, el tercero, cuarto, quinto y sexto 7 cada uno, y el séptimo 5. En pesos, los tramos altos perdieron más. Pero en proporción el golpe fue mayor abajo: el primer tramo pagó 178,7% más que con ajuste, casi el triple; el segundo 125%; el tercero 81,4%; y así hasta el sexto, con 27,8%, y el séptimo, con 19,7%.",
+    "La elasticidad impuesto-ingreso cuenta lo mismo. Para el promedio del período, cada 1% de aumento salarial elevó el pago de ganancias 3,6% en el primer tramo y 2% en el último, con valores intermedios decrecientes (3,3; 3,1; 2,6; 2,3; 2,1). La suba impositiva por punto de ingreso fue en el primer tramo casi el doble que en el último."
+   ]
+  },
+  {
+   "t": "Conclusión: el problema de fondo es la escala",
+   "p": [
+    "Los autores concluyen que la mayor presión fiscal para igual capacidad contributiva real y la pérdida de progresividad son los dos grandes problemas del impuesto en el período, y que la presión real estuvo siempre por encima de la de 1998. Proponen debatir un sistema de reajuste anual por inflación. Las reformas de 2010 alivian la carga en el corto plazo, pero no ajustan las escalas. Aunque las deducciones son las que más empujan los saltos de tramo, la pérdida de progresividad depende en última instancia de la escala: aun con deducciones indexadas, el ingreso nominal seguirá empujando a los contribuyentes hacia tramos más altos, y tanto más rápido cuanto mayor sea la inflación."
+   ]
+  },
+  {
+   "t": "Qué mirar con cuidado",
+   "p": [
+    "Lectura propia: el trabajo es un ejercicio de simulación con contribuyentes tipo y salarios ajustados exactamente por inflación, no una estimación con datos de declaraciones juradas. Muestra el mecanismo con claridad, pero no dice cuántos asalariados estaban en cada situación ni cuánto recaudó el fisco de más.",
+    "Lectura propia: hay algunas cifras que no cierran. La suba de 14% a 23% es de 64%, no de 60%; el total deducible del casado con dos hijos subió 44.600 pesos (de 27.600 a 72.200), no 46.600; y el resumen habla de salarios perdidos acumulados en 10 años mientras el cuerpo dice 12. Ninguna cambia la conclusión.",
+    "Lectura propia: que el efecto relativo sea mayor en los tramos bajos no implica que la desactualización perjudique más a los pobres en general: los asalariados que pagan ganancias están, como muestra el propio trabajo, por encima del doble del salario formal promedio. La pérdida de progresividad ocurre dentro del grupo de contribuyentes."
+   ]
+  }
+ ],
+ "claves": [
+  "Con salarios indexados por convenio y parámetros del impuesto fijos en pesos, la inflación produce recategorizaciones implícitas: se paga más con el mismo salario real.",
+  "El ajuste por inflación de la ley de ganancias quedó sin aplicación con la convertibilidad y no se retomó tras 2002; la escala del artículo 90 estaba congelada desde 2000.",
+  "Con inflación de 206,5% entre 1998 y 2009, las deducciones del soltero subieron 128,9% y las del casado con dos hijos 161,6%.",
+  "El mínimo que paga ganancias bajó de 3,2 a 2 veces el salario formal promedio entre 1998 y 2009.",
+  "Un soltero con 3 salarios promedio pasó de una tasa efectiva de 0,6% a 4,2%; con parámetros ajustados habría pagado 1,1%.",
+  "En promedio, el 64% de su carga efectiva se debió a la falta de ajuste, sobre todo de las deducciones personales.",
+  "El golpe relativo decrece con el ingreso: el primer tramo pagó 178,7% más que con ajuste y el séptimo 19,7%; la elasticidad impuesto-ingreso va de 3,6 a 2.",
+  "Aun indexando deducciones, sin ajustar la escala el sistema sigue perdiendo progresividad, más rápido cuanto mayor sea la inflación."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Qué es una recategorización implícita en el impuesto a las ganancias?",
+    "en": "What is an implicit reclassification in the income tax?"
+   },
+   "op": {
+    "es": [
+     "Un cambio de categoría decidido por la AFIP",
+     "El paso a un tramo más alto de la escala solo porque el ingreso nominal subió con la inflación, sin cambio en el ingreso real",
+     "El paso de la cuarta a la tercera categoría",
+     "Una reducción de alícuotas por ley"
+    ],
+    "en": [
+     "A category change decided by AFIP",
+     "Moving to a higher bracket only because nominal income rose with inflation, with no change in real income",
+     "Moving from the fourth to the third category",
+     "A statutory cut in rates"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Ocurre cuando los límites de los tramos y las deducciones están fijos en pesos y los salarios siguen a los precios.",
+    "en": "It happens when bracket limits and deductions are fixed in pesos and wages follow prices."
+   },
+   "id": "fisc-trib-02-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué dejó de aplicarse el ajuste por inflación previsto en el título VI de la ley de ganancias?",
+    "en": "Why did the inflation adjustment in Title VI of the income tax law stop being applied?"
+   },
+   "op": {
+    "es": [
+     "Porque la Corte lo declaró inconstitucional",
+     "Porque el Congreso lo derogó en 2002",
+     "Porque la ley de convertibilidad prohibió indexar y la administración tributaria dejó de publicar los coeficientes",
+     "Porque el IPC dejó de publicarse"
+    ],
+    "en": [
+     "Because the Supreme Court struck it down",
+     "Because Congress repealed it in 2002",
+     "Because the convertibility law banned indexation and the tax administration stopped publishing the coefficients",
+     "Because the CPI stopped being published"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "En la práctica se consideró derogado tácitamente o suspendido, y tras 2002 los parámetros solo se cambiaron por ley, de a saltos.",
+    "en": "In practice it was considered tacitly repealed or suspended, and after 2002 parameters were changed only by law, in jumps."
+   },
+   "id": "fisc-trib-02-q2"
+  },
+  {
+   "q": {
+    "es": "Entre 1998 y 2009, con una inflación de 206,5%, ¿cuánto subieron las deducciones totales del soltero?",
+    "en": "Between 1998 and 2009, with inflation of 206.5%, how much did a single worker's total deductions rise?"
+   },
+   "op": {
+    "es": [
+     "128,9%",
+     "206,5%",
+     "316,7%",
+     "87,5%"
+    ],
+    "en": [
+     "128.9%",
+     "206.5%",
+     "316.7%",
+     "87.5%"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Pasaron de 22.800 a 52.200 pesos; el soltero no recibe las deducciones por cónyuge e hijos, que fueron las que más subieron (316,7%).",
+    "en": "They went from 22,800 to 52,200 pesos; single workers do not get the spouse and children deductions, which rose most (316.7%)."
+   },
+   "id": "fisc-trib-02-q3"
+  },
+  {
+   "q": {
+    "es": "¿Por qué la escala congelada resta progresividad al sistema?",
+    "en": "Why does a frozen schedule reduce the system's progressivity?"
+   },
+   "op": {
+    "es": [
+     "Porque baja la alícuota máxima",
+     "Porque exime a los tramos bajos",
+     "Porque solo afecta a los casados",
+     "Porque los tramos bajos tienen muchos escalones para subir y su alícuota sube mucho en proporción, mientras el último tramo ya está al 35%"
+    ],
+    "en": [
+     "Because it lowers the top rate",
+     "Because it exempts low brackets",
+     "Because it only affects married workers",
+     "Because low brackets have many steps to climb and their rate rises a lot proportionally, while the top bracket is already at 35%"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Entre 2000 y 2010 el sexto tramo sufre una suba de alícuota de 13% y el séptimo ninguna, contra saltos de tres tramos en el tercero y cuarto.",
+    "en": "Between 2000 and 2010 the sixth bracket sees a 13% rate increase and the seventh none, against three-bracket jumps for the third and fourth."
+   },
+   "id": "fisc-trib-02-q4"
+  },
+  {
+   "q": {
+    "es": "Para un soltero con 3 salarios formales promedio, ¿qué parte de su tasa efectiva de 4,2% en 2009 se debió a la falta de ajuste?",
+    "en": "For a single worker earning 3 average formal wages, what part of the 4.2% effective rate in 2009 was due to the lack of adjustment?"
+   },
+   "op": {
+    "es": [
+     "Nada: todo fue suba real",
+     "Tres cuartas partes, 3,1 puntos; el resto, 1,1 puntos, correspondió a la suba de su ganancia real",
+     "La mitad",
+     "Un 10%"
+    ],
+    "en": [
+     "None: it was all real growth",
+     "Three quarters, 3.1 points; the rest, 1.1 points, was due to his real income growth",
+     "Half",
+     "About 10%"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Con parámetros ajustados habría pagado 1,1% y seguido en el primer tramo; en el promedio del período, el 64% de la carga se debió a los retrasos.",
+    "en": "With adjusted parameters he would have paid 1.1% and stayed in the first bracket; on average over the period, 64% of the burden came from the delays."
+   },
+   "id": "fisc-trib-02-q5"
+  },
+  {
+   "q": {
+    "es": "¿Qué pasó en 2002 y 2003 con ese mismo contribuyente?",
+    "en": "What happened in 2002 and 2003 to that same taxpayer?"
+   },
+   "op": {
+    "es": [
+     "Quedó exento por la devaluación",
+     "Pagó lo mismo que en 1998",
+     "Con un salario real 15% menor que en 1998, que con ajuste lo habría eximido, tributó con alícuotas de 14% y 9% contra 6% en 1998",
+     "Recibió un reintegro de la AFIP"
+    ],
+    "en": [
+     "He was exempted because of the devaluation",
+     "He paid the same as in 1998",
+     "With a real wage 15% below 1998, which with adjustment would have exempted him, he was taxed at 14% and 9% versus 6% in 1998",
+     "He received a refund from AFIP"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Sus tasas efectivas fueron 2,8% y 2,2%: menor capacidad contributiva y mayor presión que en 1998.",
+    "en": "His effective rates were 2.8% and 2.2%: lower ability to pay and higher burden than in 1998."
+   },
+   "id": "fisc-trib-02-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué muestra la elasticidad impuesto-ingreso promedio de 1998-2009 por tramo?",
+    "en": "What does the average 1998-2009 tax-income elasticity by bracket show?"
+   },
+   "op": {
+    "es": [
+     "Que es 3,6 en el primer tramo y 2 en el último: la carga sube más rápido en los tramos bajos",
+     "Que es igual a 1 en todos los tramos",
+     "Que crece con el ingreso",
+     "Que es negativa en el último tramo"
+    ],
+    "en": [
+     "That it is 3.6 in the first bracket and 2 in the top one: the burden rises faster in low brackets",
+     "That it equals 1 in all brackets",
+     "That it rises with income",
+     "That it is negative in the top bracket"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Por cada punto de aumento salarial, la suba impositiva del primer tramo fue casi el doble que la del último.",
+    "en": "For each point of wage increase, the tax increase in the first bracket was almost double that of the top one."
+   },
+   "id": "fisc-trib-02-q7"
+  },
+  {
+   "q": {
+    "es": "Según los autores, ¿por qué las reformas de 2010 no resuelven el problema de fondo?",
+    "en": "According to the authors, why do the 2010 reforms not fix the underlying problem?"
+   },
+   "op": {
+    "es": [
+     "Porque subieron las alícuotas",
+     "Porque eliminaron las deducciones por hijos",
+     "Porque solo se aplicaron a los solteros",
+     "Porque no ajustaron las escalas: aun con deducciones indexadas, la inflación sigue empujando a los contribuyentes a tramos más altos"
+    ],
+    "en": [
+     "Because they raised rates",
+     "Because they eliminated child deductions",
+     "Because they applied only to single workers",
+     "Because they did not adjust the schedule: even with indexed deductions, inflation keeps pushing taxpayers into higher brackets"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Las deducciones explican la mayor parte de los saltos de tramo, pero la pérdida de progresividad depende en última instancia de la escala.",
+    "en": "Deductions explain most bracket jumps, but the loss of progressivity ultimately depends on the schedule."
+   },
+   "id": "fisc-trib-02-q8"
+  }
+ ],
+ "palabras": 1891,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Qué le hace la inflación a un impuesto a la renta con parámetros fijos en pesos?",
+    "en": "What does inflation do to an income tax with parameters fixed in pesos?"
+   },
+   "a": {
+    "es": "Sube la presión fiscal para igual capacidad contributiva y le quita progresividad, porque el golpe proporcional es mayor en los tramos bajos. Capello, Alvarez, Diarte y Cohen Arazi, ganancias de asalariados 1998-2009.",
+    "en": "It raises the tax burden for the same ability to pay and reduces progressivity, because the proportional hit is larger in low brackets. Capello, Alvarez, Diarte and Cohen Arazi, wage earners' income tax 1998-2009."
+   },
+   "id": "fisc-trib-02-t1"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué los asalariados pagan más ganancias con inflación aunque su salario real no cambie?",
+    "en": "Why do wage earners pay more income tax with inflation even if their real wage does not change?"
+   },
+   "a": {
+    "es": "Porque los salarios se ajustan por convenio y las deducciones personales y los tramos de la escala solo por ley y con retraso: la base imponible crece y salta de tramo. Capello, Alvarez, Diarte y Cohen Arazi.",
+    "en": "Because wages adjust through bargaining while personal deductions and brackets adjust only by law and with delay: the tax base grows and jumps brackets. Capello, Alvarez, Diarte and Cohen Arazi."
+   },
+   "id": "fisc-trib-02-t2"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué mide la elasticidad impuesto-ingreso?",
+    "en": "What does the tax-income elasticity measure?"
+   },
+   "a": {
+    "es": "En cuánto sube porcentualmente el impuesto pagado por cada 1% de aumento del ingreso. Entre 1998 y 2009 fue de 3,6 en el primer tramo de ganancias y de 2 en el último. Capello, Alvarez, Diarte y Cohen Arazi.",
+    "en": "By how much tax paid rises in percent for each 1% increase in income. Between 1998 and 2009 it was 3.6 in the first income tax bracket and 2 in the top one. Capello, Alvarez, Diarte and Cohen Arazi."
+   },
+   "id": "fisc-trib-02-t3"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto bajó el umbral a partir del cual los asalariados pagan ganancias, medido contra el salario promedio?",
+    "en": "How much did the threshold at which wage earners pay income tax fall, measured against the average wage?"
+   },
+   "a": {
+    "es": "De 3,2 veces el salario formal promedio en 1998 a 2 veces en 2009; en 2005 ya pagaba quien ganaba 50% más que el promedio. Capello, Alvarez, Diarte y Cohen Arazi.",
+    "en": "From 3.2 times the average formal wage in 1998 to 2 times in 2009; in 2005 someone earning 50% above average was already paying. Capello, Alvarez, Diarte and Cohen Arazi."
+   },
+   "id": "fisc-trib-02-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué parte de la carga de ganancias de un asalariado medio-alto se debió a la falta de ajuste por inflación?",
+    "en": "What part of an upper-middle wage earner's income tax burden was due to the lack of inflation adjustment?"
+   },
+   "a": {
+    "es": "Para un soltero con 3 salarios formales promedio, el 64% en promedio de 1998-2009; su carga fue tres veces la que habría tenido con parámetros ajustados. Capello, Alvarez, Diarte y Cohen Arazi.",
+    "en": "For a single worker earning 3 average formal wages, 64% on average over 1998-2009; his burden was three times what it would have been with adjusted parameters. Capello, Alvarez, Diarte and Cohen Arazi."
+   },
+   "id": "fisc-trib-02-t5"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Alcanza con indexar las deducciones personales para neutralizar la inflación en ganancias?",
+    "en": "Is indexing personal deductions enough to neutralize inflation in the income tax?"
+   },
+   "a": {
+    "es": "No: si la escala sigue en pesos fijos, el ingreso nominal empuja igual a los contribuyentes a tramos más altos y el sistema pierde progresividad, más rápido cuanto mayor sea la inflación. Capello, Alvarez, Diarte y Cohen Arazi.",
+    "en": "No: if the schedule stays in fixed pesos, nominal income still pushes taxpayers into higher brackets and the system loses progressivity, faster the higher inflation is. Capello, Alvarez, Diarte and Cohen Arazi."
+   },
+   "id": "fisc-trib-02-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué no puede decir un ejercicio con contribuyentes tipo sobre el efecto de la inflación en ganancias?",
+    "en": "What can an exercise with representative taxpayers not say about inflation's effect on income tax?"
+   },
+   "a": {
+    "es": "Cuántos asalariados estaban en cada situación ni cuánto recaudó de más el fisco: muestra el mecanismo, no su peso agregado (lectura propia sobre Capello, Alvarez, Diarte y Cohen Arazi).",
+    "en": "How many wage earners were in each situation or how much extra revenue the treasury collected: it shows the mechanism, not its aggregate weight (own reading on Capello, Alvarez, Diarte and Cohen Arazi)."
+   },
+   "id": "fisc-trib-02-t7"
+  }
+ ]
+}
