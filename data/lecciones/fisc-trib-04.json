@@ -1,0 +1,473 @@
+{
+ "id": "fisc-trib-04",
+ "cat": "fisc-trib",
+ "orden": 5,
+ "minutos": 15,
+ "titulo": "¿Es alta la presión tributaria argentina? Familias y empresas típicas frente a seis países",
+ "bajada": "La Argentina es quinta entre siete países en recaudación sobre el PIB, pero si a una familia y a empresas típicas argentinas se les cobran, sin evasión, los impuestos de cada país, queda segunda o tercera para las familias y primera o segunda para las empresas.",
+ "fuentes": [
+  1179
+ ],
+ "cita": "M. Capello (coord.), con A. Cugno, N. Cámpoli, F. Santinelli, J. Alvarado, D. Martínez Wassaf y M. C. Príncipi, «Una comparación internacional de presión tributaria legal sobre familias y empresas: ¿Es alta la presión tributaria en Argentina?», IERAL de Fundación Mediterránea, año 27, n.º 215, 29 de diciembre de 2021",
+ "intro": "En dos décadas la presión tributaria efectiva de la Argentina subió unos 12 puntos del PIB y quedó entre las más altas de América Latina, junto a Brasil y Uruguay. Aun así, es habitual escuchar que no es alta, porque en Europa se recauda bastante más. El equipo del IERAL de Fundación Mediterránea coordinado por Marcelo Capello responde con una comparación de presión tributaria legal: en lugar de dividir lo recaudado por el PIB, toma una familia típica en tres niveles de ingreso y empresas típicas de tres ramas industriales y de la hotelería, calibra sus flujos para la Argentina y les aplica, con evasión cero, los impuestos de la Argentina, Chile, Brasil, España, Italia, Estados Unidos y Australia. La Argentina, quinta entre los siete en recaudación sobre PIB, pasa a estar segunda o tercera para las familias, según el ingreso, y primera o segunda para las empresas. Dos rasgos lo distinguen de una comparación de empresas: mide también a la familia como contribuyente y le suma el impuesto inflacionario.",
+ "secciones": [
+  {
+   "t": "El problema: recaudación con evasión",
+   "p": [
+    "El punto de partida es el mismo argumento que separa presión efectiva y legal. La presión efectiva (PTE) es recaudación sobre PIB, y su numerador está «contaminado» por la evasión: dos países con igual población, producción e impuestos mostrarán distinta PTE si en uno se evade más, aunque la ley les cobre lo mismo. La presión legal (PTL) es la recaudación teórica con evasión cero, la que pagaría quien cumple todo. Si los contribuyentes formales son los más expuestos a la competencia externa, exportadores y sustitutos de importaciones, una PTE baja con PTL alta esconde un problema adicional de competitividad.",
+    "El informe suma un diagnóstico de calidad. Hay impuestos muy distorsivos, como los derechos de exportación, el impuesto a los débitos y créditos bancarios, Ingresos Brutos y la tasa municipal de seguridad e higiene, que en conjunto recaudan cerca de 8% del PIB. Y hay superposición entre niveles de gobierno: inmuebles y automotores pueden estar gravados por los tres, y existen tres impuestos generales a las ventas (IVA nacional, Ingresos Brutos provincial y la tasa municipal), con costos de cumplimiento y de administración altos. Los autores reconocen otro problema de la comparación con Europa, la cantidad y calidad de los bienes públicos que se reciben a cambio, pero el trabajo se ciñe al lado tributario.",
+    "La medición es microeconómica: se arma una familia o una empresa hipotética, se la ubica en cada país y se le aplican los tributos que recaudan al menos 0,1% del PIB, en todos los niveles de gobierno. Las familias y empresas están en la capital de cada país y, donde hay impuestos subnacionales diferenciados, también en la ciudad más poblada del estado o provincia mayor: por ejemplo, la Ciudad de Buenos Aires y La Matanza, Brasilia y San Pablo, Madrid y Barcelona, Washington y Nueva York."
+   ]
+  },
+  {
+   "t": "La familia típica y cómo se traslada a otros países",
+   "p": [
+    "La familia es nuclear: jefe o jefa de 30 a 35 años, cónyuge y dos hijos menores. Se consideran tres niveles de ingreso del jefe: el salario mínimo vital y móvil ($31.104 mensuales), la remuneración imponible promedio de los trabajadores estables o RIPTE ($87.619) y un caso alto que el informe llama «3 RIPTE», de $211.600. El cónyuge gana 80,5% del salario del jefe, según la EPH del primer trimestre de 2021, y la familia recibe otros ingresos con la composición de la encuesta de gasto de los hogares. Se agrega una familia promedio de las tres.",
+    "La de menor ingreso consume todo; la intermedia ahorra 15% y la alta 33%. El consumo se reparte en 49 bienes y servicios de la ENGHo, con 21% de las compras con tarjeta para captar el impuesto de sellos. Las familias que ahorran compran hasta 400 dólares por mes y ponen el resto en plazo fijo; la percepción de 35% de ganancias sobre la compra de dólares entra en la presión por su costo financiero, aunque luego pueda recuperarse. Las familias son dueñas de un departamento de 1, 2 o 3 dormitorios y las dos de mayor ingreso, de un auto.",
+    "Para llevar la familia a otro país, flujos y stocks se expresan en PIB per cápita: el jefe con salario mínimo gana 0,47 PIB per cápita anual en la Argentina, y en cada país se supone que gana 0,47 veces el PIB per cápita local. Los otros dos jefes ganan 1,33 y 3,21. Los supuestos se hacen sobre el salario neto, para que las diferencias de cargas laborales entre países no contaminen la comparación."
+   ]
+  },
+  {
+   "t": "La presión legal sobre una familia",
+   "eq": [
+    "\\mathit{IF} = \\text{salario neto} + \\text{aportes personales, gremio y ART} + \\text{contribuciones patronales} + \\text{otros ingresos}",
+    "\\mathit{PT} = \\frac{\\sum_{i=1}^{n} T_i}{\\mathit{IF}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\mathit{IF}\\): ingreso de la familia, definido de forma amplia (incluye las cargas sobre el salario) para no subestimar el ingreso y sobreestimar la presión.",
+      "en": "\\(\\mathit{IF}\\): family income, broadly defined (it includes payroll charges) so as not to understate income and overstate the burden."
+     },
+     {
+      "es": "Salario neto: lo que cobran jefe y cónyuge en mano.",
+      "en": "Net wage: what the head and spouse take home."
+     },
+     {
+      "es": "Aportes personales, gremio y ART: descuentos sobre el salario bruto a cargo legal del trabajador (jubilación, salud, cuota sindical, aseguradora de riesgos del trabajo).",
+      "en": "Personal contributions, union dues and ART: deductions from the gross wage legally borne by the worker (pensions, health, union dues, occupational risk insurer)."
+     },
+     {
+      "es": "Contribuciones patronales: cargas pagadas por el empleador sobre el salario bruto.",
+      "en": "Employer contributions: charges paid by the employer on the gross wage."
+     },
+     {
+      "es": "Otros ingresos: rentas, transferencias del gobierno como la AUH y otras fuentes no laborales.",
+      "en": "Other income: rents, government transfers such as the AUH child allowance and other non-labor sources."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\mathit{PT}\\): presión tributaria legal sobre la familia, como proporción de su ingreso.",
+      "en": "\\(\\mathit{PT}\\): legal tax burden on the family, as a share of its income."
+     },
+     {
+      "es": "\\(T_i\\): monto del impuesto \\(i\\) que paga la familia en el año (al trabajo, a la renta, al consumo, al patrimonio o al ahorro).",
+      "en": "\\(T_i\\): amount of tax \\(i\\) the family pays in the year (on labor, income, consumption, wealth or saving)."
+     },
+     {
+      "es": "\\(i = 1, \\dots, n\\): cada impuesto considerado.",
+      "en": "\\(i = 1, \\dots, n\\): each tax considered."
+     }
+    ]
+   ],
+   "p": [
+    "Se supone que la familia absorbe todos los impuestos: los que pesan sobre lo que compra (IVA, internos, Ingresos Brutos, tasa municipal, sellos, aranceles), sobre lo que cobra (aportes, contribuciones, ganancias) y sobre lo que tiene (bienes personales, inmobiliario, automotor), más los que pesan sobre el ahorro en dólares en la Argentina (impuesto PAIS y percepción de ganancias). Solo se cuentan los impuestos de primera ronda, no los que pagó el productor sobre sus insumos. Es un supuesto extremo de traslación, aplicado igual en todos los países.",
+    "La primera ecuación define el ingreso de manera amplia, y la segunda divide la suma de impuestos por ese ingreso. En la Argentina, los aportes personales con gremio y ART suman 19,5% del salario bruto y las contribuciones patronales 26%, y se supone que ambas recaen sobre el trabajador, igual que en los demás países.",
+    "En el impuesto a la renta personal, la tasa efectiva arranca en 0% para la familia de menores ingresos en todos los países, salvo en las cuatro ciudades de mayor PIB per cápita, y para la familia de mayores ingresos va desde alrededor de 2% en Santiago hasta 22% en Nueva York."
+   ]
+  },
+  {
+   "t": "Resultados para las familias",
+   "p": [
+    "Para la familia promedio, con ingresos salariales netos de 2,4 PIB per cápita al año (unos 20.396 dólares en la Argentina), la PTL va de 28,3% del ingreso en Sídney a 50,4% en San Pablo. Brasil está arriba (49,2% a 50,4%), sigue Italia (47,3% a 48,0%) y en tercer lugar la Argentina (46,8%). Después vienen España (39,9% a 40,5%), Estados Unidos (31,1% a 36,9%), Chile (34,1%) y Australia (28,3% a 29,0%).",
+    "El contraste con la PTE es el centro del argumento. En 2019, sin contar municipios, Italia recaudaba 42,5% del PIB, España 34,7%, Brasil 33,1%, Australia 28,7% y la Argentina 27,7%. España tiene siete puntos más de PTE que la Argentina, pero su PTL sobre la familia promedio es menor (40,5% contra 46,8%). Australia tiene una PTE similar a la argentina y una PTL de 29% contra 46,8%. Y la distancia con Italia se achica mucho.",
+    "Por niveles de ingreso, con salario mínimo Brasil llega a 47,7%, la Argentina a 43,5% en La Matanza e Italia a 37,7%, y Australia apenas a 16,3%; en la Argentina casi toda la carga viene de los impuestos al trabajo y al consumo. Con un RIPTE, la Argentina llega a 45,6%, similar a Italia y debajo de Brasil (49,8%), con Australia en 25,8%; aquí empiezan a pesar los impuestos patrimoniales. En el nivel alto, la Argentina llega a 49,4%, debajo de Brasil (54,3%) e Italia (51,8%), con Australia y Chile en torno a 33%; aparece el impuesto a la renta, que pesa más que el patrimonio pero bastante menos que trabajo y consumo."
+   ]
+  },
+  {
+   "t": "El impuesto inflacionario",
+   "eq": [
+    "T_t = m_{t-1}\\,\\frac{\\pi_t}{1 + \\pi_t}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(T_t\\): impuesto inflacionario pagado en el período \\(t\\), la pérdida de poder de compra de los saldos monetarios.",
+      "en": "\\(T_t\\): inflation tax paid in period \\(t\\), the loss of purchasing power of money balances."
+     },
+     {
+      "es": "\\(m_{t-1}\\): tenencias de saldos reales de dinero al inicio del período; en el informe, el ingreso del mes que la familia guarda desde el día 1 hasta que lo gasta el día 15.",
+      "en": "\\(m_{t-1}\\): real money balances held at the start of the period; in the report, the month's income the family holds from day 1 until it spends it on day 15."
+     },
+     {
+      "es": "\\(\\pi_t\\): tasa de inflación del período \\(t\\); el informe usa la de los últimos 12 meses a octubre de cada país, aplicada a 15 días de tenencia.",
+      "en": "\\(\\pi_t\\): inflation rate in period \\(t\\); the report uses each country's 12-month rate to October, applied to 15 days of holding."
+     },
+     {
+      "es": "El cociente \\(\\pi_t/(1+\\pi_t)\\) es la fracción del valor real del dinero que se pierde cuando los precios suben a la tasa \\(\\pi_t\\).",
+      "en": "The ratio \\(\\pi_t/(1+\\pi_t)\\) is the fraction of money's real value lost when prices rise at rate \\(\\pi_t\\)."
+     }
+    ]
+   ],
+   "p": [
+    "La novedad es contar un impuesto no legislado. Cuando el gobierno cubre el déficit con emisión que nadie demanda, suben los precios y se erosionan las tenencias de dinero. Para medirlo, el informe supone que la familia cobra el primer día del mes y gasta el día quince: quince días de inflación sobre sus saldos. Es un impuesto regresivo, porque las familias de mayor ingreso pueden ahorrar y protegerse mejor.",
+    "En casi todos los países el impuesto inflacionario no pasa de 0,5% del ingreso familiar; en la Ciudad de Buenos Aires y La Matanza puede superar 1%. Al sumarlo, la familia promedio argentina llega a 47,8%, y comparte el segundo lugar con Italia (48,0%) detrás de Brasil (50,6%). En la familia con salario mínimo, por ser el impuesto regresivo y la Argentina el país más inflacionario de la muestra, la Argentina queda segunda y bastante por arriba de Italia."
+   ]
+  },
+  {
+   "t": "Las empresas típicas",
+   "eq": [
+    "\\mathit{PTL}_{e} = \\frac{T^{prod} + T^{ins} + \\mathit{IVA}}{V}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Notación de lectura propia: el informe define el indicador en palabras.",
+      "en": "Own-reading notation: the report defines the indicator in words."
+     },
+     {
+      "es": "\\(\\mathit{PTL}_{e}\\): presión tributaria legal sobre la empresa, como proporción de las ventas.",
+      "en": "\\(\\mathit{PTL}_{e}\\): legal tax burden on the firm, as a share of sales."
+     },
+     {
+      "es": "\\(T^{prod}\\): impuestos que paga la empresa productora (sobre ventas salvo IVA, al trabajo, a las ganancias y dividendos, al comercio exterior, sellos, automotor e inmobiliario).",
+      "en": "\\(T^{prod}\\): taxes paid by the producing firm (on sales other than VAT, on labor, on profits and dividends, on foreign trade, stamp, vehicle and property taxes)."
+     },
+     {
+      "es": "\\(T^{ins}\\): impuestos a las ventas, especiales y aranceles contenidos en los insumos que compra, estimados con la matriz insumo-producto de 1997.",
+      "en": "\\(T^{ins}\\): sales taxes, excises and tariffs embedded in the inputs it buys, estimated with the 1997 input-output matrix."
+     },
+     {
+      "es": "\\(\\mathit{IVA}\\): impuesto al valor agregado, contado completo; una versión alternativa del indicador lo excluye.",
+      "en": "\\(\\mathit{IVA}\\): value added tax, counted in full; an alternative version of the indicator excludes it."
+     },
+     {
+      "es": "\\(V\\): monto de ventas de la empresa.",
+      "en": "\\(V\\): the firm's sales."
+     }
+    ]
+   ],
+   "p": [
+    "Para las empresas se eligen tres ramas industriales, aparatos de uso doméstico, productos lácteos y automotores, y un servicio, la hotelería. Se parte de un nivel de ventas arbitrario, se descuentan los impuestos sobre la venta y el resto se reparte entre consumo intermedio, remuneraciones e impuestos a la producción con las participaciones del Censo Nacional Económico de 2005, el último publicado. Con la matriz insumo-producto se estiman los impuestos que vienen dentro de los insumos, comprados en partes iguales en las cinco provincias más pobladas. La ganancia es lo que queda después de insumos, personal e impuestos, menos una depreciación de 10% anual del capital; tras ganancias, la mitad se reparte como dividendos y la otra mitad se reinvierte.",
+    "Los impuestos son los que recaudan más de 0,1% del PIB en 2020, y otra vez se supone que la empresa los absorbe todos. El impuesto a las ganancias de sociedades va de 25% a 35% en la Argentina, más 7% sobre dividendos; es de 27% en Chile, 25% en España, 24% en Italia y 30% en Australia, y en Brasil 15% más 9% de la contribución sobre la renta neta y 10% adicional para ganancias altas. La Argentina es la única de los siete que aplica derechos de exportación en estos sectores, compensados en parte por reintegros, y la única con un impuesto a las transacciones bancarias.",
+    "La ecuación resume el indicador: todos los impuestos de la empresa más los contenidos en los insumos, sobre las ventas. En hoteles, la Argentina tiene la mayor PTL, 35,1% de las ventas en La Matanza, seguida de Italia (32,9% en Milán), y Australia la menor; pesan los impuestos al trabajo, porque las remuneraciones son 23,3% del valor de producción, más que en la industria. En aparatos de uso doméstico, Brasil está primero (36,5%), luego la Argentina (28,1%) e Italia (27,7%), y al final Australia (15%) y Estados Unidos (8,1%). En lácteos lidera Brasil seguido de la Argentina; en automotores lidera la Argentina, por el impuesto interno al sector.",
+    "Sin contar los IVA, la Argentina pasa a liderar en aparatos y automotores, Italia en lácteos y Washington en hoteles. Para la empresa exportadora, que no paga IVA, la Argentina lidera en lácteos y automotores, y en aparatos queda segunda detrás de Italia. La conclusión del informe es que, con la PTL como medida, la Argentina queda solo debajo de Brasil y parecida a Italia, lo que debilita su competitividad y pesa sobre las familias."
+   ]
+  },
+  {
+   "t": "Qué mirar con cuidado",
+   "p": [
+    "Lectura propia: los supuestos de traslación son extremos y en el mismo sentido: la familia carga con todo lo que compra y con las cargas laborales, y la empresa con todo lo que vende. Al aplicarse igual a todos los países, la comparación de rankings es más robusta que los niveles. La extrapolación por PIB per cápita, además, traslada la estructura argentina de consumo, ahorro y patrimonio a países con estructuras distintas.",
+    "Lectura propia: hay cifras que no coinciden. El caso alto se llama «3 RIPTE» pero el salario usado, $211.600, es unas 2,4 veces el RIPTE de $87.619, y en PIB per cápita (3,21 frente a 1,33) la proporción es la misma. Para hoteles, el informe da 27,3% y 27,5% para Chile, y 17,9% y 18,2% para Australia. El resumen dice que la familia promedio argentina paga 48% y el cuerpo 47,8% con impuesto inflacionario (46,8% sin él). Ninguna diferencia cambia el orden.",
+    "Lectura propia: incluir aportes y contribuciones como impuestos favorece a los países con seguridad social financiada con rentas generales, como Australia, y la PTL no dice nada sobre los bienes públicos que se reciben, una salvedad que el propio informe hace al comparar con Europa. Tampoco es una medida de lo que paga el contribuyente medio argentino: es lo que pagaría quien cumple todo."
+   ]
+  }
+ ],
+ "claves": [
+  "La presión efectiva argentina subió unos 12 puntos del PIB en dos décadas; impuestos muy distorsivos (retenciones, cheque, Ingresos Brutos, tasa municipal) recaudan cerca de 8% del PIB.",
+  "En 2019 la Argentina era quinta entre siete países en recaudación sobre PIB (27,7%), detrás de Italia, España, Brasil y Australia.",
+  "Con evasión cero, la familia promedio argentina paga 46,8% de su ingreso (47,8% con impuesto inflacionario), cerca de Italia y debajo de Brasil.",
+  "España recauda más sobre el PIB que la Argentina, pero su familia promedio paga 40,5% frente a 46,8%; Australia, con PTE similar, 29%.",
+  "El impuesto inflacionario, con 15 días de tenencia, supera 1% del ingreso en la Argentina y no pasa de 0,5% en el resto; es regresivo.",
+  "En empresas, la Argentina queda primera o segunda: 35,1% de las ventas en hoteles y 28,1% en aparatos domésticos, detrás de Brasil (36,5%).",
+  "La comparación aplica los impuestos de cada país a flujos argentinos extrapolados por PIB per cápita, con traslación total a la familia o la empresa."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Por qué el informe prefiere la presión legal a la efectiva para comparar la Argentina con Europa?",
+    "en": "Why does the report prefer the legal to the effective burden to compare Argentina with Europe?"
+   },
+   "op": {
+    "es": [
+     "Porque la efectiva no incluye la seguridad social",
+     "Porque los datos europeos no son confiables",
+     "Porque la efectiva subestima la carga sobre los contribuyentes formales donde la evasión es mayor",
+     "Porque la legal incluye los bienes públicos recibidos"
+    ],
+    "en": [
+     "Because the effective one excludes social security",
+     "Because European data are unreliable",
+     "Because the effective one understates the burden on formal taxpayers where evasion is higher",
+     "Because the legal one includes the public goods received"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Con más evasión se recauda menos sobre el PIB aunque la ley cobre lo mismo; la presión legal muestra lo que paga quien cumple todo.",
+    "en": "With more evasion less is collected over GDP even if the law charges the same; the legal burden shows what full compliers pay."
+   },
+   "id": "fisc-trib-04-q1"
+  },
+  {
+   "q": {
+    "es": "¿Cómo se trasladan los ingresos de la familia argentina a los demás países?",
+    "en": "How is the Argentine family's income carried over to the other countries?"
+   },
+   "op": {
+    "es": [
+     "Por el tipo de cambio oficial",
+     "Por paridad de poder de compra del consumo",
+     "Con el salario mínimo de cada país",
+     "Expresándolos en múltiplos del PIB per cápita de cada país"
+    ],
+    "en": [
+     "At the official exchange rate",
+     "At consumption purchasing power parity",
+     "Using each country's minimum wage",
+     "Expressing them as multiples of each country's GDP per capita"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El jefe con salario mínimo gana 0,47 PIB per cápita en la Argentina, y en cada país se supone que gana 0,47 veces el PIB per cápita local; lo mismo con los stocks.",
+    "en": "The minimum-wage head earns 0.47 GDP per capita in Argentina, and in each country is assumed to earn 0.47 times local GDP per capita; the same for stocks."
+   },
+   "id": "fisc-trib-04-q2"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el ingreso de la familia incluye las contribuciones patronales?",
+    "en": "Why does family income include employer contributions?"
+   },
+   "op": {
+    "es": [
+     "Para no subestimar el ingreso y sobreestimar la presión, ya que se supone que esas cargas recaen sobre el trabajador",
+     "Porque la ley las considera salario",
+     "Porque se devuelven a fin de año",
+     "Para que coincida con el PIB per cápita"
+    ],
+    "en": [
+     "To avoid understating income and overstating the burden, since those charges are assumed to fall on the worker",
+     "Because the law treats them as wages",
+     "Because they are refunded at year end",
+     "So that it matches GDP per capita"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Si las contribuciones se cuentan como impuesto que paga la familia, el denominador debe incluirlas; si no, la presión se inflaría.",
+    "en": "If contributions are counted as a tax the family pays, the denominator must include them; otherwise the burden would be inflated."
+   },
+   "id": "fisc-trib-04-q3"
+  },
+  {
+   "q": {
+    "es": "¿Qué lugar ocupa la familia promedio argentina en presión legal, sin impuesto inflacionario?",
+    "en": "Where does the average Argentine family rank in legal burden, without the inflation tax?"
+   },
+   "op": {
+    "es": [
+     "Primero, por encima de Brasil",
+     "Tercero, con 46,8%, detrás de Brasil e Italia",
+     "Quinto, como en la presión efectiva",
+     "Último, por la baja recaudación de ganancias"
+    ],
+    "en": [
+     "First, above Brazil",
+     "Third, at 46.8%, behind Brazil and Italy",
+     "Fifth, as in the effective burden",
+     "Last, because of low income tax revenue"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Brasil va de 49,2% a 50,4% e Italia de 47,3% a 48,0%; con el impuesto inflacionario la Argentina sube a 47,8% y comparte el segundo lugar con Italia.",
+    "en": "Brazil ranges from 49.2% to 50.4% and Italy from 47.3% to 48.0%; with the inflation tax Argentina rises to 47.8% and shares second place with Italy."
+   },
+   "id": "fisc-trib-04-q4"
+  },
+  {
+   "q": {
+    "es": "¿Cómo mide el informe la tenencia de dinero sujeta al impuesto inflacionario?",
+    "en": "How does the report measure the money holdings subject to the inflation tax?"
+   },
+   "op": {
+    "es": [
+     "Con el agregado M2 de cada país",
+     "Con los depósitos a plazo de la familia",
+     "Suponiendo que la familia cobra el día 1 y gasta el día 15: quince días de inflación sobre el ingreso mensual",
+     "Con el ahorro en dólares"
+    ],
+    "en": [
+     "With each country's M2 aggregate",
+     "With the family's time deposits",
+     "Assuming the family is paid on day 1 and spends on day 15: fifteen days of inflation on monthly income",
+     "With dollar savings"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Se aplica la inflación de los últimos 12 meses a octubre de cada país a esos quince días de tenencia.",
+    "en": "Each country's 12-month inflation to October is applied to those fifteen days of holdings."
+   },
+   "id": "fisc-trib-04-q5"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el impuesto inflacionario es regresivo según el informe?",
+    "en": "Why is the inflation tax regressive according to the report?"
+   },
+   "op": {
+    "es": [
+     "Porque las familias de mayor ingreso pueden ahorrar y protegerse mejor de la inflación",
+     "Porque tiene alícuotas decrecientes por ley",
+     "Porque solo lo pagan los asalariados registrados",
+     "Porque se descuenta del salario mínimo"
+    ],
+    "en": [
+     "Because higher-income families can save and protect themselves better from inflation",
+     "Because it has statutory declining rates",
+     "Because only registered employees pay it",
+     "Because it is deducted from the minimum wage"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La familia de salario mínimo consume todo su ingreso en efectivo; por eso en ese nivel la Argentina, la más inflacionaria, queda segunda y bien por arriba de Italia.",
+    "en": "The minimum-wage family spends all its income in cash; so at that level Argentina, the most inflationary country, is second and well above Italy."
+   },
+   "id": "fisc-trib-04-q6"
+  },
+  {
+   "q": {
+    "es": "En la empresa hotelera, ¿por qué pesan tanto los impuestos al trabajo?",
+    "en": "In the hotel firm, why do labor taxes weigh so much?"
+   },
+   "op": {
+    "es": [
+     "Porque los hoteles no pagan IVA",
+     "Porque las remuneraciones son 23,3% del valor de producción, más que en las ramas industriales",
+     "Porque las contribuciones patronales son mayores en servicios",
+     "Porque la tasa hotelera se calcula sobre salarios"
+    ],
+    "en": [
+     "Because hotels do not pay VAT",
+     "Because wages are 23.3% of output value, more than in the industrial branches",
+     "Because employer contributions are higher in services",
+     "Because the room tax is levied on wages"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "En la industria pesa más el consumo intermedio; en hotelería, la masa salarial. Con evasión cero, la Argentina queda primera en hoteles con 35,1% de las ventas.",
+    "en": "In industry intermediate consumption weighs more; in hotels, the wage bill. With zero evasion, Argentina ranks first in hotels at 35.1% of sales."
+   },
+   "id": "fisc-trib-04-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué explica que la Argentina lidere la presión legal en la fabricación de automotores?",
+    "en": "What explains Argentina leading the legal burden in car manufacturing?"
+   },
+   "op": {
+    "es": [
+     "El impuesto a los débitos y créditos bancarios",
+     "La alícuota de ganancias de 35%",
+     "Los aranceles de importación de autopartes",
+     "El impuesto interno al sector automotor, que se cobra sobre la venta sin IVA"
+    ],
+    "en": [
+     "The bank debit and credit tax",
+     "The 35% income tax rate",
+     "Import tariffs on auto parts",
+     "The excise on the automotive sector, charged on sales net of VAT"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "En las otras ramas industriales Brasil queda primero; en automotores la diferencia la hace el impuesto interno, que no tiene equivalente en la muestra.",
+    "en": "In the other industrial branches Brazil comes first; in cars the excise makes the difference, with no equivalent in the sample."
+   },
+   "id": "fisc-trib-04-q8"
+  }
+ ],
+ "palabras": 1974,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Es alta la presión tributaria argentina comparada con países europeos?",
+    "en": "Is Argentina's tax burden high compared with European countries?"
+   },
+   "a": {
+    "es": "En recaudación sobre PIB no tanto, pero con evasión cero sí: aplicados a una familia y empresas típicas, los impuestos argentinos quedan solo debajo de Brasil y parecidos a Italia. Capello y equipo del IERAL (2021).",
+    "en": "Not so much in revenue over GDP, but with zero evasion yes: applied to a typical family and firms, Argentine taxes rank just below Brazil and close to Italy. Capello and the IERAL team (2021)."
+   },
+   "id": "fisc-trib-04-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es la presión tributaria legal sobre una familia?",
+    "en": "What is the legal tax burden on a family?"
+   },
+   "a": {
+    "es": "La suma de los impuestos que la familia pagaría cumpliendo todo (trabajo, renta, consumo, patrimonio y ahorro), dividida por un ingreso amplio que incluye las cargas sobre el salario. Capello y equipo del IERAL (2021).",
+    "en": "The sum of taxes the family would pay with full compliance (labor, income, consumption, wealth and saving), divided by a broad income that includes payroll charges. Capello and the IERAL team (2021)."
+   },
+   "id": "fisc-trib-04-t2"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se compara la misma familia entre países con ingresos muy distintos?",
+    "en": "How is the same family compared across countries with very different incomes?"
+   },
+   "a": {
+    "es": "Expresando sus ingresos y su patrimonio en múltiplos del PIB per cápita y aplicando esos múltiplos al PIB per cápita de cada país; el salario mínimo argentino equivale a 0,47. Capello y equipo del IERAL (2021).",
+    "en": "By expressing its income and wealth as multiples of GDP per capita and applying those multiples to each country's GDP per capita; the Argentine minimum wage equals 0.47. Capello and the IERAL team (2021)."
+   },
+   "id": "fisc-trib-04-t3"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué el impuesto inflacionario pesa más sobre los hogares de menores ingresos?",
+    "en": "Why does the inflation tax weigh more on lower-income households?"
+   },
+   "a": {
+    "es": "Porque consumen todo su ingreso y lo tienen en dinero hasta gastarlo, mientras los de mayor ingreso ahorran y se protegen; con quince días de tenencia supera 1% del ingreso en la Argentina. Capello y equipo del IERAL (2021).",
+    "en": "Because they spend all their income and hold it as money until they spend it, while richer households save and protect themselves; with fifteen days of holdings it exceeds 1% of income in Argentina. Capello and the IERAL team (2021)."
+   },
+   "id": "fisc-trib-04-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto paga en impuestos una familia promedio argentina si cumple todo, y cómo se compara?",
+    "en": "How much does an average Argentine family pay in taxes with full compliance, and how does it compare?"
+   },
+   "a": {
+    "es": "46,8% de su ingreso (47,8% con impuesto inflacionario), frente a 50,4% en Brasil, 48,0% en Italia, 40,5% en España y 29% en Australia. Capello y equipo del IERAL (2021).",
+    "en": "46.8% of its income (47.8% with the inflation tax), versus 50.4% in Brazil, 48.0% in Italy, 40.5% in Spain and 29% in Australia. Capello and the IERAL team (2021)."
+   },
+   "id": "fisc-trib-04-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Dónde queda la Argentina en presión legal sobre empresas típicas?",
+    "en": "Where does Argentina stand in legal burden on typical firms?"
+   },
+   "a": {
+    "es": "Primera o segunda: lidera en hoteles (35,1% de las ventas) y automotores, y queda detrás de Brasil en aparatos domésticos (28,1% contra 36,5%) y lácteos. Capello y equipo del IERAL (2021).",
+    "en": "First or second: it leads in hotels (35.1% of sales) and cars, and trails Brazil in household appliances (28.1% versus 36.5%) and dairy. Capello and the IERAL team (2021)."
+   },
+   "id": "fisc-trib-04-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué cuidados pide una comparación de presión legal entre países?",
+    "en": "What caveats does a cross-country legal burden comparison require?"
+   },
+   "a": {
+    "es": "Lectura propia: los rankings son más robustos que los niveles, porque la traslación es total, la estructura argentina se extrapola por PIB per cápita y no se miran los bienes públicos recibidos. Sobre Capello y equipo del IERAL (2021).",
+    "en": "Own reading: rankings are more robust than levels, since shifting is total, the Argentine structure is extrapolated by GDP per capita and public goods received are not considered. On Capello and the IERAL team (2021)."
+   },
+   "id": "fisc-trib-04-t7"
+  }
+ ]
+}

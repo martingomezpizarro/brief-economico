@@ -1,0 +1,507 @@
+{
+ "id": "fisc-trib-03",
+ "cat": "fisc-trib",
+ "orden": 4,
+ "minutos": 15,
+ "titulo": "Presión tributaria legal: la carga sobre la empresa formal que la recaudación sobre el PIB no muestra",
+ "bajada": "Con evasión alta, el cociente recaudación/PIB subestima lo que paga quien cumple. Aplicando los sistemas tributarios de ocho países a la misma empresa industrial argentina, y siguiendo los impuestos escondidos en los insumos, la Argentina queda arriba con Brasil, y primera con holgura cuando la empresa exporta.",
+ "fuentes": [
+  1173
+ ],
+ "cita": "M. Capello, M. Cohen Arazi y N. Grión, «Comparación internacional de presión tributaria efectiva y legal», IERAL de Fundación Mediterránea (sin fecha en el texto; usa datos hasta 2010; el archivo indica JIFP 2011)",
+ "intro": "¿La Argentina cobra muchos impuestos? Si se mira la recaudación sobre el PIB, la respuesta es «más o menos»: en 2008 su presión tributaria efectiva era de 30,7% del PIB, en un rango que va del 17,5% de Perú al 47% de Suecia. Marcelo Capello, Marcos Cohen Arazi y Néstor Grión, del IERAL de Fundación Mediterránea, sostienen que esa es la pregunta equivocada para quien compite en el mercado internacional. Lo que importa a una empresa formal no es cuánto recauda el Estado en promedio, sino cuánto le corresponde pagar a ella si cumple con todo. La diferencia entre las dos medidas es el incumplimiento, y en América Latina es grande. Los autores construyen una empresa industrial típica a partir de la matriz insumo-producto argentina de 1997, le aplican el sistema tributario de la Argentina y luego el de Brasil, Chile, México, Perú, Estados Unidos, España y Corea, y calculan qué parte del precio de venta termina en manos del fisco, contando también los impuestos que vienen dentro de los insumos. El resultado invierte el ranking habitual: la Argentina, tercera en presión efectiva entre los ocho, pasa a estar primera o segunda en presión legal, y primera por más de diez puntos cuando la empresa exporta.",
+ "secciones": [
+  {
+   "t": "Cuatro maneras de medir la carga tributaria",
+   "eq": [
+    "\\mathit{TMEI} = \\frac{r_a - r_d}{r_a}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Notación de lectura propia: el trabajo explica el cálculo con un ejemplo numérico, sin escribir la fórmula con símbolos.",
+      "en": "Own-reading notation: the paper explains the calculation with a numerical example, without writing the formula in symbols."
+     },
+     {
+      "es": "\\(\\mathit{TMEI}\\): tasa marginal efectiva de imposición de una inversión marginal (la de valor presente neto cero), en el enfoque de King y Fullerton (1984).",
+      "en": "\\(\\mathit{TMEI}\\): marginal effective tax rate on a marginal investment (one with zero net present value), in the King and Fullerton (1984) approach."
+     },
+     {
+      "es": "\\(r_a\\): rentabilidad antes de impuestos que la inversión necesita para que el accionista obtenga, después de impuestos, la rentabilidad que exige; en el ejemplo, 13%.",
+      "en": "\\(r_a\\): pre-tax return the investment needs so that the shareholder obtains, after tax, the return he requires; 13% in the example."
+     },
+     {
+      "es": "\\(r_d\\): rentabilidad mínima después de impuestos exigida por los accionistas (el costo de oportunidad del capital); en el ejemplo, 10%.",
+      "en": "\\(r_d\\): minimum after-tax return required by shareholders (the opportunity cost of capital); 10% in the example."
+     }
+    ]
+   ],
+   "p": [
+    "La primera medida son las alícuotas legales: señales que pesan al invertir, pero que no dicen cuánto se paga, porque deducciones y promociones achican la base, y no es obvio cómo sumar impuestos con bases distintas.",
+    "La segunda es la presión tributaria efectiva (PTE), recaudación sobre PIB. Depende del cumplimiento, a menudo omite a los gobiernos subnacionales y no capta distorsiones, costos de cumplimiento ni impuesto inflacionario.",
+    "La tercera son las tasas efectivas. Las retrospectivas dividen impuestos pagados por ganancias, con balances o cuentas nacionales, y no reflejan los incentivos a invertir; las prospectivas usan proyectos hipotéticos: en el enfoque de King y Fullerton, si los accionistas exigen 10% después de impuestos y la inversión debe rendir 13% antes de impuestos para lograrlo, la tasa marginal efectiva es de 23%. En 1995 la alícuota legal de ganancias de Alemania era de 56,7%, pero la media efectiva por firma era de 38,5%; en Irlanda, 38% frente a 13,9%.",
+    "La cuarta es la de Doing Business, que calcula todos los impuestos de una empresa mediana estándar como porcentaje de su ganancia, sin incluir el IVA. Para la Argentina daba 108,1%, frente a 48,3% en América Latina y el Caribe y 44,5% en la OCDE, con 453 horas por año dedicadas a cumplir; el país estaba en el puesto 142 en pago de impuestos y en el 118 del ranking general, entre 183 economías."
+   ]
+  },
+  {
+   "t": "PTE y PTL: la diferencia es el incumplimiento",
+   "p": [
+    "La presión tributaria legal (PTL) es la carga que recaería sobre la sociedad si todos pagaran lo que dice la ley. La diferencia entre PTL y PTE mide el incumplimiento, sea mora o evasión. Además del problema de equidad horizontal, los contribuyentes más formales suelen ser los más expuestos a la competencia internacional. Un país con PTL muy por arriba de su PTE puede esconder un problema de competitividad de sus sectores transables.",
+    "Con la vara efectiva, la Argentina era intermedia: menos que Brasil y que los industrializados de Europa, parecida a Australia y Estados Unidos, más que el resto de América Latina. Dos rasgos sobresalen. Uno, el peso de los impuestos indirectos, el más alto de la región. Otro, el crecimiento: la PTE argentina subió 9,7 puntos del PIB en el período considerado, la mayor suba de la muestra, por delante de Brasil y Corea, mientras en América Latina lo hizo en poco más de 2 puntos entre 1998 y 2008.",
+    "En América Latina la presión sube con el PIB per cápita y el desarrollo humano, y la Argentina queda siempre por encima de la tendencia: su presión total era 32% mayor que la que le correspondería por su PIB per cápita y 46% mayor que la que le correspondería por su desarrollo humano."
+   ]
+  },
+  {
+   "t": "La carga escondida en los insumos",
+   "eq": [
+    "\\mathit{PT}_{\\mathit{Total}} = \\mathit{PT}_{\\mathit{EF}}\\,\\frac{\\mathit{VA}_{\\mathit{EF}}}{\\mathit{VA}} + \\mathit{PT}_{\\mathit{EP}}\\,\\frac{\\mathit{VA}_{\\mathit{EP}}}{\\mathit{VA}}",
+    "\\mathit{PT} = \\sum_{i=1}^{n} \\mathit{PT}_i\\,\\frac{B_i}{\\mathit{VA}}, \\qquad \\mathit{PT}_i = \\frac{T_i}{B_i}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\mathit{PT}_{\\mathit{Total}}\\): presión tributaria de toda la cadena, impuestos totales sobre el precio de venta final (al consolidar las etapas, el valor agregado total coincide con las ventas).",
+      "en": "\\(\\mathit{PT}_{\\mathit{Total}}\\): tax burden of the whole chain, total taxes over the final sale price (once stages are consolidated, total value added equals sales)."
+     },
+     {
+      "es": "\\(\\mathit{PT}_{\\mathit{EF}}\\): presión de la etapa final, impuestos pagados por la empresa que vende el bien sobre su propio valor agregado.",
+      "en": "\\(\\mathit{PT}_{\\mathit{EF}}\\): burden of the final stage, taxes paid by the firm that sells the good over its own value added."
+     },
+     {
+      "es": "\\(\\mathit{PT}_{\\mathit{EP}}\\): presión de las etapas previas, los impuestos contenidos en las compras sobre el valor agregado de esas etapas.",
+      "en": "\\(\\mathit{PT}_{\\mathit{EP}}\\): burden of the earlier stages, taxes embedded in purchases over those stages' value added."
+     },
+     {
+      "es": "\\(\\mathit{VA}_{\\mathit{EF}}\\), \\(\\mathit{VA}_{\\mathit{EP}}\\): valor agregado de la etapa final y de las etapas previas; \\(\\mathit{VA}\\): valor agregado total de la cadena.",
+      "en": "\\(\\mathit{VA}_{\\mathit{EF}}\\), \\(\\mathit{VA}_{\\mathit{EP}}\\): value added of the final stage and of the earlier stages; \\(\\mathit{VA}\\): total value added of the chain."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\mathit{PT}\\): presión tributaria promedio ponderada de una actividad.",
+      "en": "\\(\\mathit{PT}\\): weighted average tax burden of an activity."
+     },
+     {
+      "es": "\\(i = 1, \\dots, n\\): cada impuesto considerado.",
+      "en": "\\(i = 1, \\dots, n\\): each tax considered."
+     },
+     {
+      "es": "\\(T_i\\): monto pagado por el impuesto \\(i\\); \\(B_i\\): su base imponible (ventas, salarios, ganancias, etc.).",
+      "en": "\\(T_i\\): amount paid for tax \\(i\\); \\(B_i\\): its tax base (sales, wages, profits, etc.)."
+     },
+     {
+      "es": "\\(\\mathit{PT}_i\\): alícuota media del impuesto \\(i\\) sobre su propia base.",
+      "en": "\\(\\mathit{PT}_i\\): average rate of tax \\(i\\) on its own base."
+     },
+     {
+      "es": "\\(B_i/\\mathit{VA}\\): peso de cada base en el valor agregado; no es exógeno, porque cambia con los impuestos vigentes.",
+      "en": "\\(B_i/\\mathit{VA}\\): weight of each base in value added; not exogenous, since it changes with the taxes in force."
+     }
+    ]
+   ],
+   "p": [
+    "Desde el balance de una empresa se ven los impuestos que paga, pero no los que vienen incluidos en el precio de lo que compra. Para competitividad lo que cuenta es la carga total que contiene el producto, y eso exige seguir los encadenamientos productivos: las compras de cada etapa son las ventas de la etapa anterior. La idea es descomponer el producido de la venta en lo que va al Estado, lo que va al exterior por insumos importados y lo que queda, neto de impuestos, para el trabajo y el capital. Los impuestos en cascada, que gravan cada etapa sin crédito por lo pagado antes, solo se capturan bien de este modo.",
+    "El ejemplo numérico del trabajo es un bien que se vende a 100, con compras por 60. Los impuestos totales de la cadena son 31, de los cuales 10 los paga la etapa final y 21 están en las etapas previas. La presión total es de 31% sobre ventas, mayor que el 25% que surge de relacionar los impuestos de la etapa final con su valor agregado de 40, porque se armó el ejemplo con más carga en las etapas previas (35%). La primera ecuación muestra que la total es un promedio de ambas ponderado por el valor agregado: un cuarto de 40% más 35% de 60% da 31%. Como medida alternativa, los impuestos sobre la ganancia neta dan 114,8%.",
+    "La segunda ecuación resuelve cómo sumar impuestos con bases distintas: cada alícuota media se pondera por el peso de su base en el valor agregado. En la etapa final del ejemplo, un impuesto de 6% sobre ventas de 100 y uno de 25% sobre una ganancia de 16, con valor agregado de 40, dan otra vez 25%. Por eso dos actividades que enfrentan los mismos impuestos pueden tener presiones distintas: difieren en el peso relativo de sus bases.",
+    "La carga total sobre ventas es la relevante a mediano y largo plazo; la de la etapa final sirve para un cambio legal de corto plazo que absorben los factores. Mercado interno y exportación se calculan por separado y se promedian."
+   ]
+  },
+  {
+   "t": "El modelo: insumo-producto y precios con impuestos",
+   "eq": [
+    "p_j = \\sum_i a_{ij}\\,p_i + \\left(1 + \\tau_j^{va}\\right)\\left(\\mathit{VA}_j + \\tau_j^{v}\\,\\frac{p_j}{1 + \\tau_j^{va}}\\right) + \\sum_i \\left(1 + \\tau_j^{va}\\right)\\left(1 + \\tau_i^{m}\\right) m_{ij}",
+    "\\mathit{VA}_j = w L_j + r K_j + T_j^{wt} + T_j^{we} + T_j^{k}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(p_j\\): precio del bien de la actividad \\(j\\) (aparece de los dos lados: el impuesto en cascada se cobra sobre el propio precio).",
+      "en": "\\(p_j\\): price of activity \\(j\\)'s good (it appears on both sides: the cascading tax is levied on the price itself)."
+     },
+     {
+      "es": "\\(i\\), \\(j\\): actividades de la matriz insumo-producto; \\(i\\) provee insumos a \\(j\\).",
+      "en": "\\(i\\), \\(j\\): activities of the input-output matrix; \\(i\\) supplies inputs to \\(j\\)."
+     },
+     {
+      "es": "\\(a_{ij}\\): coeficiente técnico, insumo doméstico de la actividad \\(i\\) por unidad producida en \\(j\\); \\(p_i\\): precio de ese insumo.",
+      "en": "\\(a_{ij}\\): technical coefficient, domestic input from activity \\(i\\) per unit produced in \\(j\\); \\(p_i\\): price of that input."
+     },
+     {
+      "es": "\\(\\tau_j^{va}\\): alícuota del IVA en la actividad \\(j\\).",
+      "en": "\\(\\tau_j^{va}\\): VAT rate in activity \\(j\\)."
+     },
+     {
+      "es": "\\(\\tau_j^{v}\\): alícuota del impuesto a las ventas en cascada (Ingresos Brutos, tasa municipal, impuesto al cheque), aplicada sobre el precio neto de IVA.",
+      "en": "\\(\\tau_j^{v}\\): rate of the cascading sales tax (gross receipts tax, municipal fee, bank-debit tax), applied to the price net of VAT."
+     },
+     {
+      "es": "\\(m_{ij}\\): requerimiento directo de importaciones de la actividad \\(i\\) por unidad producida en \\(j\\); \\(\\tau_i^{m}\\): arancel de importación de esos bienes.",
+      "en": "\\(m_{ij}\\): direct import requirement from activity \\(i\\) per unit produced in \\(j\\); \\(\\tau_i^{m}\\): import tariff on those goods."
+     },
+     {
+      "es": "\\(\\mathit{VA}_j\\): valor agregado unitario de la actividad \\(j\\), definido en la ecuación siguiente.",
+      "en": "\\(\\mathit{VA}_j\\): unit value added of activity \\(j\\), defined in the next equation."
+     }
+    ],
+    [
+     {
+      "es": "\\(w L_j\\): salarios netos pagados en la actividad \\(j\\) (\\(w\\): salario; \\(L_j\\): trabajo empleado).",
+      "en": "\\(w L_j\\): net wages paid in activity \\(j\\) (\\(w\\): wage; \\(L_j\\): labor employed)."
+     },
+     {
+      "es": "\\(r K_j\\): retribución neta al capital (\\(r\\): rendimiento; \\(K_j\\): capital).",
+      "en": "\\(r K_j\\): net return to capital (\\(r\\): return; \\(K_j\\): capital)."
+     },
+     {
+      "es": "\\(T_j^{wt}\\): aportes del trabajador; \\(T_j^{we}\\): contribuciones del empleador; \\(T_j^{k}\\): impuesto a las ganancias.",
+      "en": "\\(T_j^{wt}\\): employee contributions; \\(T_j^{we}\\): employer contributions; \\(T_j^{k}\\): corporate income tax."
+     }
+    ]
+   ],
+   "p": [
+    "La herramienta es el análisis insumo-producto de Leontief. La inversa de Leontief suma todas las reacciones en cadena: con la matriz argentina de 1997, exportar 1.000 pesos más de alimentos exige que la propia industria alimenticia produzca 1.138 y que el resto de la economía produzca 841 más. El modelo dual de precios muestra cómo un impuesto se propaga a los precios.",
+    "Se construye una empresa representativa para cada una de las 124 actividades de la matriz, con un «árbol tecnológico» de coeficientes fijos: valor agregado e insumos intermedios, domésticos o importados, y una producción que va al mercado interno o a la exportación. La primera ecuación dice que el precio es la suma de los costos unitarios: insumos domésticos, valor agregado y el impuesto en cascada (gravados por el IVA), e insumos importados con su arancel. La segunda abre el valor agregado en pagos netos a los factores más los impuestos sobre ellos. Cuando el bien se exporta, el IVA, los Ingresos Brutos y las ventas finales tienen alícuota nula y aparecen los derechos de exportación.",
+    "Para el impuesto a las ganancias se parte del excedente bruto de explotación, separado del ingreso mixto con datos del INDEC, y se descuentan depreciaciones tomadas de la matriz de Chile de 1996 (12,4% del valor agregado en el total). Primero se quitan los impuestos efectivos de la matriz y luego se introducen los legales, lo que equivale a suponer evasión cero. Todas las empresas se suponen formales, y la estructura productiva es la argentina para todos los países: la pregunta es qué le pasaría a una empresa argentina si se le cambiara el sistema tributario por el de otro país.",
+    "El supuesto de traslación es central. Los impuestos indirectos y los del trabajo se trasladan completamente a precios; el impuesto a las ganancias lo absorbe el capital. El ejemplo del trabajo, con un impuesto a las ventas finales de 20% y uno de 30% sobre los factores, muestra que en un caso simple la participación de los impuestos en el precio es la misma con o sin traslado del impuesto directo: 20% las ventas finales, 24% el directo y 56% para salarios y beneficios netos; lo que cambia es el nivel del precio."
+   ]
+  },
+  {
+   "t": "Ocho sistemas sobre la misma empresa",
+   "p": [
+    "La empresa modelo incluye los impuestos relevantes de todos los niveles de gobierno, sin internos ni combustibles. En la Argentina la alícuota de ganancias era de 35% para sociedades; en Chile, 17%; en Brasil, 34% sumando el impuesto a la renta y la contribución sobre el beneficio neto; en Estados Unidos, 39,6% con el estadual de Nueva York.",
+    "En impuestos al consumo, el IVA general era de 21% en la Argentina, 19% en Chile, 16% en México, 18% en España y 10% en Corea. La particularidad argentina son tres gravámenes acumulativos: Ingresos Brutos (alícuota general de 1,5% en la provincia de Buenos Aires y 1,4% en la Ciudad, según el cuadro de impuestos del modelo), la tasa de seguridad e higiene municipal (0,5% en Quilmes) y el impuesto a los débitos y créditos bancarios, de 0,6% por movimiento y 1,2% por operación. Se sumaban derechos de exportación, de 0% a 35%, que en la muestra solo la Argentina aplicaba de modo general a la industria.",
+    "Las contribuciones patronales eran de 24,5% en la Argentina, 33,1% en España, 27,6% en Brasil, 24,3% en México y apenas 3,3% en Chile. Los autores advierten, en un recuadro, que quién paga legalmente no define quién soporta la carga, que la evidencia sugiere que a largo plazo recae sobre todo en los salarios, y que no toda la seguridad social es impuesto si el trabajador valora los beneficios que financia."
+   ]
+  },
+  {
+   "t": "Resultados: la Argentina arriba, con Brasil",
+   "p": [
+    "Considerando todos los bienes, domésticos y exportables, ponderados por su peso en la producción, la mayor PTL está en la Argentina y Brasil: 37,5% de las ventas para una empresa en la Ciudad de Buenos Aires, 37,9% en Quilmes y 37,6% en Brasil. Siguen España (29,3%), Chile, Perú y México; los de menor carga son Estados Unidos y Corea. Según el gráfico 2.11, Chile 28,6%, Perú 27,3%, México 25,0%, Estados Unidos 24,3% y Corea 20,6%. El ordenamiento cambia frente al de la PTE: la Argentina era tercera en recaudación sobre PIB, detrás de Brasil y España, y pasa a ser primera o segunda en PTL industrial.",
+    "En impuestos indirectos lidera Brasil (21,1% sobre ventas), seguido de la Argentina (18,5% y 19,3%). En directos la Argentina es la más alta (alrededor de 18,7%), y Corea la más baja (12%). Para bienes del mercado interno, Brasil queda primero (41,1%) y la Argentina segunda (38,2% y 38,9%), con Estados Unidos (25,8%) y Corea (21,8%) al fondo.",
+    "El resultado más fuerte es el de los bienes exportables. Una vez descontados los impuestos que no alcanzan a la exportación, la Argentina tiene la mayor PTL, 33% en la Ciudad y 33,4% en Quilmes, frente a 22,3% en Brasil, 19,4% en España, menos de 18% en Chile, Estados Unidos, México y Perú, y 15,5% en Corea. La diferencia está en los indirectos: entre 14,5% y 15% en la Argentina, por las retenciones y los impuestos en cascada contenidos en las compras, contra 3,5% en Corea y 3% en Brasil, explicados sobre todo por aranceles. En directos, en cambio, los tres primeros están cerca: Brasil 19,2%, España 18,7%, la Argentina alrededor de 18,5%.",
+    "El análisis de sensibilidad cambia la estructura productiva (salarios, valor agregado, comercio exterior) y la traslación de los impuestos directos. Según los autores, el orden de los países no se altera: la Argentina y Brasil quedan siempre como los de mayor PTL."
+   ]
+  },
+  {
+   "t": "Reintegros y drawbacks no alcanzan",
+   "p": [
+    "Como la Argentina y Brasil resultaron los de mayor presión, el trabajo incorpora para ambos los mecanismos tributarios de promoción de exportaciones. En la Argentina, los reintegros devuelven en efectivo una alícuota por posición arancelaria sobre el valor FOB neto de insumos importados, y el drawback restituye aranceles de insumos importados; en Brasil, el drawback suspende o exime aranceles e impuestos sobre insumos. Se toma el caso más favorable al exportador, sin contar demoras de cobro ni carga burocrática.",
+    "Con estos instrumentos, según el texto, la PTL de la industria exportadora argentina baja de 33,4% a 31,3% y la de Brasil de 22,3% a 21,3%: los reintegros mejoran levemente la posición argentina, pero la distancia sigue en torno a diez puntos de las ventas. La razón aparece en el cuadro 2.15: los reintegros equivalen a 2,5% de las ventas, mientras los impuestos que no se recuperan por otra vía suman 3,7% (impuesto al cheque 1,2%, Ingresos Brutos 1,6%, tasa de seguridad e higiene 0,5% y aranceles contenidos en las compras 0,4%). El saldo es de −1,2%, y eso sin contar las retenciones. Aun quitando el impuesto al cheque, que no existía cuando se diseñaron los reintegros, la industria en conjunto no queda compensada."
+   ]
+  },
+  {
+   "t": "Qué mirar con cuidado",
+   "p": [
+    "Lectura propia: la PTL así medida es una cota superior pensada para el contribuyente que cumple todo. Supone evasión cero en toda la cadena, incluidos los proveedores, traslación completa de indirectos y cargas laborales, y una estructura productiva de 1997. Los autores sensibilizan buena parte de esto, pero el resultado depende de los pesos argentinos: con la estructura de Corea o de España, el ranking podría ser otro.",
+    "Lectura propia: hay cifras que no coinciden entre texto y gráficos. El texto da 37,5% para la Ciudad de Buenos Aires y el gráfico 2.11 dice 37,3%. En el gráfico 2.24, la Argentina pasa de 33,4% a 33,1% y Brasil de 23,2% a 21,3%, mientras el texto dice 33,4% a 31,3% y 22,3% a 21,3%. La conclusión de que la brecha queda en torno a diez puntos coincide con las cifras del texto, no con las del gráfico.",
+    "Lectura propia: incluir aportes y contribuciones como impuestos sube la PTL de los países con seguridad social contributiva grande, algo que el propio recuadro del trabajo matiza. Y la comparación mira solo el lado de los ingresos: una presión alta con bienes públicos de calidad no es lo mismo que una presión alta sin ellos, una dimensión que los autores mencionan entre los elementos de una medida completa pero que no cuantifican."
+   ]
+  }
+ ],
+ "claves": [
+  "La presión tributaria efectiva (recaudación/PIB) depende del cumplimiento: con mucha evasión subestima la carga sobre la empresa formal, que suele ser la más expuesta a la competencia internacional.",
+  "La presión tributaria legal supone que todos pagan lo que dice la ley; su diferencia con la efectiva mide el incumplimiento.",
+  "Para medir la carga de un producto hay que sumar los impuestos contenidos en los insumos; el análisis insumo-producto permite seguir los encadenamientos y los impuestos en cascada.",
+  "Con la misma empresa industrial argentina, la PTL fue de 37,5% de las ventas en la Ciudad, 37,9% en Quilmes y 37,6% en Brasil, contra 29,3% en España.",
+  "La Argentina, tercera en PTE entre los ocho países, pasa a primera o segunda en PTL industrial.",
+  "En bienes exportables, la Argentina llega a 33,4% frente a 22,3% en Brasil, por Ingresos Brutos, la tasa municipal, el impuesto al cheque y las retenciones.",
+  "Los reintegros (2,5% de las ventas) no compensan los impuestos no recuperables (3,7%)."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Por qué, según los autores, la presión tributaria efectiva es una mala medida para comparar la carga sobre las empresas formales entre América Latina y la OCDE?",
+    "en": "Why, according to the authors, is the effective tax burden a poor measure for comparing the burden on formal firms between Latin America and the OECD?"
+   },
+   "op": {
+    "es": [
+     "Porque no incluye los impuestos provinciales en ningún país",
+     "Porque su numerador refleja lo recaudado, que cae con la evasión, y en América Latina el incumplimiento es mayor",
+     "Porque usa el PIB a precios constantes",
+     "Porque solo mide impuestos directos"
+    ],
+    "en": [
+     "Because it does not include provincial taxes in any country",
+     "Because its numerator reflects what is collected, which falls with evasion, and non-compliance is higher in Latin America",
+     "Because it uses GDP at constant prices",
+     "Because it only measures direct taxes"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "La recaudación incorpora el incumplimiento: un país con más evasión muestra menos presión efectiva aunque la ley imponga lo mismo o más a quien cumple.",
+    "en": "Revenue embeds non-compliance: a country with more evasion shows a lower effective burden even if the law imposes the same or more on those who comply."
+   },
+   "id": "fisc-trib-03-q1"
+  },
+  {
+   "q": {
+    "es": "¿Qué mide la diferencia entre presión tributaria legal y efectiva?",
+    "en": "What does the difference between the legal and the effective tax burden measure?"
+   },
+   "op": {
+    "es": [
+     "El costo de administración tributaria",
+     "El impuesto inflacionario",
+     "El grado de incumplimiento, por mora o evasión",
+     "La parte de los impuestos trasladada a precios"
+    ],
+    "en": [
+     "The cost of tax administration",
+     "The inflation tax",
+     "The degree of non-compliance, through arrears or evasion",
+     "The part of taxes passed on to prices"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La PTL es la carga si todos pagan según la ley; la PTE, la que surge de lo efectivamente recaudado. La brecha es incumplimiento.",
+    "en": "The legal burden is what applies if everyone pays by law; the effective one comes from actual revenue. The gap is non-compliance."
+   },
+   "id": "fisc-trib-03-q2"
+  },
+  {
+   "q": {
+    "es": "En el ejemplo del trabajo, la etapa final paga impuestos equivalentes al 25% de su valor agregado, pero la presión total es de 31%. ¿Por qué?",
+    "en": "In the paper's example, the final stage pays taxes equal to 25% of its value added, but the total burden is 31%. Why?"
+   },
+   "op": {
+    "es": [
+     "Porque las etapas previas tienen más carga (35%) y sus impuestos llegan dentro de las compras",
+     "Porque el IVA se cobra dos veces",
+     "Porque la ganancia neta es negativa",
+     "Porque se suman los derechos de exportación"
+    ],
+    "en": [
+     "Because earlier stages carry more burden (35%) and their taxes arrive embedded in purchases",
+     "Because VAT is charged twice",
+     "Because net profit is negative",
+     "Because export duties are added"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La presión total es un promedio de la de cada etapa ponderado por su valor agregado: la etapa final pesa 40% y las previas 60%.",
+    "en": "The total burden is an average of each stage's burden weighted by its value added: the final stage weighs 40% and earlier stages 60%."
+   },
+   "id": "fisc-trib-03-q3"
+  },
+  {
+   "q": {
+    "es": "¿Por qué dos actividades que enfrentan exactamente los mismos impuestos pueden tener distinta presión tributaria?",
+    "en": "Why can two activities facing exactly the same taxes have different tax burdens?"
+   },
+   "op": {
+    "es": [
+     "Porque pagan en distintas monedas",
+     "Porque una evade y la otra no",
+     "Porque la alícuota legal depende del tamaño",
+     "Porque difiere el peso de cada base imponible (ventas, salarios, ganancias) en su valor agregado"
+    ],
+    "en": [
+     "Because they pay in different currencies",
+     "Because one evades and the other does not",
+     "Because the statutory rate depends on size",
+     "Because the weight of each tax base (sales, wages, profits) in their value added differs"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La presión promedio pondera cada alícuota media por el peso de su base en el valor agregado; esos pesos dependen de la estructura de cada actividad.",
+    "en": "The average burden weights each average rate by the weight of its base in value added; those weights depend on each activity's structure."
+   },
+   "id": "fisc-trib-03-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué supuesto de traslación usan los autores en el caso base?",
+    "en": "What shifting assumption do the authors use in the base case?"
+   },
+   "op": {
+    "es": [
+     "Ningún impuesto se traslada a precios",
+     "Indirectos y cargas laborales se trasladan completamente a precios; ganancias lo absorbe el capital",
+     "Solo el IVA se traslada",
+     "Todos los impuestos los absorbe el trabajo"
+    ],
+    "en": [
+     "No tax is passed on to prices",
+     "Indirect taxes and labor charges are fully passed on to prices; the income tax is absorbed by capital",
+     "Only VAT is passed on",
+     "All taxes are borne by labor"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Los autores lo justifican pensando en el mediano y largo plazo, en que la retribución de capital y trabajo debe igualarse entre actividades, y sensibilizan el supuesto.",
+    "en": "The authors justify it with a medium- and long-run view, in which capital and labor returns must equalize across activities, and they test the assumption."
+   },
+   "id": "fisc-trib-03-q5"
+  },
+  {
+   "q": {
+    "es": "¿Qué pasa con la posición de la Argentina al pasar de presión efectiva a presión legal industrial?",
+    "en": "What happens to Argentina's position when moving from the effective to the legal industrial burden?"
+   },
+   "op": {
+    "es": [
+     "Pasa de tercera a primera o segunda entre los ocho países",
+     "Pasa de primera a última",
+     "No cambia",
+     "Pasa de quinta a cuarta"
+    ],
+    "en": [
+     "It moves from third to first or second among the eight countries",
+     "It moves from first to last",
+     "It does not change",
+     "It moves from fifth to fourth"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "En PTE la Argentina queda detrás de Brasil y España; en PTL industrial queda primera (Ciudad, 37,5%) o segunda (Quilmes, 37,9%, frente a 37,6% de Brasil).",
+    "en": "In effective burden Argentina trails Brazil and Spain; in legal industrial burden it is first (City, 37.5%) or second (Quilmes, 37.9%, versus Brazil's 37.6%)."
+   },
+   "id": "fisc-trib-03-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué explica sobre todo que la Argentina tenga la mayor PTL en bienes exportables?",
+    "en": "What mainly explains Argentina having the highest legal burden on exportable goods?"
+   },
+   "op": {
+    "es": [
+     "Una alícuota de ganancias mucho más alta que la de Brasil",
+     "La falta de devolución del IVA a los exportadores",
+     "Los impuestos acumulativos (Ingresos Brutos, tasa municipal, impuesto al cheque) y los derechos de exportación",
+     "Aranceles de importación más altos que los de Corea"
+    ],
+    "en": [
+     "A much higher income tax rate than Brazil's",
+     "The lack of VAT refunds to exporters",
+     "Cascading taxes (gross receipts, municipal fee, bank-debit tax) and export duties",
+     "Higher import tariffs than Korea's"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "En directos la Argentina queda cerca de Brasil y España; la diferencia está en los indirectos, entre 14,5% y 15% de las ventas contra 3% o 3,5% en los siguientes.",
+    "en": "In direct taxes Argentina is close to Brazil and Spain; the difference lies in indirect taxes, 14.5% to 15% of sales against 3% or 3.5% in the next countries."
+   },
+   "id": "fisc-trib-03-q7"
+  },
+  {
+   "q": {
+    "es": "Según el cuadro 2.15, ¿compensan los reintegros a la exportación los impuestos que la industria no recupera?",
+    "en": "According to table 2.15, do export rebates offset the taxes industry does not recover?"
+   },
+   "op": {
+    "es": [
+     "Sí, con un saldo a favor de 2,5% de las ventas",
+     "Sí, exactamente",
+     "Solo si se excluyen los aranceles",
+     "No: reintegran 2,5% de las ventas y los impuestos no recuperables suman 3,7%"
+    ],
+    "en": [
+     "Yes, with a balance in favor of 2.5% of sales",
+     "Yes, exactly",
+     "Only if tariffs are excluded",
+     "No: they return 2.5% of sales while unrecoverable taxes add up to 3.7%"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El saldo es de −1,2% de las ventas, sin contar las retenciones; aun quitando el impuesto al cheque la industria en conjunto no queda compensada.",
+    "en": "The balance is −1.2% of sales, before export duties; even excluding the bank-debit tax, industry as a whole is not compensated."
+   },
+   "id": "fisc-trib-03-q8"
+  }
+ ],
+ "palabras": 2350,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es la presión tributaria legal y en qué se diferencia de la efectiva?",
+    "en": "What is the legal tax burden and how does it differ from the effective one?"
+   },
+   "a": {
+    "es": "Es la carga que habría si todos pagaran según la ley; la efectiva sale de lo recaudado. La diferencia es el incumplimiento, y por eso la efectiva subestima lo que paga quien cumple. Capello, Cohen Arazi y Grión.",
+    "en": "It is the burden if everyone paid by law; the effective one comes from revenue. The difference is non-compliance, so the effective measure understates what compliers pay. Capello, Cohen Arazi and Grión."
+   },
+   "id": "fisc-trib-03-t1"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué hace falta un esquema insumo-producto para medir la carga tributaria de un producto?",
+    "en": "Why is an input-output framework needed to measure a product's tax burden?"
+   },
+   "a": {
+    "es": "Porque parte de la carga viene dentro del precio de los insumos, y los impuestos en cascada se acumulan en cada etapa; el balance de la empresa solo muestra lo que ella paga. Capello, Cohen Arazi y Grión.",
+    "en": "Because part of the burden comes inside input prices, and cascading taxes pile up at each stage; the firm's balance sheet only shows what it pays itself. Capello, Cohen Arazi and Grión."
+   },
+   "id": "fisc-trib-03-t2"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se suman impuestos con bases imponibles distintas en una presión promedio?",
+    "en": "How are taxes with different tax bases added into an average burden?"
+   },
+   "a": {
+    "es": "Ponderando la alícuota media de cada impuesto por el peso de su base en el valor agregado; como esos pesos varían, dos actividades con iguales impuestos pueden tener distinta presión. Capello, Cohen Arazi y Grión.",
+    "en": "By weighting each tax's average rate by the weight of its base in value added; since those weights vary, two activities with the same taxes can have different burdens. Capello, Cohen Arazi and Grión."
+   },
+   "id": "fisc-trib-03-t3"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Dónde quedaba la Argentina en presión tributaria legal industrial frente a otros siete países?",
+    "en": "Where did Argentina stand in legal industrial tax burden against seven other countries?"
+   },
+   "a": {
+    "es": "Arriba, con Brasil: 37,5% de las ventas en la Ciudad y 37,9% en Quilmes, frente a 37,6% de Brasil y 29,3% de España, aunque era tercera en recaudación sobre PIB. Capello, Cohen Arazi y Grión.",
+    "en": "At the top, with Brazil: 37.5% of sales in the City and 37.9% in Quilmes, versus 37.6% in Brazil and 29.3% in Spain, though it was third in revenue over GDP. Capello, Cohen Arazi and Grión."
+   },
+   "id": "fisc-trib-03-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué pasa con la carga tributaria legal sobre la industria exportadora argentina?",
+    "en": "What happens to the legal tax burden on Argentina's exporting industry?"
+   },
+   "a": {
+    "es": "Es la más alta de la muestra, 33,4% de las ventas contra 22,3% en Brasil, por los impuestos en cascada y las retenciones; con reintegros y drawbacks la brecha sigue en unos diez puntos. Capello, Cohen Arazi y Grión.",
+    "en": "It is the highest in the sample, 33.4% of sales against 22.3% in Brazil, because of cascading taxes and export duties; with rebates and drawbacks the gap stays around ten points. Capello, Cohen Arazi and Grión."
+   },
+   "id": "fisc-trib-03-t5"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Alcanzan los reintegros a la exportación para no exportar impuestos?",
+    "en": "Are export rebates enough to avoid exporting taxes?"
+   },
+   "a": {
+    "es": "No en promedio: devuelven 2,5% de las ventas mientras Ingresos Brutos, la tasa municipal, el impuesto al cheque y los aranceles contenidos en las compras suman 3,7%. Capello, Cohen Arazi y Grión.",
+    "en": "Not on average: they return 2.5% of sales while gross receipts, the municipal fee, the bank-debit tax and tariffs embedded in purchases add up to 3.7%. Capello, Cohen Arazi and Grión."
+   },
+   "id": "fisc-trib-03-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué límites tiene comparar países aplicando sus sistemas tributarios a una empresa argentina?",
+    "en": "What are the limits of comparing countries by applying their tax systems to an Argentine firm?"
+   },
+   "a": {
+    "es": "Lectura propia: mide solo la legislación con pesos argentinos de 1997, evasión cero y traslación supuesta; además texto y gráficos no siempre coinciden. Sobre Capello, Cohen Arazi y Grión.",
+    "en": "Own reading: it measures only legislation with Argentine 1997 weights, zero evasion and assumed shifting; text and charts also do not always match. On Capello, Cohen Arazi and Grión."
+   },
+   "id": "fisc-trib-03-t7"
+  }
+ ]
+}
