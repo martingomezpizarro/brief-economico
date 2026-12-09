@@ -1,0 +1,480 @@
+{
+ "id": "fisc-gasto-08",
+ "cat": "fisc-gasto",
+ "orden": 8,
+ "minutos": 15,
+ "titulo": "¿Quién recibe los subsidios a la energía, el agua y el transporte? Incidencia distributiva en la Argentina, 2013",
+ "bajada": "Con la ENGHo 2004-2005 y los montos de 2013, el 20% más rico recibe alrededor del 30% de los subsidios y el 20% más pobre poco más del 12%: casi todos son progresivos, pero solo el gas envasado es pro-pobre.",
+ "fuentes": [
+  1156
+ ],
+ "cita": "M. Lombardi, J. C. Mongan, J. Puig y L. Salim, «Una aproximación a la focalización de los subsidios a los servicios públicos en Argentina», Documento de Trabajo DPEPE N° 09/2014, Dirección Provincial de Estudios y Proyecciones Económicas, Ministerio de Economía de la Provincia de Buenos Aires, febrero de 2014",
+ "intro": "Después de 2002, la Argentina congeló las tarifas de los servicios públicos y cubrió la diferencia con subsidios del Tesoro. Para 2013 los subsidios económicos llegaban a unos 135 mil millones de pesos, el 5% del PIB, y la pregunta obvia era quién se beneficiaba. Manuel Lombardi, Juan Carlos Mongan, Jorge Puig y León Salim, de la Dirección Provincial de Estudios y Proyecciones Económicas del Ministerio de Economía bonaerense, hacen un análisis de incidencia de los subsidios a la energía residencial (gas de red, gas envasado y electricidad), al agua y saneamiento y al transporte de pasajeros (colectivo, tren y avión). Identifican a los beneficiarios con la Encuesta Nacional de Gasto de los Hogares (ENGHo) 2004-2005 y les asignan los montos de 2013. El resultado: salvo el gas envasado, ningún subsidio se concentra en los más pobres; tomados en conjunto, el 20% más rico recibe alrededor del 30% y el 20% más pobre poco más del 12%. Pero, salvo los pasajes aéreos, todos son progresivos. La distinción entre progresivo y pro-pobre es la clave del trabajo.",
+ "secciones": [
+  {
+   "t": "De tarifas congeladas a 5% del PIB",
+   "p": [
+    "Con la salida de la convertibilidad en enero de 2002 el peso perdió 75% de su valor en dólares. La Ley de Emergencia Económica delegó facultades en el Poder Ejecutivo y las tarifas se congelaron para amortiguar la caída del salario real; los combustibles saltaron en 2002 y quedaron prácticamente congelados desde 2003. Pasada la crisis, la política económica buscó mantener una estructura de precios relativos con tipo de cambio alto y tarifas, transporte y combustibles baratos, y lo hizo con un esquema explícito de subsidios que sostenía los precios sin generar pérdidas a las empresas proveedoras.",
+    "Los autores distinguen los subsidios económicos, transferencias del Gobierno Nacional para financiar gastos corrientes o de capital de empresas y sectores, a menudo para mantener fijo un precio, de los subsidios sociales, como la Asignación Universal por Hijo. Según la ASAP, en 2013 los económicos sumaron 134.114 millones de pesos. El sector energético se llevó el 60,7% (81.405 millones), con CAMMESA (33.897 millones, sobre todo para las centrales térmicas) y ENARSA (31.188 millones, para importar gas de Bolivia) a la cabeza. El transporte recibió el 26,3% (35.266 millones), incluidos 13.365 millones del Fondo Fiduciario del Sistema de Infraestructura del Transporte (FFSIT) y 3.385 millones para Aerolíneas Argentinas. Otras empresas públicas sumaron el 11,1%, con AySA (7.167 millones) y ARSAT (5.191 millones)."
+   ]
+  },
+  {
+   "t": "Progresivo no es lo mismo que pro-pobre",
+   "eq": [
+    "S_{d} = \\frac{\\sum_{h \\in d} s_{h}}{\\sum_{h} s_{h}}",
+    "R_{d} = \\frac{S_{d}}{Y_{d}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Notación de lectura propia: el trabajo presenta estas participaciones en cuadros sin escribir la fórmula.",
+      "en": "Own-reading notation: the paper presents these shares in tables without writing the formula."
+     },
+     {
+      "es": "\\(S_{d}\\): participación del decil \\(d\\) en el total de un subsidio, en porcentaje.",
+      "en": "\\(S_{d}\\): share of decile \\(d\\) in the total of a subsidy, in percent."
+     },
+     {
+      "es": "\\(d\\): decil de ingreso per cápita familiar (IPCF); el 1 es el 10% más pobre y el 10 el 10% más rico.",
+      "en": "\\(d\\): decile of per capita family income (IPCF); 1 is the poorest 10% and 10 the richest 10%."
+     },
+     {
+      "es": "\\(s_{h}\\): monto de subsidio que recibe el hogar \\(h\\), en pesos.",
+      "en": "\\(s_{h}\\): subsidy amount received by household \\(h\\), in pesos."
+     },
+     {
+      "es": "\\(\\sum_{h \\in d}\\) y \\(\\sum_{h}\\): suma sobre los hogares del decil \\(d\\) y sobre todos los hogares, respectivamente.",
+      "en": "\\(\\sum_{h \\in d}\\) and \\(\\sum_{h}\\): sum over households in decile \\(d\\) and over all households, respectively."
+     }
+    ],
+    [
+     {
+      "es": "El trabajo grafica este cociente como «% subsidios / % ingreso» sin escribirlo como fórmula; la letra es lectura propia.",
+      "en": "The paper plots this ratio as «% subsidies / % income» without writing it as a formula; the letter is own-reading notation."
+     },
+     {
+      "es": "\\(R_{d}\\): participación del decil en el subsidio en relación con su participación en el ingreso; mayor que 1 significa que el decil recibe del subsidio más de lo que le toca del ingreso.",
+      "en": "\\(R_{d}\\): the decile's share of the subsidy relative to its share of income; above 1 means the decile gets more of the subsidy than its share of income."
+     },
+     {
+      "es": "\\(Y_{d}\\): participación del decil \\(d\\) en el ingreso total, en porcentaje.",
+      "en": "\\(Y_{d}\\): share of decile \\(d\\) in total income, in percent."
+     }
+    ]
+   ],
+   "p": [
+    "El trabajo usa dos criterios que conviene separar. Un gasto es progresivo (regresivo) cuando el beneficio es proporcionalmente menor (mayor) en relación con el ingreso a medida que el ingreso aumenta. Es pro-pobre (pro-rico) cuando se concentra en términos absolutos en los estratos de menores (mayores) ingresos. Todo gasto pro-pobre es progresivo, pero no a la inversa: un subsidio puede darle más pesos a los ricos y aun así ser progresivo, porque los ricos tienen una porción todavía mayor del ingreso.",
+    "En los gráficos esto se ve con dos elementos. Las barras muestran la participación de cada decil en el subsidio; si son más altas abajo, el subsidio es pro-pobre. La línea muestra el cociente entre la participación en el subsidio y la participación en el ingreso; si tiene pendiente negativa, el subsidio es progresivo. Las curvas de concentración resumen lo mismo: el subsidio es pro-pobre si su curva queda por encima de la recta de 45°, y progresivo si queda por encima de la curva de Lorenz del ingreso."
+   ]
+  },
+  {
+   "t": "Cómo se asigna el subsidio a cada hogar",
+   "eq": [
+    "s_{h} = T^{\\text{sin}}(q_{h}) - T^{\\text{con}}(q_{h})",
+    "s^{\\text{agua}}_{h} = \\mathit{Sub}_{\\text{AySA}} \\times \\frac{g_{h}}{\\sum_{j} g_{j}}",
+    "S^{\\text{total}}_{d} = \\sum_{k} \\omega_{k}\\, S_{d,k}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Notación de lectura propia: el trabajo describe el cálculo en palabras.",
+      "en": "Own-reading notation: the paper describes the computation in words."
+     },
+     {
+      "es": "\\(s_{h}\\): subsidio que recibe el hogar \\(h\\) por un servicio (gas de red o electricidad), en pesos.",
+      "en": "\\(s_{h}\\): subsidy received by household \\(h\\) for a service (piped gas or electricity), in pesos."
+     },
+     {
+      "es": "\\(q_{h}\\): consumo del hogar según la ENGHo, en metros cúbicos de gas o en kilowatts de electricidad.",
+      "en": "\\(q_{h}\\): household consumption according to the ENGHo, in cubic meters of gas or kilowatts of electricity."
+     },
+     {
+      "es": "\\(T^{\\text{sin}}(\\cdot)\\) y \\(T^{\\text{con}}(\\cdot)\\): lo que pagaría el hogar por ese consumo según el cuadro tarifario sin subsidio y con subsidio, de cada distribuidora o ente regulador.",
+      "en": "\\(T^{\\text{sin}}(\\cdot)\\) and \\(T^{\\text{con}}(\\cdot)\\): what the household would pay for that consumption under the tariff schedule without and with subsidy, of each distributor or regulator."
+     }
+    ],
+    [
+     {
+      "es": "Notación de lectura propia del supuesto del trabajo para agua y saneamiento.",
+      "en": "Own-reading notation of the paper's assumption for water and sanitation."
+     },
+     {
+      "es": "\\(s^{\\text{agua}}_{h}\\): subsidio al agua y saneamiento asignado al hogar \\(h\\), en pesos; solo para hogares de la Ciudad de Buenos Aires y 17 partidos del Gran Buenos Aires, el área de AySA.",
+      "en": "\\(s^{\\text{agua}}_{h}\\): water and sanitation subsidy assigned to household \\(h\\), in pesos; only for households in the City of Buenos Aires and 17 Greater Buenos Aires districts, AySA's area."
+     },
+     {
+      "es": "\\(\\mathit{Sub}_{\\text{AySA}}\\): transferencias del Estado a AySA, cerca de 7.200 millones de pesos en 2013.",
+      "en": "\\(\\mathit{Sub}_{\\text{AySA}}\\): state transfers to AySA, about 7,200 million pesos in 2013."
+     },
+     {
+      "es": "\\(g_{h}\\): gasto del hogar \\(h\\) en el servicio según la ENGHo; \\(\\sum_{j} g_{j}\\), el gasto de todos los hogares usuarios.",
+      "en": "\\(g_{h}\\): household \\(h\\)'s spending on the service according to the ENGHo; \\(\\sum_{j} g_{j}\\), spending by all user households."
+     }
+    ],
+    [
+     {
+      "es": "Notación de lectura propia del procedimiento de agregación que describe el trabajo.",
+      "en": "Own-reading notation of the aggregation procedure the paper describes."
+     },
+     {
+      "es": "\\(S^{\\text{total}}_{d}\\): participación del decil \\(d\\) en el conjunto de los subsidios estudiados, en porcentaje.",
+      "en": "\\(S^{\\text{total}}_{d}\\): share of decile \\(d\\) in all the subsidies studied, in percent."
+     },
+     {
+      "es": "\\(k\\): cada servicio subsidiado (gas de red, gas envasado, electricidad, agua, colectivo, tren, avión).",
+      "en": "\\(k\\): each subsidized service (piped gas, bottled gas, electricity, water, bus, train, plane)."
+     },
+     {
+      "es": "\\(\\omega_{k}\\): peso del servicio \\(k\\) en el total de subsidios de 2013; los pesos suman 1.",
+      "en": "\\(\\omega_{k}\\): weight of service \\(k\\) in total 2013 subsidies; the weights add up to 1."
+     },
+     {
+      "es": "\\(S_{d,k}\\): participación del decil \\(d\\) en el subsidio al servicio \\(k\\).",
+      "en": "\\(S_{d,k}\\): share of decile \\(d\\) in the subsidy to service \\(k\\)."
+     }
+    ]
+   ],
+   "p": [
+    "El trabajo empírico no es econométrico: es un análisis de incidencia descriptivo y parcial. Para cada servicio, los autores identifican en la ENGHo quién lo consume y cuánto, le aplican la regla de subsidio correspondiente y ordenan a los hogares por decil de ingreso per cápita familiar. Suponen que los patrones relativos de consumo de 2004-2005 se mantienen en 2013 y consideran solo los subsidios a servicios que los hogares reciben directamente: entra el subsidio a las empresas de colectivos, no el del transporte de cargas.",
+    "En gas de red y electricidad el subsidio es la diferencia entre la factura sin subsidio y con subsidio para el consumo del hogar, con los cuadros tarifarios de cada distribuidora y de los entes reguladores. En gas envasado es la diferencia entre el precio de mercado de la garrafa y el subsidiado, uniforme por metro cúbico. En agua, como el subsidio surge de las transferencias a AySA por el congelamiento, se reparte en proporción al gasto de cada hogar. En transporte, se toman los consumos de colectivo, tren y avión y se asignan los subsidios según la provincia de residencia con datos de la Secretaría de Transporte. Para el total, cada subsidio se pondera por su peso en los subsidios de 2013."
+   ]
+  },
+  {
+   "t": "Gas y electricidad",
+   "p": [
+    "Los subsidios al gas se canalizan por tres fideicomisos regulados por el ENARGAS: importación de gas (el más grande, creado por el Decreto 2.067/08), consumo residencial en la Patagonia y Malargüe (Ley 25.565) y gas envasado para usuarios de bajos recursos (Ley 26.020). Los usuarios residenciales se clasifican en ocho categorías según su consumo anual; en el cargo por gas importado, las categorías R1 y R2 tienen un subsidio de 100% y las R3, de 71,3%.",
+    "El resultado del gas es de manual. Sumando gas de red y envasado, el 32,7% del subsidio va a los dos deciles más ricos y solo el 8,6% al 20% más pobre. Los autores lo explican por el mayor consumo de los deciles altos y el menor acceso de los bajos a la red. El gas envasado es lo opuesto: el 42,1% de su subsidio se concentra en los tres primeros deciles. Es el único subsidio pro-pobre; el de red es claramente pro-rico, aunque ambos son progresivos.",
+    "En electricidad, CAMMESA compraba la energía a precio spot y la vendía a las distribuidoras a un precio estacional semestral; la brecha la cubría un Fondo de Estabilización. Desde 2002 el precio estacional quedó congelado y, desde 2006, el aumento de la demanda, las restricciones de gas, el uso de combustibles líquidos y las importaciones ampliaron la brecha. El consumo eléctrico es bastante parejo entre deciles (4,5 puntos de diferencia entre el primero y el último) y el subsidio también: los dos deciles más ricos reciben el 22,9% y el 20% más pobre el 17,4%. Es progresivo, pero no pro-pobre."
+   ]
+  },
+  {
+   "t": "Agua y transporte",
+   "p": [
+    "Las transferencias a AySA pasaron de 25 millones de pesos en 2006 a cerca de 7.200 millones en 2013. Como la mayoría de los usuarios están en regímenes no medidos, la tarifa depende de la superficie, la ubicación y la calidad de la vivienda, que mejoran con el ingreso. Por eso el subsidio al agua es el más desigual de los residenciales: el 20% más rico recibe el 42,5% y los dos primeros deciles solo el 5,8%, con más de 11 veces de diferencia entre el último decil y el primero.",
+    "En transporte, el grueso de los subsidios pasa por el FFSIT, un fondo extrapresupuestario de 2001 que el trabajo describe como un verdadero laberinto de subsidios. En 2013 el FFSIT explicaba el 37,9% de los subsidios al transporte, el Belgrano el 14% y las compensaciones a petroleras el 11,3%. Con la SUBE, en el AMBA se empezó a distribuir parte de los subsidios por venta de boletos, que llegó a alcanzar el 28%. Colectivo y tren tienen una distribución creciente en los tres primeros deciles, pareja después y menor en el décimo: son marcadamente progresivos. El avión es lo contrario: el 86% de su subsidio va a los deciles 9 y 10. Es el único regresivo y pro-rico."
+   ]
+  },
+  {
+   "t": "El efecto conjunto",
+   "p": [
+    "Agregando todos los subsidios con los pesos de 2013, el 20% más rico concentra el 29,5% y el 20% más pobre el 12%; el décimo decil recibe poco más de 3 veces lo que recibe el primero (16,4% contra 5,0%). En quintiles, el ingreso se reparte 3,8%, 8,2%, 13,2%, 20,9% y 53,8%, y los subsidios 12,1%, 16,2%, 19,9%, 22,4% y 29,5%. Por eso el conjunto es progresivo: el quintil más pobre recibe de los subsidios más del triple de su participación en el ingreso. Pero no es pro-pobre: en pesos, los hogares más ricos se llevan más.",
+    "Los autores concluyen que la distribución es inequitativa, que es difícil focalizar estos subsidios en quienes más los necesitan y que, junto con su crecimiento hasta cerca del 5% del producto, eso exige revisar el esquema, con el desafío de no afectar a los sectores más vulnerables en el proceso."
+   ]
+  },
+  {
+   "t": "Qué mirar con cuidado",
+   "p": [
+    "Los propios autores señalan tres límites: el análisis es descriptivo y parcial, sin efectos micro ni macroeconómicos de cambiar los subsidios; solo cuenta los subsidios a servicios consumidos directamente por los hogares; y supone que los patrones de consumo de 2004-2005 no cambiaron, algo poco realista dada la importancia que ganaron los subsidios, por lo que recomiendan rehacerlo con la ENGHo de 2012.",
+    "Lectura propia: buena parte del subsidio energético va a CAMMESA y ENARSA, que abastecen también a comercios e industrias; asignar esos montos solo según el consumo residencial puede exagerar o subestimar lo que llega a cada hogar, según cómo se reparta el subsidio entre usuarios. En agua, el resultado depende del supuesto de reparto proporcional al gasto, que a su vez sigue el valor de la vivienda.",
+    "Lectura propia: «progresivo» puede sonar mejor de lo que es. Que los subsidios sean progresivos solo dice que reducen algo la desigualdad del ingreso; como focalización son malos, porque de cada peso, cerca de 30 centavos van al quintil más rico. Hay además pequeñas inconsistencias de edición: el texto remite al Gráfico Nº 5 para el transporte cuando el gráfico es el 6, y el total de 2013 aparece como 134.114 millones en el cuadro y como «cercana a 135 mil millones» en el texto."
+   ]
+  }
+ ],
+ "claves": [
+  "En 2013 los subsidios económicos sumaron 134.114 millones de pesos, 5% del PIB: 60,7% a energía y 26,3% a transporte.",
+  "Un gasto es progresivo si el beneficio cae en relación con el ingreso cuando este sube; es pro-pobre si se concentra en términos absolutos en los más pobres.",
+  "Todo gasto pro-pobre es progresivo, pero no a la inversa.",
+  "Gas de red y envasado juntos: 32,7% a los dos deciles más ricos y 8,6% al 20% más pobre; solo el gas envasado es pro-pobre.",
+  "Electricidad, reparto casi uniforme: 22,9% al 20% más rico y 17,4% al 20% más pobre.",
+  "Agua: el 20% más rico recibe el 42,5% del subsidio; el avión, el 86% en los deciles 9 y 10, único regresivo.",
+  "En conjunto, el 20% más rico recibe el 29,5% de los subsidios y el 20% más pobre el 12%.",
+  "El estudio supone que el consumo de la ENGHo 2004-2005 sigue valiendo en 2013."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "Según Lombardi, Mongan, Puig y Salim, ¿qué distingue a un gasto progresivo de uno pro-pobre?",
+    "en": "According to Lombardi, Mongan, Puig and Salim, what distinguishes a progressive expenditure from a pro-poor one?"
+   },
+   "op": {
+    "es": [
+     "No hay diferencia: son sinónimos",
+     "Progresivo es que el beneficio es proporcionalmente menor respecto del ingreso cuando este sube; pro-pobre es que se concentra en términos absolutos en los más pobres",
+     "Pro-pobre es que lo paga el Tesoro; progresivo, que lo pagan los usuarios",
+     "Progresivo es que crece con la inflación"
+    ],
+    "en": [
+     "There is no difference: they are synonyms",
+     "Progressive means the benefit is proportionally smaller relative to income as income rises; pro-poor means it is concentrated in absolute terms among the poorest",
+     "Pro-poor means the Treasury pays it; progressive, that users pay it",
+     "Progressive means it grows with inflation"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Todo gasto pro-pobre es progresivo, pero un subsidio progresivo puede dar más pesos a los ricos.",
+    "en": "Every pro-poor expenditure is progressive, but a progressive subsidy can give more pesos to the rich."
+   },
+   "id": "fisc-gasto-08-q1"
+  },
+  {
+   "q": {
+    "es": "En el cociente R_d = S_d / Y_d, ¿qué indica un valor mayor que 1 para un decil?",
+    "en": "In the ratio R_d = S_d / Y_d, what does a value above 1 indicate for a decile?"
+   },
+   "op": {
+    "es": [
+     "Que el decil paga más impuestos de los que recibe",
+     "Que el subsidio es regresivo",
+     "Que el decil recibe del subsidio una parte mayor que su parte del ingreso",
+     "Que el decil no tiene acceso al servicio"
+    ],
+    "en": [
+     "That the decile pays more taxes than it receives",
+     "That the subsidy is regressive",
+     "That the decile receives a larger share of the subsidy than its share of income",
+     "That the decile has no access to the service"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Donde: R_d es la participación relativa del decil d; S_d, su participación en el total del subsidio; Y_d, su participación en el ingreso total. Si la línea de R_d tiene pendiente negativa a lo largo de los deciles, el subsidio es progresivo.",
+    "en": "Where: R_d is decile d's relative share; S_d, its share of the total subsidy; Y_d, its share of total income. If the R_d line slopes downward across deciles, the subsidy is progressive."
+   },
+   "id": "fisc-gasto-08-q2"
+  },
+  {
+   "q": {
+    "es": "¿Cuál es el único subsidio pro-pobre según el trabajo?",
+    "en": "Which is the only pro-poor subsidy according to the paper?"
+   },
+   "op": {
+    "es": [
+     "El gas de red",
+     "La electricidad",
+     "El colectivo",
+     "El gas envasado"
+    ],
+    "en": [
+     "Piped gas",
+     "Electricity",
+     "Bus",
+     "Bottled gas"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El 42,1% del subsidio al gas envasado se concentra en los tres primeros deciles; los demás terminan mayoritariamente en ingresos medios y altos.",
+    "en": "42.1% of the bottled gas subsidy goes to the first three deciles; the others end up mostly in middle and high incomes."
+   },
+   "id": "fisc-gasto-08-q3"
+  },
+  {
+   "q": {
+    "es": "¿Cómo calculan los autores el subsidio que recibe un hogar por el gas de red o la electricidad, s_h = T_sin(q_h) − T_con(q_h)?",
+    "en": "How do the authors compute the subsidy a household receives for piped gas or electricity, s_h = T_without(q_h) − T_with(q_h)?"
+   },
+   "op": {
+    "es": [
+     "Como la diferencia entre lo que pagaría por su consumo sin subsidio y con subsidio, según los cuadros tarifarios",
+     "Como una suma fija igual para todos los hogares",
+     "En proporción al ingreso del hogar",
+     "En proporción a la superficie de la vivienda"
+    ],
+    "en": [
+     "As the difference between what it would pay for its consumption without and with subsidy, under the tariff schedules",
+     "As a fixed amount equal for all households",
+     "In proportion to household income",
+     "In proportion to the dwelling's floor area"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Donde: s_h es el subsidio del hogar h en pesos; q_h, su consumo en m³ o kW según la ENGHo; T_sin y T_con, la factura con el cuadro tarifario sin y con subsidio. La regla proporcional al gasto se usa solo para el agua.",
+    "en": "Where: s_h is household h's subsidy in pesos; q_h, its consumption in m³ or kW from the ENGHo; T_without and T_with, the bill under the tariff schedule without and with subsidy. The rule proportional to spending is used only for water."
+   },
+   "id": "fisc-gasto-08-q4"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el subsidio al agua y saneamiento se concentra tanto en los deciles altos?",
+    "en": "Why is the water and sanitation subsidy so concentrated in the top deciles?"
+   },
+   "op": {
+    "es": [
+     "Porque los pobres usan más agua embotellada",
+     "Porque en los regímenes no medidos la tarifa depende de las características de la vivienda, que mejoran con el ingreso, y el subsidio se reparte en proporción al gasto",
+     "Porque AySA cobra más a los pobres",
+     "Porque solo se incluye a hogares del interior"
+    ],
+    "en": [
+     "Because the poor use more bottled water",
+     "Because in unmetered regimes the tariff depends on dwelling characteristics, which improve with income, and the subsidy is allocated in proportion to spending",
+     "Because AySA charges the poor more",
+     "Because only households outside Buenos Aires are included"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El 20% más rico recibe el 42,5% y los dos primeros deciles solo el 5,8%: el último decil recibe más de 11 veces lo que el primero.",
+    "en": "The richest 20% get 42.5% and the first two deciles only 5.8%: the top decile gets more than 11 times what the first does."
+   },
+   "id": "fisc-gasto-08-q5"
+  },
+  {
+   "q": {
+    "es": "Con la agregación S_total_d = Σ_k ω_k S_d,k, ¿qué parte del conjunto de los subsidios recibe el 20% más rico?",
+    "en": "With the aggregation S_total_d = Σ_k ω_k S_d,k, what share of all subsidies goes to the richest 20%?"
+   },
+   "op": {
+    "es": [
+     "Alrededor del 12%",
+     "Alrededor del 53,8%",
+     "Alrededor del 29,5%",
+     "Alrededor del 86%"
+    ],
+    "en": [
+     "About 12%",
+     "About 53.8%",
+     "About 29.5%",
+     "About 86%"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Donde: S_total_d es la participación del decil d en el total; ω_k, el peso del servicio k en los subsidios de 2013; S_d,k, la participación del decil d en el subsidio al servicio k. El 20% más rico recibe 29,5% y el 20% más pobre 12%; 53,8% es la participación del quintil más rico en el ingreso.",
+    "en": "Where: S_total_d is decile d's share of the total; ω_k, the weight of service k in 2013 subsidies; S_d,k, decile d's share of the subsidy to service k. The richest 20% get 29.5% and the poorest 20% 12%; 53.8% is the top quintile's share of income."
+   },
+   "id": "fisc-gasto-08-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué condición hace que un subsidio sea progresivo cuando se mira su curva de concentración?",
+    "en": "What condition makes a subsidy progressive when looking at its concentration curve?"
+   },
+   "op": {
+    "es": [
+     "Que su curva quede por encima de la curva de Lorenz del ingreso",
+     "Que su curva quede por encima de la recta de 45°",
+     "Que su curva quede por debajo de la curva de Lorenz",
+     "Que su curva coincida con la recta de 45°"
+    ],
+    "en": [
+     "That its curve lies above the income Lorenz curve",
+     "That its curve lies above the 45° line",
+     "That its curve lies below the Lorenz curve",
+     "That its curve coincides with the 45° line"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Por encima de la recta de 45° el subsidio es pro-pobre, una condición más exigente; por encima de la curva de Lorenz basta para ser progresivo.",
+    "en": "Above the 45° line the subsidy is pro-poor, a stricter condition; above the Lorenz curve is enough to be progressive."
+   },
+   "id": "fisc-gasto-08-q7"
+  },
+  {
+   "q": {
+    "es": "¿Cuál de estos es un límite que reconocen los propios autores?",
+    "en": "Which of these is a limitation the authors themselves acknowledge?"
+   },
+   "op": {
+    "es": [
+     "Que no usaron datos de la ASAP",
+     "Que excluyeron el gas envasado",
+     "Que suponen que los patrones de consumo de la ENGHo 2004-2005 siguen valiendo en 2013",
+     "Que estimaron un modelo de equilibrio general sin datos"
+    ],
+    "en": [
+     "That they did not use ASAP data",
+     "That they excluded bottled gas",
+     "That they assume ENGHo 2004-2005 consumption patterns still hold in 2013",
+     "That they estimated a general equilibrium model without data"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Además, el análisis es descriptivo y parcial y solo considera subsidios a servicios que los hogares consumen directamente; proponen rehacerlo con la ENGHo de 2012.",
+    "en": "Also, the analysis is descriptive and partial and only considers subsidies to services households consume directly; they propose redoing it with the 2012 ENGHo."
+   },
+   "id": "fisc-gasto-08-q8"
+  }
+ ],
+ "palabras": 1607,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿En qué se diferencia un gasto público progresivo de uno pro-pobre?",
+    "en": "How does a progressive public expenditure differ from a pro-poor one?"
+   },
+   "a": {
+    "es": "Progresivo: el beneficio cae en proporción al ingreso cuando este sube. Pro-pobre: se concentra en términos absolutos en los pobres. Todo pro-pobre es progresivo, no a la inversa. Lombardi, Mongan, Puig y Salim (2014).",
+    "en": "Progressive: the benefit falls relative to income as income rises. Pro-poor: concentrated in absolute terms among the poor. Every pro-poor item is progressive, not the reverse. Lombardi, Mongan, Puig and Salim (2014)."
+   },
+   "id": "fisc-gasto-08-t1"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Quién recibía los subsidios a la energía, el agua y el transporte en la Argentina de 2013?",
+    "en": "Who received energy, water and transport subsidies in Argentina in 2013?"
+   },
+   "a": {
+    "es": "El 20% más rico, alrededor del 30%; el 20% más pobre, poco más del 12%. Salvo el avión, todos son progresivos; solo el gas envasado es pro-pobre. Lombardi, Mongan, Puig y Salim (2014).",
+    "en": "The richest 20%, about 30%; the poorest 20%, just over 12%. Except air travel, all are progressive; only bottled gas is pro-poor. Lombardi, Mongan, Puig and Salim (2014)."
+   },
+   "id": "fisc-gasto-08-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué un subsidio a la tarifa de gas de red termina siendo pro-rico?",
+    "en": "Why does a piped gas tariff subsidy end up pro-rich?"
+   },
+   "a": {
+    "es": "Porque los hogares de más ingreso consumen más y los pobres tienen menos acceso a la red: el 32,7% del subsidio al gas va a los dos deciles más ricos. Lombardi, Mongan, Puig y Salim (2014).",
+    "en": "Because higher-income households consume more and the poor have less access to the network: 32.7% of the gas subsidy goes to the two richest deciles. Lombardi, Mongan, Puig and Salim (2014)."
+   },
+   "id": "fisc-gasto-08-t3"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se mide la incidencia de un subsidio a un servicio público con una encuesta de gastos?",
+    "en": "How is the incidence of a utility subsidy measured with an expenditure survey?"
+   },
+   "a": {
+    "es": "Se identifica el consumo de cada hogar, se calcula la diferencia entre la factura sin y con subsidio, y se ordena por decil de ingreso per cápita. Lombardi, Mongan, Puig y Salim lo hacen con la ENGHo 2004-2005.",
+    "en": "Identify each household's consumption, compute the difference between the bill without and with subsidy, and rank by per capita income decile. Lombardi, Mongan, Puig and Salim do it with the 2004-2005 ENGHo."
+   },
+   "id": "fisc-gasto-08-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuál es el subsidio más regresivo entre los servicios estudiados para la Argentina de 2013?",
+    "en": "Which is the most regressive subsidy among the services studied for Argentina in 2013?"
+   },
+   "a": {
+    "es": "El de los pasajes aéreos: el 86% va a los deciles 9 y 10. Es el único regresivo y pro-rico. Lombardi, Mongan, Puig y Salim (2014).",
+    "en": "Air tickets: 86% goes to deciles 9 and 10. It is the only regressive and pro-rich one. Lombardi, Mongan, Puig and Salim (2014)."
+   },
+   "id": "fisc-gasto-08-t5"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Qué tipo de subsidio energético llega mejor a los hogares pobres?",
+    "en": "Which kind of energy subsidy best reaches poor households?"
+   },
+   "a": {
+    "es": "El que va a un bien que consumen los que no tienen red, como la garrafa: el 42,1% del subsidio al gas envasado se concentra en los tres primeros deciles. Lombardi, Mongan, Puig y Salim (2014).",
+    "en": "One on a good consumed by those off the network, such as LPG cylinders: 42.1% of the bottled gas subsidy goes to the first three deciles. Lombardi, Mongan, Puig and Salim (2014)."
+   },
+   "id": "fisc-gasto-08-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Por qué «progresivo» no alcanza para juzgar un subsidio generalizado a las tarifas?",
+    "en": "Why is «progressive» not enough to judge a general tariff subsidy?"
+   },
+   "a": {
+    "es": "Lectura propia: porque puede ser progresivo y aun así dar cerca de 30 centavos de cada peso al quintil más rico, como muestran Lombardi, Mongan, Puig y Salim para 2013; como focalización es pobre.",
+    "en": "Own reading: because it can be progressive and still give about 30 cents of every peso to the richest quintile, as Lombardi, Mongan, Puig and Salim show for 2013; as targeting it is poor."
+   },
+   "id": "fisc-gasto-08-t7"
+  }
+ ]
+}

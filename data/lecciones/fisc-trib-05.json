@@ -1,0 +1,498 @@
+{
+ "id": "fisc-trib-05",
+ "cat": "fisc-trib",
+ "orden": 6,
+ "minutos": 15,
+ "titulo": "Ganancias sin actualizar, 1998-2011: cuánto del aumento del salario real se llevó el impuesto",
+ "bajada": "Con deducciones que suben menos que los precios, el salario mínimo que paga ganancias cae en términos reales y una parte creciente de la mejora salarial termina en el fisco, sin que el Congreso haya votado una suba de impuestos.",
+ "fuentes": [
+  1181
+ ],
+ "cita": "M. Capello, N. Grión y G. Diarte, «El rezago en la actualización del impuesto a las ganancias deriva en un fuerte aumento de la presión tributaria sobre los asalariados», informe de coyuntura, IERAL de Fundación Mediterránea (sin fecha en el texto; datos 1998-2011)",
+ "intro": "En un país con inflación alta, un impuesto con montos fijos en pesos cambia solo, aunque nadie toque la ley. Marcelo Capello, Néstor Grión y Gustavo Diarte, del IERAL de Fundación Mediterránea, lo muestran para el impuesto a las ganancias de los asalariados entre 1998 y 2011. Los parámetros que definen cuánto paga cada uno, el mínimo no imponible, las cargas de familia, la deducción especial de la cuarta categoría y los tramos de la escala, se actualizaron menos que los precios. El informe mide tres cosas: cuánto se atrasaron las deducciones frente a la inflación, cuánto de la mejora del salario real de 1998 a 2011 se quedó el impuesto según el nivel de ingreso, y cuánto subió la presión tributaria de un trabajador que gana 12.000 pesos por mes. La conclusión es que buena parte del aumento de la carga no salió de un debate parlamentario sino de no considerar la inflación, lo que equivale a gravar ganancias ficticias.",
+ "secciones": [
+  {
+   "t": "Por qué un impuesto en pesos necesita ajuste",
+   "p": [
+    "Los autores parten de una práctica común: en países con inflación superior a la internacional se permite ajustar por inflación el cálculo de los impuestos o el fisco actualiza los parámetros monetarios. En ganancias de personas físicas esos parámetros son los mínimos no imponibles, las deducciones especiales, las cargas de familia y los tramos de la escala que determinan la alícuota.",
+    "Si el ajuste no se hace todos los años, el peso efectivo del impuesto sobre el ingreso aumenta aunque el poder adquisitivo de la persona no cambie. El informe sostiene que eso es lo que pasó en la Argentina en los años previos a 2011, y que el perjuicio es irrecuperable para el trabajador: pagó más impuesto en años en que su capacidad contributiva no necesariamente había cambiado."
+   ]
+  },
+  {
+   "t": "El atraso de las deducciones",
+   "eq": [
+    "\\text{Rezago}_{1998\\to t} = \\pi^{\\text{acum}}_{1998\\to t} - g^{D}_{1998\\to t}",
+    "\\mathit{SMSI}^{\\text{aj}}_{t} = \\mathit{SMSI}_{1998}\\times\\frac{\\mathit{IPC}_{t}}{\\mathit{IPC}_{1998}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Notación de lectura propia: el informe hace la resta en el texto, sin escribir la fórmula.",
+      "en": "Own-reading notation: the report computes the difference in the text, without writing the formula."
+     },
+     {
+      "es": "\\(\\text{Rezago}_{1998\\to t}\\): atraso de las deducciones frente a los precios entre 1998 y el año \\(t\\), en puntos porcentuales.",
+      "en": "\\(\\text{Rezago}_{1998\\to t}\\): lag of deductions behind prices between 1998 and year \\(t\\), in percentage points."
+     },
+     {
+      "es": "\\(\\pi^{\\text{acum}}_{1998\\to t}\\): inflación minorista acumulada entre 1998 y \\(t\\), en porcentaje (IPC del INDEC y de BA City desde 2007).",
+      "en": "\\(\\pi^{\\text{acum}}_{1998\\to t}\\): cumulative consumer price inflation between 1998 and \\(t\\), in percent (INDEC CPI and BA City from 2007)."
+     },
+     {
+      "es": "\\(g^{D}_{1998\\to t}\\): variación porcentual de la suma de deducciones personales permitidas a un tipo de trabajador (soltero, o casado con dos hijos).",
+      "en": "\\(g^{D}_{1998\\to t}\\): percentage change in the sum of personal deductions allowed to a type of worker (single, or married with two children)."
+     }
+    ],
+    [
+     {
+      "es": "Notación de lectura propia: el informe aplica la inflación acumulada al salario mínimo sujeto al impuesto de 1998, sin escribir la fórmula.",
+      "en": "Own-reading notation: the report applies cumulative inflation to the 1998 minimum taxable wage, without writing the formula."
+     },
+     {
+      "es": "\\(\\mathit{SMSI}_{1998}\\): salario mínimo sujeto al impuesto en 1998, el salario mensual después de aportes y contribuciones a partir del cual se empezaba a pagar ganancias, en pesos.",
+      "en": "\\(\\mathit{SMSI}_{1998}\\): minimum taxable wage in 1998, the monthly wage after contributions from which income tax started to be paid, in pesos."
+     },
+     {
+      "es": "\\(\\mathit{SMSI}^{\\text{aj}}_{t}\\): el mismo umbral llevado a pesos del año \\(t\\), es decir, el que habría regido si deducciones y tramos se hubieran ajustado por inflación.",
+      "en": "\\(\\mathit{SMSI}^{\\text{aj}}_{t}\\): the same threshold in pesos of year \\(t\\), i.e. the one that would have applied had deductions and brackets been indexed to inflation."
+     },
+     {
+      "es": "\\(\\mathit{IPC}_{t}/\\mathit{IPC}_{1998}\\): cociente entre el índice de precios al consumidor del año \\(t\\) y el de 1998; vale 4,61 en 2011 en el cuadro del informe.",
+      "en": "\\(\\mathit{IPC}_{t}/\\mathit{IPC}_{1998}\\): ratio of the consumer price index in year \\(t\\) to that of 1998; it is 4.61 in 2011 in the report's table."
+     }
+    ]
+   ],
+   "p": [
+    "Frente a una inflación minorista acumulada de 275% entre 1998 y 2010, la suma de deducciones personales subió 214% para el trabajador casado con dos hijos y 175% para el soltero: un atraso de 61 y 100 puntos porcentuales. El rezago es la diferencia entre lo que subieron los precios y lo que subieron las deducciones. Si en 2011 no hubiera nuevos ajustes y la inflación fuera de 23%, el índice de precios llegaría a 461 (base 1998 = 100), una suba de 361%, y los rezagos treparían a 147 puntos para el casado y 186 para el soltero.",
+    "El cuadro del informe detalla cada componente entre 1998 y 2011. La ganancia no imponible pasó de 4.800 a 10.800 pesos anuales (125%), la deducción por cónyuge de 2.400 a 12.000 y la de cada hijo de 1.200 a 6.000 (400% ambas), y la deducción especial de cuarta categoría de 18.000 a 51.840 (188%). Sumadas, el total deducible del casado con dos hijos fue de 27.600 a 86.640 pesos y el del soltero de 22.800 a 62.640. Los dos componentes que tiene el soltero, la ganancia no imponible y la deducción especial, son justamente los que menos subieron (125% y 188%); por eso quedó más atrasado que el casado, cuyas deducciones por cónyuge e hijos se quintuplicaron.",
+    "La consecuencia se ve en el salario mínimo sujeto al impuesto (SMSI). En 2011 era de 6.665 pesos mensuales para el casado con dos hijos y 4.818 para el soltero, contra 2.123 y 1.754 en 1998. Si los montos se hubieran ajustado por inflación hasta fines de 2010, el umbral debió ser de 7.957 y 6.573 pesos; para volver en 2011 a la situación de 1998, previa a la «tablita de Machinea», debería ser de 9.787 y 8.085. El informe resume que el salario mínimo real que tributa se ubicaría en 2011 un 68% por debajo del de 1998 para el casado y un 60% para el soltero; como se ve más abajo, esas cifras parecen ser el nivel relativo y no la caída."
+   ]
+  },
+  {
+   "t": "Cuánto de la mejora salarial se quedó el fisco",
+   "eq": [
+    "g^{\\text{neto}} = \\frac{(W_{2011} - \\mathit{IG}_{2011})/P_{2011}}{(W_{1998} - \\mathit{IG}_{1998})/P_{1998}} - 1",
+    "\\text{Captado} = g^{\\text{bruto}} - g^{\\text{neto}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Notación de lectura propia: el informe presenta los resultados en cuadros y gráficos sin escribir la fórmula.",
+      "en": "Own-reading notation: the report presents the results in tables and charts without writing the formula."
+     },
+     {
+      "es": "\\(g^{\\text{neto}}\\): aumento del salario real neto del impuesto a las ganancias entre 1998 y 2011, en porcentaje.",
+      "en": "\\(g^{\\text{neto}}\\): increase of the real wage net of income tax between 1998 and 2011, in percent."
+     },
+     {
+      "es": "\\(W_{t}\\): salario mensual después de aportes del trabajador en el año \\(t\\), en pesos corrientes.",
+      "en": "\\(W_{t}\\): the worker's monthly wage after contributions in year \\(t\\), in current pesos."
+     },
+     {
+      "es": "\\(\\mathit{IG}_{t}\\): impuesto a las ganancias que paga ese salario en el año \\(t\\) con la legislación de ese año, en pesos.",
+      "en": "\\(\\mathit{IG}_{t}\\): income tax paid on that wage in year \\(t\\) under that year's legislation, in pesos."
+     },
+     {
+      "es": "\\(P_{t}\\): nivel de precios al consumidor en el año \\(t\\); dividir por él pasa los pesos a poder de compra.",
+      "en": "\\(P_{t}\\): consumer price level in year \\(t\\); dividing by it turns pesos into purchasing power."
+     }
+    ],
+    [
+     {
+      "es": "Notación de lectura propia, a partir de la columna «Diferencia captado por IG» de los cuadros.",
+      "en": "Own-reading notation, based on the column «Difference captured by IG» in the tables."
+     },
+     {
+      "es": "\\(\\text{Captado}\\): puntos porcentuales del aumento del salario real que absorbió el impuesto por el ajuste insuficiente de los parámetros.",
+      "en": "\\(\\text{Captado}\\): percentage points of the real wage increase absorbed by the tax because parameters were not fully adjusted."
+     },
+     {
+      "es": "\\(g^{\\text{bruto}}\\): aumento del salario real antes del impuesto; el informe lo estima en 33,3% para el promedio de los trabajadores formales.",
+      "en": "\\(g^{\\text{bruto}}\\): real wage increase before tax; the report puts it at 33.3% for the average formal worker."
+     },
+     {
+      "es": "\\(g^{\\text{neto}}\\): el aumento del salario real neto de ganancias definido en la ecuación anterior.",
+      "en": "\\(g^{\\text{neto}}\\): the real wage increase net of income tax defined in the previous equation."
+     }
+    ]
+   ],
+   "p": [
+    "Entre 1998 y 2011 el salario real del promedio de los trabajadores formales habría subido alrededor de 33%. Para quien cobra el salario promedio después de aportes, 4.464 pesos, y queda debajo del umbral del impuesto, esa mejora llega entera al bolsillo. Para quien paga ganancias, una parte se va con el impuesto: no porque la ley lo haya decidido, sino porque las deducciones quedaron atrás.",
+    "Para un casado con dos hijos, el salario real neto del impuesto sube 22,8% con 2,5 salarios promedio (11.159 pesos) y el fisco capta 10,6 puntos; con 3 salarios promedio (13.391) sube 18,1% y se pierden 15,2 puntos; con 4 (17.854), 11,5% y 21,8 puntos; con 5 (22.319), apenas 8% y 25,4 puntos. El efecto crece con el ingreso.",
+    "Para el soltero es peor. Según el cuadro, con 2,5, 3, 4 y 5 salarios promedio el salario real neto sube 17,9%, 14,0%, 8,6% y 5,9%, y el impuesto capta 15,5, 19,4, 24,8 y 27,4 puntos. Con 5 salarios promedio el asalariado soltero conserva 6% de mejora y deja en el camino 27,4 puntos.",
+    "Las series anuales muestran cuándo se abrió la brecha: la diferencia entre el salario real antes y después del impuesto se acelera desde 2008. Con 2,5 salarios promedio, el soltero mantiene su salario real neto prácticamente constante desde 2007 pese a fuertes aumentos antes del impuesto; con 3, el neto de 2011 se parece al de 2007; con 4, el soltero casi no mejora desde 2006 y, en ambos tipos de hogar, la tendencia es declinante desde 2010."
+   ]
+  },
+  {
+   "t": "La presión tributaria sobre un salario de 12.000 pesos",
+   "eq": [
+    "t^{\\mathit{IG}} = \\frac{\\mathit{IG}}{W^{b}}",
+    "\\Delta t = t^{\\mathit{IG}}_{2011}\\!\\left(W^{b}\\right) - t^{\\mathit{IG}}_{1998}\\!\\left(W^{b}\\,\\frac{P_{1998}}{P_{2011}}\\right)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Notación de lectura propia: el informe habla de «presión tributaria» como porcentaje de los ingresos brutos.",
+      "en": "Own-reading notation: the report speaks of «tax burden» as a percentage of gross income."
+     },
+     {
+      "es": "\\(t^{\\mathit{IG}}\\): presión tributaria del impuesto a las ganancias, en porcentaje del salario bruto.",
+      "en": "\\(t^{\\mathit{IG}}\\): income tax burden, as a percentage of the gross wage."
+     },
+     {
+      "es": "\\(\\mathit{IG}\\): impuesto a las ganancias pagado, en pesos por mes.",
+      "en": "\\(\\mathit{IG}\\): income tax paid, in pesos per month."
+     },
+     {
+      "es": "\\(W^{b}\\): salario bruto mensual del trabajador, sin incluir las contribuciones del empleador, en pesos.",
+      "en": "\\(W^{b}\\): the worker's gross monthly wage, excluding employer contributions, in pesos."
+     }
+    ],
+    [
+     {
+      "es": "Notación de lectura propia del procedimiento que describe el informe.",
+      "en": "Own-reading notation of the procedure the report describes."
+     },
+     {
+      "es": "\\(\\Delta t\\): suba de la presión tributaria por ganancias entre 1998 y 2011 para el mismo poder adquisitivo, en puntos porcentuales.",
+      "en": "\\(\\Delta t\\): increase in the income tax burden between 1998 and 2011 for the same purchasing power, in percentage points."
+     },
+     {
+      "es": "\\(t^{\\mathit{IG}}_{2011}(\\cdot)\\) y \\(t^{\\mathit{IG}}_{1998}(\\cdot)\\): presión tributaria calculada con la legislación de 2011 y de 1998, respectivamente.",
+      "en": "\\(t^{\\mathit{IG}}_{2011}(\\cdot)\\) and \\(t^{\\mathit{IG}}_{1998}(\\cdot)\\): tax burden computed under 2011 and 1998 legislation, respectively."
+     },
+     {
+      "es": "\\(W^{b}\\,P_{1998}/P_{2011}\\): el salario de 2011 llevado a pesos de 1998 con la inflación acumulada; para 12.000 pesos el informe obtiene 2.588.",
+      "en": "\\(W^{b}\\,P_{1998}/P_{2011}\\): the 2011 wage converted to 1998 pesos with cumulative inflation; for 12,000 pesos the report gets 2,588."
+     }
+    ]
+   ],
+   "p": [
+    "El último ejercicio compara la carga de un trabajador que gana 12.000 pesos por mes en 2011 con la de alguien que en 1998 tenía el mismo poder de compra, 2.588 pesos. El soltero paga en 2011 un 9,1% de su ingreso bruto en ganancias; en 1998 habría pagado 0,9%. La suba es de 8,2 puntos porcentuales. El casado con dos hijos paga 5,2% en 2011 contra 0,1% en 1998; el informe cifra la suba en 5,2 puntos.",
+    "A eso se suma el 17% de impuestos al trabajo (aportes a la seguridad social). Así, la carga total sobre el salario bruto pasa de 17,9% a 26,1% para el soltero y de 17,1% a 22,2% para el casado. Los gráficos por nivel de ingreso muestran dos cosas: hay personas alcanzadas que antes no pagaban, y la suba de la presión es mayor cuanto más alto el ingreso.",
+    "Los autores dejan abierta la discusión sobre si esos niveles son altos, teniendo en cuenta la elevada informalidad, pero insisten en el punto institucional: gran parte del cambio en la presión por ganancias no fue el resultado de un debate parlamentario, como corresponde a los cambios impositivos, sino de no considerar la inflación, gravando ganancias ficticias de empresas y de personas."
+   ]
+  },
+  {
+   "t": "El trabajo empírico",
+   "p": [
+    "No hay econometría: es una simulación con trabajadores tipo. Los autores toman la legislación de cada año, las deducciones del cuadro y el IPC del INDEC (empalmado con el de BA City desde 2007), y calculan el impuesto de un soltero y de un casado con dos hijos para salarios que son múltiplos del promedio formal. Suponen que el salario de cada tipo crece como el promedio, 33,3% real, y comparan la mejora antes y después del impuesto. Para 2011 usan una inflación supuesta de 23%, que es la que lleva el índice a 461."
+   ]
+  },
+  {
+   "t": "Qué mirar con cuidado",
+   "p": [
+    "Lectura propia: el 68% y el 60% del texto parecen ser el nivel del salario mínimo sujeto al impuesto de 2011 en relación con el de 1998 a precios de 2011, no la caída. Con las cifras del propio informe, 6.665 sobre 9.787 da 0,68 y 4.818 sobre 8.085 da 0,60: el umbral real cayó alrededor de 32% para el casado y 40% para el soltero.",
+    "Lectura propia: el texto atribuye al soltero con 13.391 pesos (3 salarios promedio) una mejora de 18% y una pérdida de 15,5 puntos, pero en el cuadro esas cifras corresponden a 2,5 salarios promedio; para 3 salarios el cuadro da 14,0% y 19,4 puntos. Del mismo modo, para el casado de 12.000 pesos la diferencia entre 5,2% y 0,1% es de 5,1 puntos, no 5,2. Ninguna cambia la conclusión.",
+    "Lectura propia: el informe mezcla horizontes, porque el 275% llega a 2010 y el 361% supone una inflación de 2011 todavía no observada. Además, simula trabajadores tipo cuyo salario sigue al promedio; no dice cuántos asalariados pagaban el impuesto ni cuánto recaudó el fisco por este efecto, que es lo que haría falta para dimensionarlo. Es el mismo mecanismo que estudian Capello, Alvarez, Diarte y Cohen Arazi para 1998-2009, con otra forma de medirlo."
+   ]
+  }
+ ],
+ "claves": [
+  "Con deducciones y tramos fijos en pesos, la inflación sube la carga del impuesto a las ganancias aunque el poder de compra no cambie.",
+  "Entre 1998 y 2010, con 275% de inflación, las deducciones del casado con dos hijos subieron 214% y las del soltero 175%: atrasos de 61 y 100 puntos.",
+  "El salario mínimo que paga ganancias en 2011 era de 6.665 pesos (casado) y 4.818 (soltero); ajustado por inflación debió ser de 9.787 y 8.085.",
+  "Con 5 salarios promedio, el casado retiene 8% de una mejora real de 33,3% y el fisco capta 25,4 puntos; el soltero retiene 6% y pierde 27,4.",
+  "La brecha entre salario real bruto y neto se acelera desde 2008; el soltero con 2,5 salarios promedio no mejora su neto desde 2007.",
+  "Con 12.000 pesos por mes, la presión de ganancias del soltero pasa de 0,9% a 9,1% del salario bruto; la del casado, de 0,1% a 5,2%.",
+  "Los autores subrayan que la suba no salió de un debate parlamentario sino de gravar ganancias ficticias.",
+  "Lectura propia: el «68% por debajo» del texto equivale a una caída real de alrededor de 32% del umbral del casado."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "Según Capello, Grión y Diarte, ¿por qué aumenta el peso del impuesto a las ganancias sobre los asalariados aunque su poder adquisitivo no suba?",
+    "en": "According to Capello, Grión and Diarte, why does the weight of income tax on wage earners rise even if their purchasing power does not?"
+   },
+   "op": {
+    "es": [
+     "Porque el Congreso subió las alícuotas en 2008",
+     "Porque las deducciones y los tramos se ajustan menos que la inflación mientras los salarios nominales la siguen",
+     "Porque se eliminó la deducción especial de cuarta categoría",
+     "Porque los salarios reales cayeron 33%"
+    ],
+    "en": [
+     "Because Congress raised rates in 2008",
+     "Because deductions and brackets are adjusted less than inflation while nominal wages follow it",
+     "Because the special fourth-category deduction was eliminated",
+     "Because real wages fell 33%"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Con montos fijos en pesos, el salario nominal crece contra deducciones que quedan atrás y la base imponible aumenta sin cambio en la capacidad contributiva.",
+    "en": "With fixed peso amounts, nominal wages grow against lagging deductions and the tax base rises with no change in ability to pay."
+   },
+   "id": "fisc-trib-05-q1"
+  },
+  {
+   "q": {
+    "es": "Con inflación acumulada de 275% entre 1998 y 2010 y deducciones del soltero que subieron 175%, ¿cuál es el rezago según la fórmula Rezago = π acumulada − variación de las deducciones?",
+    "en": "With cumulative inflation of 275% between 1998 and 2010 and single workers' deductions up 175%, what is the lag according to Lag = cumulative inflation − change in deductions?"
+   },
+   "op": {
+    "es": [
+     "61 puntos porcentuales",
+     "175 puntos porcentuales",
+     "100 puntos porcentuales",
+     "36 puntos porcentuales"
+    ],
+    "en": [
+     "61 percentage points",
+     "175 percentage points",
+     "100 percentage points",
+     "36 percentage points"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Donde: Rezago es el atraso en puntos porcentuales; π acumulada, la inflación minorista 1998-2010 (275%); la variación de las deducciones del soltero es 175%. 275 − 175 = 100 puntos. Para el casado con dos hijos, 275 − 214 = 61.",
+    "en": "Where: Lag is the shortfall in percentage points; cumulative inflation is 1998-2010 consumer inflation (275%); the change in single workers' deductions is 175%. 275 − 175 = 100 points. For a married worker with two children, 275 − 214 = 61."
+   },
+   "id": "fisc-trib-05-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué componente de las deducciones subió menos entre 1998 y 2011 según el cuadro del informe?",
+    "en": "Which deduction component rose least between 1998 and 2011 according to the report's table?"
+   },
+   "op": {
+    "es": [
+     "La deducción por cónyuge",
+     "La deducción por hijo",
+     "La deducción especial de cuarta categoría",
+     "La ganancia no imponible"
+    ],
+    "en": [
+     "The spouse deduction",
+     "The child deduction",
+     "The special fourth-category deduction",
+     "The non-taxable income allowance"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La ganancia no imponible pasó de 4.800 a 10.800 pesos (125%); la deducción especial subió 188% y las de cónyuge e hijos 400%.",
+    "en": "The non-taxable allowance went from 4,800 to 10,800 pesos (125%); the special deduction rose 188% and spouse and child deductions 400%."
+   },
+   "id": "fisc-trib-05-q3"
+  },
+  {
+   "q": {
+    "es": "Si el umbral del casado con dos hijos era de 2.123 pesos en 1998 y el IPC de 2011 es 4,61 veces el de 1998, ¿cuál sería el umbral ajustado, SMSI_aj = SMSI_1998 × IPC_2011 / IPC_1998?",
+    "en": "If the threshold for a married worker with two children was 2,123 pesos in 1998 and the 2011 CPI is 4.61 times that of 1998, what is the adjusted threshold, SMSI_adj = SMSI_1998 × CPI_2011 / CPI_1998?"
+   },
+   "op": {
+    "es": [
+     "Unos 9.787 pesos",
+     "6.665 pesos",
+     "Unos 7.957 pesos",
+     "Unos 4.818 pesos"
+    ],
+    "en": [
+     "About 9,787 pesos",
+     "6,665 pesos",
+     "About 7,957 pesos",
+     "About 4,818 pesos"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Donde: SMSI_1998 es el salario mínimo sujeto al impuesto en 1998 (2.123 pesos mensuales después de aportes); IPC_2011/IPC_1998 es el cociente de índices de precios (4,61). 2.123 × 4,61 ≈ 9.787, frente a los 6.665 vigentes. 7.957 es el valor ajustado solo hasta fines de 2010.",
+    "en": "Where: SMSI_1998 is the minimum taxable wage in 1998 (2,123 pesos a month after contributions); CPI_2011/CPI_1998 is the price index ratio (4.61). 2,123 × 4.61 ≈ 9,787, against the 6,665 in force. 7,957 is the value adjusted only through end-2010."
+   },
+   "id": "fisc-trib-05-q4"
+  },
+  {
+   "q": {
+    "es": "Para un casado con dos hijos que gana 5 salarios promedio, ¿qué parte de la mejora real de 33,3% entre 1998 y 2011 retiene después del impuesto?",
+    "en": "For a married worker with two children earning 5 average wages, how much of the 33.3% real gain between 1998 and 2011 is kept after tax?"
+   },
+   "op": {
+    "es": [
+     "33,3%",
+     "8%",
+     "18,1%",
+     "25,4%"
+    ],
+    "en": [
+     "33.3%",
+     "8%",
+     "18.1%",
+     "25.4%"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El salario real neto sube 8% y el impuesto capta 25,4 puntos: Captado = g bruto − g neto, donde g bruto es la mejora antes del impuesto (33,3%) y g neto la mejora después del impuesto (8%). 18,1% corresponde a 3 salarios promedio.",
+    "en": "The net real wage rises 8% and the tax captures 25.4 points: Captured = gross g − net g, where gross g is the pre-tax gain (33.3%) and net g the after-tax gain (8%). 18.1% corresponds to 3 average wages."
+   },
+   "id": "fisc-trib-05-q5"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el trabajador que cobra el salario promedio (4.464 pesos) recibe entera la mejora real de 33%?",
+    "en": "Why does the worker earning the average wage (4,464 pesos) receive the full 33% real gain?"
+   },
+   "op": {
+    "es": [
+     "Porque está exento por ley de cuarta categoría",
+     "Porque su salario se ajustó por encima de la inflación",
+     "Porque queda por debajo del salario mínimo sujeto al impuesto",
+     "Porque las deducciones del casado subieron más que los precios"
+    ],
+    "en": [
+     "Because the fourth category exempts him by law",
+     "Because his wage was adjusted above inflation",
+     "Because he is below the minimum taxable wage",
+     "Because married workers' deductions rose more than prices"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Con un salario por debajo del umbral no paga ganancias, así que el atraso de las deducciones no lo afecta; la pérdida aparece en los tramos que sí tributan.",
+    "en": "With a wage below the threshold he pays no income tax, so lagging deductions do not affect him; the loss appears in brackets that do pay."
+   },
+   "id": "fisc-trib-05-q6"
+  },
+  {
+   "q": {
+    "es": "Un soltero que gana 12.000 pesos en 2011 paga 9,1% de su salario bruto en ganancias; con el mismo poder de compra en 1998 habría pagado 0,9%. Con Δt = t_2011 − t_1998, ¿cuánto subió la presión?",
+    "en": "A single worker earning 12,000 pesos in 2011 pays 9.1% of gross wage in income tax; with the same purchasing power in 1998 he would have paid 0.9%. With Δt = t_2011 − t_1998, how much did the burden rise?"
+   },
+   "op": {
+    "es": [
+     "8,2 puntos porcentuales",
+     "9,1 puntos porcentuales",
+     "17 puntos porcentuales",
+     "26,1 puntos porcentuales"
+    ],
+    "en": [
+     "8.2 percentage points",
+     "9.1 percentage points",
+     "17 percentage points",
+     "26.1 percentage points"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Donde: Δt es la suba de la presión por ganancias en puntos; t_2011 es la presión con la ley de 2011 sobre 12.000 pesos (9,1%); t_1998, la presión con la ley de 1998 sobre el salario equivalente de 2.588 pesos (0,9%). 9,1 − 0,9 = 8,2. Sumando el 17% de impuestos al trabajo, la carga total va de 17,9% a 26,1%.",
+    "en": "Where: Δt is the rise in the income tax burden in points; t_2011 is the burden under 2011 law on 12,000 pesos (9.1%); t_1998, the burden under 1998 law on the equivalent wage of 2,588 pesos (0.9%). 9.1 − 0.9 = 8.2. Adding the 17% labor taxes, the total burden goes from 17.9% to 26.1%."
+   },
+   "id": "fisc-trib-05-q7"
+  },
+  {
+   "q": {
+    "es": "¿Cuál es el argumento institucional con que cierran los autores?",
+    "en": "What institutional argument do the authors close with?"
+   },
+   "op": {
+    "es": [
+     "Que el impuesto a las ganancias debería eliminarse para los asalariados",
+     "Que la suba de la presión salió de no considerar la inflación y no de un debate parlamentario",
+     "Que la informalidad explica toda la suba de la presión",
+     "Que la escala debería tener más tramos"
+    ],
+    "en": [
+     "That income tax should be abolished for wage earners",
+     "That the rise in the burden came from ignoring inflation, not from a parliamentary debate",
+     "That informality explains the whole rise in the burden",
+     "That the schedule should have more brackets"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Los cambios impositivos deberían decidirse en el Congreso; aquí la carga subió por gravar ganancias ficticias, de empresas y de personas.",
+    "en": "Tax changes should be decided by Congress; here the burden rose by taxing fictitious gains of firms and individuals."
+   },
+   "id": "fisc-trib-05-q8"
+  }
+ ],
+ "palabras": 1398,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Qué pasa con un impuesto a la renta con deducciones fijas en pesos cuando hay inflación?",
+    "en": "What happens to an income tax with deductions fixed in pesos under inflation?"
+   },
+   "a": {
+    "es": "Su peso sobre el ingreso sube aunque el poder adquisitivo no cambie: el impuesto se lleva una porción creciente del salario. Capello, Grión y Diarte, IERAL.",
+    "en": "Its weight on income rises even if purchasing power does not change: the tax takes a growing share of the wage. Capello, Grión and Diarte, IERAL."
+   },
+   "id": "fisc-trib-05-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es el salario mínimo sujeto al impuesto (SMSI)?",
+    "en": "What is the minimum taxable wage (SMSI)?"
+   },
+   "a": {
+    "es": "El salario mensual después de aportes a partir del cual se paga ganancias; en 2011 era de 6.665 pesos para el casado con dos hijos y 4.818 para el soltero. Capello, Grión y Diarte.",
+    "en": "The monthly wage after contributions from which income tax is paid; in 2011 it was 6,665 pesos for a married worker with two children and 4,818 for a single one. Capello, Grión and Diarte."
+   },
+   "id": "fisc-trib-05-t2"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto se atrasaron las deducciones de ganancias frente a la inflación entre 1998 y 2010?",
+    "en": "How far did income tax deductions lag inflation between 1998 and 2010?"
+   },
+   "a": {
+    "es": "Con 275% de inflación, subieron 214% para el casado con dos hijos y 175% para el soltero: 61 y 100 puntos de atraso. Capello, Grión y Diarte.",
+    "en": "With 275% inflation, they rose 214% for a married worker with two children and 175% for a single one: lags of 61 and 100 points. Capello, Grión and Diarte."
+   },
+   "id": "fisc-trib-05-t3"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué el atraso de las deducciones capta más de la mejora salarial en los ingresos altos?",
+    "en": "Why does lagging deductions capture more of the wage gain at high incomes?"
+   },
+   "a": {
+    "es": "Porque una porción mayor de su salario queda alcanzada por el impuesto: con 5 salarios promedio el casado retiene 8% de una mejora de 33,3%. Capello, Grión y Diarte.",
+    "en": "Because a larger part of the wage falls into the tax base and higher-rate brackets: with 5 average wages a married worker keeps 8% of a 33.3% gain. Capello, Grión and Diarte."
+   },
+   "id": "fisc-trib-05-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto subió la presión de ganancias sobre un salario de 12.000 pesos de 2011 frente a 1998?",
+    "en": "How much did the income tax burden on a 2011 wage of 12,000 pesos rise relative to 1998?"
+   },
+   "a": {
+    "es": "Del 0,9% al 9,1% del salario bruto para el soltero y del 0,1% al 5,2% para el casado con dos hijos, a igual poder de compra. Capello, Grión y Diarte.",
+    "en": "From 0.9% to 9.1% of the gross wage for a single worker and from 0.1% to 5.2% for a married one with two children, at equal purchasing power. Capello, Grión and Diarte."
+   },
+   "id": "fisc-trib-05-t5"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Por qué no actualizar los parámetros de un impuesto equivale a subirlo sin ley?",
+    "en": "Why is not updating tax parameters equivalent to raising the tax without a law?"
+   },
+   "a": {
+    "es": "Porque la carga crece por gravar ganancias ficticias y no por una decisión parlamentaria; Capello, Grión y Diarte lo muestran para los asalariados argentinos de 1998 a 2011.",
+    "en": "Because the burden grows by taxing fictitious gains, not by a parliamentary decision; Capello, Grión and Diarte show it for Argentine wage earners from 1998 to 2011."
+   },
+   "id": "fisc-trib-05-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué cifra del informe del IERAL sobre el rezago de ganancias conviene releer?",
+    "en": "Which figure in the IERAL report on the income tax lag should be reread?"
+   },
+   "a": {
+    "es": "Lectura propia: el «68% por debajo» del salario mínimo que tributa es en realidad su nivel relativo (6.665 sobre 9.787); la caída real ronda 32%. Capello, Grión y Diarte.",
+    "en": "Own reading: the «68% below» of the minimum taxable wage is actually its relative level (6,665 over 9,787); the real fall is about 32%. Capello, Grión and Diarte."
+   },
+   "id": "fisc-trib-05-t7"
+  }
+ ]
+}
