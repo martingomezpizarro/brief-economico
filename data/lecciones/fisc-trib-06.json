@@ -1,0 +1,661 @@
+{
+ "id": "fisc-trib-06",
+ "cat": "fisc-trib",
+ "orden": 7,
+ "minutos": 15,
+ "titulo": "El verdadero costo de los impuestos: de la presión tributaria a la presión fiscal total (IERAL, 2005)",
+ "bajada": "Recaudación sobre PIB es la medida más usada y la más engañosa: no ve la evasión, los costos de cumplir, el impuesto inflacionario, el gasto ineficiente ni la carga que se patea al futuro. Una propuesta para contarlo todo.",
+ "fuentes": [
+  1175
+ ],
+ "cita": "N. Argañaraz, M. Capello, J. M. Garzón y N. Grión, «¿Cuál es el verdadero costo de los impuestos? Una revisión de aspectos conceptuales y metodológicos», Documentos de Discusión, Serie Competitividad Fiscal, Documento N° 1, IERAL de Fundación Mediterránea, 31 de marzo de 2005",
+ "intro": "Cuando se pregunta si un país cobra muchos impuestos, la respuesta casi siempre sale de un cociente: lo que recauda el Estado sobre lo que produce la economía. Nadín Argañaraz, Marcelo Capello, Juan Manuel Garzón y Néstor Grión, del IERAL de Fundación Mediterránea, abren en 2005 su serie de Competitividad Fiscal discutiendo por qué ese cociente, fácil de calcular, puede mentir. Depende del grado de cumplimiento, así que sube en los auges sin que nadie cree un impuesto. Promedia a quienes pagan todo con quienes no pagan nada. Y, sobre todo, solo cuenta lo que llega al fisco: no ve la producción que se pierde por impuestos distorsivos, el tiempo y la plata que cuesta cumplir, el impuesto inflacionario, el gasto público que no rinde ni la carga futura que implica el déficit de hoy. Los autores proponen un concepto integral, la presión fiscal total, lo ilustran con ejemplos numéricos y con un modelo de crecimiento con cinco impuestos, y repasan las metodologías para medir la carga tributaria.",
+ "secciones": [
+  {
+   "t": "Presión efectiva y presión legal",
+   "eq": [
+    "\\mathit{PTE} = \\frac{T}{Y}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\mathit{PTE}\\): presión tributaria efectiva, la carga asociada solo a lo que efectivamente se recauda, en proporción del producto.",
+      "en": "\\(\\mathit{PTE}\\): effective tax burden, the burden associated only with what is actually collected, as a share of output."
+     },
+     {
+      "es": "\\(T\\): recaudación tributaria del período, lo que el sector privado paga al fisco.",
+      "en": "\\(T\\): tax revenue in the period, what the private sector pays the treasury."
+     },
+     {
+      "es": "\\(Y\\): producto o ingreso de la economía (PIB) en el período, en pesos.",
+      "en": "\\(Y\\): output or income of the economy (GDP) in the period, in pesos."
+     }
+    ]
+   ],
+   "p": [
+    "La presión tributaria efectiva (PTE) es el cociente entre la recaudación total y el PIB de un período. Tiene dos limitaciones. La primera es que, con incumplimiento, subestima la carga de quienes pagan lo que dice la ley. La segunda es que ignora los otros costos que los impuestos imponen al sector privado, más allá del monto pagado.",
+    "Para la primera, los autores distinguen la presión tributaria legal (PTL): la carga que recaería sobre la sociedad si todos pagaran según la legislación vigente. La diferencia entre PTL y PTE mide el incumplimiento, sea mora o evasión. Si el incumplimiento difiere entre sectores, hay un problema de equidad horizontal, porque conviven agentes que pagan por encima del promedio con otros que pagan por debajo, y uno de eficiencia, porque los recursos tienden a ir hacia donde más se evade.",
+    "El ejemplo del trabajo compara dos países con un impuesto a las ventas y ventas finales de 400.000. El país A cobra 10% y el B 15%: deberían recaudar 40.000 y 60.000. Como se declaran menos ventas que las reales, los dos recaudan 24.000, con una PTE de 6%. La PTE dice que la carga es igual; la PTL dice que es mayor en B. Además, en B el sector agropecuario evade más que el industrial y soporta una PTE de 4%, contra 7,2% del industrial: el promedio no describe a ninguno."
+   ]
+  },
+  {
+   "t": "La presión fiscal total",
+   "eq": [
+    "Y^* = Y + CE, \\qquad T^* = T + T^a, \\qquad YD^* = Y - T^*",
+    "\\mathit{PFT} = \\frac{Y^* - YD^*}{Y^*} = \\frac{(Y + CE) - (YD - T^a)}{Y + CE}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(Y\\): producto o ingreso de la economía (PIB) en el período, en pesos.",
+      "en": "\\(Y\\): output or income of the economy (GDP) in the period, in pesos."
+     },
+     {
+      "es": "\\(CE\\): costos evitables, producción que se pierde por el accionar ineficiente del gobierno (malos impuestos, gasto improductivo); vale 0 si el gobierno es eficiente.",
+      "en": "\\(CE\\): avoidable costs, output lost because of inefficient government action (bad taxes, unproductive spending); 0 if the government is efficient."
+     },
+     {
+      "es": "\\(T\\): recaudación tributaria del período, lo que el sector privado paga al fisco.",
+      "en": "\\(T\\): tax revenue in the period, what the private sector pays the treasury."
+     },
+     {
+      "es": "\\(T^a\\): costos que el contribuyente soporta además del impuesto (cumplimiento, asesoría, elusión, impuesto inflacionario).",
+      "en": "\\(T^a\\): costs the taxpayer bears on top of the tax (compliance, advice, avoidance, inflation tax)."
+     },
+     {
+      "es": "\\(Y^*\\): ingreso corregido, el que habría con un gobierno eficiente, \\(Y + CE\\).",
+      "en": "\\(Y^*\\): corrected income, what there would be with an efficient government, \\(Y + CE\\)."
+     },
+     {
+      "es": "\\(T^*\\): total de deducciones al ingreso privado: impuestos más costos adicionales.",
+      "en": "\\(T^*\\): total deductions from private income: taxes plus additional costs."
+     },
+     {
+      "es": "\\(YD^*\\): ingreso disponible corregido, lo que el privado realmente tiene para consumir e invertir, \\(Y - T^*\\).",
+      "en": "\\(YD^*\\): corrected disposable income, what the private sector really has to consume and invest, \\(Y - T^*\\)."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\mathit{PFT}\\): presión fiscal total, proporción del ingreso corregido que el sector privado cede por la intervención del gobierno, incluidas las pérdidas.",
+      "en": "\\(\\mathit{PFT}\\): total fiscal pressure, share of corrected income that the private sector gives up because of government intervention, losses included."
+     },
+     {
+      "es": "\\(Y^*\\): ingreso corregido, el que habría con un gobierno eficiente, \\(Y + CE\\).",
+      "en": "\\(Y^*\\): corrected income, what there would be with an efficient government, \\(Y + CE\\)."
+     },
+     {
+      "es": "\\(YD^*\\): ingreso disponible corregido, lo que el privado realmente tiene para consumir e invertir, \\(Y - T^*\\).",
+      "en": "\\(YD^*\\): corrected disposable income, what the private sector really has to consume and invest, \\(Y - T^*\\)."
+     },
+     {
+      "es": "\\(Y\\): producto o ingreso de la economía (PIB) en el período, en pesos.",
+      "en": "\\(Y\\): output or income of the economy (GDP) in the period, in pesos."
+     },
+     {
+      "es": "\\(CE\\): costos evitables, producción que se pierde por el accionar ineficiente del gobierno (malos impuestos, gasto improductivo); vale 0 si el gobierno es eficiente.",
+      "en": "\\(CE\\): avoidable costs, output lost because of inefficient government action (bad taxes, unproductive spending); 0 if the government is efficient."
+     },
+     {
+      "es": "\\(YD\\): ingreso disponible del sector privado después de pagar impuestos, \\(Y - T\\).",
+      "en": "\\(YD\\): private-sector disposable income after taxes, \\(Y - T\\)."
+     },
+     {
+      "es": "\\(T^a\\): costos que el contribuyente soporta además del impuesto (cumplimiento, asesoría, elusión, impuesto inflacionario).",
+      "en": "\\(T^a\\): costs the taxpayer bears on top of the tax (compliance, advice, avoidance, inflation tax)."
+     }
+    ]
+   ],
+   "p": [
+    "La presión fiscal total (PFT) cuenta no solo lo que el privado transfiere al fisco sino cualquier otra pérdida de bienestar que cause la política fiscal. Hace dos correcciones. Primero, el ingreso: si el gobierno es ineficiente, el producto observado es menor al posible, y hay que sumarle los costos evitables (CE), definidos como los recursos que el sector privado cede y se pierden por el accionar ineficiente del gobierno. Segundo, el ingreso disponible: además del impuesto, el contribuyente gasta en cumplir sus obligaciones, y esos pagos adicionales también se descuentan.",
+    "Sin evasión ni ineficiencias, la PFT coincide con la presión tributaria. Con ineficiencias, pueden divergir mucho. En el ejemplo del trabajo, dos países terminan con el mismo ingreso disponible corregido, 70. El país A tiene un gobierno eficiente: produce 100, recauda 28 y sus contribuyentes gastan 2 extra en cumplir. El país B produce 95 porque su gobierno genera 5 de costos evitables, recauda 21 y sus contribuyentes gastan 4 extra. La presión tributaria dice 28% para A y 22% para B, como si B cobrara menos. La PFT es 30% en los dos.",
+    "Los autores ordenan los elementos que un concepto correcto de presión fiscal debe sumar a la recaudación en tres grupos: los costos de eficiencia del sistema tributario (impuestos distorsivos; costos de administración, fiscalización y cumplimiento; impuesto inflacionario), la calidad del gasto público y los aspectos intertemporales (déficit y deuda, impuestos que castigan la inversión, volatilidad de las reglas)."
+   ]
+  },
+  {
+   "t": "Malos impuestos, costos de cumplir e inflación",
+   "eq": [
+    "G^* = T - c_a - c_e, \\qquad T^* = T + c_c"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(G^*\\): recursos que el gobierno tiene efectivamente para gastar, netos de lo que le cuesta recaudar.",
+      "en": "\\(G^*\\): resources the government actually has to spend, net of what collecting costs it."
+     },
+     {
+      "es": "\\(T\\): recaudación tributaria del período, lo que el sector privado paga al fisco.",
+      "en": "\\(T\\): tax revenue in the period, what the private sector pays the treasury."
+     },
+     {
+      "es": "\\(c_a\\): costos de administración tributaria (el gasto del organismo recaudador).",
+      "en": "\\(c_a\\): tax administration costs (the revenue agency's spending)."
+     },
+     {
+      "es": "\\(c_e\\): costos de enforcement, lo que el gobierno gasta para hacer cumplir la ley: combatir la evasión e imponer penas.",
+      "en": "\\(c_e\\): enforcement costs, what the government spends to make the law stick: fighting evasion and imposing penalties."
+     },
+     {
+      "es": "\\(c_c\\): costos de cumplimiento del contribuyente, incluidos los de planeamiento para pagar menos; no incluye gastos que haría igual sin el impuesto.",
+      "en": "\\(c_c\\): taxpayer compliance costs, including planning to pay less; it excludes spending that would occur anyway without the tax."
+     },
+     {
+      "es": "\\(T^*\\): total de deducciones al ingreso privado: impuestos más costos adicionales.",
+      "en": "\\(T^*\\): total deductions from private income: taxes plus additional costs."
+     }
+    ]
+   ],
+   "p": [
+    "Todos los impuestos aplicables son distorsivos; los de suma fija no lo son, pero son difíciles de aplicar y cuestionables por equidad. Lo que importa es que algunos distorsionan mucho más. En el ejemplo, el gobierno necesita 20: con impuestos no distorsivos la economía produce 100; con el sistema menos distorsivo posible, 95; con uno muy distorsivo, 75, de modo que 20 de producción se pierden de manera evitable. La presión tributaria de este último caso es 27%; la PFT, sumando esos 20 al ingreso, es 42%.",
+    "El segundo costo es el de recaudar y cumplir. El gasto de la administración tributaria suele ser bajo, alrededor del 1% de lo recaudado, pero los costos de cumplimiento son mayores: según Alm (1996), comparables o superiores al exceso de carga tradicional. Crecen con leyes ambiguas, cambios frecuentes, tratamientos diferenciales y trámites largos. En el ejemplo, para gastar 30 un sistema complejo duplica esos costos y achica el producto a 95: la presión tributaria es 32,2% y la PFT, 38,6%. Los autores concluyen que la simplicidad merece más peso frente a los objetivos tradicionales de recaudación, equidad y eficiencia.",
+    "El tercero es el impuesto inflacionario. Emitir para acompañar la mayor demanda de dinero de una economía que crece es señoreaje natural y no cuesta nada. Emitir más que eso genera inflación, un impuesto no votado que encarece el uso del medio de pago más eficiente y lleva a gastar recursos en eludirlo; si no es anticipada, además redistribuye, de forma regresiva. En el ejemplo, cubrir un déficit de 4 con emisión baja el producto de 100 a 95: la presión tributaria da 27,3% y la PFT, 35%."
+   ]
+  },
+  {
+   "t": "La calidad del gasto también es presión fiscal",
+   "p": [
+    "Si el Estado gasta con la misma eficiencia que el privado, transferirle recursos no reduce el bienestar, y buena parte de la presión fiscal funciona como inversión que vuelve en seguridad jurídica o infraestructura. Si su productividad es menor, la transferencia reduce el bienestar. En el ejemplo, el Estado recauda 30 de manera eficiente en ambos casos, pero en uno lo gasta mal y el producto cae de 100 a 90 (por ejemplo, por infraestructura deficiente). La presión tributaria de ese país es 33%; la PFT, 40%. La frase del resumen lo condensa: si la productividad del Estado es extremadamente baja, la presión fiscal es automáticamente extremadamente alta."
+   ]
+  },
+  {
+   "t": "La versión intertemporal",
+   "eq": [
+    "\\mathit{PT}^a = \\frac{\\sum_{t=0}^{\\infty} T_t/(1+r)^t}{\\sum_{t=0}^{\\infty} Y_t/(1+r)^t}",
+    "\\mathit{PFT}^a = \\frac{\\sum_{t=0}^{\\infty} (Y_t^* - YD_t^*)/(1+r)^t}{\\sum_{t=0}^{\\infty} Y_t^*/(1+r)^t}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\mathit{PT}^a\\): presión tributaria actualizada, valor actual de todos los impuestos sobre valor actual de todos los ingresos.",
+      "en": "\\(\\mathit{PT}^a\\): present-value tax burden, present value of all taxes over present value of all income."
+     },
+     {
+      "es": "\\(T_t\\): recaudación del período \\(t\\).",
+      "en": "\\(T_t\\): tax revenue in period \\(t\\)."
+     },
+     {
+      "es": "\\(Y_t\\): producto del período \\(t\\).",
+      "en": "\\(Y_t\\): output in period \\(t\\)."
+     },
+     {
+      "es": "\\(r\\): tasa de interés de mercado con la que se descuenta, supuesta constante.",
+      "en": "\\(r\\): market interest rate used for discounting, assumed constant."
+     },
+     {
+      "es": "\\(t\\): período, desde hoy (\\(t = 0\\)) hasta el infinito; \\(\\sum\\) suma sobre todos ellos.",
+      "en": "\\(t\\): period, from today (\\(t = 0\\)) to infinity; \\(\\sum\\) sums over all of them."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\mathit{PFT}^a\\): presión fiscal total actualizada, la versión intertemporal de la PFT, válida cuando hay costos evitables.",
+      "en": "\\(\\mathit{PFT}^a\\): present-value total fiscal pressure, the intertemporal version of PFT, valid when there are avoidable costs."
+     },
+     {
+      "es": "\\(Y_t^*\\): ingreso corregido del período \\(t\\) (producto más costos evitables).",
+      "en": "\\(Y_t^*\\): corrected income in period \\(t\\) (output plus avoidable costs)."
+     },
+     {
+      "es": "\\(YD_t^*\\): ingreso disponible corregido del período \\(t\\).",
+      "en": "\\(YD_t^*\\): corrected disposable income in period \\(t\\)."
+     },
+     {
+      "es": "\\(r\\): tasa de interés de mercado, constante.",
+      "en": "\\(r\\): market interest rate, constant."
+     }
+    ]
+   ],
+   "p": [
+    "La presión de un año puede engañar si la del futuro es distinta, y las decisiones de inversión miran el futuro. Por eso los autores definen indicadores en valor actual: todos los impuestos presentes y futuros descontados sobre todos los ingresos descontados. Si la presión es constante en el tiempo, el indicador actualizado coincide con ella. Y como gobierno y privados pueden mover recursos entre períodos con deuda, el indicador no se deja engañar por el déficit.",
+    "El ejemplo es de dos períodos, con producto de 100 y 110, gasto del 30% del producto y tasa de interés de 10%. Con presupuesto equilibrado la presión es 30% en ambos años. Si el gobierno se endeuda primero, recauda 25 y luego 38,5: la presión anual es 25% y 35%. Si hace superávit primero, 32% y 28%. En valor actual, los tres casos dan 30%. La lección: con déficit, la medición de un solo año subestima la verdadera carga, porque los déficits de hoy son impuestos de mañana, salvo que baje el gasto. Déficits en recesión y superávits en auge pueden ser óptimos y no generan costos evitables; los déficits permanentes, en cambio, terminan en problemas de solvencia que deprimen la inversión."
+   ]
+  },
+  {
+   "t": "Impuestos que frenan el crecimiento y reglas volátiles",
+   "eq": [
+    "\\mathit{PFT}^a = g + \\frac{(c^* - c)(1 - g)}{r - c}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\mathit{PFT}^a\\): presión fiscal total actualizada.",
+      "en": "\\(\\mathit{PFT}^a\\): present-value total fiscal pressure."
+     },
+     {
+      "es": "\\(g\\): recaudación y gasto público como proporción del producto, constante (0,3 en el ejemplo).",
+      "en": "\\(g\\): tax revenue and public spending as a share of output, constant (0.3 in the example)."
+     },
+     {
+      "es": "\\(c^*\\): tasa de crecimiento con impuestos que minimizan las distorsiones (5% anual en el ejemplo).",
+      "en": "\\(c^*\\): growth rate with taxes that minimize distortions (5% a year in the example)."
+     },
+     {
+      "es": "\\(c\\): tasa de crecimiento con impuestos que castigan la inversión (4% anual en el ejemplo).",
+      "en": "\\(c\\): growth rate with taxes that penalize investment (4% a year in the example)."
+     },
+     {
+      "es": "\\(r\\): tasa de interés (10% en el ejemplo); hace falta \\(r > c\\) para que la suma descontada sea finita (lectura propia).",
+      "en": "\\(r\\): interest rate (10% in the example); \\(r > c\\) is needed for the discounted sum to be finite (own reading)."
+     }
+    ]
+   ],
+   "p": [
+    "Lo mismo que vale para el nivel de producción vale para su tasa de crecimiento, y es más grave. Supóngase que recaudación y gasto son 30% del producto. Con buenos impuestos la economía crece 5% anual; con impuestos que castigan la inversión, 4%. La presión tributaria es 30% todos los años en ambos casos, pero la PFT del caso malo, que suma el producto que se deja de tener, sube año a año y llega a 35,8% en el décimo. En valor actual, el trabajo muestra que la PFT es la presión tributaria más un término que crece con la brecha de crecimiento: con una tasa de interés de 10%, da 42%, contra 30% si los impuestos fueran buenos.",
+    "La volatilidad tributaria tiene un costo parecido. En el ejemplo, con certidumbre sobre una alícuota de 30% el privado invierte 20 y el producto del segundo año es 110. Si la alícuota futura puede ser 25% o 35% con igual probabilidad, el impuesto esperado es el mismo, pero la inversión se vuelve riesgosa, cae a 15 y el producto del segundo año se queda en 100. La presión tributaria no registra nada: 30% en cada año y en valor actual. La PFT del segundo año, que compara con lo que se habría producido, es 36,4%, y en valor actual 33,2%."
+   ]
+  },
+  {
+   "t": "Un modelo para comparar impuestos",
+   "eq": [
+    "\\max \\sum_{t=0}^{\\infty} \\beta^t \\left[\\ln c_t + \\gamma \\ln(1 - l_t)\\right]",
+    "(1+\\tau_c)c_t + (1+\\tau_i)i_t = (1-\\tau_y)\\left[(1-\\tau_k)r_t k_t + (1-\\tau_l)w_t l_t\\right] + T_t, \\qquad k_{t+1} = (1-\\delta)k_t + i_t",
+    "y_t = A k_t^{\\alpha} l_t^{1-\\alpha}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\beta\\): factor de descuento intertemporal del consumidor (0,95).",
+      "en": "\\(\\beta\\): consumer's intertemporal discount factor (0.95)."
+     },
+     {
+      "es": "\\(c_t\\): consumo en el período \\(t\\).",
+      "en": "\\(c_t\\): consumption in period \\(t\\)."
+     },
+     {
+      "es": "\\(l_t\\): fracción del día dedicada a trabajar; \\(1 - l_t\\) es ocio (con \\(l = 0{,}33\\) se trabajan 8 horas).",
+      "en": "\\(l_t\\): fraction of the day spent working; \\(1 - l_t\\) is leisure (with \\(l = 0.33\\), 8 hours of work)."
+     },
+     {
+      "es": "\\(\\gamma\\): peso del ocio en la utilidad (2).",
+      "en": "\\(\\gamma\\): weight of leisure in utility (2)."
+     },
+     {
+      "es": "\\(\\ln\\): logaritmo natural; \\(\\max\\): el consumidor elige consumo, inversión, trabajo y capital futuro para maximizar.",
+      "en": "\\(\\ln\\): natural logarithm; \\(\\max\\): the consumer chooses consumption, investment, work and future capital to maximize."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\tau_c, \\tau_i, \\tau_y, \\tau_k, \\tau_l\\): alícuotas de los impuestos al consumo, a la inversión, al ingreso total, a la renta del capital y al ingreso laboral.",
+      "en": "\\(\\tau_c, \\tau_i, \\tau_y, \\tau_k, \\tau_l\\): tax rates on consumption, investment, total income, capital income and labor income."
+     },
+     {
+      "es": "\\(i_t\\): inversión del período \\(t\\).",
+      "en": "\\(i_t\\): investment in period \\(t\\)."
+     },
+     {
+      "es": "\\(r_t\\): retribución por unidad de capital; aquí \\(r\\) se reusa con otro sentido que en la sección anterior (no es la tasa de descuento).",
+      "en": "\\(r_t\\): return per unit of capital; here \\(r\\) is reused with a different meaning than in the previous section (it is not the discount rate)."
+     },
+     {
+      "es": "\\(k_t\\): stock de capital; \\(w_t\\): salario por unidad de trabajo.",
+      "en": "\\(k_t\\): capital stock; \\(w_t\\): wage per unit of labor."
+     },
+     {
+      "es": "\\(T_t\\): transferencias que el gobierno devuelve al consumidor; aquí \\(T\\) se reusa: es todo lo recaudado, devuelto en suma fija.",
+      "en": "\\(T_t\\): transfers the government returns to the consumer; here \\(T\\) is reused: it is all revenue, returned as a lump sum."
+     },
+     {
+      "es": "\\(\\delta\\): tasa de depreciación del capital (0,1).",
+      "en": "\\(\\delta\\): capital depreciation rate (0.1)."
+     }
+    ],
+    [
+     {
+      "es": "\\(y_t\\): producción de la empresa.",
+      "en": "\\(y_t\\): the firm's output."
+     },
+     {
+      "es": "\\(A\\): productividad total (23).",
+      "en": "\\(A\\): total productivity (23)."
+     },
+     {
+      "es": "\\(\\alpha\\): participación del capital en la producción (0,4); \\(1-\\alpha\\), la del trabajo.",
+      "en": "\\(\\alpha\\): capital's share in production (0.4); \\(1-\\alpha\\), labor's."
+     },
+     {
+      "es": "\\(k_t, l_t\\): capital y trabajo que la empresa contrata, maximizando \\(y_t - r_t k_t - w_t l_t\\).",
+      "en": "\\(k_t, l_t\\): capital and labor the firm hires, maximizing \\(y_t - r_t k_t - w_t l_t\\)."
+     }
+    ]
+   ],
+   "p": [
+    "Para mostrar que no da lo mismo con qué impuesto se recauda, los autores arman una economía dinámica con un consumidor, una empresa competitiva y un gobierno que cobra cinco impuestos y devuelve todo como transferencias. El ejercicio pone en cero todas las alícuotas menos una, la sube desde cero y mira el equilibrio de largo plazo, hasta que aparece el efecto Laffer, donde subir la alícuota baja la recaudación porque la base cae más rápido. Los parámetros son arbitrarios, dicen, pero los resultados son generales.",
+    "El ordenamiento es claro: el impuesto al consumo es el menos distorsivo y el impuesto a la inversión el más distorsivo. El consumo gana porque no discrimina contra el consumo futuro ni reduce el rendimiento del ahorro; con la inversión pasa lo contrario. El impuesto al ingreso recae sobre consumo e inversión a la vez, y los impuestos a los factores en general no convienen. Ningún impuesto salvo el del consumo permite recaudar más de 20 en el modelo; las alícuotas que maximizan la recaudación son 130% para la inversión, 55% para el capital, 55% para el trabajo y 38% para el ingreso. Consumo y capital siguen el mismo orden. Con el trabajo hay una excepción: para recaudaciones bajas, un impuesto al capital hace trabajar más por sustitución de capital por trabajo."
+   ]
+  },
+  {
+   "t": "Cómo se mide en la práctica",
+   "p": [
+    "Los métodos se dividen en dos familias. Los retrospectivos (backward-looking) usan datos reales: a nivel micro, balances de empresas, como Nicodème (2001), que mide impuestos pagados sobre excedente bruto de explotación con la base BACH; a nivel macro, cuentas nacionales, como Mendoza, Razin y Tesar (1994), que estiman tasas efectivas sobre consumo, capital y trabajo y encuentran correlación negativa entre inversión e impuestos al capital. Su debilidad es que no capturan cómo los impuestos afectan las decisiones del inversor.",
+    "Los prospectivos (forward-looking) usan proyectos hipotéticos. King y Fullerton calculan la tasa marginal efectiva: si los accionistas exigen 10% después de impuestos y el proyecto necesita 13% antes, la tasa es 23%. Devereux y Griffith pasan a la tasa media efectiva, relevante para inversiones no marginales como la localización de una multinacional; la Comisión Europea (2001) la aplicó a quince regímenes y encontró que favorecían la deuda sobre el capital propio. Los modelos de firma, como el European Tax Analyzer del ZEW, simulan balances completos. La conclusión del cuadro comparativo es que ningún método alcanza todos los objetivos: carga efectiva, carga legal, evasión, comparación entre sectores y entre países.",
+    "El método del potencial tributario legal aplica las alícuotas a la base gravable estimada con cuentas nacionales y encuestas. En el ejemplo, un impuesto de 50% sobre consumo suntuario con base de 8.000 debería rendir 4.000, pero se recaudan 2.000: incumplimiento de 50%. Su límite es suponer que la base no reacciona. Con un ingreso de 133, una alícuota de 30% y una recaudación de 20, el método promete 20 más si se elimina la evasión; pero si pagar todo achica el ingreso a 100, la recaudación adicional es solo 10."
+   ]
+  },
+  {
+   "t": "Qué mirar con cuidado",
+   "p": [
+    "Lectura propia: la presión fiscal total es un concepto más correcto, pero muy difícil de medir. Exige saber cuánto produciría la economía con un gobierno eficiente, y todos los ejemplos del trabajo son números elegidos para ilustrar, no estimaciones; el propio documento admite que la mayoría de los estudios se quedan en el enfoque tradicional porque necesita menos información.",
+    "Lectura propia: el modelo de los cinco impuestos devuelve lo recaudado como transferencia de suma fija, así que mide pura distorsión y deja afuera equidad y redistribución. Que el impuesto al consumo sea el menos distorsivo no dice que sea el mejor sistema si se valora la progresividad, un criterio que los autores mencionan al descartar los impuestos de suma fija pero no incorporan en la comparación."
+   ]
+  }
+ ],
+ "claves": [
+  "La presión tributaria efectiva (recaudación/PIB) depende del cumplimiento: puede subir sin nuevos impuestos y promedia a quien paga todo con quien evade.",
+  "La presión tributaria legal supone que todos pagan según la ley; su diferencia con la efectiva mide el incumplimiento.",
+  "La presión fiscal total suma a lo recaudado los costos evitables, los costos de cumplir y el impuesto inflacionario, y corrige el ingreso por la ineficiencia del gobierno.",
+  "Malos impuestos, sistemas complejos, emisión y gasto improductivo elevan la PFT por encima de la presión tributaria: 42% contra 27%, 38,6% contra 32,2%, 35% contra 27,3%, 40% contra 33% en los ejemplos.",
+  "En valor actual, endeudarse o ahorrar no cambia la carga: el déficit de hoy son impuestos de mañana.",
+  "En un modelo de crecimiento con cinco impuestos, el impuesto al consumo es el menos distorsivo y el impuesto a la inversión el más distorsivo.",
+  "Ningún método de medición alcanza todos los objetivos, y el del potencial tributario legal sobrestima lo que se ganaría eliminando la evasión porque supone una base que no reacciona."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "Según Argañaraz, Capello, Garzón y Grión, ¿por qué la presión tributaria efectiva puede subir en un auge sin que se cree ningún impuesto?",
+    "en": "According to Argañaraz, Capello, Garzón and Grión, why can the effective tax burden rise in a boom without any new tax?"
+   },
+   "op": {
+    "es": [
+     "Porque en los auges sube la inflación",
+     "Porque el PIB se mide peor en los auges",
+     "Porque mejora el cumplimiento tributario y crece la recaudación con las mismas alícuotas",
+     "Porque se reducen los costos de cumplimiento"
+    ],
+    "en": [
+     "Because inflation rises in booms",
+     "Because GDP is measured worse in booms",
+     "Because tax compliance improves and revenue grows with the same rates",
+     "Because compliance costs fall"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La PTE se basa en la recaudación efectiva, así que cualquier cambio en el cumplimiento la mueve aunque la legislación sea la misma.",
+    "en": "PTE is based on actual revenue, so any change in compliance moves it even if legislation is unchanged."
+   },
+   "id": "fisc-trib-06-q1"
+  },
+  {
+   "q": {
+    "es": "Dos países recaudan lo mismo sobre las mismas ventas, pero uno tiene alícuota de 10% y otro de 15%. ¿Qué concluyen los autores?",
+    "en": "Two countries collect the same on the same sales, but one has a 10% rate and the other 15%. What do the authors conclude?"
+   },
+   "op": {
+    "es": [
+     "La carga es igual porque la presión efectiva es igual",
+     "La presión legal es mayor en el país de 15%, y su mayor incumplimiento lo compensa en la presión efectiva",
+     "El país de 15% evade menos",
+     "La presión legal es igual en ambos"
+    ],
+    "en": [
+     "The burden is the same because the effective burden is the same",
+     "The statutory burden is higher in the 15% country, and its greater non-compliance offsets it in the effective burden",
+     "The 15% country evades less",
+     "The statutory burden is the same in both"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Ambos recaudan 24.000 sobre 400.000 (PTE de 6%), pero deberían recaudar 40.000 y 60.000: quien cumple en el segundo país paga más.",
+    "en": "Both collect 24,000 on 400,000 (6% PTE), but should collect 40,000 and 60,000: a complier in the second country pays more."
+   },
+   "id": "fisc-trib-06-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué son los costos evitables en la presión fiscal total?",
+    "en": "What are avoidable costs in total fiscal pressure?"
+   },
+   "op": {
+    "es": [
+     "Los impuestos que el contribuyente logra no pagar",
+     "Los intereses de la deuda pública",
+     "El gasto en educación y salud",
+     "Los recursos que el sector privado cede y se pierden por el accionar ineficiente del gobierno, como la producción que destruyen los malos impuestos"
+    ],
+    "en": [
+     "The taxes the taxpayer manages not to pay",
+     "Interest on public debt",
+     "Spending on education and health",
+     "Resources the private sector gives up that are lost through inefficient government action, such as output destroyed by bad taxes"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Se suman al producto para obtener el ingreso corregido: miden lo que la economía produciría con un gobierno eficiente.",
+    "en": "They are added to output to obtain corrected income: they measure what the economy would produce with an efficient government."
+   },
+   "id": "fisc-trib-06-q3"
+  },
+  {
+   "q": {
+    "es": "En el ejemplo de los autores, un país con gobierno ineficiente muestra 22% de presión tributaria y otro eficiente 28%. ¿Qué dice la presión fiscal total?",
+    "en": "In the authors' example, a country with an inefficient government shows a 22% tax burden and an efficient one 28%. What does total fiscal pressure say?"
+   },
+   "op": {
+    "es": [
+     "Que ambos soportan 30%: el ineficiente cobra menos pero destruye producción y encarece cumplir",
+     "Que el ineficiente tiene menos carga",
+     "Que el eficiente tiene 22% y el ineficiente 28%",
+     "Que no se pueden comparar"
+    ],
+    "en": [
+     "That both bear 30%: the inefficient one collects less but destroys output and makes compliance costlier",
+     "That the inefficient one has a lower burden",
+     "That the efficient one has 22% and the inefficient one 28%",
+     "That they cannot be compared"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Con costos evitables de 5 y costos de cumplimiento mayores, el país que parece cobrar menos deja a su sector privado con el mismo ingreso disponible corregido.",
+    "en": "With avoidable costs of 5 and higher compliance costs, the country that seems to collect less leaves its private sector with the same corrected disposable income."
+   },
+   "id": "fisc-trib-06-q4"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el impuesto inflacionario genera costos evitables, según el trabajo?",
+    "en": "Why does the inflation tax create avoidable costs, according to the paper?"
+   },
+   "op": {
+    "es": [
+     "Porque todo señoreaje es distorsivo",
+     "Porque solo afecta a los bancos",
+     "Porque encarece el uso del dinero y lleva a gastar recursos en eludirlo, además de redistribuir si no es anticipado",
+     "Porque necesita aprobación legislativa"
+    ],
+    "en": [
+     "Because all seigniorage is distortionary",
+     "Because it only affects banks",
+     "Because it makes using money costlier and leads to spending resources to avoid it, besides redistributing if unanticipated",
+     "Because it needs legislative approval"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El señoreaje que acompaña la mayor demanda de dinero es natural y no cuesta; la emisión por encima de eso es un impuesto no votado y muy distorsivo.",
+    "en": "Seigniorage that matches higher money demand is natural and costless; issuance beyond that is an unvoted and highly distortionary tax."
+   },
+   "id": "fisc-trib-06-q5"
+  },
+  {
+   "q": {
+    "es": "Con producto de 100 y 110, tasa de interés de 10% y gasto de 30% del producto, ¿qué pasa con la presión tributaria actualizada si el gobierno se endeuda el primer año?",
+    "en": "With output of 100 and 110, a 10% interest rate and spending of 30% of output, what happens to the present-value tax burden if the government borrows in year one?"
+   },
+   "op": {
+    "es": [
+     "Baja a 25%",
+     "Sube a 35%",
+     "Depende de la inflación",
+     "Sigue en 30%: el menor impuesto de hoy se compensa con el mayor de mañana"
+    ],
+    "en": [
+     "It falls to 25%",
+     "It rises to 35%",
+     "It depends on inflation",
+     "It stays at 30%: the lower tax today is offset by the higher one tomorrow"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La presión anual va de 25% a 35%, pero en valor actual es 30%, igual que con presupuesto equilibrado: la medición de un año subestima la carga en el año de déficit.",
+    "en": "Annual burden goes from 25% to 35%, but in present value it is 30%, as with a balanced budget: a one-year measure understates the burden in the deficit year."
+   },
+   "id": "fisc-trib-06-q6"
+  },
+  {
+   "q": {
+    "es": "En el modelo dinámico de los autores, ¿qué impuesto resulta menos distorsivo y cuál más?",
+    "en": "In the authors' dynamic model, which tax is least distortionary and which most?"
+   },
+   "op": {
+    "es": [
+     "Menos: al trabajo; más: al consumo",
+     "Menos: al consumo; más: a la inversión",
+     "Menos: al ingreso; más: al capital",
+     "Todos distorsionan lo mismo"
+    ],
+    "en": [
+     "Least: on labor; most: on consumption",
+     "Least: on consumption; most: on investment",
+     "Least: on income; most: on capital",
+     "All distort equally"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El impuesto al consumo no discrimina contra el consumo futuro ni reduce el rendimiento del ahorro; el impuesto a la inversión hace lo contrario. Solo el del consumo permite recaudar más de 20.",
+    "en": "The consumption tax does not discriminate against future consumption or reduce the return to saving; the investment tax does the opposite. Only the consumption tax can raise more than 20."
+   },
+   "id": "fisc-trib-06-q7"
+  },
+  {
+   "q": {
+    "es": "¿Cuál es la principal limitación del método del potencial tributario legal?",
+    "en": "What is the main limitation of the legal tax-potential method?"
+   },
+   "op": {
+    "es": [
+     "Supone que la base imponible no cambia cuando sube la presión efectiva, y por eso sobrestima lo que se ganaría eliminando la evasión",
+     "No usa datos de cuentas nacionales",
+     "Solo sirve para impuestos al comercio exterior",
+     "Ignora las exenciones legales"
+    ],
+    "en": [
+     "It assumes the tax base does not change when the effective burden rises, and therefore overstates what eliminating evasion would yield",
+     "It does not use national accounts data",
+     "It only works for foreign trade taxes",
+     "It ignores legal exemptions"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "En el ejemplo, eliminar la evasión prometería 20 más, pero si el ingreso cae de 133 a 100 la recaudación adicional es 10.",
+    "en": "In the example, eliminating evasion would promise 20 more, but if income falls from 133 to 100 the additional revenue is 10."
+   },
+   "id": "fisc-trib-06-q8"
+  }
+ ],
+ "palabras": 2065,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué diferencia hay entre presión tributaria efectiva y legal?",
+    "en": "What is the difference between effective and statutory tax burden?"
+   },
+   "a": {
+    "es": "La efectiva es lo recaudado sobre el PIB; la legal, lo que se recaudaría si todos pagaran según la ley. La brecha es el incumplimiento, y con evasión desigual la efectiva no describe a nadie. Argañaraz, Capello, Garzón y Grión (IERAL, 2005).",
+    "en": "Effective is revenue over GDP; statutory is what would be collected if everyone paid by law. The gap is non-compliance, and with uneven evasion the effective rate describes no one. Argañaraz, Capello, Garzón and Grión (IERAL, 2005)."
+   },
+   "id": "fisc-trib-06-t1"
+  },
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Por qué recaudación sobre PIB no mide el verdadero costo de los impuestos?",
+    "en": "Why does revenue over GDP not measure the true cost of taxes?"
+   },
+   "a": {
+    "es": "Porque solo cuenta lo que llega al fisco y omite la producción perdida por malos impuestos, los costos de cumplir, el impuesto inflacionario, el gasto ineficiente y la carga futura del déficit. Argañaraz, Capello, Garzón y Grión.",
+    "en": "Because it only counts what reaches the treasury and omits output lost to bad taxes, compliance costs, the inflation tax, inefficient spending and the future burden of deficits. Argañaraz, Capello, Garzón and Grión."
+   },
+   "id": "fisc-trib-06-t2"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se define la presión fiscal total?",
+    "en": "How is total fiscal pressure defined?"
+   },
+   "a": {
+    "es": "Como la parte del ingreso corregido (producto más costos evitables) que el privado cede, contando impuestos y costos adicionales; un país que recauda menos puede tener la misma o más presión. Argañaraz, Capello, Garzón y Grión.",
+    "en": "As the share of corrected income (output plus avoidable costs) that the private sector gives up, counting taxes and additional costs; a country collecting less may bear equal or higher pressure. Argañaraz, Capello, Garzón and Grión."
+   },
+   "id": "fisc-trib-06-t3"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué los costos de cumplimiento importan para diseñar impuestos?",
+    "en": "Why do compliance costs matter for tax design?"
+   },
+   "a": {
+    "es": "Porque suelen ser comparables o mayores al exceso de carga y crecen con leyes ambiguas y cambiantes; un impuesto más simple con igual recaudación ahorra recursos al privado. Argañaraz, Capello, Garzón y Grión, citando a Alm (1996).",
+    "en": "Because they are often comparable to or larger than excess burden and grow with ambiguous, changing laws; a simpler tax raising the same saves private resources. Argañaraz, Capello, Garzón and Grión, citing Alm (1996)."
+   },
+   "id": "fisc-trib-06-t4"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Por qué el déficit de hoy forma parte de la presión fiscal?",
+    "en": "Why is today's deficit part of fiscal pressure?"
+   },
+   "a": {
+    "es": "Porque implica impuestos futuros salvo que baje el gasto; en valor actual, financiar con deuda no cambia la carga, y medir un solo año la subestima en el año de déficit. Argañaraz, Capello, Garzón y Grión.",
+    "en": "Because it implies future taxes unless spending falls; in present value debt financing does not change the burden, and measuring one year understates it in the deficit year. Argañaraz, Capello, Garzón and Grión."
+   },
+   "id": "fisc-trib-06-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué impuesto distorsiona menos en un modelo de crecimiento con capital y trabajo?",
+    "en": "Which tax distorts least in a growth model with capital and labor?"
+   },
+   "a": {
+    "es": "El impuesto al consumo, porque no grava el consumo futuro ni el ahorro; el impuesto a la inversión es el más distorsivo y los impuestos a los factores en general no convienen. Argañaraz, Capello, Garzón y Grión.",
+    "en": "The consumption tax, because it does not tax future consumption or saving; the investment tax is the most distortionary and factor taxes are generally inadvisable. Argañaraz, Capello, Garzón and Grión."
+   },
+   "id": "fisc-trib-06-t6"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Qué distingue las mediciones retrospectivas y prospectivas de la carga tributaria?",
+    "en": "What distinguishes backward- and forward-looking measures of the tax burden?"
+   },
+   "a": {
+    "es": "Las retrospectivas usan datos reales de balances o cuentas nacionales; las prospectivas, proyectos hipotéticos para medir incentivos a invertir (tasas marginales y medias efectivas). Ninguna cubre todos los objetivos. Argañaraz, Capello, Garzón y Grión.",
+    "en": "Backward-looking ones use actual firm accounts or national accounts; forward-looking ones use hypothetical projects to measure investment incentives (marginal and average effective rates). None covers every goal. Argañaraz, Capello, Garzón and Grión."
+   },
+   "id": "fisc-trib-06-t7"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué problema práctico tiene la presión fiscal total?",
+    "en": "What practical problem does total fiscal pressure have?"
+   },
+   "a": {
+    "es": "Lectura propia: requiere estimar cuánto produciría la economía con un gobierno eficiente, algo que el trabajo solo ilustra con números supuestos; y su modelo de impuestos deja afuera la equidad. Sobre Argañaraz, Capello, Garzón y Grión.",
+    "en": "Own reading: it requires estimating what the economy would produce with an efficient government, which the paper only illustrates with assumed numbers; and its tax model leaves equity out. On Argañaraz, Capello, Garzón and Grión."
+   },
+   "id": "fisc-trib-06-t8"
+  }
+ ]
+}

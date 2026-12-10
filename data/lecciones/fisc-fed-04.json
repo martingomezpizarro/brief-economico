@@ -1,0 +1,533 @@
+{
+ "id": "fisc-fed-04",
+ "cat": "fisc-fed",
+ "orden": 5,
+ "minutos": 15,
+ "titulo": "Un índice de fortaleza fiscal para las provincias: Capello, Iglesias y Laguinge (2018)",
+ "bajada": "Diez indicadores de ingresos, gasto, deuda y transparencia, ponderados con componentes principales y puestos a prueba con 10.000 ponderaciones al azar, para ver qué provincias llegaban más firmes y cuáles más expuestas en 2017.",
+ "fuentes": [
+  1149
+ ],
+ "cita": "M. Capello, L. Iglesias y L. Laguinge, «Un índice de fortaleza fiscal para las provincias argentinas», IERAL y FCE-UNC, mayo de 2018 (archivo «Vulnerabilidad fiscal en provincias»)",
+ "intro": "Las provincias argentinas manejan educación, salud, seguridad y asistencia social, y en 2016 explicaban el 32% del gasto consolidado del sector público. En varios momentos fueron fuente de inestabilidad: el déficit del consolidado provincial superó el 1% del PIB entre 1986 y 1990 y entre 1998 y 2001, con un pico de 2,1% en 2001. En 2017 el déficit era de 0,8% del PIB, poco en el agregado, pero 21 de 24 jurisdicciones tenían resultado financiero negativo y el gobierno nacional y los provinciales habían vuelto a endeudarse afuera. Marcelo Capello, Lucía Iglesias y Luis Laguinge, del IERAL y de la Facultad de Ciencias Económicas de la UNC, proponen una herramienta para seguir ese riesgo provincia por provincia: un Índice de Fortaleza Fiscal (IFF) que sintetiza diez indicadores. El trabajo muestra cómo se arma un índice compuesto, cómo se eligen sus pesos con componentes principales y cómo se verifica que el resultado no dependa de esa elección.",
+ "secciones": [
+  {
+   "t": "Treinta y cinco años de cuentas provinciales",
+   "p": [
+    "El punto de partida es descriptivo. Entre 1983 y 2017 la cantidad de provincias en déficit se concentró en los años de crisis: en 1990, 13 de 24 tuvieron déficit corriente y todas déficit financiero; en 2001, 17 tuvieron déficit corriente. El único año sin ninguna provincia deficitaria fue 2004, y los autores aclaran que no fue un ajuste deliberado sino un efecto indirecto de la devaluación de 2002. En 2016 las provincias con déficit corriente pasaron de 6 a 13; en 2017 fueron 9 con déficit corriente y 21 con déficit financiero, lo que pone a 2017 entre los diez años de los últimos 35 con más provincias deficitarias.",
+    "Las trayectorias individuales son muy distintas. Buenos Aires tuvo déficit corriente en 18 de los 35 años (51% del tiempo) y déficit financiero en 30 (86%); Jujuy, 19 y 30. En el otro extremo, La Pampa nunca tuvo resultado corriente negativo y tuvo déficit financiero en 14 años; San Luis, en 13; Santiago del Estero tuvo un solo año de déficit corriente. Por regiones, el Noroeste y la Patagonia fueron las más deficitarias, y Cuyo y el Noreste las menos.",
+    "El mensaje que los autores sacan de esa heterogeneidad es central para el índice: un desequilibrio chico en el consolidado puede esconder provincias en problemas que luego piden asistencia de la Nación o generan externalidades negativas sobre el resto."
+   ]
+  },
+  {
+   "t": "Por qué una provincia se vuelve frágil",
+   "p": [
+    "El trabajo repasa cuatro explicaciones de la literatura argentina. Cetrángolo y coautores (2002) subrayan lo estructural: a fines de los noventa las provincias con más problemas fiscales eran las de menor producto per cápita, poca autonomía, escaso acceso a ingresos extraordinarios y peor calidad educativa y sanitaria. Rumi (2003), con un panel de efectos fijos, encuentra que la inestabilidad política, medida con un índice de alternancia partidaria y con períodos irregulares de gobierno, empeora el desempeño fiscal, igual que la posibilidad de reelección; la coincidencia partidaria entre gobernador, presidente y legislatura lo mejora.",
+    "Jones, Sanguinetti y Tommasi (2000) modelan un juego de recursos comunes en dos etapas: las provincias ven la recaudación nacional como un pozo común, y cada legislador ve igual la recaudación provincial. Con un panel 1985-1996 estimado por mínimos cuadrados en tres etapas, encuentran que los gobernadores del partido del presidente gastan más, que hay ciclo electoral en el gasto y que las provincias que reciben más coparticipación gastan más. Porto y Di Gresia (2007) miran las políticas nacionales de 1983-2006, como la transferencia de servicios sin fondos o los cambios a la ley de coparticipación, y estiman que sin ellas las provincias habrían tenido superávit sostenido desde 1992.",
+    "El marco conceptual viene de Hemming y Petrie (2000), del FMI, que definen la vulnerabilidad fiscal como la exposición del gobierno a no lograr sus objetivos macrofiscales y la dividen en cuatro dimensiones: posición fiscal inicial (déficit y deuda), riesgos de corto plazo, sostenibilidad de largo plazo y debilidad estructural (gastos rígidos, ingresos concentrados en pocos impuestos, capacidad institucional). Para las provincias argentinas, dicen los autores, pesan sobre todo la primera y la última."
+   ]
+  },
+  {
+   "t": "Los diez indicadores",
+   "p": [
+    "El IFF combina diez indicadores de 2017 para la administración pública no financiera de cada jurisdicción. Solo 10 de las 24 habían publicado datos oficiales; para las otras 14 se usaron estimaciones del Ministerio del Interior. Por el lado de los ingresos: presión tributaria sobre el producto geográfico (más presión deja menos margen para subir impuestos ante un déficit), peso de Ingresos Brutos y Sellos en los ingresos corrientes (concentración en pocos tributos que, además, el Consenso Fiscal de 2017 obligaba a bajar hasta 2022) y transferencias discrecionales sobre gasto total (dependencia de ingresos eventuales).",
+    "Por el lado del desequilibrio y del gasto: gasto en personal sobre ingresos corrientes, resultado corriente sobre gasto corriente y resultado financiero sobre gasto total. Por la deuda: stock de deuda sobre ingresos corrientes, servicios de la deuda sobre ingresos corrientes netos de coparticipación a municipios y porcentaje de esos servicios en moneda extranjera. El décimo es el índice de transparencia presupuestaria del CIPPEC, con la idea de que más transparencia deja menos dudas sobre los números publicados.",
+    "Algunos valores muestran la dispersión. La presión tributaria iba de 9,6% en La Pampa a 3,6% en La Rioja y Corrientes. En la Ciudad de Buenos Aires, cerca del 60% de los ingresos corrientes venía de Ingresos Brutos y Sellos. El gasto en personal absorbía de 31,4% de los ingresos corrientes en San Luis a 72,4% en Río Negro. Solo San Juan, Catamarca y Santiago del Estero tuvieron superávit financiero; Chubut cerró con un déficit de 16,1% de su gasto, tenía una deuda de 52,3% de sus ingresos corrientes y servicios de 21,3% de sus ingresos netos, por encima del 15% que fija la Ley de Responsabilidad Fiscal. La Rioja tenía el 62,6% de sus servicios en dólares."
+   ]
+  },
+  {
+   "t": "Dos versiones simples del índice",
+   "eq": [
+    "\\mathit{IFF1}_j = \\frac{1}{10}\\sum_{k=1}^{10} R_{jk}",
+    "s_{jk} = 100\\,\\frac{x_{jk}}{x_k^{\\text{peor}}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\mathit{IFF1}_j\\): índice de fortaleza fiscal de la provincia \\(j\\) en la versión de promedio simple; un valor más bajo indica más fortaleza.",
+      "en": "\\(\\mathit{IFF1}_j\\): fiscal strength index of province \\(j\\) in the simple-average version; a lower value means more strength."
+     },
+     {
+      "es": "\\(j\\): provincia (24 jurisdicciones, incluida la Ciudad de Buenos Aires).",
+      "en": "\\(j\\): province (24 jurisdictions, including the City of Buenos Aires)."
+     },
+     {
+      "es": "\\(k\\): cada uno de los diez indicadores fiscales.",
+      "en": "\\(k\\): each of the ten fiscal indicators."
+     },
+     {
+      "es": "\\(R_{jk}\\): puesto de la provincia \\(j\\) en el ranking del indicador \\(k\\), de 1 (mejor resultado) a 24 (peor).",
+      "en": "\\(R_{jk}\\): rank of province \\(j\\) on indicator \\(k\\), from 1 (best result) to 24 (worst)."
+     },
+     {
+      "es": "\\(\\sum\\): suma sobre los diez indicadores; dividir por 10 da el promedio de los puestos. La fórmula es notación de lectura propia: el trabajo la describe en palabras.",
+      "en": "\\(\\sum\\): sum over the ten indicators; dividing by 10 gives the average rank. The formula is own-reading notation: the paper describes it in words."
+     }
+    ],
+    [
+     {
+      "es": "Notación de lectura propia: el trabajo dice que asigna 100 al peor resultado y calcula el resto en proporción, sin escribir la fórmula ni aclarar cómo trata los indicadores que pueden ser negativos o en los que más es mejor.",
+      "en": "Own-reading notation: the paper says it assigns 100 to the worst result and computes the rest proportionally, without writing the formula or explaining how it handles indicators that can be negative or where more is better."
+     },
+     {
+      "es": "\\(s_{jk}\\): puntaje de la provincia \\(j\\) en el indicador \\(k\\), entre 0 y 100; más alto es más débil.",
+      "en": "\\(s_{jk}\\): score of province \\(j\\) on indicator \\(k\\), between 0 and 100; higher means weaker."
+     },
+     {
+      "es": "\\(x_{jk}\\): valor observado del indicador \\(k\\) en la provincia \\(j\\) (por ejemplo, gasto en personal sobre ingresos corrientes, en %).",
+      "en": "\\(x_{jk}\\): observed value of indicator \\(k\\) in province \\(j\\) (for example, personnel spending over current revenue, in %)."
+     },
+     {
+      "es": "\\(x_k^{\\text{peor}}\\): valor del indicador \\(k\\) en la provincia con peor resultado.",
+      "en": "\\(x_k^{\\text{peor}}\\): value of indicator \\(k\\) in the province with the worst result."
+     }
+    ]
+   ],
+   "p": [
+    "La primera versión, IFF1, ordena a las provincias de 1 a 24 en cada indicador y promedia los puestos: cuanto más bajo el promedio, más fuerte la provincia. San Luis queda primera, con un promedio de 3; Chubut, Salta y Jujuy, con 18, quedan últimas. El problema de usar solo el puesto es que trata igual una diferencia mínima que una enorme entre dos provincias consecutivas.",
+    "Por eso la segunda versión, IFF2, usa los valores y no solo el orden: al peor resultado de cada indicador le asigna 100 y a los demás un puntaje proporcional, y luego promedia los diez puntajes. Con esta medida Catamarca y San Luis empatan arriba con 29, siguen Santiago del Estero (32) y San Juan (33), y Chubut queda última con 70. Algunas provincias cambian de lugar: Jujuy pasa del puesto 23 al 21 y Salta del 24 al 22, mientras Buenos Aires cae del 20 al 23. Los autores anticipan que Buenos Aires probablemente mejore con el reparto de transferencias del Consenso Fiscal de noviembre de 2017.",
+    "En ambas versiones San Luis, Catamarca, Santiago del Estero, San Juan y Corrientes están entre las cinco mejores, y Salta, Jujuy, Chubut y Neuquén entre las cinco peores. Entre las jurisdicciones grandes, Santa Fe y Córdoba aparecen mejor que Mendoza y Buenos Aires, con la Ciudad en un lugar intermedio."
+   ]
+  },
+  {
+   "t": "Pesos con componentes principales",
+   "eq": [
+    "z_{jk} = \\frac{s_{jk} - \\bar{s}_k}{\\sigma_k}",
+    "Z_q = a_{q1}x_1 + a_{q2}x_2 + \\dots + a_{qP}x_P, \\qquad \\sum_{k=1}^{P} a_{qk}^2 = 1",
+    "\\text{proporción}_q = \\frac{\\lambda_q}{P}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(z_{jk}\\): puntaje estandarizado de la provincia \\(j\\) en el indicador \\(k\\), con media cero y desviación estándar uno entre provincias.",
+      "en": "\\(z_{jk}\\): standardized score of province \\(j\\) on indicator \\(k\\), with mean zero and standard deviation one across provinces."
+     },
+     {
+      "es": "\\(s_{jk}\\): puntaje del IFF2 de la provincia \\(j\\) en el indicador \\(k\\).",
+      "en": "\\(s_{jk}\\): IFF2 score of province \\(j\\) on indicator \\(k\\)."
+     },
+     {
+      "es": "\\(\\bar{s}_k\\): promedio del indicador \\(k\\) entre las 24 provincias.",
+      "en": "\\(\\bar{s}_k\\): average of indicator \\(k\\) across the 24 provinces."
+     },
+     {
+      "es": "\\(\\sigma_k\\): desviación estándar del indicador \\(k\\) entre provincias. La fórmula es la estandarización habitual que recomienda la OCDE; el trabajo la enuncia en palabras (notación de lectura propia).",
+      "en": "\\(\\sigma_k\\): standard deviation of indicator \\(k\\) across provinces. This is the usual standardization the OECD recommends; the paper states it in words (own-reading notation)."
+     }
+    ],
+    [
+     {
+      "es": "\\(Z_q\\): componente principal número \\(q\\), una combinación lineal de los indicadores.",
+      "en": "\\(Z_q\\): principal component number \\(q\\), a linear combination of the indicators."
+     },
+     {
+      "es": "\\(x_k\\): indicador \\(k\\) estandarizado.",
+      "en": "\\(x_k\\): standardized indicator \\(k\\)."
+     },
+     {
+      "es": "\\(a_{qk}\\): coeficiente (ponderador) del indicador \\(k\\) en el componente \\(q\\); la condición de que sus cuadrados sumen 1 fija la escala.",
+      "en": "\\(a_{qk}\\): coefficient (weight) of indicator \\(k\\) in component \\(q\\); the condition that their squares add up to 1 fixes the scale."
+     },
+     {
+      "es": "\\(P\\): número de indicadores, 10 en el IFF. Lectura propia: el trabajo escribe la suma hasta \\(x_Q\\) y \\(a_{iQ}\\), usando \\(Q\\) (componentes retenidos) donde corresponde \\(P\\) (variables).",
+      "en": "\\(P\\): number of indicators, 10 in the IFF. Own reading: the paper writes the sum up to \\(x_Q\\) and \\(a_{iQ}\\), using \\(Q\\) (retained components) where \\(P\\) (variables) belongs."
+     },
+     {
+      "es": "Los componentes no están correlacionados entre sí y se ordenan de mayor a menor varianza.",
+      "en": "Components are uncorrelated with each other and are ordered from largest to smallest variance."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\text{proporción}_q\\): parte de la varianza total de los indicadores que explica el componente \\(q\\).",
+      "en": "\\(\\text{proporción}_q\\): share of the indicators' total variance explained by component \\(q\\)."
+     },
+     {
+      "es": "\\(\\lambda_q\\): valor propio (autovalor) número \\(q\\) de la matriz de correlaciones de los indicadores; mide la varianza del componente \\(q\\).",
+      "en": "\\(\\lambda_q\\): eigenvalue number \\(q\\) of the indicators' correlation matrix; it measures the variance of component \\(q\\)."
+     },
+     {
+      "es": "\\(P\\): número de indicadores (10); con variables estandarizadas, la varianza total es igual a \\(P\\). La división es lectura propia que reproduce la columna «Proportion» de la tabla de Stata del trabajo.",
+      "en": "\\(P\\): number of indicators (10); with standardized variables total variance equals \\(P\\). The division is own reading that reproduces the «Proportion» column of the paper's Stata table."
+     }
+    ]
+   ],
+   "p": [
+    "Promediar con pesos iguales es una decisión arbitraria. Para tener pesos que salgan de los datos, el trabajo sigue el manual de índices compuestos de la OCDE (2008) y aplica análisis de componentes principales: busca unas pocas combinaciones lineales de los indicadores, no correlacionadas entre sí, que resuman la mayor parte de su variabilidad. Tiene sentido cuando los indicadores están correlacionados, y lo están: de los coeficientes de correlación, catorce son significativos al 95% y ocho al 99%. Los más altos son entre stock y servicios de deuda (0,87), entre gasto en personal y resultado corriente (0,75) y entre resultado corriente y financiero; las transferencias discrecionales se correlacionan negativamente con la presión tributaria y con Ingresos Brutos y Sellos.",
+    "Con los indicadores estandarizados, la matriz de varianzas y covarianzas es la de correlaciones, y sus valores propios dan la varianza de cada componente. El primero tiene un valor propio de 3,7156: explica 37,2% de la varianza. Los cuatro primeros acumulan 81,5%, y los autores descartan los seis restantes porque cada uno explica menos del 10% y sus valores propios están muy lejos de uno.",
+    "Luego rotan la matriz de cargas con el método varimax, para que cada componente quede asociado a pocos indicadores. El primer componente agrupa gasto en personal, resultados corriente y financiero y deuda; el segundo, presión tributaria e Ingresos Brutos y Sellos frente a transferencias; el tercero, sobre todo la moneda de la deuda; el cuarto, la transparencia."
+   ]
+  },
+  {
+   "t": "Del componente al ponderador",
+   "eq": [
+    "w_k = \\frac{v_k}{\\sum_{m=1}^{10} v_m}, \\qquad \\mathit{IFF}_j = \\sum_{k=1}^{10} w_k\\, s_{jk}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(w_k\\): ponderador final del indicador \\(k\\) en el índice; los diez suman 100%.",
+      "en": "\\(w_k\\): final weight of indicator \\(k\\) in the index; the ten add up to 100%."
+     },
+     {
+      "es": "\\(v_k\\): varianza explicada por el indicador \\(k\\): suma, sobre los cuatro componentes retenidos, de su carga rotada al cuadrado (solo si es significativa al 95%) normalizada por la suma de cuadrados del componente y multiplicada por la proporción de varianza que explica ese componente. Los \\(v_k\\) suman 74,3%.",
+      "en": "\\(v_k\\): variance explained by indicator \\(k\\): the sum, over the four retained components, of its squared rotated loading (only if significant at 95%) normalized by the component's sum of squares and multiplied by the share of variance that component explains. The \\(v_k\\) add up to 74.3%."
+     },
+     {
+      "es": "\\(m\\): índice auxiliar que recorre los diez indicadores en la suma del denominador.",
+      "en": "\\(m\\): auxiliary index running over the ten indicators in the denominator's sum."
+     },
+     {
+      "es": "\\(\\mathit{IFF}_j\\): índice de fortaleza fiscal ponderado de la provincia \\(j\\); más bajo es más fuerte.",
+      "en": "\\(\\mathit{IFF}_j\\): weighted fiscal strength index of province \\(j\\); lower is stronger."
+     },
+     {
+      "es": "\\(s_{jk}\\): puntaje de la provincia \\(j\\) en el indicador \\(k\\) (en la versión de diferencias relativas, o estandarizado en la versión alternativa).",
+      "en": "\\(s_{jk}\\): score of province \\(j\\) on indicator \\(k\\) (relative-differences version, or standardized in the alternative version)."
+     },
+     {
+      "es": "Las dos fórmulas son notación de lectura propia: el trabajo describe los pasos en palabras y presenta los resultados en tablas.",
+      "en": "Both formulas are own-reading notation: the paper describes the steps in words and presents the results in tables."
+     }
+    ]
+   ],
+   "p": [
+    "Para convertir los componentes en pesos, el trabajo toma las cargas rotadas significativas al 95% (el resto se iguala a cero), las eleva al cuadrado, las normaliza por la suma de cuadrados de cada componente y las pondera por la proporción de varianza que explica cada componente. Así obtiene cuánto de la varianza explica cada indicador, 74,3% en total, y lo reescala para que los pesos sumen 100%.",
+    "Los pesos resultan bastante parejos, entre 9,2% y 10,8% para la mayoría, con dos excepciones: la transparencia presupuestaria pesa 15,9% y la proporción de servicios en dólares solo 6,4%. Es un resultado que conviene leer con cuidado, porque la transparencia gana peso por ser casi independiente del resto y quedar sola en un componente, no porque sea la dimensión más importante de la solvencia.",
+    "Con estos pesos, el ranking final pone primero a Catamarca (28), luego San Juan (30), Santiago del Estero (31), San Luis (32) y Corrientes (34). Al final quedan Salta (55), Jujuy (56), La Rioja (57), Buenos Aires (58) y Chubut (68). Por regiones, Cuyo es la más fuerte (4,93) y la Patagonia la más débil (7,43), con el Noreste, el Noroeste y la región Pampeana en ese orden entre ambas. La versión con puntajes estandarizados da un orden casi igual."
+   ]
+  },
+  {
+   "t": "¿Depende el resultado de los pesos?",
+   "p": [
+    "Un índice compuesto es útil si no cambia de veredicto con cada ponderación razonable. Para probarlo, los autores hacen una simulación de Montecarlo: generan 10.000 juegos de ponderadores al azar y calculan el IFF estandarizado de cada provincia con cada uno. Las distribuciones resultantes se parecen a una normal y sus medias son análogas a los índices calculados con los pesos elegidos. Ordenando por la media simulada, San Luis, Catamarca, Santiago del Estero y San Juan ocupan los cuatro primeros lugares, y Salta, Jujuy, Buenos Aires y Chubut los últimos.",
+    "La conclusión es matizada: el puntaje de cada provincia es robusto a la ponderación, pero el ordenamiento exacto no. Lo firme es la pertenencia a los extremos: Catamarca, Corrientes, San Juan, San Luis y Santiago del Estero aparecen siempre entre las más sólidas en 2017, y Buenos Aires, Chubut, Jujuy, La Rioja y Salta entre las más débiles. Como trabajo futuro proponen construir el índice para una serie anual larga y estimar con datos de panel qué factores económicos, políticos e institucionales explican las diferencias."
+   ]
+  },
+  {
+   "t": "Qué mirar con cuidado",
+   "p": [
+    "Lectura propia: el índice mide fortaleza relativa en un solo año, no solvencia. Que una provincia esté primera dice que está mejor que las otras, no que sus cuentas sean sostenibles, y un año con buen resultado puede deberse a un shock transitorio, como la devaluación de 2002 que dejó a todas sin déficit en 2004. Además, 14 de las 24 provincias entran con estimaciones del Ministerio del Interior y no con datos propios, y dos indicadores de deuda usan 2018 mientras el resto usa 2017.",
+    "Lectura propia: hay inconsistencias menores en el texto. El gasto en personal de San Luis figura como 31,4% en un lugar y 34,1% en otro; se habla de 5 de 8 indicadores cuando el índice tiene diez, y las notas de las tablas mencionan un indicador de deuda flotante que no está en la lista. La tabla de cargas al cuadrado muestra valores negativos, que no pueden ser cuadrados: probablemente conservan el signo de la carga. Nada de esto cambia el mensaje, pero muestra que los pesos dependen de decisiones técnicas, como el umbral de significación y la rotación, que merecen la misma prueba de robustez que se hizo con Montecarlo."
+   ]
+  }
+ ],
+ "claves": [
+  "En 2017 el déficit provincial era de 0,8% del PIB, pero 21 de 24 provincias tenían déficit financiero: el agregado esconde situaciones muy distintas.",
+  "El IFF combina diez indicadores de ingresos, desequilibrio y gasto, deuda y transparencia, con datos oficiales para solo 10 de las 24 jurisdicciones.",
+  "Promediar puestos (IFF1) ignora la distancia entre provincias; usar puntajes proporcionales al peor resultado (IFF2) la incorpora y mueve algunos lugares.",
+  "Con componentes principales, cuatro componentes explican 81,5% de la varianza; los pesos quedan cerca del 10%, salvo transparencia (15,9%) y servicios en dólares (6,4%).",
+  "Catamarca, San Juan, Santiago del Estero, San Luis y Corrientes aparecen más firmes; Salta, Jujuy, La Rioja, Buenos Aires y Chubut, más débiles.",
+  "Con 10.000 ponderaciones al azar el puntaje es robusto, pero el orden exacto no: lo firme es quién está en cada extremo.",
+  "Por regiones, Cuyo muestra la mayor fortaleza fiscal y la Patagonia la menor."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "Según Capello, Iglesias y Laguinge, ¿por qué hace falta mirar provincia por provincia si el déficit consolidado provincial de 2017 era menor al 1% del PIB?",
+    "en": "According to Capello, Iglesias and Laguinge, why look province by province if the consolidated provincial deficit in 2017 was below 1% of GDP?"
+   },
+   "op": {
+    "es": [
+     "Porque el déficit consolidado estaba mal medido por el INDEC",
+     "Porque la situación es heterogénea: algunas provincias pueden tener problemas y pedir asistencia aunque el agregado no alarme",
+     "Porque las provincias no pueden endeudarse en moneda extranjera",
+     "Porque la Ley de Responsabilidad Fiscal prohíbe el déficit provincial"
+    ],
+    "en": [
+     "Because INDEC mismeasured the consolidated deficit",
+     "Because the situation is heterogeneous: some provinces can be in trouble and need assistance even if the aggregate is not alarming",
+     "Because provinces cannot borrow in foreign currency",
+     "Because the Fiscal Responsibility Law forbids provincial deficits"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Con 21 de 24 provincias en déficit financiero en 2017 y situaciones muy distintas, un agregado chico puede esconder casos que terminen requiriendo ayuda de la Nación o generando externalidades.",
+    "en": "With 21 of 24 provinces in financial deficit in 2017 and very different situations, a small aggregate can hide cases that end up needing federal help or creating externalities."
+   },
+   "id": "fisc-fed-04-q1"
+  },
+  {
+   "q": {
+    "es": "¿Qué explica, según el trabajo, que en 2004 ninguna provincia tuviera déficit corriente ni financiero?",
+    "en": "What explains, according to the paper, that in 2004 no province had a current or financial deficit?"
+   },
+   "op": {
+    "es": [
+     "Un ajuste fiscal deliberado acordado con la Nación",
+     "La sanción de la Ley de Responsabilidad Fiscal",
+     "Un efecto indirecto de la fuerte devaluación de 2002",
+     "El aumento de las transferencias discrecionales"
+    ],
+    "en": [
+     "A deliberate fiscal adjustment agreed with the national government",
+     "The passage of the Fiscal Responsibility Law",
+     "An indirect effect of the sharp 2002 devaluation",
+     "The increase in discretionary transfers"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Los autores aclaran que no fue un ajuste deliberado sino un producto indirecto de la devaluación, lo que advierte contra leer un año bueno como fortaleza estructural.",
+    "en": "The authors clarify it was not a deliberate adjustment but an indirect product of the devaluation, a warning against reading one good year as structural strength."
+   },
+   "id": "fisc-fed-04-q2"
+  },
+  {
+   "q": {
+    "es": "¿Por qué una presión tributaria alta resta fortaleza fiscal en el índice?",
+    "en": "Why does a high tax burden reduce fiscal strength in the index?"
+   },
+   "op": {
+    "es": [
+     "Porque deja menos margen para responder a un déficit subiendo impuestos y además afecta la competitividad",
+     "Porque implica más evasión",
+     "Porque reduce las transferencias de coparticipación",
+     "Porque aumenta el gasto en personal"
+    ],
+    "en": [
+     "Because it leaves less room to respond to a deficit by raising taxes and also hurts competitiveness",
+     "Because it implies more evasion",
+     "Because it reduces revenue-sharing transfers",
+     "Because it raises personnel spending"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El criterio del trabajo es que con más presión hay menos posibilidad de reaccionar con aumentos de impuestos ante adversidades, además del daño a la competitividad provincial.",
+    "en": "The paper's criterion is that with a higher burden there is less scope to react with tax increases to adversity, besides the damage to provincial competitiveness."
+   },
+   "id": "fisc-fed-04-q3"
+  },
+  {
+   "q": {
+    "es": "¿Cuál es la principal diferencia entre el IFF1 y el IFF2?",
+    "en": "What is the main difference between IFF1 and IFF2?"
+   },
+   "op": {
+    "es": [
+     "El IFF2 usa datos de 2018 y el IFF1 de 2017",
+     "El IFF2 excluye la transparencia presupuestaria",
+     "El IFF1 pondera con componentes principales",
+     "El IFF1 promedia puestos de ranking; el IFF2 usa puntajes proporcionales al peor resultado, que reflejan la distancia entre provincias"
+    ],
+    "en": [
+     "IFF2 uses 2018 data and IFF1 2017 data",
+     "IFF2 excludes budget transparency",
+     "IFF1 weights with principal components",
+     "IFF1 averages ranks; IFF2 uses scores proportional to the worst result, which reflect the distance between provinces"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Promediar puestos trata igual una diferencia mínima que una grande; el IFF2 incorpora las diferencias relativas, y por eso Buenos Aires baja del puesto 20 al 23.",
+    "en": "Averaging ranks treats a tiny gap like a large one; IFF2 incorporates relative differences, which is why Buenos Aires drops from 20th to 23rd."
+   },
+   "id": "fisc-fed-04-q4"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el análisis de componentes principales es útil para ponderar los indicadores del IFF?",
+    "en": "Why is principal component analysis useful to weight the IFF indicators?"
+   },
+   "op": {
+    "es": [
+     "Porque garantiza que todos los indicadores pesen lo mismo",
+     "Porque los indicadores están correlacionados y el método resume su variabilidad en pocas combinaciones no correlacionadas, de las que salen pesos basados en los datos",
+     "Porque elimina la necesidad de estandarizar",
+     "Porque permite estimar efectos causales sobre el déficit"
+    ],
+    "en": [
+     "Because it guarantees all indicators weigh the same",
+     "Because the indicators are correlated and the method summarizes their variability in a few uncorrelated combinations, from which data-based weights follow",
+     "Because it removes the need to standardize",
+     "Because it allows estimating causal effects on the deficit"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Con catorce correlaciones significativas al 95%, cuatro componentes resumen 81,5% de la varianza y sirven para derivar los ponderadores.",
+    "en": "With fourteen correlations significant at 95%, four components summarize 81.5% of the variance and are used to derive the weights."
+   },
+   "id": "fisc-fed-04-q5"
+  },
+  {
+   "q": {
+    "es": "¿Con qué criterio se quedan los autores con cuatro componentes?",
+    "en": "By what criterion do the authors keep four components?"
+   },
+   "op": {
+    "es": [
+     "Retienen todos los componentes con valor propio negativo",
+     "Retienen los que tienen cargas significativas al 99%",
+     "Descartan los seis últimos porque cada uno explica menos del 10% de la varianza y sus valores propios están lejos de uno",
+     "Fijan cuatro porque hay cuatro regiones"
+    ],
+    "en": [
+     "They keep all components with negative eigenvalues",
+     "They keep those with loadings significant at 99%",
+     "They drop the last six because each explains less than 10% of the variance and their eigenvalues are far from one",
+     "They set four because there are four regions"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Los cuatro primeros acumulan 81,5% de la varianza; la OCDE no impone un criterio único y el trabajo usa el del aporte individual.",
+    "en": "The first four accumulate 81.5% of the variance; the OECD imposes no single rule and the paper uses individual contribution."
+   },
+   "id": "fisc-fed-04-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué indicador recibe el mayor peso con la ponderación por componentes principales, y qué conviene pensar de eso?",
+    "en": "Which indicator gets the largest weight under principal-component weighting, and what should one make of it?"
+   },
+   "op": {
+    "es": [
+     "La transparencia presupuestaria, 15,9%, en buena medida porque queda casi sola en un componente",
+     "El stock de deuda, porque es el más correlacionado con el resto",
+     "La presión tributaria, por ser la más dispersa",
+     "El resultado financiero, porque lo exige la ley"
+    ],
+    "en": [
+     "Budget transparency, 15.9%, largely because it stands almost alone in one component",
+     "The debt stock, because it is the most correlated with the others",
+     "The tax burden, because it is the most dispersed",
+     "The financial balance, because the law requires it"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El peso de la transparencia sale de la estructura estadística, no de un juicio sobre su importancia: lectura propia que sugiere revisar la elección de pesos.",
+    "en": "Transparency's weight comes from the statistical structure, not from a judgment on its importance: an own reading suggesting the choice of weights deserves scrutiny."
+   },
+   "id": "fisc-fed-04-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué muestra la simulación de Montecarlo con 10.000 ponderaciones al azar?",
+    "en": "What does the Monte Carlo simulation with 10,000 random weightings show?"
+   },
+   "op": {
+    "es": [
+     "Que el ranking exacto es idéntico en todos los escenarios",
+     "Que el índice no sirve porque cambia con los pesos",
+     "Que la Patagonia es la región más fuerte",
+     "Que el puntaje de cada provincia es robusto aunque el orden exacto varía; los extremos se mantienen"
+    ],
+    "en": [
+     "That the exact ranking is identical in all scenarios",
+     "That the index is useless because it changes with the weights",
+     "That Patagonia is the strongest region",
+     "That each province's score is robust although the exact order varies; the extremes hold"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Las medias simuladas son análogas a los índices elegidos y las mismas provincias quedan en cada extremo, aunque las posiciones intermedias se muevan.",
+    "en": "Simulated means are close to the chosen indices and the same provinces stay at each end, even if middle positions shift."
+   },
+   "id": "fisc-fed-04-q8"
+  }
+ ],
+ "palabras": 2002,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Por qué conviene seguir las finanzas de cada provincia aunque el déficit consolidado sea chico?",
+    "en": "Why track each province's finances even when the consolidated deficit is small?"
+   },
+   "a": {
+    "es": "Porque la situación es muy heterogénea: en 2017 el déficit era de 0,8% del PIB pero 21 de 24 provincias estaban en rojo, y algunas pueden terminar pidiendo asistencia o generando externalidades. Capello, Iglesias y Laguinge (2018).",
+    "en": "Because the situation is very heterogeneous: in 2017 the deficit was 0.8% of GDP but 21 of 24 provinces were in the red, and some may end up needing help or creating externalities. Capello, Iglesias and Laguinge (2018)."
+   },
+   "id": "fisc-fed-04-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es la vulnerabilidad fiscal y qué dimensiones tiene?",
+    "en": "What is fiscal vulnerability and what dimensions does it have?"
+   },
+   "a": {
+    "es": "La exposición del gobierno a no lograr sus objetivos macrofiscales; tiene cuatro dimensiones: posición inicial, riesgos de corto plazo, sostenibilidad de largo plazo y debilidad estructural. Hemming y Petrie (2000), citados por Capello, Iglesias y Laguinge.",
+    "en": "The government's exposure to failing its macro-fiscal objectives; four dimensions: initial position, short-term risks, long-term sustainability and structural weakness. Hemming and Petrie (2000), cited by Capello, Iglesias and Laguinge."
+   },
+   "id": "fisc-fed-04-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué depender de Ingresos Brutos y Sellos debilita a una provincia?",
+    "en": "Why does relying on turnover and stamp taxes weaken a province?"
+   },
+   "a": {
+    "es": "Porque concentra la base en pocos tributos que pueden fallar, y el Consenso Fiscal de 2017 obligaba a bajar sus alícuotas hasta 2022. Capello, Iglesias y Laguinge.",
+    "en": "Because it concentrates the base in a few taxes that may fail, and the 2017 Fiscal Consensus required cutting their rates through 2022. Capello, Iglesias and Laguinge."
+   },
+   "id": "fisc-fed-04-t3"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se derivan pesos para un índice compuesto con componentes principales?",
+    "en": "How are composite-index weights derived with principal components?"
+   },
+   "a": {
+    "es": "Se estandarizan los indicadores, se retienen los componentes que explican más varianza, se rotan las cargas y se pondera cada carga significativa al cuadrado por la varianza de su componente; en el IFF, cuatro componentes explican 81,5%. Capello, Iglesias y Laguinge.",
+    "en": "Standardize the indicators, keep the components explaining most variance, rotate the loadings and weight each significant squared loading by its component's variance; in the IFF four components explain 81.5%. Capello, Iglesias and Laguinge."
+   },
+   "id": "fisc-fed-04-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué provincias aparecían más firmes y cuáles más débiles fiscalmente en 2017?",
+    "en": "Which provinces looked fiscally strongest and weakest in 2017?"
+   },
+   "a": {
+    "es": "Más firmes: Catamarca, Corrientes, San Juan, San Luis y Santiago del Estero; más débiles: Buenos Aires, Chubut, Jujuy, La Rioja y Salta. Por regiones, Cuyo arriba y la Patagonia abajo. Capello, Iglesias y Laguinge.",
+    "en": "Strongest: Catamarca, Corrientes, San Juan, San Luis and Santiago del Estero; weakest: Buenos Aires, Chubut, Jujuy, La Rioja and Salta. By region, Cuyo on top and Patagonia at the bottom. Capello, Iglesias and Laguinge."
+   },
+   "id": "fisc-fed-04-t5"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se prueba que un índice compuesto no depende de la ponderación elegida?",
+    "en": "How do you test that a composite index does not depend on the chosen weights?"
+   },
+   "a": {
+    "es": "Con una simulación de Montecarlo: se recalcula el índice con muchos pesos al azar (10.000 en el IFF) y se compara la distribución con el valor elegido; el puntaje resultó robusto y el orden exacto no. Capello, Iglesias y Laguinge.",
+    "en": "With a Monte Carlo simulation: recompute the index with many random weights (10,000 in the IFF) and compare the distribution with the chosen value; the score proved robust, the exact order did not. Capello, Iglesias and Laguinge."
+   },
+   "id": "fisc-fed-04-t6"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué factores políticos se asocian a peor desempeño fiscal provincial en la Argentina?",
+    "en": "Which political factors are linked to worse provincial fiscal performance in Argentina?"
+   },
+   "a": {
+    "es": "La inestabilidad política, la posibilidad de reelección y la dispersión partidaria (Rumi, 2003), y la lógica de pozo común de la coparticipación, con ciclo electoral y más gasto de gobernadores oficialistas (Jones, Sanguinetti y Tommasi, 2000); reseñados por Capello, Iglesias y Laguinge.",
+    "en": "Political instability, the possibility of re-election and partisan dispersion (Rumi, 2003), and the common-pool logic of revenue sharing, with electoral cycles and more spending by co-partisan governors (Jones, Sanguinetti and Tommasi, 2000); reviewed by Capello, Iglesias and Laguinge."
+   },
+   "id": "fisc-fed-04-t7"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué límites tiene un índice de fortaleza fiscal de un solo año?",
+    "en": "What are the limits of a single-year fiscal strength index?"
+   },
+   "a": {
+    "es": "Lectura propia: mide posición relativa y no solvencia, puede reflejar shocks transitorios, usa estimaciones para 14 de 24 provincias y sus pesos dependen de umbrales y rotaciones. Sobre Capello, Iglesias y Laguinge.",
+    "en": "Own reading: it measures relative position, not solvency, may reflect transitory shocks, uses estimates for 14 of 24 provinces and its weights depend on thresholds and rotations. On Capello, Iglesias and Laguinge."
+   },
+   "id": "fisc-fed-04-t8"
+  }
+ ]
+}
