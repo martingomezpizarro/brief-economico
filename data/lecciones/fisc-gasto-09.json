@@ -1,0 +1,527 @@
+{
+ "id": "fisc-gasto-09",
+ "cat": "fisc-gasto",
+ "orden": 10,
+ "minutos": 15,
+ "titulo": "Cómo se mide el sistema previsional: el marco conceptual del SIPA según ANSES",
+ "bajada": "Qué es la seguridad social y cómo se clasifica, cómo está armado el sistema nacional argentino, de dónde sale su financiamiento, cómo se calcula una jubilación con PBU, PC y PAP, y por qué no es lo mismo un afiliado, un aportante y un cotizante.",
+ "fuentes": [
+  1170
+ ],
+ "cita": "ANSES (2011), «Marco conceptual del sistema de estadísticas e indicadores del Sistema Integrado Previsional Argentino», 2.ª edición, Gerencia de Estudios de la Seguridad Social, septiembre de 2011",
+ "intro": "Este documento de la Gerencia de Estudios de la Seguridad Social de la ANSES, en su segunda edición de septiembre de 2011, no es un paper con hipótesis ni estimaciones: es un glosario razonado que fija qué significa cada palabra que aparece en las estadísticas del Sistema Integrado Previsional Argentino (SIPA). Su objetivo declarado es dar soporte conceptual a un sistema de información del SIPA que se difunde en el boletín trimestral de la gerencia. Tiene dos partes. La primera describe el sistema de seguridad social argentino: sus antecedentes, sus clasificaciones, sus componentes y su financiamiento. La segunda define, en dos tablas, los conceptos del segmento activo (quién aporta y sobre qué base) y del segmento pasivo (quién cobra y qué cobra). Dos anexos resumen la historia normativa y los puntos principales de la Ley 26.425, que en 2008 eliminó el régimen de capitalización. Para un economista, el valor del texto está en tres cosas: entender la arquitectura institucional que hay detrás del gasto previsional, saber cómo se calcula un haber y no confundir los distintos conteos de personas cuando se lee una estadística de cobertura.",
+ "secciones": [
+  {
+   "t": "Bismarck y Beveridge: dos maneras de proteger",
+   "p": [
+    "El documento arranca por la historia. La seguridad social nace en Alemania como producto de la industrialización, de los reclamos de los trabajadores y de la presión de grupos políticos, religiosos y académicos. Con el canciller Otto von Bismarck se aprueban tres leyes que siguen siendo la base de los sistemas actuales: el seguro contra enfermedad (1883), contra accidentes de trabajo (1884) y contra invalidez y vejez (1889). Es un modelo contributivo, organizado alrededor de las instituciones del mercado de trabajo, que asegura al trabajador contra los riesgos de su actividad.",
+    "Siguiendo a Nugent (1997), el texto distingue los seguros sociales obligatorios, que protegen a los trabajadores frente a los riesgos laborales, de la seguridad social propiamente dicha, que busca cubrir los riesgos a los que está expuesta toda la población. Tras la Primera Guerra Mundial, el Tratado de Versalles da origen a la OIT, y Nueva Zelanda y Suecia ensayan un «seguro nacional» que tiende a cubrir a todos y pone el acento en la prevención. El hito que suele marcar el inicio de la seguridad social es el informe de William Beveridge de 1942, que propone asignaciones por hijo, salud y rehabilitación para todos y protección frente al desempleo, con cuatro principios: prestación uniforme de subsistencia, tasa de contribución uniforme, responsabilidad administrativa unificada y adecuación a las circunstancias de cada clase de personas.",
+    "La conclusión del apartado es la que estructura todo lo demás: el modelo bismarckiano ata la protección al empleo formal y el beveridgiano apunta a la universalidad. El documento observa que en los últimos tiempos varios países giraron hacia el segundo, con énfasis en un piso de protección social y en la garantía de derechos. Ese giro es la clave para leer las moratorias y la Asignación Universal por Hijo que aparecen más adelante."
+   ]
+  },
+  {
+   "t": "Definiciones y clasificaciones",
+   "p": [
+    "La OIT y la Asociación Internacional de la Seguridad Social definen la seguridad social como la protección que la sociedad da a sus miembros, mediante medidas públicas, contra la desaparición o fuerte reducción de ingresos por enfermedad, maternidad, accidente de trabajo, desempleo, invalidez, vejez y muerte, más la asistencia médica y la ayuda a familias con hijos. La OISS agrega los principios rectores del caso argentino: solidaridad, obligatoriedad, universalidad, integridad, inmediatez, subsidiariedad, participación e igualdad. Las contingencias se agrupan en patológicas (enfermedad, invalidez, accidentes), biológicas (maternidad, vejez, muerte) y socioeconómicas (desempleo, cargas de familia).",
+    "Las clasificaciones son útiles como mapa. Por administración, un sistema puede ser público o privado. Por administración financiera, de reparto, de capitalización individual o de capitalización colectiva. En el reparto, los activos aportan según sus ingresos y esos aportes pagan las jubilaciones de hoy; el aporte presente da derecho a una prestación futura y, en términos fiscales, genera una deuda implícita que no se registra en las cuentas públicas. En la capitalización individual, los aportes se acumulan en una cuenta propia y el saldo, aportes más rentabilidad, financia la propia jubilación. En la colectiva, un fondo de empresa o de un intermediario invierte para pagar las prestaciones del grupo.",
+    "Por financiamiento, las prestaciones son contributivas, pagadas con aportes de trabajadores y contribuciones de empleadores, o no contributivas, pagadas con rentas generales. Por jurisdicción, hay sistemas nacionales (el SIPA y los de fuerzas armadas y de seguridad), provinciales y municipales. Por cobertura, universales, al estilo de Beveridge, o no universales, para quienes cumplen requisitos. El texto aclara que no todas estas variantes existen en la Argentina, pero sirven de encuadre."
+   ]
+  },
+  {
+   "t": "La arquitectura del sistema nacional",
+   "p": [
+    "El Ministerio de Trabajo define la seguridad social como el conjunto de regímenes que buscan mantener el nivel de vida de la población y asistir a los necesitados ante contingencias socialmente protegibles, y el artículo 14 bis de la Constitución manda al Estado otorgar sus beneficios con carácter integral e irrenunciable, con jubilaciones y pensiones móviles. Las normas se aprueban por ley, de modo que cambiarlas requiere al Congreso, a diferencia de los programas sociales creados por normas de menor jerarquía. El sistema es mayoritariamente contributivo, pero el documento advierte que eso no implica que los beneficios estén ligados uno a uno a los aportes, porque rige el principio de solidaridad.",
+    "El Estado interviene de dos maneras: parcial, cuando solo controla y supervisa (como en la vieja capitalización, en riesgos del trabajo, obras sociales y prepagas), e integral, cuando ejerce todas las funciones (el SIPA, las asignaciones familiares y el seguro de desempleo). El sistema nacional es una parte del sistema argentino, que suma cajas provinciales y municipales, cajas de bancos y de profesionales y los regímenes de fuerzas armadas y de seguridad.",
+    "El corazón del sistema nacional es el Sistema Único de la Seguridad Social (SUSS), creado por el Decreto 2.284/91, que administra jubilaciones y pensiones, asignaciones familiares y desempleo. La ANSES, creada por el Decreto 2.741/91, lo administra y fiscaliza, y desde el Decreto 507/93 la recaudación de aportes y contribuciones está a cargo de la AFIP. Los subsistemas son cuatro más uno: el previsional (el SIPA, Ley 26.425), el de asignaciones familiares (Ley 24.714, con una rama contributiva para asalariados privados, beneficiarios de riesgos del trabajo y del seguro de desempleo, y otra no contributiva para jubilados y pensionados por invalidez), la Asignación Universal por Hijo creada por el Decreto 1.602/09 para hijos de desocupados, informales, domésticas y monotributistas sociales que ganen menos que el salario mínimo, el de desempleo (Ley 24.013, financiado por el Fondo Nacional de Empleo) y el de riesgos del trabajo (Ley 24.557, a cargo de las ART controladas por la SRT). Por fuera queda el Sistema Nacional del Seguro de Salud (Ley 23.661), con el PAMI, las obras sociales y las prepagas."
+   ]
+  },
+  {
+   "t": "De la capitalización al reparto: SIJP y SIPA",
+   "eq": [
+    "H = PBU + PC + PAP",
+    "PC = 0{,}015 \\cdot \\min(n_{pre}, 35) \\cdot \\bar W_{pre}, \\qquad PAP = 0{,}015 \\cdot n_{post} \\cdot \\bar W",
+    "JEA = 0{,}7 \\cdot PBU + PC + PAP"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(H\\): haber mensual de la jubilación ordinaria del SIPA, en pesos por mes.",
+      "en": "\\(H\\): monthly ordinary SIPA pension, in pesos per month."
+     },
+     {
+      "es": "\\(PBU\\): Prestación Básica Universal, un monto fijo igual para todos los que cumplen la edad (65 años los varones, 60 las mujeres) y 30 años de aportes; no depende del salario. La Ley 26.417 la fijó en $326 y, con la movilidad, era de $677,63 en septiembre de 2011.",
+      "en": "\\(PBU\\): Universal Basic Benefit, a flat amount equal for everyone who meets the age (65 for men, 60 for women) and 30 years of contributions; it does not depend on wages. Law 26,417 set it at $326 and, after indexation, it was $677.63 in September 2011."
+     },
+     {
+      "es": "\\(PC\\): Prestación Compensatoria, reconoce los años aportados antes del 30/06/1994 (antes del SIJP).",
+      "en": "\\(PC\\): Compensatory Benefit, recognizes years of contributions made before 30 June 1994 (before the SIJP)."
+     },
+     {
+      "es": "\\(PAP\\): Prestación Adicional por Permanencia, reconoce los años aportados desde 1994; desde el SIPA la cobran todos los que tienen derecho a la PBU.",
+      "en": "\\(PAP\\): Additional Permanence Benefit, recognizes years of contributions from 1994 on; since the SIPA everyone entitled to the PBU receives it."
+     }
+    ],
+    [
+     {
+      "es": "\\(0{,}015\\): tasa de reemplazo por año de aporte, el 1,5% del salario promedio por cada año.",
+      "en": "\\(0.015\\): replacement rate per year of contributions, 1.5% of the average wage per year."
+     },
+     {
+      "es": "\\(n_{pre}\\): años con aportes antes de julio de 1994; la PC los computa hasta un máximo de 35.",
+      "en": "\\(n_{pre}\\): years with contributions before July 1994; the PC counts them up to a maximum of 35."
+     },
+     {
+      "es": "\\(\\bar W_{pre}\\): promedio de las remuneraciones de los últimos 10 años de servicios con aportes anteriores a julio de 1994, en pesos por mes.",
+      "en": "\\(\\bar W_{pre}\\): average of the wages of the last 10 years of contributory service before July 1994, in pesos per month."
+     },
+     {
+      "es": "\\(n_{post}\\): años con aportes desde 1994.",
+      "en": "\\(n_{post}\\): years with contributions from 1994 on."
+     },
+     {
+      "es": "\\(\\bar W\\): promedio de las remuneraciones sujetas a aportes, actualizadas, de los 120 meses anteriores al cese, en pesos por mes.",
+      "en": "\\(\\bar W\\): average of the indexed wages subject to contributions over the 120 months before retirement, in pesos per month."
+     },
+     {
+      "es": "\\(\\min(\\cdot,\\cdot)\\): el menor de los dos números; escribir el tope de 35 años así es una formalización propia del texto de ANSES («lectura propia»).",
+      "en": "\\(\\min(\\cdot,\\cdot)\\): the smaller of the two numbers; writing the 35-year cap this way is our own formalization of ANSES's text (\"our reading\")."
+     }
+    ],
+    [
+     {
+      "es": "\\(JEA\\): prestación por edad avanzada, para trabajadores de 70 años o más con al menos 10 años de aportes pero menos de los requeridos.",
+      "en": "\\(JEA\\): advanced-age benefit, for workers aged 70 or more with at least 10 years of contributions but fewer than required."
+     },
+     {
+      "es": "\\(0{,}7\\): la JEA paga solo el 70% de la PBU.",
+      "en": "\\(0.7\\): the JEA pays only 70% of the PBU."
+     },
+     {
+      "es": "\\(PBU, PC, PAP\\): las mismas prestaciones definidas arriba.",
+      "en": "\\(PBU, PC, PAP\\): the same benefits defined above."
+     }
+    ]
+   ],
+   "p": [
+    "Para entender el SIPA hay que entender lo que reemplazó. La Ley 24.241, vigente desde 1994, creó el Sistema Integrado de Jubilaciones y Pensiones (SIJP) con dos regímenes: el público de reparto, administrado por la ANSES y fundado en la solidaridad entre generaciones, y el de capitalización, administrado por las AFJP y reguladas por la SAFJP, donde cada trabajador acumulaba en una cuenta de capitalización individual sus aportes obligatorios y voluntarios, los depósitos convenidos y la rentabilidad. Los dos regímenes estaban conectados por la garantía del Estado: la PBU, igual para todos, y la PC, que reconocía los años aportados antes del SIJP.",
+    "Quien elegía reparto cobraba además la PAP; quien elegía capitalización cobraba una jubilación ordinaria calculada con el fondo acumulado, la esperanza de vida y el estado civil, y si el total no llegaba al haber mínimo el Estado completaba la diferencia. Había 90 días desde el inicio de la relación laboral para optar; desde la Ley 26.222 de 2007, quien no optaba quedaba en reparto y se podía cambiar de régimen una vez cada 5 años. La misma ley llevó la PAP del 0,85% al 1,5% por año aportado y elevó el tope de la remuneración sujeta a aportes de 60 a 75 MOPRES ($6.000).",
+    "La Ley 26.425 de noviembre de 2008 eliminó la capitalización y unificó todo en un único régimen público de reparto, el SIPA. Los aportes personales del 11% de quienes estaban en capitalización pasaron al SIPA; los años aportados a las AFJP cuentan para la historia previsional; y los saldos de las cuentas individuales pasaron al Fondo de Garantía de Sustentabilidad (FGS), creado por el Decreto 897/07 para garantizar las prestaciones si una evolución negativa de las variables económicas compromete las finanzas del sistema. La prestación por vejez quedó igual a la del viejo reparto: PBU más PAP y, si corresponde, PC, ambas calculadas con el 1,5% por año sobre el salario promedio de los últimos 10 años y actualizadas por la movilidad de la Ley 26.417. Las rentas vitalicias contratadas con compañías de seguros de retiro siguieron pagándose por esa vía.",
+    "Las fórmulas muestran la lógica del diseño. La PBU es un componente plano, redistributivo: pesa más para quien ganó poco. La PC y la PAP son proporcionales al salario y a los años, es decir, la parte contributiva. Como «lectura propia», un trabajador con 30 años de aportes posteriores a 1994 tendría una PAP igual al 45% de su salario promedio más la PBU fija; el documento no presenta tasas de reemplazo, solo las reglas."
+   ]
+  },
+  {
+   "t": "De dónde sale la plata",
+   "eq": [
+    "c^{emp} = c_{SIPA} + c_{INSSJP} + c_{AF} + c_{FNE} + c_{OS} = 12{,}71 + 1{,}62 + 5{,}56 + 1{,}11 + 6 = 27\\%"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(c^{emp}\\): contribución patronal total, como porcentaje de la remuneración imponible del trabajador; el ejemplo es el de empleadores cuya actividad principal es la locación o prestación de servicios.",
+      "en": "\\(c^{emp}\\): total employer contribution, as a percentage of the worker's taxable wage; the example is for employers whose main activity is renting or providing services."
+     },
+     {
+      "es": "\\(c_{SIPA}\\): parte destinada al sistema previsional.",
+      "en": "\\(c_{SIPA}\\): share earmarked for the pension system."
+     },
+     {
+      "es": "\\(c_{INSSJP}\\): parte para el PAMI, la obra social de jubilados y pensionados.",
+      "en": "\\(c_{INSSJP}\\): share for PAMI, the health insurer of retirees and pensioners."
+     },
+     {
+      "es": "\\(c_{AF}\\): parte para el subsistema de asignaciones familiares.",
+      "en": "\\(c_{AF}\\): share for the family allowance subsystem."
+     },
+     {
+      "es": "\\(c_{FNE}\\): parte para el Fondo Nacional de Empleo, que paga el seguro de desempleo.",
+      "en": "\\(c_{FNE}\\): share for the National Employment Fund, which pays unemployment insurance."
+     },
+     {
+      "es": "\\(c_{OS}\\): parte para la obra social del trabajador.",
+      "en": "\\(c_{OS}\\): share for the worker's health insurer (obra social)."
+     }
+    ]
+   ],
+   "p": [
+    "El financiamiento del sistema nacional tiene tres fuentes principales más una residual. La primera es tributaria y tiene dos componentes. Uno son los aportes y contribuciones sobre el salario imponible, o sobre una renta presunta en el caso de los independientes. El asalariado aporta el 17%: 11% al SIPA, 3% al INSSJP y 3% a la obra social. El autónomo aporta el 27% de su ingreso, más un 5% para el INSSJP y un 3% adicional si hace tareas penosas o riesgosas. El empleador de servicios contribuye el 27% con el reparto de la ecuación; el resto de los empleadores, el 23% (10,17% al SIPA, 4,44% a asignaciones, 0,89% al FNE, 1,5% al INSSJP y 6% a la obra social). El monotributista paga una suma fija de $110 para el SIPA y $70 para la obra social.",
+    "El otro componente tributario son los impuestos con afectación específica: partes de IVA, Ganancias, combustibles y un adicional sobre cigarrillos, más la detracción de la masa coparticipable que las provincias ceden por la Ley 24.130, que el documento resume en un gráfico. La segunda fuente son las transferencias del Tesoro; la tercera, recursos de capital como la venta de empresas públicas; y quedan otros ingresos como las rentas de la propiedad.",
+    "El texto también registra cómo se usaron las contribuciones como herramienta de empleo. La Ley 25.250 de Promoción del Empleo, vigente hasta marzo de 2004, reducía las contribuciones un 33% a quien aumentara su plantel respecto de abril de 2000 y un 50% a quien contratara mayores de 45 años, jefas de hogar o jóvenes de hasta 24. La Ley 26.476 de 2008 dio una rebaja del 50% durante los primeros 12 meses y del 25% durante los 12 siguientes a quien contratara o registrara trabajadores, sin tocar salud ni riesgos del trabajo. Como «lectura propia»: que buena parte del financiamiento venga de impuestos generales y no solo de la nómina es lo que permite pagar prestaciones a quienes no aportaron, y es también lo que hace que el resultado del sistema no se pueda leer como un seguro actuarial."
+   ]
+  },
+  {
+   "t": "El segmento activo: afiliado, aportante y cotizante",
+   "p": [
+    "La segunda parte arma el vocabulario de las estadísticas. Parte de las definiciones del INDEC: la población económicamente activa son los ocupados más los desocupados; ocupado es quien trabajó al menos una hora en la semana de referencia, sea formal o informal; desocupado es quien no tiene trabajo y lo busca activamente, lo que deja afuera a los subocupados y a los desalentados. Entre los formales hay asalariados, autónomos (con cinco categorías según actividad e ingresos), monotributistas (un régimen simplificado de cuota fija que integra Ganancias e IVA más un componente previsional y de obra social) y jubilados que vuelven a trabajar, que pueden seguir cobrando su haber salvo excepciones.",
+    "La distinción más importante para quien lee datos es entre tres conteos. Afiliado es toda persona inscripta en el SIPA. Aportante es el asalariado incluido en una declaración jurada o el autónomo con al menos un pago en el año. Cotizante es el asalariado por quien se registra el pago de al menos una posición mensual, aparezca o no en una declaración jurada; el autónomo que paga es a la vez aportante y cotizante. Hay cotizantes autónomos, dependientes y mixtos, y puros cuando solo cotizan de una forma. La consecuencia práctica, en «lectura propia», es que una tasa de cobertura cambia mucho según qué numerador se use: afiliados sobre PEA da un número mucho más alto que cotizantes del mes sobre PEA, porque muchos afiliados no aportan con regularidad.",
+    "La base de los aportes es la remuneración imponible: todo ingreso en dinero o en especie que retribuya trabajo, incluidos sueldo, aguinaldo (el 50% del mejor sueldo de cada semestre), comisiones, gratificaciones y viáticos habituales. Quedan afuera las asignaciones familiares, las indemnizaciones, la prestación por desempleo, las becas y los beneficios sociales como vales de comida. Un pago es remunerativo si paga aportes, contribuciones, ART y obra social y genera aguinaldo; no remunerativo si no paga ninguno. El monotributo social, creado por la Ley 25.865, permite a personas vulnerables inscribirse pagando solo la mitad de la obra social durante dos años."
+   ]
+  },
+  {
+   "t": "El segmento pasivo: quién cobra y cuánto",
+   "eq": [
+    "\\bar H = \\dfrac{\\text{monto total pagado en jubilaciones y pensiones}}{\\text{cantidad de beneficios}}",
+    "S^{comp} = \\max\\big(0,\\; H^{min} - H^{real}\\big)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\bar H\\): haber previsional medio, en pesos por beneficio y por mes; era de $1.871,17 en septiembre de 2011.",
+      "en": "\\(\\bar H\\): average pension, in pesos per benefit per month; it was $1,871.17 in September 2011."
+     },
+     {
+      "es": "Numerador: total pagado en concepto de jubilaciones y pensiones ordinarias, incluidos conceptos remunerativos.",
+      "en": "Numerator: total paid as ordinary retirement and survivor pensions, including remunerative items."
+     },
+     {
+      "es": "Denominador: cantidad de casos (beneficios) acumulados a la fecha de pago; cuenta beneficios, no personas, porque una persona puede cobrar más de uno.",
+      "en": "Denominator: number of cases (benefits) accumulated at the payment date; it counts benefits, not people, because a person may receive more than one."
+     }
+    ],
+    [
+     {
+      "es": "\\(S^{comp}\\): subsidio complementario, lo que la ANSES agrega para que nadie cobre menos que el mínimo.",
+      "en": "\\(S^{comp}\\): complementary subsidy, what ANSES adds so that nobody receives less than the minimum."
+     },
+     {
+      "es": "\\(H^{min}\\): haber mínimo garantizado; $1.434,29 en septiembre de 2011.",
+      "en": "\\(H^{min}\\): guaranteed minimum pension; $1,434.29 in September 2011."
+     },
+     {
+      "es": "\\(H^{real}\\): haber que surge del cálculo del beneficio.",
+      "en": "\\(H^{real}\\): pension resulting from the benefit formula."
+     },
+     {
+      "es": "\\(\\max(0,\\cdot)\\): el subsidio es cero si el haber calculado ya supera el mínimo; la notación es propia, el documento lo describe en palabras («lectura propia»).",
+      "en": "\\(\\max(0,\\cdot)\\): the subsidy is zero if the computed pension already exceeds the minimum; the notation is ours, the document describes it in words (\"our reading\")."
+     }
+    ]
+   ],
+   "p": [
+    "Del lado pasivo, la ANSES considera adultos mayores a las mujeres de 60 años o más y a los varones de 65 o más. Un pasivo o beneficiario es quien cobra al menos un beneficio, que puede ser contributivo (requiere aportes) o no contributivo (se paga con fondos del Estado). La jubilación es a la vez un acto, el paso a la inactividad tras reunir los requisitos, y una prestación mensual y vitalicia que compensa la pérdida de ingresos. La pensión por fallecimiento va a los derechohabientes del afiliado o jubilado que define el artículo 53 de la Ley 24.241; es derivada si se origina en la muerte del titular de una pensión y coparticipada si la comparten varios.",
+    "El retiro por invalidez se otorga cuando la incapacidad se presume total, es decir, cuando reduce la capacidad laboral un 66% o más según una comisión médica; siempre empieza como transitorio y solo después de tres años puede declararse definitivo. Las pensiones no contributivas tienen cuatro grupos: las honoríficas de veteranos de Malvinas, las de leyes especiales (expresidentes, premios Nobel, olímpicos, familiares de desaparecidos, entre otros), las graciables que vota el Congreso y las asistenciales, que a su vez son por vejez (70 años o más), para madres de 7 o más hijos y por invalidez (incapacidad del 76% o más).",
+    "Los montos de septiembre de 2011 dan una idea de la distribución: haber mínimo de $1.434,29, haber medio de $1.871,17 y haber máximo de $10.507,90, con el mínimo y el máximo ajustados por la movilidad de la Ley 26.417. El medio está apenas por encima del mínimo, y como «lectura propia» eso sugiere una distribución muy concentrada cerca del piso, coherente con las moratorias. El documento lista además subsidios: el de contención familiar ($1.800 para gastos de sepelio), el complementario de la ecuación y el del Decreto 319/97, una bonificación para quienes cobran el mínimo que reemplazó descuentos en las tarifas de servicios."
+   ]
+  },
+  {
+   "t": "Moratorias, reciprocidad e historia",
+   "p": [
+    "Dos regímenes especiales explican buena parte del crecimiento del número de jubilados. La moratoria de la Ley 25.994, vigente entre enero de 2005 y el 30 de abril de 2007, permitió jubilarse a quienes tenían la edad pero no los años de aportes, y anticipar la jubilación a desocupados que tenían los aportes pero no la edad. La de la Ley 24.476, todavía vigente en 2011, deja a los autónomos regularizar deudas devengadas hasta el 30 de septiembre de 1993. La reciprocidad jubilatoria, del Decreto 9.316/46, permite sumar servicios prestados en distintos regímenes nacionales, provinciales, municipales o extranjeros.",
+    "El anexo histórico divide la evolución en seis etapas. En el siglo XIX solo hubo beneficios graciables. Entre 1900 y 1945 se crean cajas por actividad, empezando por la de empleados públicos (Ley 4.349 de 1904). Entre 1946 y 1955 se unifican cajas y nace la reciprocidad, y la Ley 14.370 de 1954 marca el paso de la lógica de capitalización a la de reparto. Entre 1956 y 1993 proliferan regímenes con edades tempranas que hacen imposible financiar el reparto solo con aportes; las leyes 18.037 y 18.038 unifican regímenes y suben la edad, y en los ochenta la ola de juicios y la inflación llevan a declarar la emergencia previsional. Entre 1993 y 2003 llega la reforma estructural de la Ley 24.241. Y desde 2003, lo que el documento llama un nuevo paradigma: moratorias, vuelta optativa al reparto, creación del FGS, movilidad y la Ley 26.425.",
+    "Quedan fuera del SIPA trece provincias con cajas no transferidas (entre ellas Buenos Aires, Córdoba y Santa Fe), municipios, bancos provinciales, cajas profesionales y los regímenes de fuerzas armadas y de seguridad. En «lectura propia», ese mapa importa: el gasto previsional del SIPA no es todo el gasto previsional del país, y los indicadores del documento describen solo una parte del sistema."
+   ]
+  },
+  {
+   "t": "Qué aporta y qué no",
+   "p": [
+    "No hay trabajo econométrico: el documento es normativo y descriptivo, y no estima coberturas, tasas de reemplazo ni sostenibilidad. Su utilidad es de otra clase. Fija las definiciones con las que se arman los indicadores, de modo que dos series del boletín de la ANSES sean comparables, y deja en claro qué cuenta cada número: beneficios y no personas en el haber medio, cotizantes del mes y no afiliados en la cobertura activa, el SIPA y no las cajas provinciales.",
+    "Como «lectura propia», también conviene leerlo con distancia. Es un documento institucional que presenta la eliminación de la capitalización y las moratorias como un «nuevo paradigma» sin discutir sus costos fiscales, el efecto de las moratorias sobre la relación entre aportes y beneficios ni la deuda implícita que el propio texto menciona al definir el reparto. Tampoco hace explícito un hecho que surge de sus cifras: un haber medio tan cercano al mínimo indica un sistema que, en 2011, funcionaba más como piso universal que como seguro proporcional al salario. Para estudiar esas preguntas hay que combinar este marco con datos de recaudación, de beneficios por tipo y de proyecciones demográficas."
+   ]
+  }
+ ],
+ "claves": [
+  "El modelo bismarckiano ata la protección al empleo formal; el beveridgiano apunta a la universalidad.",
+  "En el reparto los activos pagan a los pasivos y se genera una deuda implícita que no figura en las cuentas públicas.",
+  "La Ley 26.425 de 2008 eliminó la capitalización: el SIPA es un único régimen público de reparto y los fondos de las AFJP pasaron al FGS.",
+  "El haber es PBU (plana) más PC y PAP (1,5% por año sobre el salario promedio de los últimos 10 años).",
+  "El asalariado aporta 17% (11% al SIPA) y el empleador 23% o 27% según la actividad; además hay impuestos afectados y transferencias del Tesoro.",
+  "Afiliado, aportante y cotizante son conteos distintos: la cobertura cambia según cuál se use.",
+  "En septiembre de 2011 el haber medio ($1.871,17) estaba muy cerca del mínimo ($1.434,29)."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "Según el documento de ANSES, ¿qué distingue a los seguros sociales obligatorios de la seguridad social?",
+    "en": "According to the ANSES document, what distinguishes compulsory social insurance from social security?"
+   },
+   "op": {
+    "es": [
+     "Los seguros sociales se financian con impuestos y la seguridad social con aportes",
+     "Los seguros sociales protegen a los trabajadores frente a riesgos laborales; la seguridad social busca cubrir a toda la población",
+     "La seguridad social es siempre privada y los seguros sociales públicos",
+     "No hay diferencia: son sinónimos desde Bismarck"
+    ],
+    "en": [
+     "Social insurance is financed by taxes and social security by contributions",
+     "Social insurance protects workers against work-related risks; social security seeks to cover the whole population",
+     "Social security is always private and social insurance public",
+     "There is no difference: they are synonyms since Bismarck"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Siguiendo a Nugent (1997), el texto dice que los seguros obligatorios cubren riesgos de la actividad laboral, mientras que la seguridad social apunta a los riesgos de toda la población, la idea que Beveridge lleva a la universalidad.",
+    "en": "Following Nugent (1997), the text says compulsory insurance covers risks of working activity, while social security targets risks faced by the whole population, the idea Beveridge turned into universality."
+   },
+   "id": "fisc-gasto-09-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el documento dice que un sistema de reparto genera una «deuda implícita»?",
+    "en": "Why does the document say a pay-as-you-go system generates an \"implicit debt\"?"
+   },
+   "op": {
+    "es": [
+     "Porque las AFJP se endeudan para pagar jubilaciones",
+     "Porque el Tesoro emite bonos previsionales todos los años",
+     "Porque el aporte presente da derecho a una prestación futura que el Estado deberá pagar y que no se registra como deuda",
+     "Porque los jubilados prestan sus haberes al Estado"
+    ],
+    "en": [
+     "Because pension funds borrow to pay pensions",
+     "Because the Treasury issues pension bonds every year",
+     "Because today's contribution gives a right to a future benefit the State must pay and that is not recorded as debt",
+     "Because retirees lend their pensions to the State"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Los aportes de hoy pagan a los jubilados de hoy, pero dan derecho a cobrar mañana; esa obligación futura no figura en las cuentas públicas, por eso es implícita.",
+    "en": "Today's contributions pay today's retirees but create a right to be paid tomorrow; that future obligation is not recorded in the public accounts, hence implicit."
+   },
+   "id": "fisc-gasto-09-q2"
+  },
+  {
+   "q": {
+    "es": "En el SIPA, ¿qué componente del haber es igual para todos los que cumplen edad y 30 años de aportes, sin importar el salario?",
+    "en": "In the SIPA, which pension component is the same for everyone meeting the age and 30 years of contributions, regardless of wages?"
+   },
+   "op": {
+    "es": [
+     "La Prestación Adicional por Permanencia (PAP)",
+     "La Prestación Compensatoria (PC)",
+     "La jubilación ordinaria de capitalización",
+     "La Prestación Básica Universal (PBU)"
+    ],
+    "en": [
+     "The Additional Permanence Benefit (PAP)",
+     "The Compensatory Benefit (PC)",
+     "The funded ordinary pension",
+     "The Universal Basic Benefit (PBU)"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La PBU es plana: su monto no depende de los aportes ni de las remuneraciones. La PC y la PAP, en cambio, son el 1,5% por año sobre el salario promedio.",
+    "en": "The PBU is flat: its amount depends neither on contributions nor on wages. The PC and PAP, by contrast, are 1.5% per year of the average wage."
+   },
+   "id": "fisc-gasto-09-q3"
+  },
+  {
+   "q": {
+    "es": "Un trabajador aportó 20 años antes de julio de 1994 y 15 después. ¿Cómo se reconocen esos años en el haber del SIPA?",
+    "en": "A worker contributed 20 years before July 1994 and 15 after. How are those years recognized in the SIPA pension?"
+   },
+   "op": {
+    "es": [
+     "Los 20 años previos por la PC y los 15 posteriores por la PAP, ambos al 1,5% por año del salario promedio",
+     "Todos por la PBU, que crece con los años",
+     "Solo cuentan los 15 años posteriores a 1994",
+     "Los 20 años previos se pierden porque el régimen anterior se derogó"
+    ],
+    "en": [
+     "The 20 earlier years through the PC and the 15 later ones through the PAP, both at 1.5% per year of the average wage",
+     "All through the PBU, which grows with years",
+     "Only the 15 years after 1994 count",
+     "The 20 earlier years are lost because the old regime was repealed"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La PC reconoce los años con aportes anteriores al SIJP (hasta 35) y la PAP los posteriores; las dos aplican 1,5% por año. La PBU se suma aparte y es fija.",
+    "en": "The PC recognizes contribution years before the SIJP (up to 35) and the PAP the later ones; both apply 1.5% per year. The PBU is added separately and is flat."
+   },
+   "id": "fisc-gasto-09-q4"
+  },
+  {
+   "q": {
+    "es": "Según el documento, ¿cómo se reparte el aporte personal del 17% de un asalariado?",
+    "en": "According to the document, how is an employee's 17% personal contribution split?"
+   },
+   "op": {
+    "es": [
+     "17% íntegro al SIPA",
+     "11% al SIPA, 3% al INSSJP y 3% a la obra social",
+     "11% al SIPA y 6% al Fondo Nacional de Empleo",
+     "9% al SIPA, 5% a asignaciones familiares y 3% a la obra social"
+    ],
+    "en": [
+     "All 17% to the SIPA",
+     "11% to the SIPA, 3% to INSSJP and 3% to the health insurer",
+     "11% to the SIPA and 6% to the National Employment Fund",
+     "9% to the SIPA, 5% to family allowances and 3% to the health insurer"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El texto da 11% al SIPA, 3% al PAMI (INSSJP) y 3% a la obra social. Las asignaciones familiares y el FNE se financian con la contribución patronal.",
+    "en": "The text gives 11% to the SIPA, 3% to PAMI (INSSJP) and 3% to the health insurer. Family allowances and the FNE are financed by the employer contribution."
+   },
+   "id": "fisc-gasto-09-q5"
+  },
+  {
+   "q": {
+    "es": "¿Qué diferencia a un cotizante de un afiliado en las estadísticas del SIPA?",
+    "en": "What distinguishes a contributor (cotizante) from an affiliate in SIPA statistics?"
+   },
+   "op": {
+    "es": [
+     "Ninguna: son el mismo conteo",
+     "El afiliado aportó al menos una vez en el año; el cotizante nunca aportó",
+     "El afiliado está inscripto en el SIPA; el cotizante tiene registrado el pago de al menos una posición mensual",
+     "El cotizante es siempre autónomo y el afiliado siempre asalariado"
+    ],
+    "en": [
+     "None: they are the same count",
+     "The affiliate contributed at least once in the year; the contributor never did",
+     "The affiliate is registered in the SIPA; the contributor has at least one monthly payment recorded",
+     "The contributor is always self-employed and the affiliate always an employee"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Afiliado es todo inscripto; cotizante es quien tiene pagos registrados. Por eso una tasa de cobertura con afiliados en el numerador es mucho más alta que con cotizantes.",
+    "en": "An affiliate is anyone registered; a contributor is someone with recorded payments. That is why a coverage rate with affiliates in the numerator is much higher than with contributors."
+   },
+   "id": "fisc-gasto-09-q6"
+  },
+  {
+   "q": {
+    "es": "Si a un jubilado el cálculo le da un haber menor que el mínimo garantizado, ¿qué hace el sistema según el documento?",
+    "en": "If a retiree's computed pension falls below the guaranteed minimum, what does the system do according to the document?"
+   },
+   "op": {
+    "es": [
+     "Le paga solo el haber calculado",
+     "Le niega el beneficio hasta que complete aportes",
+     "Lo deriva a una pensión no contributiva",
+     "Le liquida un subsidio complementario por la diferencia"
+    ],
+    "en": [
+     "It pays only the computed pension",
+     "It denies the benefit until contributions are completed",
+     "It moves the person to a non-contributory pension",
+     "It pays a complementary subsidy covering the difference"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El subsidio complementario es la diferencia entre el haber mínimo garantizado y el haber real, para que la suma de componentes no quede por debajo del piso.",
+    "en": "The complementary subsidy is the difference between the guaranteed minimum and the actual pension, so the sum of components does not fall below the floor."
+   },
+   "id": "fisc-gasto-09-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué hizo la Ley 26.425 de 2008 con los fondos acumulados en las cuentas de capitalización individual?",
+    "en": "What did Law 26,425 of 2008 do with the funds accumulated in individual accounts?"
+   },
+   "op": {
+    "es": [
+     "Los devolvió a cada afiliado en efectivo",
+     "Los pasó al Fondo de Garantía de Sustentabilidad del régimen público",
+     "Los transfirió a las compañías de seguros de retiro",
+     "Los usó para cancelar deuda externa"
+    ],
+    "en": [
+     "It returned them to each affiliate in cash",
+     "It moved them to the public regime's Sustainability Guarantee Fund",
+     "It transferred them to retirement insurance companies",
+     "It used them to repay foreign debt"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El Anexo II dice que los recursos de las cuentas individuales pasan a integrar el FGS, creado por el Decreto 897/07; solo las rentas vitalicias ya contratadas siguieron pagándose por las aseguradoras.",
+    "en": "Annex II says the individual-account resources become part of the FGS, created by Decree 897/07; only annuities already contracted kept being paid by insurers."
+   },
+   "id": "fisc-gasto-09-q8"
+  }
+ ],
+ "palabras": 3051,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué diferencia al modelo bismarckiano del beveridgiano de protección social?",
+    "en": "What distinguishes the Bismarckian from the Beveridgean model of social protection?"
+   },
+   "a": {
+    "es": "El bismarckiano es contributivo y ata la protección al empleo formal; el beveridgiano busca cubrir a toda la población con prestaciones uniformes. ANSES (2011) señala un giro reciente hacia el segundo, con pisos de protección social.",
+    "en": "The Bismarckian model is contributory and ties protection to formal employment; the Beveridgean one seeks to cover the whole population with uniform benefits. ANSES (2011) notes a recent shift toward the latter, with social protection floors."
+   },
+   "id": "fisc-gasto-09-t1"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué un sistema de reparto crea una deuda implícita?",
+    "en": "Why does a pay-as-you-go system create an implicit debt?"
+   },
+   "a": {
+    "es": "Porque el aporte de hoy financia a los jubilados actuales pero da derecho a una prestación futura que el Estado deberá pagar y que no se registra como deuda en las cuentas públicas. ANSES (2011).",
+    "en": "Because today's contribution finances current retirees but gives a right to a future benefit the State must pay and that is not recorded as debt in the public accounts. ANSES (2011)."
+   },
+   "id": "fisc-gasto-09-t2"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se compone el haber de una jubilación ordinaria del SIPA?",
+    "en": "How is an ordinary SIPA pension made up?"
+   },
+   "a": {
+    "es": "PBU plana más PC y PAP, que pagan cada una el 1,5% por año aportado (antes y después de 1994) sobre el salario promedio de los últimos 10 años; la PC computa hasta 35 años. ANSES (2011).",
+    "en": "A flat PBU plus PC and PAP, each paying 1.5% per contribution year (before and after 1994) of the average wage of the last 10 years; the PC counts up to 35 years. ANSES (2011)."
+   },
+   "id": "fisc-gasto-09-t3"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Por qué no es lo mismo un afiliado que un cotizante al medir cobertura previsional?",
+    "en": "Why is an affiliate not the same as a contributor when measuring pension coverage?"
+   },
+   "a": {
+    "es": "Afiliado es todo inscripto en el sistema; cotizante es quien tiene registrado el pago de al menos una posición mensual. Una cobertura medida con afiliados sobreestima a quienes aportan de verdad. ANSES (2011).",
+    "en": "An affiliate is anyone registered in the system; a contributor has at least one monthly payment recorded. Coverage measured with affiliates overstates those who actually contribute. ANSES (2011)."
+   },
+   "id": "fisc-gasto-09-t4"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Con qué fuentes se financia la seguridad social nacional argentina?",
+    "en": "What sources finance Argentina's national social security?"
+   },
+   "a": {
+    "es": "Aportes y contribuciones sobre la nómina (17% el asalariado, 23% o 27% el empleador), impuestos con afectación específica como partes de IVA, Ganancias y combustibles, transferencias del Tesoro, recursos de capital y otros ingresos. ANSES (2011).",
+    "en": "Payroll contributions (17% employee, 23% or 27% employer), earmarked taxes such as shares of VAT, income tax and fuel taxes, Treasury transfers, capital resources and other income. ANSES (2011)."
+   },
+   "id": "fisc-gasto-09-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué cambió la Ley 26.425 en el sistema previsional argentino?",
+    "en": "What did Law 26,425 change in Argentina's pension system?"
+   },
+   "a": {
+    "es": "Eliminó el régimen de capitalización de las AFJP y unificó todo en un único régimen público de reparto, el SIPA; los aportes del 11% pasaron al Estado y los saldos individuales al Fondo de Garantía de Sustentabilidad. ANSES (2011).",
+    "en": "It abolished the AFJP funded regime and unified everything into a single public pay-as-you-go regime, the SIPA; the 11% contributions went to the State and individual balances to the Sustainability Guarantee Fund. ANSES (2011)."
+   },
+   "id": "fisc-gasto-09-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué sugiere que el haber medio esté muy cerca del mínimo?",
+    "en": "What does an average pension very close to the minimum suggest?"
+   },
+   "a": {
+    "es": "Con datos de ANSES (2011) para septiembre de 2011 (medio $1.871,17, mínimo $1.434,29), lectura propia: un sistema que funciona más como piso universal que como seguro proporcional al salario, en línea con las moratorias; el documento no lo discute.",
+    "en": "With ANSES (2011) data for September 2011 (average $1,871.17, minimum $1,434.29), our reading: a system working more as a universal floor than as wage-related insurance, in line with the moratoria; the document does not discuss it."
+   },
+   "id": "fisc-gasto-09-t7"
+  }
+ ]
+}

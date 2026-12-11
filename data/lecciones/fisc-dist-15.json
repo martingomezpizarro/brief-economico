@@ -1,0 +1,543 @@
+{
+ "id": "fisc-dist-15",
+ "cat": "fisc-dist",
+ "orden": 13,
+ "minutos": 15,
+ "titulo": "Pobreza e indigencia en el segundo semestre de 2023: cómo las mide el INDEC y qué dieron",
+ "bajada": "Cómo se construyen la canasta básica alimentaria, el coeficiente de Engel y el adulto equivalente, por qué la pobreza saltó al 41,7% de las personas cuando las canastas subieron más que los ingresos, y qué dicen la brecha, las edades, las regiones y los errores de muestreo.",
+ "fuentes": [
+  1205
+ ],
+ "cita": "INDEC (2024), «Incidencia de la pobreza y la indigencia en 31 aglomerados urbanos. Segundo semestre de 2023», Informes técnicos, vol. 8, n.º 73, Condiciones de vida, vol. 8, n.º 7, Buenos Aires, 27 de marzo de 2024",
+ "intro": "Este informe técnico del INDEC presenta la medición oficial de la pobreza y la indigencia por ingresos para el segundo semestre de 2023 en los 31 aglomerados urbanos que cubre la Encuesta Permanente de Hogares (EPH). Es un informe de datos, no un paper: no hay hipótesis ni estimaciones causales. Pero sirve para dos cosas. Una, conocer el número que organiza buena parte del debate social argentino: en ese semestre el 41,7% de las personas y el 31,8% de los hogares quedaron bajo la línea de pobreza, y el 11,9% de las personas bajo la de indigencia. La otra, entender el método detrás de ese número, que el anexo metodológico explica con ejemplos: una canasta de alimentos por adulto equivalente, ampliada con la inversa del coeficiente de Engel y comparada con el ingreso total familiar. Con ese método en la cabeza se entiende por qué la pobreza subió en un semestre en que los ingresos crecieron 69,0%: las canastas crecieron más. El informe agrega la brecha de la pobreza, la composición por edades, los resultados por región y aglomerado y los coeficientes de variación que indican qué cifras son confiables.",
+ "secciones": [
+  {
+   "t": "Los números del semestre",
+   "p": [
+    "La población de los 31 aglomerados era de 29.514.431 personas en 10.046.990 hogares. De ellos, 3.193.297 hogares, con 12.300.481 personas, estaban por debajo de la línea de pobreza (LP): el 31,8% de los hogares y el 41,7% de las personas. Dentro de ese grupo, 869.821 hogares con 3.520.174 personas estaban también bajo la línea de indigencia (LI): el 8,7% de los hogares y el 11,9% de las personas. Los pobres no indigentes eran el 23,1% de los hogares y el 29,8% de las personas; los no pobres, el 68,2% y el 58,3%.",
+    "Que la incidencia sea mayor en personas que en hogares no es un error: los hogares pobres son más grandes. El tamaño medio del hogar pobre era de 3,85 personas y el del indigente de 4,05, mientras que, como «lectura propia» a partir de los totales, el hogar promedio de la EPH tenía unas tres personas. Más miembros por hogar significa más bocas con el mismo ingreso, y por eso la misma proporción de hogares pobres arrastra una proporción mayor de personas.",
+    "La serie del Cuadro 1 muestra el deterioro. La pobreza en personas pasó de 37,3% en el segundo semestre de 2021 a 36,5%, 39,2%, 40,1% y finalmente 41,7%. La indigencia en personas fue de 8,2%, 8,8%, 8,1%, 9,3% y 11,9%. Contra el primer semestre de 2023, la pobreza subió 2,2 puntos porcentuales en hogares y 1,6 en personas, y la indigencia 1,9 y 2,6 puntos. El informe dice que la pobreza y la indigencia aumentaron en todas las regiones."
+   ]
+  },
+  {
+   "t": "La línea de indigencia: alimentos por adulto equivalente",
+   "eq": [
+    "AE_h = \\sum_{i \\in h} a_i",
+    "LI_h = CBA \\times AE_h, \\qquad h \\text{ es indigente si } ITF_h < LI_h"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(AE_h\\): tamaño del hogar \\(h\\) medido en adultos equivalentes, es decir, en unidades de consumo y no en personas.",
+      "en": "\\(AE_h\\): size of household \\(h\\) measured in adult equivalents, that is, in consumption units rather than persons."
+     },
+     {
+      "es": "\\(a_i\\): coeficiente de la persona \\(i\\) según su edad y sexo en la tabla de necesidades energéticas; la referencia es el varón de 30 a 60 años con actividad moderada, que vale 1. Por ejemplo, una mujer de 30 a 45 años vale 0,77 y un niño de 5 años, 0,60.",
+      "en": "\\(a_i\\): coefficient for person \\(i\\) by age and sex in the energy-needs table; the reference is a man aged 30 to 60 with moderate activity, worth 1. For example, a woman aged 30 to 45 is worth 0.77 and a 5-year-old child 0.60."
+     },
+     {
+      "es": "\\(i \\in h\\): la suma recorre a todos los miembros del hogar.",
+      "en": "\\(i \\in h\\): the sum runs over all members of the household."
+     }
+    ],
+    [
+     {
+      "es": "\\(LI_h\\): línea de indigencia del hogar, en pesos por mes: lo que cuesta su canasta de alimentos.",
+      "en": "\\(LI_h\\): the household's extreme-poverty (indigence) line, in pesos per month: what its food basket costs."
+     },
+     {
+      "es": "\\(CBA\\): valor de la canasta básica alimentaria para un adulto equivalente en la región y el mes, en pesos; por ejemplo, $47.857,79 en el Gran Buenos Aires en septiembre de 2023.",
+      "en": "\\(CBA\\): value of the basic food basket for one adult equivalent in the region and month, in pesos; for example, $47,857.79 in Greater Buenos Aires in September 2023."
+     },
+     {
+      "es": "\\(ITF_h\\): ingreso total familiar del hogar, la suma de los ingresos individuales de todos sus miembros más los ingresos del hogar no atribuibles a nadie en particular, en pesos por mes.",
+      "en": "\\(ITF_h\\): total family income of the household, the sum of all members' individual incomes plus household income not attributable to any one member, in pesos per month."
+     }
+    ]
+   ],
+   "p": [
+    "La medición usa la metodología vigente desde 1992: valorizar una canasta y compararla con el ingreso que declaran los hogares en la EPH. Desde 2016 la canasta alimentaria se basa en la composición que surge de la Encuesta Nacional de Gastos de los Hogares de 1996/97, validada con la de 2004/05, y la relación entre la canasta alimentaria y la total se deriva de la ENGHo 2004/05. La línea de indigencia busca establecer si el hogar tiene ingresos para cubrir una canasta de alimentos que satisfaga un umbral mínimo de necesidades energéticas y proteicas. La canasta es de costo mínimo, refleja los hábitos de consumo de una población de referencia y se valoriza cada mes con los precios del IPC.",
+    "Como las necesidades nutricionales cambian con la edad, el sexo y la actividad, cada persona se convierte a «adultos equivalentes». La tabla va de 0,35 para un bebé de menos de un año a 1,04 para un varón de 17 años; las mujeres adultas valen entre 0,76 y 0,77 y los mayores de 75 años 0,63 (mujeres) o 0,74 (varones). El informe da dos ejemplos. Un hogar con una mujer de 35 años, su hijo de 18 y su madre de 61 suma 0,77 + 1,02 + 0,67 = 2,46 adultos equivalentes. Una pareja de 40 años con hijos de cinco, tres y un año suma 1,00 + 0,77 + 0,60 + 0,51 + 0,37 = 3,25.",
+    "Con la CBA del Gran Buenos Aires de septiembre de 2023, $47.857,79, la línea de indigencia del primer hogar es $117.730,16 y la del segundo $155.537,82. Si el primero ganara $114.000 sería indigente; con $120.000, no. Si ambos ganaran $130.000, solo el segundo sería indigente, porque con el mismo ingreso debe alimentar a más adultos equivalentes. Las canastas son regionales: la del adulto equivalente iba en diciembre de 2023 de $67.513,33 en el Noroeste a $79.988,22 en la Patagonia, y su composición en gramos cambia según los hábitos de cada región (por ejemplo, la del Gran Buenos Aires lleva 10.170 gramos mensuales de lácteos y huevos y la de la Patagonia 5.580)."
+   ]
+  },
+  {
+   "t": "La línea de pobreza: el coeficiente de Engel",
+   "eq": [
+    "CdE = \\dfrac{\\text{gasto en alimentos}}{\\text{gasto total}}",
+    "CBT = CBA \\times \\dfrac{1}{CdE}, \\qquad LP_h = CBT \\times AE_h, \\qquad h \\text{ es pobre si } ITF_h < LP_h"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(CdE\\): coeficiente de Engel, la proporción del gasto que la población de referencia destina a alimentos, observada en la ENGHo 2004/05; es un número entre 0 y 1.",
+      "en": "\\(CdE\\): Engel coefficient, the share of spending the reference population devotes to food, observed in the 2004/05 household expenditure survey; a number between 0 and 1."
+     },
+     {
+      "es": "Gasto en alimentos y gasto total: los de la población de referencia en el período base, actualizados cada mes por los precios relativos de alimentos y no alimentos del IPC, con las mismas cantidades.",
+      "en": "Food spending and total spending: those of the reference population in the base period, updated each month by the relative prices of food and non-food items in the CPI, holding quantities fixed."
+     }
+    ],
+    [
+     {
+      "es": "\\(CBT\\): canasta básica total por adulto equivalente, en pesos por mes; incluye alimentos más vestimenta, transporte, educación, salud y otros bienes y servicios.",
+      "en": "\\(CBT\\): total basic basket per adult equivalent, in pesos per month; includes food plus clothing, transport, education, health and other goods and services."
+     },
+     {
+      "es": "\\(1/CdE\\): inversa del coeficiente de Engel, el multiplicador que lleva la canasta de alimentos a la canasta total; 2,16 en el Gran Buenos Aires en septiembre de 2023.",
+      "en": "\\(1/CdE\\): inverse Engel coefficient, the multiplier that takes the food basket to the total basket; 2.16 in Greater Buenos Aires in September 2023."
+     },
+     {
+      "es": "\\(LP_h\\): línea de pobreza del hogar \\(h\\), en pesos por mes.",
+      "en": "\\(LP_h\\): poverty line of household \\(h\\), in pesos per month."
+     },
+     {
+      "es": "\\(CBA, AE_h, ITF_h\\): como en la sección anterior.",
+      "en": "\\(CBA, AE_h, ITF_h\\): as in the previous section."
+     }
+    ]
+   ],
+   "p": [
+    "La línea de pobreza agrega a los alimentos las necesidades no alimentarias consideradas esenciales. En lugar de valorizar una canasta de cada bien, el INDEC expande la CBA con la inversa del coeficiente de Engel. La lógica es la de la ley de Engel: si la población de referencia gasta en alimentos cerca de la mitad de su presupuesto, el costo de vida total es algo más del doble del alimentario. Con la CBA de septiembre y una inversa de 2,16, la CBT del Gran Buenos Aires era $103.372,83 por adulto equivalente. Para los hogares del ejemplo, la línea de pobreza era $254.297,16 y $335.961,70; si ambos ganaran $300.000, solo el segundo sería pobre.",
+    "Un detalle del método explica parte del semestre. El coeficiente se actualiza cada mes por el cambio en el precio relativo de los alimentos respecto del resto. Cuando los alimentos suben más que los demás bienes, el gasto alimentario pesa más, el coeficiente sube y su inversa baja. Eso es lo que muestra la serie: en el Gran Buenos Aires la inversa pasó de 2,23 en julio a 2,06 en diciembre de 2023, y en la Patagonia de 2,54 a 2,34. Por eso la CBT crece menos que la CBA en el semestre (75,8% contra 81,6%): no porque los no alimentos se abaraten en términos absolutos, sino porque los alimentos se encarecieron relativamente más. Esta lectura de los números es propia; el informe solo explica el procedimiento.",
+    "Las inversas también difieren por región porque los patrones de gasto difieren: en diciembre iban de 1,92 en el Noroeste a 2,34 en la Patagonia. Como resultado, la CBT de diciembre por adulto equivalente iba de $129.625,59 en el Noroeste a $187.172,43 en la Patagonia, y era de $160.452,53 en el Gran Buenos Aires."
+   ]
+  },
+  {
+   "t": "Por qué subió: ingresos contra canastas",
+   "p": [
+    "El informe da la explicación en una línea: la incidencia depende de la capacidad de los hogares de comprar la CBA y la CBT con sus ingresos monetarios, y en el semestre el ingreso total familiar promedio aumentó 69,0% mientras las canastas regionales promedio aumentaron 81,6% (CBA) y 75,8% (CBT) respecto del semestre anterior. Si las líneas suben más que los ingresos, más hogares quedan debajo, y la indigencia, atada a la canasta que más subió, crece más que la pobreza.",
+    "Los cuadros por región permiten ver la magnitud. En el Gran Buenos Aires, la CBA promedio del semestre por adulto equivalente pasó de $29.001 a $52.667 y la CBT de $63.945 a $112.439; contra el segundo semestre de 2022, las subas fueron 177,0% y 161,4%. En los Partidos del GBA, la suma del ingreso total familiar del estrato bajo (deciles 1 a 4 de ingreso per cápita familiar) creció 64,0% contra el semestre anterior y la media del ingreso por adulto equivalente 67,3%, ambos por debajo de la suba de la CBT. En la Ciudad de Buenos Aires, la media por adulto equivalente creció 76,3%, apenas por encima de la CBT, y allí la pobreza en personas subió de 17,3% a 21,4%.",
+    "Como «lectura propia», conviene recordar dos cosas al interpretar estos números en un período de inflación alta. Primero, ingresos y canastas se comparan mes a mes, de modo que la medición semestral es un promedio de situaciones muy distintas dentro del semestre. Segundo, el estrato bajo creció menos que el total en los Partidos del GBA, lo que sugiere que el deterioro fue más intenso abajo de la distribución, justo donde se definen la pobreza y la indigencia."
+   ]
+  },
+  {
+   "t": "La brecha: qué tan lejos están los pobres",
+   "eq": [
+    "B = \\dfrac{\\overline{ITF} - \\overline{L}}{\\overline{L}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(B\\): brecha porcentual promedio de los hogares pobres (o indigentes); el INDEC la informa en valor absoluto, como porcentaje de la línea.",
+      "en": "\\(B\\): average percentage gap of poor (or indigent) households; INDEC reports it in absolute value, as a percentage of the line."
+     },
+     {
+      "es": "\\(\\overline{ITF}\\): ingreso total familiar promedio de los hogares pobres (o indigentes), en pesos por mes; el informe lo llama (b).",
+      "en": "\\(\\overline{ITF}\\): average total family income of poor (or indigent) households, in pesos per month; the report calls it (b)."
+     },
+     {
+      "es": "\\(\\overline{L}\\): canasta promedio de esos mismos hogares, la CBT para los pobres o la CBA para los indigentes, en pesos por mes; el informe la llama (a).",
+      "en": "\\(\\overline{L}\\): average basket of those same households, the CBT for the poor or the CBA for the indigent, in pesos per month; the report calls it (a)."
+     }
+    ]
+   ],
+   "p": [
+    "La incidencia dice cuántos son pobres pero no cuán pobres son. La brecha responde lo segundo. Los hogares pobres tenían un ingreso total familiar promedio de $211.184 frente a una CBT promedio de $347.082: les faltaban en promedio $135.898 por mes, una brecha de 39,2%. Los indigentes tenían $117.739 frente a una CBA de $175.150, una distancia de $57.411, el 32,8% de su línea. El informe señala que la distancia entre los ingresos de los hogares pobres y la CBT aumentó respecto del primer semestre.",
+    "Los cuadros traen también el tamaño en adultos equivalentes: 3,09 para el hogar pobre promedio y 3,23 para el indigente. Como «lectura propia», la brecha del INDEC es un cociente de promedios y no el promedio de las brechas individuales, así que no es exactamente el índice de brecha de la familia FGT; pero responde a la misma pregunta. Multiplicada por la cantidad de hogares pobres, da una idea del monto mensual que habría que transferir para cerrar la brecha si las transferencias llegaran perfectamente focalizadas, un cálculo que el informe no hace."
+   ]
+  },
+  {
+   "t": "Edades, regiones y aglomerados",
+   "p": [
+    "La pobreza es, sobre todo, infantil. El 58,4% de las personas de 0 a 14 años era pobre y el 18,9% indigente. Para los grupos de 15 a 29 y de 30 a 64 años, la pobreza era 47,0% y 36,8%, y entre los mayores de 65 años, 17,6%. Mirado al revés, los chicos de 0 a 14 eran el 22,8% de la población pero el 31,9% de los pobres y el 36,1% de los indigentes, mientras que los mayores de 65 eran el 12,2% de la población y solo el 5,2% de los pobres. Entre los menores de 18 años, la pobreza era 58,5%, pareja entre los de 0 a 5, 6 a 11 y 12 a 17 años.",
+    "Por regiones, las mayores incidencias en personas estaban en el Noreste (48,4%) y el Noroeste (45,6%), y las menores en la Patagonia (36,5%) y la región Pampeana (40,4%); el Gran Buenos Aires tenía 41,0%. Dentro del Gran Buenos Aires la diferencia es enorme: 21,4% en la Ciudad y 45,5% en los Partidos. Entre los aglomerados, Gran Resistencia tenía la pobreza más alta (65,2% de las personas y 24,4% de indigencia) y Concordia le seguía con 56,2%; en el otro extremo estaban la Ciudad de Buenos Aires (21,4%) y Ushuaia-Río Grande (26,8%).",
+    "El informe destaca que en los aglomerados de 500.000 y más habitantes la pobreza subió 1,1 puntos respecto del primer semestre, y en los de menos de 500.000 subió 3,9 puntos. No da la explicación; como «lectura propia», puede reflejar diferencias regionales en la dinámica de ingresos y canastas, pero con muestras chicas por aglomerado varias de esas variaciones están dentro del error de muestreo, como se ve en la sección siguiente."
+   ]
+  },
+  {
+   "t": "La encuesta detrás: muestra, ponderadores y precisión",
+   "eq": [
+    "F_{hi} = F1_{hk} \\cdot F2_{hki}",
+    "FCNR_{hr} = \\dfrac{VE_{hr}}{VR_{hr}}, \\qquad D_{hk} = FCNR_{hk} \\cdot F_{hk}",
+    "CV = \\dfrac{DS}{\\hat\\theta}, \\qquad IC_{90\\%} = \\hat\\theta \\pm 1{,}64 \\cdot DS"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(F_{hi}\\): factor de expansión de diseño de la vivienda \\(i\\): cuántas viviendas de la población representa.",
+      "en": "\\(F_{hi}\\): design expansion factor of dwelling \\(i\\): how many dwellings in the population it represents."
+     },
+     {
+      "es": "\\(h\\): aglomerado; \\(k\\): área (radio censal o grupo de radios) de la muestra maestra; \\(i\\): vivienda.",
+      "en": "\\(h\\): urban agglomerate; \\(k\\): area (census tract or group of tracts) in the master sample; \\(i\\): dwelling."
+     },
+     {
+      "es": "\\(F1_{hk}\\): factor de expansión del área \\(k\\) dentro del aglomerado \\(h\\), la inversa de su probabilidad de selección.",
+      "en": "\\(F1_{hk}\\): expansion factor of area \\(k\\) within agglomerate \\(h\\), the inverse of its selection probability."
+     },
+     {
+      "es": "\\(F2_{hki}\\): factor de expansión de la vivienda \\(i\\) dentro del área \\(k\\).",
+      "en": "\\(F2_{hki}\\): expansion factor of dwelling \\(i\\) within area \\(k\\)."
+     }
+    ],
+    [
+     {
+      "es": "\\(FCNR_{hr}\\): factor de corrección por no respuesta en el aglomerado \\(h\\) y el estrato de reponderación \\(r\\).",
+      "en": "\\(FCNR_{hr}\\): non-response correction factor in agglomerate \\(h\\) and reweighting stratum \\(r\\)."
+     },
+     {
+      "es": "\\(VE_{hr}\\): viviendas habitadas en ese estrato.",
+      "en": "\\(VE_{hr}\\): inhabited dwellings in that stratum."
+     },
+     {
+      "es": "\\(VR_{hr}\\): viviendas con algún hogar que respondió la encuesta en ese estrato.",
+      "en": "\\(VR_{hr}\\): dwellings with at least one responding household in that stratum."
+     },
+     {
+      "es": "\\(D_{hk}\\): factor final de diseño corregido por no respuesta en el área \\(k\\); el informe lo escribe con el subíndice del área, aunque la corrección se define por estrato. Después se ajusta a las proyecciones de población.",
+      "en": "\\(D_{hk}\\): final design factor corrected for non-response in area \\(k\\); the report writes it with the area subscript, although the correction is defined by stratum. It is then adjusted to population projections."
+     }
+    ],
+    [
+     {
+      "es": "\\(CV\\): coeficiente de variación, medida de la precisión relativa de una estimación.",
+      "en": "\\(CV\\): coefficient of variation, a measure of an estimate's relative precision."
+     },
+     {
+      "es": "\\(DS\\): desvío estándar de la estimación, que mide el error muestral.",
+      "en": "\\(DS\\): standard error of the estimate, which measures sampling error."
+     },
+     {
+      "es": "\\(\\hat\\theta\\): la estimación, por ejemplo la tasa de pobreza de un aglomerado.",
+      "en": "\\(\\hat\\theta\\): the estimate, for example an agglomerate's poverty rate."
+     },
+     {
+      "es": "\\(IC_{90\\%}\\): intervalo de confianza del 90%, el rango que con esa confianza contiene el valor verdadero; 1,64 es el valor de la normal estándar para ese nivel.",
+      "en": "\\(IC_{90\\%}\\): 90% confidence interval, the range that contains the true value with that confidence; 1.64 is the standard normal value for that level."
+     }
+    ]
+   ],
+   "p": [
+    "No hay trabajo econométrico en sentido estricto, pero sí un diseño estadístico que conviene conocer. La EPH es una muestra probabilística, estratificada y en dos etapas: primero se eligen áreas de la Muestra Maestra Urbana de Viviendas (MMUVRA), armada con el Censo 2010, con probabilidad proporcional a la cantidad de viviendas; luego, dentro de cada área, se eligen viviendas por muestreo sistemático de conglomerados de viviendas contiguas. La muestra del semestre fue de 52.610 viviendas. Los factores de expansión se corrigen por no respuesta y se ajustan a las proyecciones de población, todavía basadas en el Censo 2010.",
+    "El informe es explícito sobre la precisión. Con confianza del 90%, la pobreza en personas del total de aglomerados estaba entre 40,1% y 43,2%, y en hogares entre 30,6% y 32,9%; la indigencia en personas, entre 10,8% y 13,0%. Las cifras con coeficiente de variación mayor al 16% deben tratarse con cautela; entre 16% y 25% la precisión es baja, y por encima de 25% no son confiables. En los cuadros por aglomerado, buena parte de las tasas de indigencia llevan la marca de un coeficiente mayor al 16%, incluidas las de la Ciudad de Buenos Aires.",
+    "Dos advertencias más del anexo. La cobertura es urbana: los 31 aglomerados, no el total del país. Y las poblaciones de referencia no son estrictamente comparables con semestres anteriores a 2019, porque desde 2018 se incorporaron áreas faltantes en nueve aglomerados; el INDEC publica coeficientes para hacer comparables los valores absolutos."
+   ]
+  },
+  {
+   "t": "Lectura crítica",
+   "p": [
+    "Lo que sigue es «lectura propia». La medición del INDEC es una medida de pobreza absoluta por ingresos corrientes, al estilo del método indirecto: mira si el hogar puede comprar la canasta, no si efectivamente la consume, y deja fuera dimensiones como la vivienda o el acceso a servicios. Depende de una canasta de 1996/97 y de una relación entre alimentos y gasto total de 2004/05, que fijan las cantidades y solo actualizan precios. Y el ingreso declarado en encuestas suele subestimar ciertos ingresos, algo que el informe no discute.",
+    "En un semestre de aceleración inflacionaria, además, la incidencia es muy sensible a la sincronía entre ingresos que se ajustan con rezago y canastas que se ajustan mes a mes. Nada de esto invalida el número; obliga a leerlo junto con la brecha, la composición por edades y los intervalos de confianza, que el propio informe pone a disposición."
+   ]
+  }
+ ],
+ "claves": [
+  "En el segundo semestre de 2023, 41,7% de las personas (31,8% de los hogares) era pobre y 11,9% (8,7%) indigente.",
+  "La línea de indigencia es la CBA por adulto equivalente multiplicada por los adultos equivalentes del hogar.",
+  "La línea de pobreza expande la CBA con la inversa del coeficiente de Engel: CBT = CBA × (1/CdE).",
+  "La pobreza subió porque el ingreso familiar creció 69,0% y las canastas 81,6% (CBA) y 75,8% (CBT).",
+  "La brecha de los hogares pobres fue 39,2%: les faltaban en promedio $135.898 por mes.",
+  "El 58,4% de los chicos de 0 a 14 años era pobre, frente al 17,6% de los mayores de 65.",
+  "Cifras con coeficiente de variación mayor al 16% deben leerse con cautela; muchas indigencias por aglomerado lo superan."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Por qué en el informe del INDEC la incidencia de la pobreza es mayor en personas (41,7%) que en hogares (31,8%)?",
+    "en": "Why is poverty incidence in the INDEC report higher among persons (41.7%) than among households (31.8%)?"
+   },
+   "op": {
+    "es": [
+     "Porque las personas se miden con la CBA y los hogares con la CBT",
+     "Porque los hogares pobres tienen más miembros que el promedio",
+     "Porque la muestra de personas es más chica",
+     "Porque los hogares unipersonales no se encuestan"
+    ],
+    "en": [
+     "Because persons are measured with the CBA and households with the CBT",
+     "Because poor households have more members than average",
+     "Because the sample of persons is smaller",
+     "Because single-person households are not surveyed"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El hogar pobre promedio tiene 3,85 personas y el indigente 4,05, más que el promedio; por eso la misma proporción de hogares contiene una proporción mayor de personas.",
+    "en": "The average poor household has 3.85 persons and the indigent one 4.05, more than average; so the same share of households contains a larger share of persons."
+   },
+   "id": "fisc-dist-15-q1"
+  },
+  {
+   "q": {
+    "es": "Un hogar tiene una mujer de 35 años (0,77), su hijo de 18 (1,02) y su madre de 61 (0,67). Con una CBA de $47.857,79 por adulto equivalente, ¿cuál es su línea de indigencia?",
+    "en": "A household has a 35-year-old woman (0.77), her 18-year-old son (1.02) and her 61-year-old mother (0.67). With a CBA of $47,857.79 per adult equivalent, what is its indigence line?"
+   },
+   "op": {
+    "es": [
+     "$143.573,37, porque se multiplica por 3 personas",
+     "$47.857,79, porque la canasta es por hogar",
+     "$117.730,16, porque se multiplica por 2,46 adultos equivalentes",
+     "$103.372,83, porque se aplica la inversa de Engel"
+    ],
+    "en": [
+     "$143,573.37, multiplying by 3 persons",
+     "$47,857.79, because the basket is per household",
+     "$117,730.16, multiplying by 2.46 adult equivalents",
+     "$103,372.83, applying the inverse Engel coefficient"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El hogar suma 0,77 + 1,02 + 0,67 = 2,46 adultos equivalentes, y 47.857,79 × 2,46 = 117.730,16. La inversa de Engel se usa para la línea de pobreza, no la de indigencia.",
+    "en": "The household adds up to 0.77 + 1.02 + 0.67 = 2.46 adult equivalents, and 47,857.79 × 2.46 = 117,730.16. The inverse Engel coefficient is for the poverty line, not the indigence line."
+   },
+   "id": "fisc-dist-15-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué es la inversa del coeficiente de Engel en la metodología del INDEC?",
+    "en": "What is the inverse Engel coefficient in INDEC's methodology?"
+   },
+   "op": {
+    "es": [
+     "El multiplicador que lleva la canasta alimentaria a la canasta total",
+     "La proporción de hogares que gastan más en alimentos que en otros bienes",
+     "La elasticidad ingreso de los alimentos",
+     "El índice que deflacta los ingresos de la EPH"
+    ],
+    "en": [
+     "The multiplier that takes the food basket to the total basket",
+     "The share of households spending more on food than on other goods",
+     "The income elasticity of food",
+     "The index that deflates EPH incomes"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El coeficiente es gasto alimentario sobre gasto total de la población de referencia; su inversa multiplica a la CBA para obtener la CBT (2,16 en el GBA en septiembre de 2023).",
+    "en": "The coefficient is food spending over total spending of the reference population; its inverse multiplies the CBA to obtain the CBT (2.16 in Greater Buenos Aires in September 2023)."
+   },
+   "id": "fisc-dist-15-q3"
+  },
+  {
+   "q": {
+    "es": "Entre julio y diciembre de 2023 la inversa del coeficiente de Engel del GBA bajó de 2,23 a 2,06. ¿Qué lo explica según el procedimiento descripto?",
+    "en": "Between July and December 2023 the GBA inverse Engel coefficient fell from 2.23 to 2.06. What explains it under the described procedure?"
+   },
+   "op": {
+    "es": [
+     "Una nueva encuesta de gastos que cambió la canasta",
+     "Que los hogares pobres comieron menos",
+     "Un error de redondeo del informe",
+     "Que los alimentos subieron más que el resto de los bienes, y el coeficiente se actualiza por precios relativos"
+    ],
+    "en": [
+     "A new expenditure survey that changed the basket",
+     "That poor households ate less",
+     "A rounding error in the report",
+     "That food rose more than other goods, and the coefficient is updated by relative prices"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El coeficiente se actualiza cada mes por el precio relativo de los alimentos con cantidades fijas. Si los alimentos se encarecen más, su peso en el gasto sube y la inversa baja; por eso la CBT subió menos que la CBA.",
+    "en": "The coefficient is updated monthly by the relative price of food with fixed quantities. If food becomes relatively dearer, its spending share rises and the inverse falls; that is why the CBT rose less than the CBA."
+   },
+   "id": "fisc-dist-15-q4"
+  },
+  {
+   "q": {
+    "es": "Según el INDEC, ¿por qué aumentaron la pobreza y la indigencia en el segundo semestre de 2023?",
+    "en": "According to INDEC, why did poverty and indigence rise in the second half of 2023?"
+   },
+   "op": {
+    "es": [
+     "Porque cayó la tasa de empleo en todos los aglomerados",
+     "Porque los ingresos crecieron 69,0% y las canastas 81,6% (CBA) y 75,8% (CBT)",
+     "Porque se cambió la metodología de la canasta",
+     "Porque se incorporaron áreas rurales a la muestra"
+    ],
+    "en": [
+     "Because employment fell in every agglomerate",
+     "Because incomes rose 69.0% and the baskets 81.6% (CBA) and 75.8% (CBT)",
+     "Because the basket methodology changed",
+     "Because rural areas were added to the sample"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El informe atribuye el aumento a que los ingresos crecieron menos que las dos canastas; como la CBA subió más, la indigencia creció más que la pobreza.",
+    "en": "The report attributes the rise to incomes growing less than both baskets; since the CBA rose more, indigence grew more than poverty."
+   },
+   "id": "fisc-dist-15-q5"
+  },
+  {
+   "q": {
+    "es": "La brecha de la pobreza de los hogares fue 39,2%. ¿Qué significa?",
+    "en": "The household poverty gap was 39.2%. What does it mean?"
+   },
+   "op": {
+    "es": [
+     "Que el 39,2% de los hogares es pobre",
+     "Que la pobreza subió 39,2% en un año",
+     "Que el ingreso medio de los hogares pobres estaba 39,2% por debajo de su CBT media",
+     "Que el 39,2% de los pobres es indigente"
+    ],
+    "en": [
+     "That 39.2% of households are poor",
+     "That poverty rose 39.2% in a year",
+     "That the average income of poor households was 39.2% below their average CBT",
+     "That 39.2% of the poor are indigent"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Los hogares pobres tenían en promedio $211.184 frente a una CBT de $347.082; la diferencia de $135.898 es el 39,2% de la canasta.",
+    "en": "Poor households had on average $211,184 against a CBT of $347,082; the $135,898 difference is 39.2% of the basket."
+   },
+   "id": "fisc-dist-15-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué grupo de edad tenía la mayor incidencia de pobreza en el segundo semestre de 2023?",
+    "en": "Which age group had the highest poverty incidence in the second half of 2023?"
+   },
+   "op": {
+    "es": [
+     "Los de 15 a 29 años",
+     "Los de 30 a 64 años",
+     "Los de 65 años y más",
+     "Los de 0 a 14 años"
+    ],
+    "en": [
+     "Ages 15 to 29",
+     "Ages 30 to 64",
+     "Ages 65 and over",
+     "Ages 0 to 14"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El 58,4% de los chicos de 0 a 14 años era pobre, frente a 47,0%, 36,8% y 17,6% en los otros grupos; los chicos eran el 22,8% de la población y el 31,9% de los pobres.",
+    "en": "58.4% of children aged 0 to 14 were poor, versus 47.0%, 36.8% and 17.6% in the other groups; children were 22.8% of the population and 31.9% of the poor."
+   },
+   "id": "fisc-dist-15-q7"
+  },
+  {
+   "q": {
+    "es": "Una tasa de indigencia de un aglomerado aparece marcada con «coeficiente de variación mayor al 16%». ¿Cómo debe leerse?",
+    "en": "An agglomerate's indigence rate is flagged \"coefficient of variation above 16%\". How should it be read?"
+   },
+   "op": {
+    "es": [
+     "Con cautela: la estimación tiene baja precisión por error muestral",
+     "Como un dato confidencial por secreto estadístico",
+     "Como una tasa que subió más del 16% en el semestre",
+     "Como un dato imputado sin encuesta"
+    ],
+    "en": [
+     "With caution: the estimate has low precision due to sampling error",
+     "As confidential data under statistical secrecy",
+     "As a rate that rose more than 16% in the half-year",
+     "As an imputed figure without survey data"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El CV es el desvío estándar sobre la estimación. Por encima de 16% la cifra debe tratarse con cautela, entre 16% y 25% la precisión es baja y por encima de 25% no es confiable.",
+    "en": "The CV is the standard error over the estimate. Above 16% the figure should be treated with caution, between 16% and 25% precision is low and above 25% it is unreliable."
+   },
+   "id": "fisc-dist-15-q8"
+  }
+ ],
+ "palabras": 2224,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es un adulto equivalente en la medición oficial de la pobreza?",
+    "en": "What is an adult equivalent in official poverty measurement?"
+   },
+   "a": {
+    "es": "Una unidad de consumo: el varón de 30 a 60 años con actividad moderada vale 1 y cada persona vale según edad y sexo (de 0,35 a 1,04). La canasta del hogar es la del adulto equivalente por la suma de esos coeficientes. INDEC (2024).",
+    "en": "A consumption unit: a man aged 30 to 60 with moderate activity is worth 1 and each person is weighted by age and sex (from 0.35 to 1.04). The household basket is the adult-equivalent basket times the sum of those weights. INDEC (2024)."
+   },
+   "id": "fisc-dist-15-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se pasa de la canasta alimentaria a la línea de pobreza?",
+    "en": "How does one go from the food basket to the poverty line?"
+   },
+   "a": {
+    "es": "Multiplicando la CBA por la inversa del coeficiente de Engel (gasto alimentario sobre gasto total de la población de referencia) para obtener la CBT, y la CBT por los adultos equivalentes del hogar. INDEC (2024).",
+    "en": "By multiplying the CBA by the inverse Engel coefficient (food over total spending of the reference population) to get the CBT, and the CBT by the household's adult equivalents. INDEC (2024)."
+   },
+   "id": "fisc-dist-15-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué la pobreza puede subir aunque los ingresos nominales crezcan mucho?",
+    "en": "Why can poverty rise even when nominal incomes grow a lot?"
+   },
+   "a": {
+    "es": "Porque lo que importa es el ingreso frente a la canasta: en el segundo semestre de 2023 el ingreso familiar creció 69,0% y las canastas 81,6% (CBA) y 75,8% (CBT), y la pobreza en personas subió a 41,7%. INDEC (2024).",
+    "en": "Because what matters is income relative to the basket: in the second half of 2023 family income grew 69.0% and the baskets 81.6% (CBA) and 75.8% (CBT), and poverty among persons rose to 41.7%. INDEC (2024)."
+   },
+   "id": "fisc-dist-15-t3"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Qué le pasa al multiplicador de Engel cuando los alimentos se encarecen más que el resto?",
+    "en": "What happens to the Engel multiplier when food becomes relatively dearer?"
+   },
+   "a": {
+    "es": "Baja: el coeficiente se actualiza por precios relativos con cantidades fijas, el peso de los alimentos sube y su inversa cae; en el GBA pasó de 2,23 a 2,06 entre julio y diciembre de 2023. Datos de INDEC (2024); la interpretación es lectura propia.",
+    "en": "It falls: the coefficient is updated by relative prices with fixed quantities, food's weight rises and its inverse falls; in Greater Buenos Aires it went from 2.23 to 2.06 between July and December 2023. Data from INDEC (2024); the interpretation is our reading."
+   },
+   "id": "fisc-dist-15-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué tan profunda era la pobreza en el segundo semestre de 2023, además de su incidencia?",
+    "en": "How deep was poverty in the second half of 2023, beyond its incidence?"
+   },
+   "a": {
+    "es": "La brecha de los hogares pobres era 39,2% (les faltaban en promedio $135.898 por mes para la CBT) y la de los indigentes 32,8% ($57.411 para la CBA). INDEC (2024).",
+    "en": "The poor households' gap was 39.2% (they lacked on average $135,898 a month to reach the CBT) and the indigent households' 32.8% ($57,411 to the CBA). INDEC (2024)."
+   },
+   "id": "fisc-dist-15-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cómo se distribuía la pobreza por edad y región en la Argentina urbana a fines de 2023?",
+    "en": "How was poverty distributed by age and region in urban Argentina in late 2023?"
+   },
+   "a": {
+    "es": "El 58,4% de los chicos de 0 a 14 años era pobre contra 17,6% de los mayores de 65; por región, el Noreste (48,4%) y el Noroeste (45,6%) encabezaban y la Patagonia (36,5%) tenía la menor incidencia. INDEC (2024).",
+    "en": "58.4% of children aged 0 to 14 were poor versus 17.6% of those over 65; by region, the Northeast (48.4%) and Northwest (45.6%) led and Patagonia (36.5%) had the lowest incidence. INDEC (2024)."
+   },
+   "id": "fisc-dist-15-t6"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se juzga la precisión de una tasa de pobreza estimada con una encuesta de hogares?",
+    "en": "How is the precision of a survey-based poverty rate judged?"
+   },
+   "a": {
+    "es": "Con el coeficiente de variación (desvío estándar sobre estimación) y el intervalo de confianza; el INDEC pide cautela con CV mayor al 16% y considera no confiables los mayores al 25%. Para el total, la pobreza en personas estaba entre 40,1% y 43,2% al 90%. INDEC (2024).",
+    "en": "With the coefficient of variation (standard error over the estimate) and the confidence interval; INDEC urges caution with CV above 16% and deems unreliable those above 25%. For the total, poverty among persons was between 40.1% and 43.2% at 90%. INDEC (2024)."
+   },
+   "id": "fisc-dist-15-t7"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué limita una medición de pobreza por línea de ingreso como la del INDEC?",
+    "en": "What limits an income-line poverty measure like INDEC's?"
+   },
+   "a": {
+    "es": "Lectura propia sobre INDEC (2024): mira la capacidad de compra y no el consumo, usa cantidades de canastas de 1996/97 y 2004/05, cubre solo 31 aglomerados urbanos y, con inflación alta, es muy sensible al desfase entre ingresos y canastas.",
+    "en": "Our reading of INDEC (2024): it looks at purchasing capacity rather than consumption, uses basket quantities from 1996/97 and 2004/05, covers only 31 urban agglomerates and, with high inflation, is very sensitive to timing gaps between incomes and baskets."
+   },
+   "id": "fisc-dist-15-t8"
+  }
+ ]
+}
