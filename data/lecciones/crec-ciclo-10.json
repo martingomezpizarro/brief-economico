@@ -1,0 +1,482 @@
+{
+ "id": "crec-ciclo-10",
+ "cat": "crec-ciclo",
+ "orden": 12,
+ "minutos": 15,
+ "titulo": "El primer bimestre de 2024 en la industria: ajuste estacional, revisiones y el IPI manufacturero de febrero",
+ "bajada": "Cómo desestacionaliza el INDEC con X-13ARIMA-SEATS, qué es un modelo ARIMA (0 1 2)(1 1 0), por qué el dato de enero cambió de -12,4% a -12,2% y qué mostró un febrero con caída de 9,9% interanual y de 11,1% en el bimestre.",
+ "fuentes": [
+  1208
+ ],
+ "cita": "INDEC (2024), «Índice de producción industrial manufacturero. Febrero de 2024», Informes técnicos, vol. 8, n.º 79, Industria manufacturera, vol. 8, n.º 9, Buenos Aires, 9 de abril de 2024; las comparaciones con enero, del informe de enero de 2024 (vol. 8, n.º 50)",
+ "intro": "En febrero de 2024 el índice de producción industrial manufacturero (IPI manufacturero) del INDEC cayó 9,9% contra febrero de 2023, y el primer bimestre cerró 11,1% abajo del mismo período del año anterior. En la serie desestacionalizada la caída mensual fue de 0,7% y en la tendencia-ciclo, de 1,5%. Este brief usa el informe de febrero para estudiar lo que el de enero solo enunciaba: cómo se ajusta estacionalmente una serie industrial. Recorre la descomposición en tendencia-ciclo, estacionalidad e irregularidad, el modelo ARIMA que el INDEC usa para el IPI, el filtro de Henderson que produce la tendencia-ciclo y una consecuencia práctica que todo analista de coyuntura tiene que conocer: los datos ya publicados se revisan. Después repasa el mapa sectorial de febrero, en el que quince de las dieciséis divisiones cayeron, y las expectativas de las empresas para marzo-mayo.",
+ "secciones": [
+  {
+   "t": "Febrero y el bimestre: por qué se leen juntos",
+   "eq": [
+    "v^{ai}_{t} = \\left(\\frac{\\sum_{m=1}^{M} I_{m,y}}{\\sum_{m=1}^{M} I_{m,y-1}} - 1\\right) \\times 100"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(v^{ai}_{t}\\): variación acumulada del año hasta el mes \\(t\\), en porcentaje, respecto de igual acumulado del año anterior.",
+      "en": "\\(v^{ai}_{t}\\): year-to-date change up to month \\(t\\), in percent, relative to the same period of the previous year."
+     },
+     {
+      "es": "\\(I_{m,y}\\): índice de la serie original en el mes \\(m\\) del año \\(y\\).",
+      "en": "\\(I_{m,y}\\): original-series index in month \\(m\\) of year \\(y\\)."
+     },
+     {
+      "es": "\\(M\\): número de meses transcurridos del año (dos en febrero).",
+      "en": "\\(M\\): number of months elapsed in the year (two in February)."
+     },
+     {
+      "es": "\\(y-1\\): el año anterior. El informe publica el acumulado pero no la fórmula; que se calcule como cociente de sumas de índices es «lectura propia», y reproduce el -11,1% publicado.",
+      "en": "\\(y-1\\): the previous year. The report publishes the cumulative change but not the formula; computing it as a ratio of sums of indices is «own reading», and it reproduces the published -11.1%."
+     }
+    ]
+   ],
+   "p": [
+    "El nivel general del IPI fue 103,6 en febrero de 2024, contra 115,0 en febrero de 2023: una caída interanual de 9,9%. Sumando enero, el bimestre cayó 11,1%. Como «lectura propia», el acumulado se puede reconstruir con el Cuadro 1: los índices de enero y febrero de 2024 suman 206,7 y los de 2023, 232,4; el cociente da una caída de alrededor de 11,1%.",
+    "Mirar el bimestre tiene sentido en la industria porque enero y febrero concentran vacaciones y paradas técnicas programadas, cuya fecha cambia de un año a otro. Un enero con más días de parada que el anterior exagera la caída y un febrero con menos la atenúa; el acumulado de los dos meses es menos sensible a ese corrimiento. Como «lectura propia», la diferencia entre -12,2% en enero y -9,9% en febrero no debe leerse como el inicio de una recuperación: la desestacionalizada y la tendencia-ciclo siguieron bajando.",
+    "Febrero de 2024 tuvo además un día más que febrero de 2023, porque 2024 fue bisiesto. El ajuste estacional del INDEC corrige ese efecto (la tabla de opciones dice «¿Ajusta año bisiesto? Sí»), pero la variación interanual de la serie original no. Como «lectura propia», ese día adicional favorece la comparación interanual de febrero en la serie sin ajustar."
+   ]
+  },
+  {
+   "t": "Descomponer una serie: tendencia-ciclo, estacionalidad e irregularidad",
+   "eq": [
+    "Y_t = TC_t + S_t + I_t, \\qquad A_t = Y_t - S_t = TC_t + I_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(Y_t\\): serie original del IPI en el mes \\(t\\).",
+      "en": "\\(Y_t\\): original IPI series in month \\(t\\)."
+     },
+     {
+      "es": "\\(TC_t\\): componente de tendencia-ciclo, el movimiento de mediano y largo plazo.",
+      "en": "\\(TC_t\\): trend-cycle component, the medium- and long-run movement."
+     },
+     {
+      "es": "\\(S_t\\): componente estacional, de comportamiento casi estable para cada mes del año. En la práctica incluye también los efectos de calendario (días de actividad, año bisiesto) que el INDEC estima por separado («lectura propia» sobre la notación).",
+      "en": "\\(S_t\\): seasonal component, with nearly stable behaviour for each month of the year. In practice it also includes the calendar effects (working days, leap year) that INDEC estimates separately («own reading» on notation)."
+     },
+     {
+      "es": "\\(I_t\\): componente irregular: eventos imprevisibles y no sistemáticos, como una inundación, una parada técnica imprevista o una huelga.",
+      "en": "\\(I_t\\): irregular component: unpredictable, non-systematic events such as a flood, an unplanned technical stoppage or a strike."
+     },
+     {
+      "es": "\\(A_t\\): serie desestacionalizada, que conserva tendencia-ciclo e irregularidad. La forma aditiva corresponde al «modo de descomposición: aditivo» que informa el INDEC para el IPI.",
+      "en": "\\(A_t\\): seasonally adjusted series, which keeps trend-cycle and irregular components. The additive form matches the «decomposition mode: additive» that INDEC reports for the IPI."
+     }
+    ]
+   ],
+   "p": [
+    "La síntesis metodológica parte de una idea simple: una serie de tiempo se puede pensar como la combinación de tres componentes que no se observan. La tendencia-ciclo recoge el movimiento de fondo; la estacionalidad, los patrones que se repiten cada año en el mismo mes por el clima, los feriados móviles como la Pascua o la composición de días de la semana; y la irregularidad, los shocks que no siguen ningún patrón. Desestacionalizar es estimar y quitar la estacionalidad, con lo que la serie ajustada conserva tendencia-ciclo e irregularidad.",
+    "Los componentes pueden combinarse en forma aditiva, multiplicativa o mixta. Para el nivel general del IPI, el INDEC informa un modo aditivo y sin transformación logarítmica. Como «lectura propia», hay una tensión en el texto: el mismo informe dice que la serie desestacionalizada se obtiene «dividiendo la serie original por los factores estacionales», que es la descripción del modo multiplicativo. Es un párrafo genérico, común a varias series del INDEC, y la tabla de opciones específica del IPI es la que manda.",
+    "Otra decisión es si se ajusta el agregado o sus partes. En el método directo se desestacionaliza el nivel general; en el indirecto, cada componente por separado y después se promedian. Para el nivel general del IPI el INDEC usa el método directo. Una consecuencia, que el informe advierte, es que la serie desestacionalizada no tiene por qué sumar en el año lo mismo que la original, y forzarla a hacerlo podría empeorar la calidad del ajuste."
+   ]
+  },
+  {
+   "t": "El modelo ARIMA del IPI",
+   "eq": [
+    "(1 - \\Phi_1 B^{12})(1 - B)(1 - B^{12})\\, y_t = (1 - \\theta_1 B - \\theta_2 B^{2})\\, a_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(y_t\\): serie del IPI en el mes \\(t\\), sin transformar, después de descontar los efectos de regresión (días de actividad, año bisiesto, valores atípicos). Que el ARIMA se aplique a la serie corregida por esos efectos es «lectura propia» sobre cómo funciona X-13ARIMA-SEATS; el informe solo enumera las opciones.",
+      "en": "\\(y_t\\): IPI series in month \\(t\\), untransformed, after removing regression effects (working days, leap year, outliers). That the ARIMA applies to the series corrected for those effects is «own reading» on how X-13ARIMA-SEATS works; the report only lists the options."
+     },
+     {
+      "es": "\\(B\\): operador de rezago: \\(B y_t = y_{t-1}\\) y \\(B^{12} y_t = y_{t-12}\\).",
+      "en": "\\(B\\): lag operator: \\(B y_t = y_{t-1}\\) and \\(B^{12} y_t = y_{t-12}\\)."
+     },
+     {
+      "es": "\\((1-B)\\): primera diferencia regular (el 1 central de la parte (0 1 2)).",
+      "en": "\\((1-B)\\): first regular difference (the middle 1 of the (0 1 2) part)."
+     },
+     {
+      "es": "\\((1-B^{12})\\): diferencia estacional, contra el mismo mes del año anterior (el 1 central de la parte (1 1 0)).",
+      "en": "\\((1-B^{12})\\): seasonal difference, against the same month of the previous year (the middle 1 of the (1 1 0) part)."
+     },
+     {
+      "es": "\\(\\Phi_1\\): coeficiente autorregresivo estacional de orden 1 (el primer 1 de (1 1 0)).",
+      "en": "\\(\\Phi_1\\): seasonal autoregressive coefficient of order 1 (the first 1 of (1 1 0))."
+     },
+     {
+      "es": "\\(\\theta_1, \\theta_2\\): coeficientes de media móvil regular de orden 2 (el 2 de (0 1 2)).",
+      "en": "\\(\\theta_1, \\theta_2\\): regular moving-average coefficients of order 2 (the 2 of (0 1 2))."
+     },
+     {
+      "es": "\\(a_t\\): innovación o ruido blanco del mes \\(t\\). El informe no publica los valores estimados de los coeficientes ni la convención de signos; esta escritura es «lectura propia».",
+      "en": "\\(a_t\\): innovation or white noise in month \\(t\\). The report does not publish the estimated coefficient values or the sign convention; this way of writing it is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "El INDEC estima los componentes con el módulo X11 del programa X-13ARIMA-SEATS, que obtiene la estacionalidad aplicando promedios móviles en forma iterativa. Antes de filtrar, el programa ajusta a la serie un modelo ARIMA estacional. Para el IPI con datos a febrero de 2024 ese modelo es (0 1 2)(1 1 0): en la parte regular, ningún término autorregresivo, una diferencia y dos de media móvil; en la estacional, un término autorregresivo, una diferencia y ninguno de media móvil.",
+    "El modelo cumple dos funciones. Sirve para estimar los efectos de calendario y los valores atípicos como regresores, y para extender la serie con pronósticos, de modo que los promedios móviles, que necesitan datos a ambos lados de cada mes, puedan aplicarse también a los últimos meses. La tabla de opciones completa el cuadro: sin ajuste por Pascua, con ajuste por año bisiesto, por variación de días de actividad y por valores atípicos, y un filtro estacional 3x5.",
+    "Como «lectura propia», un filtro estacional 3x5 estima el factor de cada mes con un promedio móvil de tres términos aplicado a uno de cinco términos sobre los valores de ese mismo mes en años sucesivos: el factor de febrero se estima mirando varios febreros alrededor. Es un filtro intermedio, que deja evolucionar la estacionalidad con lentitud."
+   ]
+  },
+  {
+   "t": "La tendencia-ciclo y por qué cambian los datos publicados",
+   "eq": [
+    "TC_t = \\sum_{j=-6}^{6} h_j \\, A^{*}_{t+j}, \\qquad \\sum_{j=-6}^{6} h_j = 1"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(TC_t\\): estimación de la tendencia-ciclo en el mes \\(t\\).",
+      "en": "\\(TC_t\\): trend-cycle estimate in month \\(t\\)."
+     },
+     {
+      "es": "\\(A^{*}_{t+j}\\): serie desestacionalizada corregida por valores extremos, \\(j\\) meses antes o después de \\(t\\); al final de la muestra, los valores futuros son pronósticos.",
+      "en": "\\(A^{*}_{t+j}\\): seasonally adjusted series corrected for extreme values, \\(j\\) months before or after \\(t\\); at the end of the sample, future values are forecasts."
+     },
+     {
+      "es": "\\(h_j\\): pesos del filtro de Henderson de 13 términos (seis meses a cada lado y el central), simétricos y que suman uno. El informe no publica los pesos; esta escritura es «lectura propia».",
+      "en": "\\(h_j\\): weights of the 13-term Henderson filter (six months on each side plus the central one), symmetric and summing to one. The report does not publish the weights; this way of writing it is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "La tendencia-ciclo se estima con el método H13 modificado de Dagum (1996), un posprocesamiento de la serie desestacionalizada en tres pasos: extender la serie con un año de pronósticos de un modelo (0 1 1)(0 0 1)12, corregir con más rigor los valores extremos y aplicar un filtro de Henderson de 13 términos. Como el filtro usa seis meses hacia adelante, la tendencia-ciclo del último mes descansa en pronósticos, y se corrige a medida que llegan datos reales.",
+    "De ahí la advertencia del informe: por las características del método X-11, los factores estimados cambian cada vez que se incorpora un dato nuevo, y los valores ya publicados se revisan. El ajuste es semiconcurrente: las opciones del modelo se revisan una vez por año y quedan fijas hasta la revisión siguiente, pero los factores se reestiman todos los meses.",
+    "El informe de febrero muestra las revisiones en acción. Enero de 2024, que el mes anterior se había publicado en 102,9 con una caída interanual de 12,4%, figura ahora en 103,1 y -12,2%: ahí cambió la serie original, cuyos datos son provisorios. La desestacionalizada de enero pasó de 115,9 a 115,7 y la de diciembre de 2023, de 117,4 a 117,2. La tendencia-ciclo de enero pasó de 119,5 a 119,0, y su caída mensual, de 1,7% a 1,8%. Como «lectura propia», la lección es no tomar el último dato como definitivo, y menos aún su décima."
+   ]
+  },
+  {
+   "t": "El mapa de febrero: dónde siguió cayendo la industria",
+   "p": [
+    "Quince de las dieciséis divisiones cayeron. Ordenadas por incidencia, encabezan maquinaria y equipo (-33,6%, con 2,1 puntos de incidencia), industrias metálicas básicas (-23,1%, 1,7 puntos), otros equipos, aparatos e instrumentos (-32,6%, 1,1 puntos), minerales no metálicos (-18,6%) y muebles y otras industrias (-29,5%), con 1,0 punto cada una. Solo los productos de tabaco subieron, 17,2%.",
+    "Los focos son los mismos que en enero, con más intensidad en algunos casos. La maquinaria agropecuaria cayó 48,3%; la siderurgia, 39,7%, con laminados en caliente en -45,5% y en frío en -32,4%; la informática, televisión y comunicaciones, 62,4%, por los celulares; los muebles y colchones, 40,6%. La construcción siguió arrastrando a sus proveedores: el ISAC cayó 24,6%, el consumo de cemento portland 23,5% y el de hormigón elaborado 34,8%. Los vehículos automotores cayeron 17,7%, con paradas de planta extendidas por dificultades para pagar insumos importados.",
+    "Alimentos y bebidas, en cambio, cayó solo 1,8%, porque la molienda de oleaginosas subió 48,4%, con aceite y subproductos de soja en +53,4% y exportaciones de esos productos en +46,0%. Sin la cosecha y la exportación, la división habría mostrado las mismas caídas de consumo masivo que en enero: bebidas -12,1%, lácteos -6,2%, otros productos alimenticios -10,9%."
+   ]
+  },
+  {
+   "t": "De enero a febrero: qué cambió",
+   "p": [
+    "La división química pasó de una caída de 12,1% en enero a una de 0,9% en febrero. Las materias primas plásticas y el caucho sintético, que en enero se habían hundido por la paralización del polo de Bahía Blanca, subieron 4,6% en febrero, aunque el bimestre sigue 23,6% abajo; los agroquímicos subieron 30,9%. Como «lectura propia», la normalización de Bahía Blanca explica buena parte del cambio, aunque el informe de febrero ya no la menciona.",
+    "En sentido contrario, la siderurgia se profundizó, de -25,9% a -39,7%, y los muebles, de -24,9% a -40,6%. Las exportaciones de autos, que en enero habían crecido 34,7%, cayeron 1,6% en febrero, y las ventas de autos nacionales a concesionarios acumularon una baja de 30,2% en el bimestre, con una participación de los nacionales de 47,4% en el total.",
+    "Las causas que recoge el informe no cambian: menor demanda interna, invocada por bebidas, lácteos, electrodomésticos, maquinaria de uso general y muebles, y problemas con los insumos importados, invocados por maquinaria agropecuaria, automotores, muebles y otras industrias. Siguen siendo testimonios de cámaras y empresas, no estimaciones."
+   ]
+  },
+  {
+   "t": "Expectativas para marzo-mayo y lectura crítica",
+   "p": [
+    "Para marzo-mayo de 2024, el 50,6% de las empresas esperaba una caída de la demanda interna y solo el 12,4% un aumento; el 48,2% esperaba usar menos capacidad instalada. El 74,2% pensaba mantener la dotación de personal y el 21,3% reducirla, mientras el 29,0% esperaba trabajar menos horas. El 48,4% esperaba necesitar más crédito. Frente a la encuesta de enero, el pesimismo sobre la demanda se amplió, de 47,8% a 50,6%.",
+    "Lo que sigue es «lectura propia». El ajuste estacional es una herramienta estadística, no una verdad: depende de un modelo que se reestima, de un filtro que necesita pronósticos y de decisiones (aditivo o multiplicativo, directo o indirecto) que cambian el resultado. En un período de shocks grandes, como el de comienzos de 2024, el componente irregular y los valores atípicos pesan más, y las revisiones pueden ser mayores. Por eso conviene mirar la tendencia-ciclo, el acumulado y la interanual a la vez, como sugiere el propio INDEC.",
+    "Por último, el informe sigue siendo descriptivo. No separa cuánto de la caída es demanda y cuánto restricción de insumos, ni cuánto es efecto de una base de comparación alta. Su valor para el estudio del ciclo está en el método, en la transparencia sobre las opciones del ajuste y en el registro detallado del segundo mes de la recesión industrial de 2024."
+   ]
+  }
+ ],
+ "claves": [
+  "En febrero de 2024 el IPI cayó 9,9% interanual, 0,7% desestacionalizado y 1,5% en la tendencia-ciclo; el bimestre, 11,1%.",
+  "Enero y febrero se leen juntos por las vacaciones y paradas técnicas; 2024 fue bisiesto y el ajuste estacional corrige ese día extra.",
+  "El INDEC descompone el IPI en forma aditiva en tendencia-ciclo, estacionalidad e irregularidad, con el método directo.",
+  "Usa el módulo X11 de X-13ARIMA-SEATS con un modelo ARIMA (0 1 2)(1 1 0) y filtro estacional 3x5.",
+  "La tendencia-ciclo sale de un filtro de Henderson de 13 términos sobre la serie extendida con pronósticos.",
+  "Los datos se revisan: enero pasó de -12,4% a -12,2% interanual y su tendencia-ciclo de -1,7% a -1,8%.",
+  "Cayeron quince de dieciséis divisiones; maquinaria (-33,6%) y siderurgia (-39,7%) lideraron, y oleaginosas (+48,4%) sostuvo a alimentos.",
+  "El 50,6% de las empresas esperaba menos demanda interna para marzo-mayo."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Por qué conviene analizar enero y febrero en conjunto en la industria?",
+    "en": "Why is it advisable to analyse January and February together in manufacturing?"
+   },
+   "op": {
+    "es": [
+     "Porque el INDEC solo publica datos bimestrales",
+     "Porque las vacaciones y paradas técnicas programadas cambian de fecha de un año a otro",
+     "Porque en enero no se encuesta a las empresas",
+     "Porque febrero no tiene ajuste estacional"
+    ],
+    "en": [
+     "Because INDEC only publishes bimonthly data",
+     "Because holidays and scheduled technical stoppages change dates from year to year",
+     "Because firms are not surveyed in January",
+     "Because February has no seasonal adjustment"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El corrimiento de vacaciones y paradas entre enero y febrero distorsiona cada mes por separado; el acumulado del bimestre (-11,1% en 2024) es menos sensible a ese efecto.",
+    "en": "Shifts in holidays and stoppages between January and February distort each month separately; the two-month cumulative (-11.1% in 2024) is less sensitive to that effect."
+   },
+   "id": "crec-ciclo-10-q1"
+  },
+  {
+   "q": {
+    "es": "¿Qué componentes conserva la serie desestacionalizada?",
+    "en": "Which components does the seasonally adjusted series keep?"
+   },
+   "op": {
+    "es": [
+     "Solo la tendencia-ciclo",
+     "La estacionalidad y la irregularidad",
+     "La tendencia-ciclo y la irregularidad",
+     "Solo la irregularidad"
+    ],
+    "en": [
+     "Only the trend-cycle",
+     "Seasonality and the irregular component",
+     "The trend-cycle and the irregular component",
+     "Only the irregular component"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Desestacionalizar quita la estacionalidad (y los efectos de calendario); quedan la tendencia-ciclo y la irregularidad, que puede oscurecer la lectura de corto plazo.",
+    "en": "Seasonal adjustment removes seasonality (and calendar effects); the trend-cycle and the irregular component remain, and the latter can obscure the short-run reading."
+   },
+   "id": "crec-ciclo-10-q2"
+  },
+  {
+   "q": {
+    "es": "En el modelo ARIMA (0 1 2)(1 1 0) que el INDEC usa para el IPI, ¿qué indica el «2»?",
+    "en": "In the ARIMA (0 1 2)(1 1 0) model INDEC uses for the IPI, what does the «2» indicate?"
+   },
+   "op": {
+    "es": [
+     "Dos términos de media móvil en la parte regular",
+     "Dos diferencias estacionales",
+     "Dos términos autorregresivos estacionales",
+     "Que la serie se transforma en logaritmos"
+    ],
+    "en": [
+     "Two moving-average terms in the regular part",
+     "Two seasonal differences",
+     "Two seasonal autoregressive terms",
+     "That the series is log-transformed"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "En la notación (p d q)(P D Q), la parte regular (0 1 2) tiene cero términos autorregresivos, una diferencia y dos de media móvil. La tabla de opciones indica además que no hay transformación.",
+    "en": "In (p d q)(P D Q) notation, the regular part (0 1 2) has zero autoregressive terms, one difference and two moving-average terms. The options table also states there is no transformation."
+   },
+   "id": "crec-ciclo-10-q3"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el dato de enero de 2024 pasó de -12,4% a -12,2% en el informe de febrero?",
+    "en": "Why did the January 2024 figure change from -12.4% to -12.2% in the February report?"
+   },
+   "op": {
+    "es": [
+     "Por un error de tipeo del INDEC",
+     "Porque se cambió el año base",
+     "Porque se pasó del método directo al indirecto",
+     "Porque los datos son provisorios y se revisan al incorporar información"
+    ],
+    "en": [
+     "Because of an INDEC typo",
+     "Because the base year was changed",
+     "Because the method switched from direct to indirect",
+     "Because the data are provisional and are revised as information comes in"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La serie original está marcada como provisoria y el índice de enero pasó de 102,9 a 103,1. Además, en las series ajustadas los factores se reestiman con cada dato nuevo, por lo que también cambian.",
+    "en": "The original series is flagged as provisional and January's index moved from 102.9 to 103.1. In addition, in the adjusted series the factors are re-estimated with every new data point, so they change too."
+   },
+   "id": "crec-ciclo-10-q4"
+  },
+  {
+   "q": {
+    "es": "¿Por qué la tendencia-ciclo del último mes es la que más se revisa?",
+    "en": "Why is the trend-cycle for the latest month the most heavily revised?"
+   },
+   "op": {
+    "es": [
+     "Porque el INDEC la estima a mano",
+     "Porque se calcula sobre la serie original sin ajustar",
+     "Porque el filtro de Henderson usa meses posteriores, que al final de la serie son pronósticos",
+     "Porque no incluye valores atípicos"
+    ],
+    "en": [
+     "Because INDEC estimates it by hand",
+     "Because it is computed on the unadjusted original series",
+     "Because the Henderson filter uses later months, which at the end of the series are forecasts",
+     "Because it excludes outliers"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El filtro de 13 términos promedia seis meses a cada lado; para el último mes, los seis posteriores salen de un año de pronósticos de un modelo (0 1 1)(0 0 1)12, que se reemplazan por datos reales a medida que llegan.",
+    "en": "The 13-term filter averages six months on each side; for the latest month, the six later ones come from a year of forecasts from a (0 1 1)(0 0 1)12 model, which are replaced by actual data as they arrive."
+   },
+   "id": "crec-ciclo-10-q5"
+  },
+  {
+   "q": {
+    "es": "¿Qué es el método directo de desestacionalización de un agregado?",
+    "en": "What is the direct method of seasonally adjusting an aggregate?"
+   },
+   "op": {
+    "es": [
+     "Ajustar cada división y luego promediarlas",
+     "Ajustar directamente la serie agregada",
+     "Usar la serie original sin ajustar",
+     "Ajustar solo la división de mayor peso"
+    ],
+    "en": [
+     "Adjust each division and then average them",
+     "Adjust the aggregate series directly",
+     "Use the original unadjusted series",
+     "Adjust only the largest division"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El directo desestacionaliza el nivel general; el indirecto ajusta cada componente y luego calcula el promedio ponderado. El INDEC usa el directo para el nivel general del IPI.",
+    "en": "The direct method adjusts the general level; the indirect one adjusts each component and then computes the weighted average. INDEC uses the direct method for the IPI general level."
+   },
+   "id": "crec-ciclo-10-q6"
+  },
+  {
+   "q": {
+    "es": "¿Por qué alimentos y bebidas cayó apenas 1,8% en febrero de 2024?",
+    "en": "Why did food and beverages fall only 1.8% in February 2024?"
+   },
+   "op": {
+    "es": [
+     "Porque subió el consumo de lácteos",
+     "Porque se recuperó la producción de bebidas",
+     "Por la suba de la producción de vino",
+     "Porque la molienda de oleaginosas subió 48,4%"
+    ],
+    "en": [
+     "Because dairy consumption rose",
+     "Because beverage production recovered",
+     "Because wine production rose",
+     "Because oilseed crushing rose 48.4%"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La molienda de oleaginosas, con soja en +53,4% y exportaciones de aceite y subproductos en +46,0%, compensó caídas como bebidas (-12,1%), otros alimentos (-10,9%) y lácteos (-6,2%).",
+    "en": "Oilseed crushing, with soybeans up 53.4% and exports of oil and by-products up 46.0%, offset declines such as beverages (-12.1%), other foods (-10.9%) and dairy (-6.2%)."
+   },
+   "id": "crec-ciclo-10-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué tabla de opciones informa el INDEC para el ajuste estacional del IPI?",
+    "en": "Which options table does INDEC report for the IPI's seasonal adjustment?"
+   },
+   "op": {
+    "es": [
+     "Aditivo, sin transformación, sin Pascua, con año bisiesto, días de actividad y atípicos, filtro 3x5",
+     "Multiplicativo en logaritmos, con Pascua, filtro 3x3",
+     "Aditivo, con Pascua, sin año bisiesto, filtro 3x9",
+     "Sin ajuste de calendario ni de atípicos"
+    ],
+    "en": [
+     "Additive, no transformation, no Easter, with leap year, working days and outliers, 3x5 filter",
+     "Multiplicative in logs, with Easter, 3x3 filter",
+     "Additive, with Easter, no leap year, 3x9 filter",
+     "No calendar or outlier adjustment"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La tabla del informe dice: transformación no, modo aditivo, ARIMA (0 1 2)(1 1 0), Pascua no, año bisiesto sí, días de actividad sí, atípicos sí, filtro estacional 3x5.",
+    "en": "The report's table says: no transformation, additive mode, ARIMA (0 1 2)(1 1 0), Easter no, leap year yes, working days yes, outliers yes, 3x5 seasonal filter."
+   },
+   "id": "crec-ciclo-10-q8"
+  }
+ ],
+ "palabras": 1646,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿En qué componentes se descompone una serie de tiempo para desestacionalizarla?",
+    "en": "Into which components is a time series decomposed for seasonal adjustment?"
+   },
+   "a": {
+    "es": "En tendencia-ciclo, estacionalidad (patrones casi estables de cada mes) e irregularidad (shocks no sistemáticos); la serie desestacionalizada conserva la primera y la última. INDEC (2024).",
+    "en": "Into trend-cycle, seasonality (nearly stable monthly patterns) and irregular (non-systematic shocks); the seasonally adjusted series keeps the first and the last. INDEC (2024)."
+   },
+   "id": "crec-ciclo-10-t1"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Para qué se ajusta un modelo ARIMA antes de desestacionalizar con X-11?",
+    "en": "Why is an ARIMA model fitted before seasonally adjusting with X-11?"
+   },
+   "a": {
+    "es": "Para estimar efectos de calendario y valores atípicos y para extender la serie con pronósticos, de modo que los promedios móviles puedan aplicarse a los últimos meses. INDEC (2024) usa un (0 1 2)(1 1 0) para el IPI.",
+    "en": "To estimate calendar effects and outliers and to extend the series with forecasts, so the moving averages can be applied to the latest months. INDEC (2024) uses a (0 1 2)(1 1 0) for the IPI."
+   },
+   "id": "crec-ciclo-10-t2"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se estima la tendencia-ciclo de una serie desestacionalizada?",
+    "en": "How is the trend-cycle of a seasonally adjusted series estimated?"
+   },
+   "a": {
+    "es": "Con el método H13 modificado de Dagum: se extiende la serie con un año de pronósticos, se corrigen los extremos y se aplica un filtro de Henderson de 13 términos. INDEC (2024).",
+    "en": "With Dagum's modified H13 method: the series is extended with a year of forecasts, extreme values are corrected and a 13-term Henderson filter is applied. INDEC (2024)."
+   },
+   "id": "crec-ciclo-10-t3"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Por qué se revisan los datos desestacionalizados ya publicados?",
+    "en": "Why are already published seasonally adjusted figures revised?"
+   },
+   "a": {
+    "es": "Porque los factores estacionales se reestiman con cada dato nuevo y los últimos meses dependen de pronósticos. En el IPI de INDEC (2024), la tendencia-ciclo de enero pasó de 119,5 a 119,0.",
+    "en": "Because seasonal factors are re-estimated with every new data point and the latest months depend on forecasts. In INDEC (2024)'s IPI, January's trend-cycle moved from 119.5 to 119.0."
+   },
+   "id": "crec-ciclo-10-t4"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Cómo afecta un año bisiesto a la comparación interanual de febrero?",
+    "en": "How does a leap year affect February's year-on-year comparison?"
+   },
+   "a": {
+    "es": "En la serie original, febrero tiene un día más y la comparación lo favorece; el ajuste estacional lo corrige. INDEC (2024) ajusta el IPI por año bisiesto; el efecto sobre la interanual es lectura propia.",
+    "en": "In the original series, February has one extra day and the comparison benefits from it; seasonal adjustment corrects it. INDEC (2024) adjusts the IPI for leap years; the effect on the year-on-year change is own reading."
+   },
+   "id": "crec-ciclo-10-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cómo cerró la industria argentina el primer bimestre de 2024?",
+    "en": "How did Argentine manufacturing close the first two months of 2024?"
+   },
+   "a": {
+    "es": "Con una caída de 11,1% interanual; en febrero cayó 9,9% y quince de dieciséis divisiones bajaron, lideradas por maquinaria y siderurgia. INDEC (2024).",
+    "en": "With an 11.1% year-on-year decline; in February it fell 9.9% and fifteen of sixteen divisions fell, led by machinery and steel. INDEC (2024)."
+   },
+   "id": "crec-ciclo-10-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué límites tiene el ajuste estacional en períodos de shocks grandes?",
+    "en": "What are the limits of seasonal adjustment in periods of large shocks?"
+   },
+   "a": {
+    "es": "Pesan más la irregularidad y los atípicos, el modelo se reestima y las revisiones crecen; conviene mirar tendencia-ciclo, acumulado e interanual juntos. El método es de INDEC (2024); la crítica es lectura propia.",
+    "en": "Irregular components and outliers weigh more, the model is re-estimated and revisions grow; it is best to look at trend-cycle, cumulative and year-on-year together. The method is INDEC (2024)'s; the criticism is own reading."
+   },
+   "id": "crec-ciclo-10-t7"
+  }
+ ]
+}

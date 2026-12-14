@@ -1,0 +1,466 @@
+{
+ "id": "crec-ciclo-09",
+ "cat": "crec-ciclo",
+ "orden": 11,
+ "minutos": 15,
+ "titulo": "La industria en enero de 2024: cómo se arma y cómo se lee el IPI manufacturero del INDEC",
+ "bajada": "Índices elementales ponderados por el valor agregado de 2004, cuatro maneras de medir la variación de un mismo mes, incidencias que suman la caída total, y el mapa sectorial de un enero en que la industria cayó 12,4% interanual.",
+ "fuentes": [
+  1207
+ ],
+ "cita": "INDEC (2024), «Índice de producción industrial manufacturero. Enero de 2024», Informes técnicos, vol. 8, n.º 50, Industria manufacturera, vol. 8, n.º 5, Buenos Aires, 6 de marzo de 2024",
+ "intro": "El índice de producción industrial manufacturero (IPI manufacturero) es el termómetro mensual de la industria argentina. Este informe técnico del INDEC presenta el dato de enero de 2024: una caída de 12,4% contra enero de 2023, de 1,3% contra diciembre en la serie desestacionalizada y de 1,7% en la tendencia-ciclo. No es un paper: no tiene hipótesis ni estimaciones causales. Pero enseña tres herramientas que se usan en todo análisis de coyuntura. La primera es cómo se construye un índice de volumen a partir de miles de establecimientos y se agrega con ponderaciones fijas. La segunda es la diferencia entre variación interanual, acumulada, desestacionalizada y de tendencia-ciclo. La tercera es la incidencia, que permite decir cuánto de la caída total explica cada rama. Con esas herramientas, el brief recorre el mapa de un mes en que catorce de las dieciséis divisiones cayeron, en el arranque de un cambio de política económica.",
+ "secciones": [
+  {
+   "t": "Qué mide el IPI y cómo se agrega",
+   "eq": [
+    "I^{D}_{t} = \\sum_{c \\in D} w_c \\, I_{c,t}, \\qquad w_c = \\frac{VAB_{c,2004}}{\\sum_{c' \\in D} VAB_{c',2004}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(I^{D}_{t}\\): índice de la división (o del nivel general) \\(D\\) en el mes \\(t\\), en números índice con base 2004 = 100.",
+      "en": "\\(I^{D}_{t}\\): index of division (or of the general level) \\(D\\) in month \\(t\\), as an index number with base 2004 = 100."
+     },
+     {
+      "es": "\\(I_{c,t}\\): índice de la clase o grupo manufacturero \\(c\\) en el mes \\(t\\), que a su vez agrega índices elementales.",
+      "en": "\\(I_{c,t}\\): index of manufacturing class or group \\(c\\) in month \\(t\\), which in turn aggregates elementary indices."
+     },
+     {
+      "es": "\\(w_c\\): ponderación de la clase \\(c\\) dentro de \\(D\\); las ponderaciones suman 1.",
+      "en": "\\(w_c\\): weight of class \\(c\\) within \\(D\\); the weights add up to 1."
+     },
+     {
+      "es": "\\(VAB_{c,2004}\\): valor agregado bruto a precios básicos de la clase \\(c\\) en 2004, según las cuentas nacionales.",
+      "en": "\\(VAB_{c,2004}\\): gross value added at basic prices of class \\(c\\) in 2004, from the national accounts."
+     },
+     {
+      "es": "\\(\\sum_{c \\in D}\\): suma sobre todas las clases que forman \\(D\\). El informe dice que se agrega con ponderaciones de valor agregado de 2004 pero no escribe la fórmula; la forma de promedio ponderado (un índice de tipo Laspeyres de base fija) es «lectura propia».",
+      "en": "\\(\\sum_{c \\in D}\\): sum over all classes in \\(D\\). The report says aggregation uses 2004 value-added weights but does not write the formula; the weighted-average form (a fixed-base Laspeyres-type index) is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "El IPI manufacturero cubre todas las actividades de la industria manufacturera y todo el país, con periodicidad mensual. No se calcula con una sola variable. Según la rama, el INDEC usa la producción en unidades físicas, las ventas en unidades físicas, la utilización de insumos, el consumo aparente, las horas trabajadas del personal afectado a la producción o las ventas a precios corrientes deflactadas. En conjunto, esas variables aportan cada mes datos de más de 5.000 establecimientos.",
+    "La construcción es piramidal. Con esas variables se calculan los índices elementales, el nivel más desagregado. Los índices elementales se agregan en índices de clases o grupos usando como ponderaciones el valor agregado bruto a precios básicos de la industria en 2004, el año base de las cuentas nacionales. Las clases se agregan en divisiones y las divisiones en el nivel general, siempre con el mismo criterio. Por eso el índice se expresa con base 2004 = 100: un valor de 102,9 en enero de 2024 significa que la industria produjo en ese mes un 2,9% más que el promedio de 2004.",
+    "Ponderar por valor agregado y no por valor bruto de producción tiene una lógica clara: lo que interesa es cuánto aporta cada rama al producto, no cuánto factura incluyendo insumos comprados a otras. La contracara, como «lectura propia», es que las ponderaciones quedaron fijas en la estructura de 2004. Una rama que ganó peso desde entonces, como las motocicletas, cuyo índice llega a 340,5, sigue pesando lo que pesaba hace veinte años."
+   ]
+  },
+  {
+   "t": "Cuatro maneras de leer un mismo mes",
+   "eq": [
+    "v^{ia}_{t} = \\left(\\frac{I_t}{I_{t-12}} - 1\\right) \\times 100",
+    "v^{im}_{t} = \\left(\\frac{A_t}{A_{t-1}} - 1\\right) \\times 100"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(v^{ia}_{t}\\): variación interanual del mes \\(t\\), en porcentaje: compara con el mismo mes del año anterior.",
+      "en": "\\(v^{ia}_{t}\\): year-on-year change in month \\(t\\), in percent: compares with the same month of the previous year."
+     },
+     {
+      "es": "\\(I_t\\): índice de la serie original en el mes \\(t\\).",
+      "en": "\\(I_t\\): original-series index in month \\(t\\)."
+     },
+     {
+      "es": "\\(I_{t-12}\\): índice de la serie original doce meses antes.",
+      "en": "\\(I_{t-12}\\): original-series index twelve months earlier."
+     }
+    ],
+    [
+     {
+      "es": "\\(v^{im}_{t}\\): variación intermensual, en porcentaje: compara con el mes inmediato anterior.",
+      "en": "\\(v^{im}_{t}\\): month-on-month change, in percent: compares with the immediately preceding month."
+     },
+     {
+      "es": "\\(A_t\\): índice de la serie desestacionalizada (o de la tendencia-ciclo) en el mes \\(t\\). La intermensual solo tiene sentido en estas series, porque en la original mezclaría el efecto estacional (lectura propia).",
+      "en": "\\(A_t\\): index of the seasonally adjusted series (or of the trend-cycle) in month \\(t\\). The month-on-month change only makes sense in these series, because in the original one it would mix in the seasonal effect (own reading)."
+     },
+     {
+      "es": "\\(A_{t-1}\\): el mismo índice en el mes anterior.",
+      "en": "\\(A_{t-1}\\): the same index in the previous month."
+     }
+    ]
+   ],
+   "p": [
+    "El resumen ejecutivo del informe muestra tres números para el nivel general: -1,3, -12,4 y -12,4. Son tres preguntas distintas. La variación interanual (v.ia) compara enero de 2024 con enero de 2023 en la serie original: 102,9 contra 117,4, una caída de 12,4%. La variación acumulada (v.ai) compara lo que va del año con el mismo período del año anterior; en enero coincide con la interanual porque el acumulado tiene un solo mes. La variación intermensual (v.im) compara con diciembre, pero en la serie desestacionalizada: 115,9 contra 117,4, una caída de 1,3%.",
+    "La cuarta lectura es la tendencia-ciclo, que bajó 1,7% en el mes, de 121,5 a 119,5. Es la serie que el INDEC recomienda mirar para detectar puntos de giro, porque la desestacionalizada conserva el componente irregular: huelgas, paradas técnicas imprevistas, inundaciones. El Cuadro 1 lo muestra con claridad. En abril de 2023 la desestacionalizada subió 5,1% y en mayo cayó 5,3%, mientras la tendencia-ciclo apenas se movió (-0,1% y -0,3%).",
+    "Leída así, la serie cuenta una historia más larga que la de enero. La tendencia-ciclo tocó su máximo en marzo de 2023, con 131,6, y desde entonces cayó todos los meses, a un ritmo creciente: -0,8% en agosto, -1,3% en octubre, -1,7% en diciembre y en enero. La caída interanual de enero no es un accidente de un mes, sino la continuación de una contracción que lleva casi un año. Como «lectura propia», el salto de diciembre (-8,1% desestacionalizado) es el que acelera el deterioro."
+   ]
+  },
+  {
+   "t": "Incidencias: cuánto de la caída explica cada rama",
+   "eq": [
+    "inc_{k,t} = w_k \\, \\frac{I_{k,t} - I_{k,t-12}}{I^{NG}_{t-12}} \\times 100, \\qquad \\sum_k inc_{k,t} = v^{ia,NG}_{t}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(inc_{k,t}\\): incidencia de la división \\(k\\) en la variación interanual del nivel general en el mes \\(t\\), en puntos porcentuales.",
+      "en": "\\(inc_{k,t}\\): contribution of division \\(k\\) to the year-on-year change of the general level in month \\(t\\), in percentage points."
+     },
+     {
+      "es": "\\(w_k\\): ponderación de la división \\(k\\) en el nivel general (valor agregado de 2004).",
+      "en": "\\(w_k\\): weight of division \\(k\\) in the general level (2004 value added)."
+     },
+     {
+      "es": "\\(I_{k,t}\\), \\(I_{k,t-12}\\): índice de la división \\(k\\) en el mes \\(t\\) y doce meses antes.",
+      "en": "\\(I_{k,t}\\), \\(I_{k,t-12}\\): index of division \\(k\\) in month \\(t\\) and twelve months earlier."
+     },
+     {
+      "es": "\\(I^{NG}_{t-12}\\): índice del nivel general doce meses antes.",
+      "en": "\\(I^{NG}_{t-12}\\): general-level index twelve months earlier."
+     },
+     {
+      "es": "\\(v^{ia,NG}_{t}\\): variación interanual del nivel general. El informe publica las incidencias pero no su fórmula; esta expresión, que se deduce de la agregación con ponderaciones fijas, es «lectura propia».",
+      "en": "\\(v^{ia,NG}_{t}\\): year-on-year change of the general level. The report publishes the contributions but not their formula; this expression, which follows from fixed-weight aggregation, is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "La variación de una división dice cuánto cayó esa rama; la incidencia dice cuánto arrastró al total. Las dos cosas pueden ir en direcciones muy distintas. En enero, «Maquinaria y equipo» cayó 33,5%, pero su incidencia en el nivel general fue de 1,7 puntos. «Alimentos y bebidas» cayó mucho menos, 6,4%, y sin embargo fue la división de mayor incidencia negativa, 1,9 puntos. La diferencia está en el peso: la industria alimenticia es la rama más grande del índice.",
+    "La propiedad útil de las incidencias es que suman la variación total. Las de enero, de la más negativa a la positiva, fueron: alimentos y bebidas -1,9; químicos -1,8; maquinaria -1,7; metálicas básicas -1,6; otros equipos e instrumentos -0,9; minerales no metálicos y muebles -0,8 cada una; productos de metal y madera y papel -0,7; caucho y plástico -0,6; prendas, cuero y calzado -0,5; automotores -0,4; textiles y refinación -0,1; tabaco +0,1. La suma da alrededor de -12,4%, salvo redondeos.",
+    "El mismo cálculo se aplica dentro de cada división, y los cuadros por rama lo muestran: ahí la incidencia de cada clase suma la variación de la división, no la del total. Por ejemplo, de la caída de 33,5% de maquinaria, 21,0 puntos los explica la maquinaria agropecuaria; de la caída de 32,5% de otros equipos, 26,4 puntos los explican la informática, la televisión y las comunicaciones. Como «lectura propia», con los datos publicados se puede recuperar el peso aproximado de cada división: el de alimentos y bebidas ronda un cuarto del índice."
+   ]
+  },
+  {
+   "t": "El mapa de enero: dónde cayó la industria",
+   "p": [
+    "Catorce de las dieciséis divisiones cayeron en la comparación interanual. Las bajas más fuertes se concentraron en bienes de capital y durables. La maquinaria agropecuaria cayó 55,1%, con menos tractores, cosechadoras y pulverizadoras; los aparatos de uso doméstico, 49,0%, con menos heladeras, cocinas y lavarropas; la informática, televisión y comunicaciones, 74,2%, sobre todo por menos celulares. La siderurgia cayó 25,9%, con laminados en caliente y en frío en -21,8% y -32,8% según la Cámara Argentina del Acero.",
+    "La construcción arrastró a sus proveedores. El indicador sintético de la actividad de la construcción (ISAC) cayó 21,7% interanual; el cemento, 23,1%; los productos de arcilla y cerámica, 19,5%; y el consumo interno de hierro redondo y aceros para la construcción, 38,6%. La división química cayó 12,1%, con un caso particular: las materias primas plásticas y el caucho sintético se hundieron 49,2% porque el polo petroquímico de Bahía Blanca seguía afectado por el temporal del 16 de diciembre de 2023, que cortó la energía y paralizó las plantas.",
+    "En alimentos, las caídas fueron de consumo masivo: lácteos -12,1% (con una producción primaria de leche 12,6% menor), bebidas -12,1%, vino -12,2%, fiambres y embutidos -14,9%. Los automotores cayeron 18,8%, con más días de parada de planta, mientras las ventas de autos nacionales a concesionarios se desplomaron 42,6%."
+   ]
+  },
+  {
+   "t": "Lo que subió y las causas que da el informe",
+   "p": [
+    "Hubo excepciones, y son reveladoras. La molienda de oleaginosas subió 13,3%, con más aceite y subproductos de soja (14,1%) y de girasol (10,8%) y más exportaciones. Los agroquímicos subieron 25,2%; la preparación de hojas de tabaco, 50,1%; las motocicletas, 43,1%. Y las exportaciones de autos y utilitarios nacionales crecieron 34,7%, con 73,3% de las unidades destinadas a Brasil, aunque la producción cayera.",
+    "El informe atribuye las caídas a dos causas que se repiten rama por rama, siempre según «fuentes consultadas» o «empresas consultadas». La primera es la menor demanda interna: la invocan lácteos, bebidas, farmacéuticos (con ventas de medicamentos 18,2% menores en unidades), electrodomésticos y maquinaria de uso general. La segunda son los problemas para abastecerse de insumos importados por dificultades en el pago a proveedores del exterior: la invocan la maquinaria agropecuaria, los celulares y los automotores.",
+    "Como «lectura propia», el patrón es coherente con un mes de fuerte caída del poder de compra y de restricciones cambiarias: suben las ramas que exportan o que dependen de la cosecha (oleaginosas, agroquímicos, exportación de autos) y caen las que venden al mercado interno o necesitan componentes importados. Pero el informe no estima nada de esto: recoge testimonios, no separa efectos."
+   ]
+  },
+  {
+   "t": "Qué esperaban las empresas para febrero-abril",
+   "p": [
+    "El informe cierra con una encuesta cualitativa de expectativas para febrero-abril de 2024 frente al mismo período de 2023. El pesimismo es nítido en el mercado interno: 47,8% de las empresas esperaba que la demanda interna disminuyera, 39,4% que no variara y solo 12,8% que aumentara. En la utilización de la capacidad instalada, 46,4% esperaba una baja y 24,1% una suba.",
+    "El empleo aparece como la variable de ajuste más lenta. El 75,9% esperaba mantener la dotación de personal y 19,8% reducirla, pero 28,2% esperaba trabajar menos horas. En el frente externo predominaba la estabilidad: 61,8% no esperaba cambios en sus exportaciones. Y 47,3% esperaba necesitar más crédito, frente a 5,1% que esperaba necesitar menos.",
+    "Como «lectura propia», la combinación de menos horas con dotación estable es la forma típica en que las empresas absorben una caída que creen transitoria: ajustan el margen intensivo antes que el extensivo. Son proporciones de empresas, no de producción, y deben leerse como clima de negocios."
+   ]
+  },
+  {
+   "t": "Lectura crítica",
+   "p": [
+    "El propio informe hace una advertencia que conviene repetir: los resultados de enero y febrero se analizan mejor tomando el primer bimestre en conjunto, porque las vacaciones y las paradas técnicas programadas varían de un año a otro. Un enero con más días de parada que el anterior puede exagerar la caída. El informe de febrero completa esa lectura.",
+    "Lo que sigue es «lectura propia». Las ponderaciones de 2004 son el punto débil del índice. La industria argentina cambió mucho en veinte años y un índice de base fija sobrerrepresenta las ramas que perdieron peso y subrepresenta las que lo ganaron. Además, combinar variables tan distintas como producción física, horas trabajadas y ventas deflactadas es una solución práctica, pero hace que algunas ramas midan producción y otras, en rigor, empleo o facturación.",
+    "Por último, la sección de análisis sectorial es descriptiva. Atribuye causas a partir de lo que dicen cámaras y empresas, sin separar demanda de oferta ni controlar por el efecto de la base de comparación. Para el estudio del ciclo, su valor está en el método (agregación, incidencias, series ajustadas) y en una radiografía detallada del comienzo de la recesión industrial de 2024."
+   ]
+  }
+ ],
+ "claves": [
+  "El IPI manufacturero agrega índices elementales de más de 5.000 establecimientos con ponderaciones del valor agregado de 2004 (base 2004 = 100).",
+  "En enero de 2024 cayó 12,4% interanual, 1,3% desestacionalizado y 1,7% en la tendencia-ciclo, que baja desde marzo de 2023.",
+  "La variación dice cuánto cayó una rama; la incidencia, cuánto arrastró al total. Las incidencias suman la variación del nivel general.",
+  "Alimentos y bebidas cayó solo 6,4% pero tuvo la mayor incidencia (-1,9) por su peso; maquinaria cayó 33,5% e incidió -1,7.",
+  "Las bajas más fuertes: maquinaria agropecuaria -55,1%, electrodomésticos -49,0%, celulares e informática -74,2%, siderurgia -25,9%.",
+  "Subieron oleaginosas (13,3%), agroquímicos, tabaco, motos y la exportación de autos (34,7%).",
+  "El informe atribuye las caídas a la menor demanda interna y a problemas para pagar insumos importados, según fuentes consultadas.",
+  "Enero y febrero conviene leerlos juntos, por las vacaciones y paradas técnicas."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Con qué ponderaciones se agregan los índices de clases en el IPI manufacturero?",
+    "en": "What weights are used to aggregate the class indices in the manufacturing IPI?"
+   },
+   "op": {
+    "es": [
+     "Con la cantidad de establecimientos de cada clase",
+     "Con el empleo de cada clase en el mes corriente",
+     "Con el valor agregado bruto a precios básicos de 2004",
+     "Con el valor bruto de producción de 2023"
+    ],
+    "en": [
+     "With the number of establishments in each class",
+     "With each class's employment in the current month",
+     "With gross value added at basic prices in 2004",
+     "With gross output value in 2023"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El informe dice que los índices de clases, divisiones y nivel general se obtienen agregando con ponderaciones del valor agregado bruto a precios básicos de la industria en el año base 2004 de las cuentas nacionales.",
+    "en": "The report says class, division and general-level indices are obtained by aggregating with weights from manufacturing gross value added at basic prices in the 2004 national-accounts base year."
+   },
+   "id": "crec-ciclo-09-q1"
+  },
+  {
+   "q": {
+    "es": "En enero de 2024 el IPI mostró -12,4% interanual y -12,4% acumulado. ¿Por qué coinciden?",
+    "en": "In January 2024 the IPI showed -12.4% year-on-year and -12.4% cumulative. Why do they coincide?"
+   },
+   "op": {
+    "es": [
+     "Porque en enero el acumulado del año tiene un solo mes",
+     "Porque el INDEC no calcula el acumulado en enero",
+     "Porque la serie original y la desestacionalizada son iguales en enero",
+     "Por casualidad"
+    ],
+    "en": [
+     "Because in January the year-to-date has only one month",
+     "Because INDEC does not compute the cumulative in January",
+     "Because the original and seasonally adjusted series are equal in January",
+     "By chance"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La variación acumulada compara lo que va del año con igual período del año anterior; en enero ese período es un solo mes y coincide con la interanual.",
+    "en": "The cumulative change compares the year to date with the same period of the previous year; in January that period is a single month and equals the year-on-year change."
+   },
+   "id": "crec-ciclo-09-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué serie usa el INDEC para la variación respecto del mes anterior?",
+    "en": "Which series does INDEC use for the change with respect to the previous month?"
+   },
+   "op": {
+    "es": [
+     "La serie original",
+     "La serie a precios corrientes",
+     "La serie acumulada",
+     "La desestacionalizada y la tendencia-ciclo"
+    ],
+    "en": [
+     "The original series",
+     "The current-price series",
+     "The cumulative series",
+     "The seasonally adjusted and the trend-cycle series"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "En la serie original la comparación con el mes anterior mezclaría el efecto estacional; por eso el informe la presenta en la desestacionalizada (-1,3%) y en la tendencia-ciclo (-1,7%).",
+    "en": "In the original series the comparison with the previous month would mix in the seasonal effect; that is why the report presents it in the seasonally adjusted series (-1.3%) and the trend-cycle (-1.7%)."
+   },
+   "id": "crec-ciclo-09-q3"
+  },
+  {
+   "q": {
+    "es": "Maquinaria y equipo cayó 33,5% y alimentos y bebidas 6,4%, pero alimentos tuvo mayor incidencia negativa. ¿Por qué?",
+    "en": "Machinery and equipment fell 33.5% and food and beverages 6.4%, yet food had the larger negative contribution. Why?"
+   },
+   "op": {
+    "es": [
+     "Porque la incidencia se calcula con la serie desestacionalizada",
+     "Porque alimentos pesa mucho más en el índice",
+     "Porque maquinaria tiene incidencias positivas que compensan",
+     "Porque alimentos tiene más establecimientos encuestados"
+    ],
+    "en": [
+     "Because the contribution is computed with the seasonally adjusted series",
+     "Because food weighs much more in the index",
+     "Because machinery has offsetting positive contributions",
+     "Because food has more surveyed establishments"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "La incidencia combina la variación de la rama con su peso en el total. Alimentos es la división más grande, así que una caída moderada arrastra más al nivel general (-1,9 puntos) que una caída muy grande en una rama chica (-1,7).",
+    "en": "The contribution combines the branch's change with its weight in the total. Food is the largest division, so a moderate fall drags the general level more (-1.9 points) than a very large fall in a small branch (-1.7)."
+   },
+   "id": "crec-ciclo-09-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué propiedad tienen las incidencias de las divisiones publicadas en el informe?",
+    "en": "What property do the division contributions published in the report have?"
+   },
+   "op": {
+    "es": [
+     "Suman cero",
+     "Suman 100%",
+     "Suman la variación interanual del nivel general, salvo redondeos",
+     "Son siempre negativas"
+    ],
+    "en": [
+     "They add up to zero",
+     "They add up to 100%",
+     "They add up to the general level's year-on-year change, up to rounding",
+     "They are always negative"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Con ponderaciones fijas, la variación del total es la suma de las contribuciones de cada parte. Las incidencias de enero suman alrededor de -12,4%.",
+    "en": "With fixed weights, the change of the total is the sum of each part's contribution. January's contributions add up to about -12.4%."
+   },
+   "id": "crec-ciclo-09-q5"
+  },
+  {
+   "q": {
+    "es": "¿Por qué cayeron 49,2% las materias primas plásticas y el caucho sintético en enero de 2024?",
+    "en": "Why did plastic raw materials and synthetic rubber fall 49.2% in January 2024?"
+   },
+   "op": {
+    "es": [
+     "Por la caída de las exportaciones a Brasil",
+     "Por el temporal de diciembre de 2023 que paralizó el polo petroquímico de Bahía Blanca",
+     "Por un cambio de metodología",
+     "Por la menor cosecha de soja"
+    ],
+    "en": [
+     "Because of lower exports to Brazil",
+     "Because of the December 2023 storm that halted the Bahía Blanca petrochemical complex",
+     "Because of a change in methodology",
+     "Because of a smaller soybean harvest"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El informe explica que el temporal del 16 de diciembre de 2023 cortó la energía y paralizó las plantas de químicos básicos y materias primas plásticas de Bahía Blanca, y que en enero seguían afectadas.",
+    "en": "The report explains that the 16 December 2023 storm cut power and halted the basic-chemicals and plastic raw-material plants in Bahía Blanca, and that they were still affected in January."
+   },
+   "id": "crec-ciclo-09-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué serie conviene mirar para detectar un punto de giro del ciclo industrial, según el informe?",
+    "en": "Which series should one look at to detect a turning point in the industrial cycle, according to the report?"
+   },
+   "op": {
+    "es": [
+     "La variación acumulada",
+     "La serie original",
+     "Las incidencias",
+     "La tendencia-ciclo, junto con la desestacionalizada"
+    ],
+    "en": [
+     "The cumulative change",
+     "The original series",
+     "The contributions",
+     "The trend-cycle, together with the seasonally adjusted series"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La desestacionalizada conserva el componente irregular, que puede oscurecer el corto plazo; la tendencia-ciclo permite detectar rápidamente los puntos de giro. La del IPI cae desde su máximo de marzo de 2023.",
+    "en": "The seasonally adjusted series keeps the irregular component, which can obscure the short run; the trend-cycle allows turning points to be detected quickly. The IPI's has been falling since its March 2023 peak."
+   },
+   "id": "crec-ciclo-09-q7"
+  },
+  {
+   "q": {
+    "es": "Según la encuesta de expectativas, ¿qué esperaba la mayoría relativa de las empresas sobre la demanda interna en febrero-abril de 2024?",
+    "en": "According to the expectations survey, what did the plurality of firms expect for domestic demand in February-April 2024?"
+   },
+   "op": {
+    "es": [
+     "Que disminuyera (47,8%)",
+     "Que aumentara (47,8%)",
+     "Que no variara (75,9%)",
+     "Que aumentara (24,1%)"
+    ],
+    "en": [
+     "That it would decrease (47.8%)",
+     "That it would increase (47.8%)",
+     "That it would not change (75.9%)",
+     "That it would increase (24.1%)"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El 47,8% esperaba una disminución, el 39,4% estabilidad y el 12,8% un aumento. El 75,9% corresponde a quienes esperaban mantener la dotación de personal.",
+    "en": "47.8% expected a decrease, 39.4% no change and 12.8% an increase. The 75.9% figure refers to firms expecting to keep their headcount."
+   },
+   "id": "crec-ciclo-09-q8"
+  }
+ ],
+ "palabras": 1671,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué mide el índice de producción industrial manufacturero (IPI manufacturero)?",
+    "en": "What does the manufacturing industrial production index (IPI) measure?"
+   },
+   "a": {
+    "es": "La evolución mensual del volumen de la industria manufacturera de todo el país, con base 2004 = 100, a partir de producción, ventas, insumos, horas trabajadas y ventas deflactadas de más de 5.000 establecimientos. INDEC (2024).",
+    "en": "The monthly evolution of the volume of manufacturing in the whole country, with base 2004 = 100, from output, sales, inputs, hours worked and deflated sales of more than 5,000 establishments. INDEC (2024)."
+   },
+   "id": "crec-ciclo-09-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se agrega un índice industrial desde los índices elementales hasta el nivel general?",
+    "en": "How is an industrial index aggregated from elementary indices up to the general level?"
+   },
+   "a": {
+    "es": "Por etapas: elementales en clases, clases en divisiones y divisiones en el nivel general, ponderando siempre por el valor agregado bruto de 2004. INDEC (2024).",
+    "en": "In stages: elementary indices into classes, classes into divisions and divisions into the general level, always weighting by 2004 gross value added. INDEC (2024)."
+   },
+   "id": "crec-ciclo-09-t2"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué diferencia hay entre la variación de una rama y su incidencia en un índice?",
+    "en": "What is the difference between a branch's change and its contribution to an index?"
+   },
+   "a": {
+    "es": "La variación mide cuánto cambió la rama; la incidencia, cuántos puntos aporta a la variación del total, combinando esa variación con su peso. En el IPI de enero de 2024, alimentos cayó 6,4% pero incidió -1,9 puntos. INDEC (2024).",
+    "en": "The change measures how much the branch moved; the contribution, how many points it adds to the total's change, combining that change with its weight. In the January 2024 IPI, food fell 6.4% but contributed -1.9 points. INDEC (2024)."
+   },
+   "id": "crec-ciclo-09-t3"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Por qué se publican juntas la serie desestacionalizada y la tendencia-ciclo?",
+    "en": "Why are the seasonally adjusted series and the trend-cycle published together?"
+   },
+   "a": {
+    "es": "Porque la desestacionalizada conserva el componente irregular (paradas, huelgas, clima), que puede oscurecer el corto plazo, y la tendencia-ciclo permite detectar los puntos de giro. INDEC (2024).",
+    "en": "Because the seasonally adjusted series keeps the irregular component (stoppages, strikes, weather), which can obscure the short run, and the trend-cycle allows turning points to be detected. INDEC (2024)."
+   },
+   "id": "crec-ciclo-09-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cómo estaba la industria argentina en enero de 2024?",
+    "en": "What state was Argentine manufacturing in during January 2024?"
+   },
+   "a": {
+    "es": "El IPI cayó 12,4% interanual y 1,3% desestacionalizado; catorce de las dieciséis divisiones cayeron, y la tendencia-ciclo bajaba desde marzo de 2023. INDEC (2024).",
+    "en": "The IPI fell 12.4% year-on-year and 1.3% seasonally adjusted; fourteen of the sixteen divisions fell, and the trend-cycle had been falling since March 2023. INDEC (2024)."
+   },
+   "id": "crec-ciclo-09-t5"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Qué causas atribuyen las empresas a la caída industrial de comienzos de 2024?",
+    "en": "What causes do firms attribute to the industrial decline in early 2024?"
+   },
+   "a": {
+    "es": "La menor demanda interna y las dificultades para abastecerse de insumos importados por problemas en el pago a proveedores del exterior, según fuentes consultadas por INDEC (2024).",
+    "en": "Lower domestic demand and difficulties sourcing imported inputs due to problems paying foreign suppliers, according to sources consulted by INDEC (2024)."
+   },
+   "id": "crec-ciclo-09-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué problema tiene un índice industrial con ponderaciones fijas de un año base lejano?",
+    "en": "What problem does an industrial index with fixed weights from a distant base year have?"
+   },
+   "a": {
+    "es": "Sobrerrepresenta las ramas que perdieron peso y subrepresenta las que lo ganaron. El IPI de INDEC (2024) pondera con el valor agregado de 2004; la crítica es lectura propia.",
+    "en": "It overweights branches that lost importance and underweights those that gained it. INDEC (2024)'s IPI weights by 2004 value added; the criticism is own reading."
+   },
+   "id": "crec-ciclo-09-t7"
+  }
+ ]
+}
