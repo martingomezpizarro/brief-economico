@@ -1,0 +1,525 @@
+{
+ "id": "crec-ciclo-07",
+ "cat": "crec-ciclo",
+ "orden": 9,
+ "minutos": 15,
+ "titulo": "El PIB de 2023 trimestre a trimestre: el informe de avance del nivel de actividad del INDEC",
+ "bajada": "Cómo se lee un informe de cuentas nacionales: variación interanual, desestacionalizada y tendencia-ciclo, la identidad entre oferta y demanda globales, las incidencias por sector, la inversión por dentro y los precios implícitos, con el año en que el PIB cayó 1,6% y el agro 20,2%.",
+ "fuentes": [
+  1209
+ ],
+ "cita": "INDEC (2024), «Informe de avance del nivel de actividad. Cuarto trimestre de 2023», Informes técnicos, vol. 8, n.º 63, Cuentas nacionales, vol. 8, n.º 4, Buenos Aires, 20 de marzo de 2024",
+ "intro": "Este informe técnico del INDEC es la primera estimación del producto interno bruto (PIB) del cuarto trimestre de 2023 y, con ella, del año completo. No es un paper: no tiene hipótesis ni modelos econométricos. Pero es el documento que fija el número central de la macroeconomía argentina y conviene saber leerlo. En el cuarto trimestre el PIB cayó 1,4% contra el mismo trimestre de 2022 y 1,9% contra el tercer trimestre en la serie desestacionalizada; en el año, cayó 1,6%, después de haber crecido 5,0% en 2022. El informe presenta esos números desde los dos lados de las cuentas nacionales: la demanda (consumo, inversión, exportaciones e importaciones) y la oferta por sectores de actividad, con sus incidencias en el total. Agrega la apertura de la inversión y los índices de precios implícitos, que en 2023 subieron 133,8%. Este brief recorre esas piezas con un objetivo doble: entender qué pasó en 2023 y aprender a usar las herramientas con que el INDEC mide el ciclo.",
+ "secciones": [
+  {
+   "t": "Los números del trimestre y del año",
+   "p": [
+    "La estimación preliminar del cuarto trimestre de 2023 muestra una caída del PIB de 1,4% respecto al cuarto trimestre de 2022. En la serie desestacionalizada la caída contra el tercer trimestre fue de 1,9%, mientras que la tendencia-ciclo varió apenas -0,1%. El año cerró con una caída acumulada de 1,6%.",
+    "La secuencia trimestral de 2023 fue errática. En la serie desestacionalizada el PIB varió 0,5% en el primer trimestre, -2,5% en el segundo, 2,2% en el tercero y -1,9% en el cuarto; en términos interanuales, 1,4%, -5,0%, -0,8% y -1,4%. La tendencia-ciclo, en cambio, fue negativa o nula todo el año: -1,1%, -0,5%, 0,0% y -0,1%. El contraste ilustra para qué sirve cada serie: la desestacionalizada salta con los episodios puntuales y la tendencia-ciclo muestra la dirección de fondo.",
+    "Por el lado de la demanda, en el cuarto trimestre solo crecieron las exportaciones en la serie desestacionalizada (5,7%); el consumo privado cayó 1,5%, el consumo público 4,7% y la formación bruta de capital fijo (FBCF, es decir, la inversión) 10,8%; las importaciones bajaron 9,9%. En el año, el descenso de 1,6% combinó aumentos del consumo privado (1,1%), del consumo público (1,2%) y de las importaciones (2,2%) con caídas de las exportaciones (-6,7%) y de la FBCF (-1,9%).",
+    "Por el lado de la oferta, el sector que definió el año fue Agricultura, ganadería, caza y silvicultura, que cayó 20,2%, con un segundo trimestre de -40,1% interanual. Que eso se deba a la sequía de la campaña 2022/23 es «lectura propia»: el informe no explica causas, solo registra variaciones. En el otro extremo crecieron Hoteles y restaurantes (7,5%), Explotación de minas y canteras (7,2%) y Enseñanza (2,7%)."
+   ]
+  },
+  {
+   "t": "Tres maneras de medir el cambio",
+   "eq": [
+    "g^{ia}_t = \\left(\\frac{Y_t}{Y_{t-4}} - 1\\right) \\times 100",
+    "g^{d}_t = \\left(\\frac{Y^{d}_t}{Y^{d}_{t-1}} - 1\\right) \\times 100, \\qquad Y^{d}_t = \\frac{Y_t}{S_t}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(g^{ia}_t\\): variación interanual del trimestre \\(t\\), en por ciento; compara con el mismo trimestre del año anterior.",
+      "en": "\\(g^{ia}_t\\): year-on-year change in quarter \\(t\\), in percent; it compares with the same quarter of the previous year."
+     },
+     {
+      "es": "\\(Y_t\\): PIB del trimestre \\(t\\) en la serie original, en millones de pesos a precios de 2004.",
+      "en": "\\(Y_t\\): GDP in quarter \\(t\\) in the original series, in millions of 2004 pesos."
+     },
+     {
+      "es": "\\(Y_{t-4}\\): PIB del mismo trimestre un año antes (cuatro trimestres atrás).",
+      "en": "\\(Y_{t-4}\\): GDP in the same quarter one year earlier (four quarters back)."
+     }
+    ],
+    [
+     {
+      "es": "\\(g^{d}_t\\): variación desestacionalizada respecto al trimestre anterior, en por ciento.",
+      "en": "\\(g^{d}_t\\): seasonally adjusted change with respect to the previous quarter, in percent."
+     },
+     {
+      "es": "\\(Y^{d}_t\\): PIB desestacionalizado del trimestre \\(t\\), sin el patrón que se repite cada año en el mismo trimestre.",
+      "en": "\\(Y^{d}_t\\): seasonally adjusted GDP in quarter \\(t\\), without the pattern that repeats every year in the same quarter."
+     },
+     {
+      "es": "\\(Y^{d}_{t-1}\\): PIB desestacionalizado del trimestre inmediatamente anterior.",
+      "en": "\\(Y^{d}_{t-1}\\): seasonally adjusted GDP in the immediately preceding quarter."
+     },
+     {
+      "es": "\\(S_t\\): factor estacional del trimestre \\(t\\) (mayor que 1 en los trimestres típicamente altos, menor que 1 en los bajos). La división por \\(S_t\\) es la forma multiplicativa del ajuste; el informe no detalla el método, así que esta escritura es «lectura propia».",
+      "en": "\\(S_t\\): seasonal factor for quarter \\(t\\) (above 1 in typically high quarters, below 1 in low ones). Dividing by \\(S_t\\) is the multiplicative form of adjustment; the report does not detail the method, so this notation is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "El informe publica cuatro medidas para cada trimestre. La variación interanual compara con el mismo trimestre del año anterior y, por eso, no necesita corregir la estacionalidad: el cuarto trimestre se compara con otro cuarto trimestre. Su defecto es que acumula todo lo ocurrido en doce meses y reacciona tarde a los cambios de dirección.",
+    "La variación desestacionalizada compara con el trimestre inmediatamente anterior después de quitarle a la serie el patrón estacional. Es la que detecta antes un giro, pero arrastra el componente irregular: episodios puntuales que no se repiten. La tendencia-ciclo suaviza además ese componente y por eso se mueve poco: en el cuarto trimestre de 2023 marcó -0,1% mientras la desestacionalizada marcaba -1,9%.",
+    "La cuarta medida es el acumulado del año contra el acumulado del año anterior, que en el cuarto trimestre coincide con la variación anual: -1,6% en 2023 y 5,0% en 2022. El informe muestra las tres series del PIB en el Gráfico 1, desde 2004, y repite el ejercicio para la inversión (Gráfico 2) y el consumo privado (Gráfico 3).",
+    "Un detalle de lectura: en los cuadros la columna «Total» de cada año, a precios de 2004, es el promedio de los cuatro trimestres y no su suma. Los cuatro trimestres de 2023 (701.720, 734.207, 721.388 y 700.911 millones) promedian los 714.556 millones del total; esta verificación es «lectura propia»."
+   ]
+  },
+  {
+   "t": "Oferta global igual a demanda global",
+   "eq": [
+    "PIB_t + M_t = C_t + G_t + X_t + FBCF_t + VE_t + DE_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(PIB_t\\): producto interno bruto del período \\(t\\), en millones de pesos (a precios de 2004 o corrientes, según el cuadro).",
+      "en": "\\(PIB_t\\): gross domestic product in period \\(t\\), in millions of pesos (at 2004 or current prices, depending on the table)."
+     },
+     {
+      "es": "\\(M_t\\): importaciones FOB de bienes y servicios reales. Del lado izquierdo, \\(PIB_t + M_t\\) es la oferta global.",
+      "en": "\\(M_t\\): FOB imports of real goods and services. On the left-hand side, \\(PIB_t + M_t\\) is global supply."
+     },
+     {
+      "es": "\\(C_t\\): consumo privado de los hogares.",
+      "en": "\\(C_t\\): private household consumption."
+     },
+     {
+      "es": "\\(G_t\\): consumo público.",
+      "en": "\\(G_t\\): government consumption."
+     },
+     {
+      "es": "\\(X_t\\): exportaciones FOB de bienes y servicios reales.",
+      "en": "\\(X_t\\): FOB exports of real goods and services."
+     },
+     {
+      "es": "\\(FBCF_t\\): formación bruta de capital fijo, es decir, la inversión en construcciones, maquinaria, equipo de transporte y otros activos fijos.",
+      "en": "\\(FBCF_t\\): gross fixed capital formation, that is, investment in buildings, machinery, transport equipment and other fixed assets."
+     },
+     {
+      "es": "\\(VE_t\\): variación de existencias de los principales productos agrícolas, pecuarios, petróleo, manufacturas, importados y suministros del gobierno.",
+      "en": "\\(VE_t\\): change in inventories of the main agricultural and livestock products, oil, manufactures, imports and government supplies."
+     },
+     {
+      "es": "\\(DE_t\\): discrepancia estadística, que incluye variaciones de existencias no captadas (resto del agro, resto de la minería y existencias en comercios).",
+      "en": "\\(DE_t\\): statistical discrepancy, which includes uncaptured inventory changes (rest of agriculture, rest of mining and retail inventories)."
+     }
+    ]
+   ],
+   "p": [
+    "Las cuentas nacionales se cierran con una identidad: todo lo que se ofrece en la economía, lo producido internamente más lo importado, se usa en algo, ya sea consumo, inversión, exportación o acumulación de existencias. Por eso en los cuadros del informe la oferta global y la demanda global tienen siempre el mismo valor: 915.658 millones de pesos de 2004 en el promedio trimestral de 2023. La discrepancia estadística (-6.012 millones en 2023) es la pieza que hace cerrar la identidad cuando las estimaciones de cada lado no coinciden.",
+    "La identidad permite descomponer la caída del PIB por componentes de la demanda. Como «lectura propia» a partir del Cuadro 1: en 2023 el consumo privado aportó unos 0,81 puntos porcentuales positivos, el consumo público 0,15, la inversión restó 0,40, las exportaciones restaron 1,41 y las importaciones, que suben la oferta sin sumar producto, restaron 0,59; existencias y discrepancia completan los -1,6. El año se explica, desde la demanda, sobre todo por exportaciones que cayeron.",
+    "Las participaciones en el PIB dependen mucho de a qué precios se midan. A precios corrientes de 2023, el consumo privado fue 67,2% del PIB, la FBCF 19,1%, el consumo público 15,8%, las exportaciones 12,9% y las importaciones 14,1%. A precios de 2004, en cambio, el consumo privado fue 74,3%, las exportaciones 20,0% y las importaciones 28,1%. La diferencia no es un error: a precios constantes cada componente se valora con la estructura de precios relativos de 2004, y desde entonces los bienes transables (exportaciones e importaciones) se abarataron respecto del resto. Esa interpretación es «lectura propia»; el informe solo presenta los dos cuadros. Para hablar del peso económico de un componente en un año dado, la medida pertinente es la de precios corrientes."
+   ]
+  },
+  {
+   "t": "Qué arrastró al PIB: las incidencias por sector",
+   "eq": [
+    "PIB_t = VAB^{pb}_t + T^{n}_t",
+    "inc_{i,t} = \\frac{VAB_{i,t-4}}{PIB_{t-4}} \\times g^{ia}_{i,t}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(PIB_t\\): producto interno bruto a precios de mercado.",
+      "en": "\\(PIB_t\\): gross domestic product at market prices."
+     },
+     {
+      "es": "\\(VAB^{pb}_t\\): valor agregado bruto a precios básicos, la suma de lo que agrega cada uno de los 16 sectores (A a P).",
+      "en": "\\(VAB^{pb}_t\\): gross value added at basic prices, the sum of what each of the 16 sectors (A to P) adds."
+     },
+     {
+      "es": "\\(T^{n}_t\\): impuestos sobre los productos netos de subsidios: IVA, derechos de importación y otros (ingresos brutos, específicos, débitos y créditos bancarios, derechos de exportación).",
+      "en": "\\(T^{n}_t\\): taxes on products net of subsidies: VAT, import duties and others (turnover, excise, bank debit and credit, export duties)."
+     }
+    ],
+    [
+     {
+      "es": "\\(inc_{i,t}\\): incidencia del sector \\(i\\) en la variación interanual del PIB, en puntos porcentuales; la suma de las incidencias da la variación del PIB.",
+      "en": "\\(inc_{i,t}\\): contribution of sector \\(i\\) to the year-on-year change in GDP, in percentage points; contributions add up to the change in GDP."
+     },
+     {
+      "es": "\\(VAB_{i,t-4}/PIB_{t-4}\\): peso del sector en el PIB del mismo trimestre del año anterior, a precios de 2004.",
+      "en": "\\(VAB_{i,t-4}/PIB_{t-4}\\): the sector's weight in GDP in the same quarter of the previous year, at 2004 prices."
+     },
+     {
+      "es": "\\(g^{ia}_{i,t}\\): variación interanual del valor agregado del sector, en por ciento. El informe publica las incidencias pero no la fórmula; esta escritura es «lectura propia» y reproduce sus cifras.",
+      "en": "\\(g^{ia}_{i,t}\\): year-on-year change in the sector's value added, in percent. The report publishes the contributions but not the formula; this notation is «own reading» and reproduces its figures."
+     }
+    ]
+   ],
+   "p": [
+    "Del lado de la oferta, el PIB es la suma del valor agregado de los sectores a precios básicos más los impuestos netos sobre los productos. El informe publica, para el trimestre y para el año, la variación de cada sector y su incidencia: cuántos puntos porcentuales del cambio del PIB explica. La incidencia combina dos cosas, cuánto varió el sector y cuánto pesa, y por eso un sector grande con una variación moderada puede pesar más que uno chico con una variación enorme.",
+    "En el año 2023, Agricultura, ganadería, caza y silvicultura cayó 20,2% y restó 1,34 puntos, casi toda la caída del PIB (-1,55%). Le siguieron los impuestos netos de subsidios (-0,44 puntos), la industria manufacturera (-2,1% y -0,35 puntos) y la intermediación financiera (-3,7% y -0,13 puntos). Del lado positivo, minas y canteras sumó 0,24 puntos con 7,2% de crecimiento, y las actividades inmobiliarias, empresariales y de alquiler 0,18 puntos con apenas 1,6%, porque es un sector grande.",
+    "El cuarto trimestre muestra un cambio de protagonistas. El agro ya creció (6,0% interanual, +0,29 puntos) y la caída pasó a la industria manufacturera (-6,0%, -1,04 puntos), los impuestos netos (-4,2%, -0,70 puntos) y el comercio (-3,9%, -0,53 puntos). Como «lectura propia», la fórmula reproduce las cifras: el agro pesaba 4,8% del PIB en el cuarto trimestre de 2022 (33.816 sobre 711.199 millones) y 4,8% por 6,0% da los 0,29 puntos publicados.",
+    "Que los impuestos netos aparezcan como un «sector» con incidencia propia sorprende al principio. Se explica porque, a precios constantes, los impuestos sobre los productos acompañan los volúmenes gravados: si cae la venta de bienes que pagan IVA o la importación que paga derechos, cae ese componente del PIB."
+   ]
+  },
+  {
+   "t": "La inversión por dentro",
+   "p": [
+    "La formación bruta de capital fijo es el componente más volátil de la demanda y el informe la abre en cinco rubros. En el cuarto trimestre de 2023 cayó 6,8% interanual: construcciones bajó 2,0%, otras construcciones (que incluye construcciones agropecuarias, por cuenta propia y pozos petroleros) subió 15,2%, maquinaria y equipo cayó 16,6% y equipo de transporte creció 4,9%.",
+    "La apertura entre origen nacional e importado es la parte más informativa. Dentro de maquinaria y equipo, el componente nacional cayó 9,8% y el importado 21,1%; en equipo de transporte, el nacional subió 8,5% y el importado bajó 11,6%. En el año, la maquinaria importada cayó 10,7% y el equipo de transporte nacional creció 22,8%. Como «lectura propia», el patrón es compatible con una restricción al acceso a divisas para importar bienes de capital, algo que el informe no menciona.",
+    "La comparación con el consumo privado del Gráfico 3 confirma una regularidad del ciclo: la inversión amplifica los movimientos del producto. En el cuarto trimestre, contra el anterior, el PIB desestacionalizado cayó 1,9% y la FBCF 10,8%, más de cinco veces más. En el año, la FBCF pasó de crecer 11,1% en 2022 a caer 1,9% en 2023."
+   ]
+  },
+  {
+   "t": "Precios implícitos: el deflactor del PIB",
+   "eq": [
+    "P_t = \\frac{PIB^{\\$}_t}{PIB^{2004}_t} \\times 100",
+    "P_t = 100 \\times \\frac{\\sum_j p_{j,t}\\, q_{j,t}}{\\sum_j p_{j,2004}\\, q_{j,t}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(P_t\\): índice de precios implícitos (deflactor) del PIB en el período \\(t\\), base 2004 = 100.",
+      "en": "\\(P_t\\): implicit price index (deflator) of GDP in period \\(t\\), base 2004 = 100."
+     },
+     {
+      "es": "\\(PIB^{\\$}_t\\): PIB a precios corrientes, en millones de pesos de cada período.",
+      "en": "\\(PIB^{\\$}_t\\): GDP at current prices, in millions of pesos of each period."
+     },
+     {
+      "es": "\\(PIB^{2004}_t\\): PIB a precios constantes de 2004, en millones de pesos de 2004.",
+      "en": "\\(PIB^{2004}_t\\): GDP at constant 2004 prices, in millions of 2004 pesos."
+     }
+    ],
+    [
+     {
+      "es": "\\(p_{j,t}\\): precio del bien o servicio \\(j\\) en el período \\(t\\); \\(p_{j,2004}\\) es su precio en el año base.",
+      "en": "\\(p_{j,t}\\): price of good or service \\(j\\) in period \\(t\\); \\(p_{j,2004}\\) is its price in the base year."
+     },
+     {
+      "es": "\\(q_{j,t}\\): cantidad de \\(j\\) en el período \\(t\\). Como las cantidades son las del período corriente, las ponderaciones cambian en cada período: es un índice de Paasche.",
+      "en": "\\(q_{j,t}\\): quantity of \\(j\\) in period \\(t\\). Since quantities are those of the current period, the weights change every period: it is a Paasche index."
+     },
+     {
+      "es": "\\(\\sum_j\\): suma sobre todos los bienes y servicios que componen el agregado. Esta escritura general es «lectura propia»; el informe solo dice que los precios implícitos son índices de Paasche.",
+      "en": "\\(\\sum_j\\): sum over all goods and services in the aggregate. This general notation is «own reading»; the report only says that implicit prices are Paasche indices."
+     }
+    ]
+   ],
+   "p": [
+    "Al publicar cada agregado a precios corrientes y a precios de 2004, el informe obtiene por cociente un índice de precios implícitos. El del PIB de 2023 fue 26.559,2 (base 2004 = 100), que resulta de dividir los 189.780.357 millones de pesos corrientes por los 714.556 millones de pesos de 2004. Su variación anual fue 133,8%, y en el cuarto trimestre llegó a 173,9% interanual.",
+    "Los deflactores por componente cuentan cómo se movieron los precios relativos. En 2023, el de la FBCF subió 150,2% y el del consumo privado 133,3%, mientras el de las exportaciones subió 95,5% y el de las importaciones 106,3%. En el cuarto trimestre, el de la FBCF trepó 207,5% interanual. Por sector, en 2023 el deflactor de Electricidad, gas y agua (13.036,0) era la mitad del promedio del PIB, un reflejo de tarifas atrasadas respecto del resto de los precios; esa lectura es «propia».",
+    "El informe advierte que estas variaciones son aproximadas y no comparables con un índice de Laspeyres como el IPC. Como el deflactor usa las cantidades de cada período, cuando se compara un período con otro distinto de la base su variación mezcla el cambio de precios con el cambio en la composición de la canasta. Por eso el deflactor del PIB no es una medida de la inflación que enfrentan los consumidores: incluye precios de inversión y de exportación, y excluye los de las importaciones que se consumen."
+   ]
+  },
+  {
+   "t": "Lectura crítica",
+   "p": [
+    "Lo que sigue es «lectura propia». Todos los datos de 2022 y 2023 del informe son preliminares, y la estimación de avance de cada trimestre se revisa a medida que llegan las fuentes completas; la nota del Cuadro 1 recuerda que, desde 2018, la revisión del año definitivo se hace con un cuadro de oferta y utilización. Las cifras trimestrales, y sobre todo las desestacionalizadas, deben leerse como provisorias.",
+    "La base 2004 es otra fuente de cautela. Veinte años de cambios de precios relativos hacen que las participaciones a precios constantes describan una economía con los precios de 2004, lo que explica que el consumo privado pese 74,3% a precios constantes y 67,2% a corrientes. Y en un año con inflación de tres dígitos los deflactores tipo Paasche, con canastas móviles, son especialmente difíciles de interpretar.",
+    "Por último, el informe describe y no explica. No dice que la caída del agro proviene de la sequía ni que la inversión importada cayó por restricciones cambiarias. Para el análisis del ciclo, su valor está en que entrega las piezas con las que se arma la explicación: las identidades contables, las incidencias y la separación entre volumen y precio."
+   ]
+  }
+ ],
+ "claves": [
+  "En 2023 el PIB cayó 1,6%; en el cuarto trimestre cayó 1,4% interanual y 1,9% desestacionalizado contra el tercero.",
+  "La variación interanual no necesita desestacionalizar; la desestacionalizada detecta antes los giros y la tendencia-ciclo muestra la dirección de fondo.",
+  "Oferta global (PIB más importaciones) es igual a demanda global (consumo, inversión, exportaciones y existencias) por identidad contable.",
+  "La incidencia de un sector es su peso en el PIB del año anterior por su variación: el agro, con -20,2%, restó 1,34 puntos en 2023.",
+  "La FBCF cayó 6,8% interanual en el cuarto trimestre, con la maquinaria importada en -21,1%.",
+  "El deflactor del PIB, cociente entre PIB corriente y constante, subió 133,8% en 2023; es un índice de Paasche, no comparable con el IPC.",
+  "Las participaciones a precios de 2004 difieren mucho de las de precios corrientes: el consumo privado pesa 74,3% contra 67,2%."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "En el cuarto trimestre de 2023 el PIB cayó 1,9% desestacionalizado pero la tendencia-ciclo apenas -0,1%. ¿Qué explica la diferencia?",
+    "en": "In Q4 2023 GDP fell 1.9% seasonally adjusted but the trend-cycle only -0.1%. What explains the difference?"
+   },
+   "op": {
+    "es": [
+     "La serie desestacionalizada conserva el componente irregular, que la tendencia-ciclo suaviza",
+     "La tendencia-ciclo se calcula a precios corrientes",
+     "La serie desestacionalizada compara con el mismo trimestre del año anterior",
+     "La tendencia-ciclo excluye al sector agropecuario"
+    ],
+    "en": [
+     "The seasonally adjusted series keeps the irregular component, which the trend-cycle smooths out",
+     "The trend-cycle is computed at current prices",
+     "The seasonally adjusted series compares with the same quarter of the previous year",
+     "The trend-cycle excludes agriculture"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La desestacionalizada solo quita el patrón estacional y sigue moviéndose con episodios puntuales; la tendencia-ciclo suaviza también ese componente irregular y por eso se mueve mucho menos.",
+    "en": "The seasonally adjusted series only removes the seasonal pattern and still moves with one-off episodes; the trend-cycle also smooths that irregular component and therefore moves much less."
+   },
+   "id": "crec-ciclo-07-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué en los cuadros del informe la oferta global y la demanda global tienen siempre el mismo valor?",
+    "en": "Why do global supply and global demand always have the same value in the report's tables?"
+   },
+   "op": {
+    "es": [
+     "Porque la economía está siempre en pleno empleo",
+     "Porque es una identidad contable: todo lo ofrecido se usa, y la discrepancia estadística cierra la diferencia",
+     "Porque el INDEC estima solo la oferta y copia el valor",
+     "Porque las importaciones se excluyen de ambos lados"
+    ],
+    "en": [
+     "Because the economy is always at full employment",
+     "Because it is an accounting identity: everything supplied is used, and the statistical discrepancy closes the gap",
+     "Because INDEC estimates only supply and copies the value",
+     "Because imports are excluded from both sides"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "PIB más importaciones se usa en consumo, inversión, exportaciones o existencias. Cuando las estimaciones de cada lado no coinciden, la discrepancia estadística (que incluye existencias no captadas) hace cerrar la identidad.",
+    "en": "GDP plus imports is used in consumption, investment, exports or inventories. When the estimates on each side do not match, the statistical discrepancy (which includes uncaptured inventories) closes the identity."
+   },
+   "id": "crec-ciclo-07-q2"
+  },
+  {
+   "q": {
+    "es": "En el cuarto trimestre de 2023 el agro creció 6,0% e incidió 0,29 puntos en el PIB. ¿Cómo se obtiene esa incidencia?",
+    "en": "In Q4 2023 agriculture grew 6.0% and contributed 0.29 points to GDP. How is that contribution obtained?"
+   },
+   "op": {
+    "es": [
+     "Dividiendo 6,0% por el número de sectores",
+     "Multiplicando 6,0% por el deflactor del sector",
+     "Multiplicando 6,0% por el peso del agro en el PIB del cuarto trimestre de 2022, cerca de 4,8%",
+     "Restando la variación del PIB a la del agro"
+    ],
+    "en": [
+     "Dividing 6.0% by the number of sectors",
+     "Multiplying 6.0% by the sector's deflator",
+     "Multiplying 6.0% by agriculture's weight in Q4 2022 GDP, about 4.8%",
+     "Subtracting the change in GDP from that of agriculture"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La incidencia es el peso del sector en el PIB del mismo período del año anterior por su variación: 33.816 sobre 711.199 millones (4,8%) por 6,0% da unos 0,29 puntos.",
+    "en": "The contribution is the sector's weight in GDP in the same period of the previous year times its change: 33,816 over 711,199 million (4.8%) times 6.0% gives about 0.29 points."
+   },
+   "id": "crec-ciclo-07-q3"
+  },
+  {
+   "q": {
+    "es": "¿Qué sector explicó casi toda la caída del PIB en el año 2023?",
+    "en": "Which sector explained almost all of the GDP decline in 2023?"
+   },
+   "op": {
+    "es": [
+     "La industria manufacturera",
+     "La intermediación financiera",
+     "Explotación de minas y canteras",
+     "Agricultura, ganadería, caza y silvicultura"
+    ],
+    "en": [
+     "Manufacturing",
+     "Financial intermediation",
+     "Mining and quarrying",
+     "Agriculture, livestock, hunting and forestry"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El agro cayó 20,2% y restó 1,34 puntos de una caída total de 1,55%. Minas y canteras, en cambio, creció 7,2% y sumó 0,24 puntos.",
+    "en": "Agriculture fell 20.2% and subtracted 1.34 points out of a total decline of 1.55%. Mining, by contrast, grew 7.2% and added 0.24 points."
+   },
+   "id": "crec-ciclo-07-q4"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el consumo privado pesa 74,3% del PIB a precios de 2004 y 67,2% a precios corrientes en 2023?",
+    "en": "Why does private consumption weigh 74.3% of GDP at 2004 prices and 67.2% at current prices in 2023?"
+   },
+   "op": {
+    "es": [
+     "Porque a precios constantes cada componente se valora con los precios relativos de 2004, que cambiaron mucho desde entonces",
+     "Porque el consumo a precios corrientes excluye los servicios",
+     "Porque a precios constantes se suman las importaciones al consumo",
+     "Porque es un error de redondeo"
+    ],
+    "en": [
+     "Because at constant prices each component is valued at 2004 relative prices, which have changed a lot since then",
+     "Because consumption at current prices excludes services",
+     "Because at constant prices imports are added to consumption",
+     "Because it is a rounding error"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Las participaciones a precios constantes reflejan la estructura de precios del año base. Para medir el peso económico de un componente en un año dado conviene usar precios corrientes.",
+    "en": "Shares at constant prices reflect the price structure of the base year. To measure a component's economic weight in a given year, current prices are the right measure."
+   },
+   "id": "crec-ciclo-07-q5"
+  },
+  {
+   "q": {
+    "es": "En el cuarto trimestre de 2023, dentro de la FBCF, ¿qué rubro cayó más en términos interanuales?",
+    "en": "In Q4 2023, within gross fixed capital formation, which item fell the most year on year?"
+   },
+   "op": {
+    "es": [
+     "Construcciones",
+     "Maquinaria y equipo importado",
+     "Equipo de transporte nacional",
+     "Otras construcciones"
+    ],
+    "en": [
+     "Buildings",
+     "Imported machinery and equipment",
+     "Domestic transport equipment",
+     "Other construction"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "La maquinaria y equipo importado cayó 21,1%, frente a -9,8% del nacional y -2,0% de construcciones; otras construcciones creció 15,2% y el equipo de transporte nacional 8,5%.",
+    "en": "Imported machinery and equipment fell 21.1%, against -9.8% for domestic and -2.0% for buildings; other construction grew 15.2% and domestic transport equipment 8.5%."
+   },
+   "id": "crec-ciclo-07-q6"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el INDEC advierte que las variaciones de los precios implícitos no son comparables con un índice de Laspeyres?",
+    "en": "Why does INDEC warn that changes in implicit prices are not comparable with a Laspeyres index?"
+   },
+   "op": {
+    "es": [
+     "Porque se calculan con precios de 2004 en el numerador",
+     "Porque excluyen al sector público",
+     "Porque son índices de Paasche con ponderaciones móviles: mezclan cambio de precios con cambio de composición",
+     "Porque solo incluyen bienes importados"
+    ],
+    "en": [
+     "Because they use 2004 prices in the numerator",
+     "Because they exclude the public sector",
+     "Because they are Paasche indices with moving weights: they mix price changes with composition changes",
+     "Because they include only imported goods"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El deflactor usa las cantidades de cada período, de modo que la canasta cambia. Al comparar períodos distintos de la base, la variación resultante se ve afectada por los cambios de composición.",
+    "en": "The deflator uses each period's quantities, so the basket changes. When comparing periods other than the base, the resulting change is affected by composition changes."
+   },
+   "id": "crec-ciclo-07-q7"
+  },
+  {
+   "q": {
+    "es": "Desde el lado de la demanda, ¿qué componente restó más puntos al PIB de 2023, según los valores a precios de 2004 del informe?",
+    "en": "From the demand side, which component subtracted the most points from 2023 GDP, according to the report's 2004-price values?"
+   },
+   "op": {
+    "es": [
+     "El consumo público",
+     "La formación bruta de capital fijo",
+     "El consumo privado",
+     "Las exportaciones"
+    ],
+    "en": [
+     "Government consumption",
+     "Gross fixed capital formation",
+     "Private consumption",
+     "Exports"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Las exportaciones cayeron 6,7%, de 152.869 a 142.647 millones de pesos de 2004; sobre un PIB de 725.810 millones, eso resta alrededor de 1,4 puntos («lectura propia» del cálculo). La FBCF restó unos 0,4 y el consumo privado sumó.",
+    "en": "Exports fell 6.7%, from 152,869 to 142,647 million 2004 pesos; over a GDP of 725,810 million, that subtracts about 1.4 points (the calculation is «own reading»). Investment subtracted about 0.4 and private consumption added."
+   },
+   "id": "crec-ciclo-07-q8"
+  }
+ ],
+ "palabras": 1865,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué diferencia hay entre la variación interanual y la desestacionalizada del PIB?",
+    "en": "What is the difference between the year-on-year and the seasonally adjusted change in GDP?"
+   },
+   "a": {
+    "es": "La interanual compara con el mismo trimestre del año anterior y no necesita ajuste; la desestacionalizada compara con el trimestre previo tras quitar el patrón estacional, y detecta antes los giros. INDEC (2024).",
+    "en": "Year-on-year compares with the same quarter a year earlier and needs no adjustment; seasonally adjusted compares with the previous quarter after removing the seasonal pattern, and detects turning points earlier. INDEC (2024)."
+   },
+   "id": "crec-ciclo-07-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cuál es la identidad de oferta y demanda globales de las cuentas nacionales?",
+    "en": "What is the global supply and demand identity in the national accounts?"
+   },
+   "a": {
+    "es": "PIB más importaciones es igual a consumo privado, consumo público, exportaciones, FBCF, variación de existencias y discrepancia estadística. INDEC (2024).",
+    "en": "GDP plus imports equals private consumption, government consumption, exports, GFCF, change in inventories and statistical discrepancy. INDEC (2024)."
+   },
+   "id": "crec-ciclo-07-t2"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto cayó el PIB argentino en 2023 y qué sector lo explicó?",
+    "en": "How much did Argentine GDP fall in 2023 and which sector explained it?"
+   },
+   "a": {
+    "es": "Cayó 1,6%; el agro cayó 20,2% y restó 1,34 puntos, casi toda la caída. INDEC (2024).",
+    "en": "It fell 1.6%; agriculture fell 20.2% and subtracted 1.34 points, almost the whole decline. INDEC (2024)."
+   },
+   "id": "crec-ciclo-07-t3"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Cómo se calcula la incidencia de un sector en la variación del PIB?",
+    "en": "How is a sector's contribution to GDP growth calculated?"
+   },
+   "a": {
+    "es": "Multiplicando su peso en el PIB del período comparable del año anterior por su variación interanual; las incidencias suman la variación del PIB. INDEC (2024) publica las incidencias; la fórmula es la usual.",
+    "en": "By multiplying its weight in GDP in the comparable period of the previous year by its year-on-year change; contributions add up to GDP growth. INDEC (2024) publishes the contributions; the formula is the standard one."
+   },
+   "id": "crec-ciclo-07-t4"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es el índice de precios implícitos del PIB y por qué no equivale al IPC?",
+    "en": "What is the GDP implicit price index and why is it not equivalent to the CPI?"
+   },
+   "a": {
+    "es": "Es el cociente entre el PIB a precios corrientes y a precios constantes; es un índice de Paasche con ponderaciones móviles y cubre todo lo producido, no la canasta de consumo. En 2023 subió 133,8%. INDEC (2024).",
+    "en": "It is the ratio of GDP at current to constant prices; it is a Paasche index with moving weights and covers everything produced, not the consumer basket. In 2023 it rose 133.8%. INDEC (2024)."
+   },
+   "id": "crec-ciclo-07-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cómo se comportó la inversión en el cuarto trimestre de 2023?",
+    "en": "How did investment behave in Q4 2023?"
+   },
+   "a": {
+    "es": "La FBCF cayó 6,8% interanual y 10,8% desestacionalizada contra el trimestre anterior; la maquinaria importada cayó 21,1%. INDEC (2024).",
+    "en": "GFCF fell 6.8% year on year and 10.8% seasonally adjusted quarter on quarter; imported machinery fell 21.1%. INDEC (2024)."
+   },
+   "id": "crec-ciclo-07-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Por qué conviene leer con cautela las participaciones a precios constantes de base 2004?",
+    "en": "Why should constant-price shares with base 2004 be read with caution?"
+   },
+   "a": {
+    "es": "Porque valoran cada componente con los precios relativos de 2004: el consumo privado pesa 74,3% a precios de 2004 y 67,2% a corrientes. Los datos de INDEC (2024); la advertencia es lectura propia.",
+    "en": "Because they value each component at 2004 relative prices: private consumption weighs 74.3% at 2004 prices and 67.2% at current prices. Data from INDEC (2024); the caveat is own reading."
+   },
+   "id": "crec-ciclo-07-t7"
+  }
+ ]
+}

@@ -1,0 +1,474 @@
+{
+ "id": "crec-ciclo-08",
+ "cat": "crec-ciclo",
+ "orden": 10,
+ "minutos": 15,
+ "titulo": "El pulso del sector energético en 2023: el indicador sintético de energía del INDEC",
+ "bajada": "Cómo el INDEC suma electricidad, gas y combustibles en toneladas equivalentes de petróleo, cómo desestacionaliza la serie con X-13ARIMA-SEATS, y qué mostraron en el cuarto trimestre de 2023 la generación, la autogeneración industrial, el desplome del biodiésel y las expectativas de las empresas.",
+ "fuentes": [
+  1206
+ ],
+ "cita": "INDEC (2024), «Indicadores del sector energético. Cuarto trimestre de 2023», Informes técnicos, vol. 8, n.º 70, Energía, vol. 8, n.º 1, Buenos Aires, 25 de marzo de 2024",
+ "intro": "Este informe técnico del INDEC resume la actividad del sector energético argentino en el cuarto trimestre de 2023. Es un informe de datos, sin hipótesis ni estimaciones causales, pero es útil para el estudio del ciclo por dos razones. La primera es el método: el indicador sintético de energía (ISE) es un buen ejemplo de cómo se construye un índice de volumen a partir de productos medidos en unidades distintas, y su síntesis metodológica explica con detalle cómo el INDEC desestacionaliza una serie y estima su tendencia-ciclo. La segunda es el contenido: la energía es un insumo de casi toda la actividad, de modo que su evolución acompaña al nivel general. En el cuarto trimestre el ISE subió 1,4% interanual, cayó 1,3% en la serie desestacionalizada y su tendencia-ciclo creció 0,5%. El informe agrega la autogeneración y cogeneración de electricidad en la minería y la industria, la producción de biocombustibles, donde el biodiésel se desplomó 76,1%, y una encuesta de expectativas a las empresas del sector.",
+ "secciones": [
+  {
+   "t": "Qué mide el informe",
+   "p": [
+    "El informe tiene cuatro partes. La primera es el ISE, que mide el desempeño del sector a partir de la generación neta de energía eléctrica, el gas entregado neto de centrales eléctricas y un conjunto de derivados del petróleo. La segunda releva la electricidad que producen para sí mismos establecimientos de la minería y la industria manufacturera: cuánto autogeneran y cogeneran, y qué parte despachan al Mercado Eléctrico Mayorista (MEM) y qué parte consumen. La tercera presenta producción, despachos al mercado interno y exportaciones de biodiésel y bioetanol. La cuarta es cualitativa: qué esperan las empresas de petróleo, gas y electricidad para el primer trimestre de 2024.",
+    "Las fuentes son mayormente administrativas. El ISE se elabora con datos de ENARGAS, CAMMESA, la Secretaría de Energía y el propio INDEC; la autogeneración sale de una encuesta a un panel de 90 establecimientos; los biocombustibles, de la Secretaría de Energía y de las estadísticas de comercio exterior. Todos los datos de 2022 y 2023 están marcados como provisorios."
+   ]
+  },
+  {
+   "t": "Cómo se arma el ISE: toneladas equivalentes de petróleo",
+   "eq": [
+    "E_t = \\sum_{k=1}^{K} f_k \\, q_{k,t}",
+    "ISE_t = 100 \\times \\frac{E_t}{E_{2004}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(E_t\\): energía total del período \\(t\\) expresada en toneladas equivalentes de petróleo (TEP).",
+      "en": "\\(E_t\\): total energy in period \\(t\\) expressed in tonnes of oil equivalent (TOE)."
+     },
+     {
+      "es": "\\(q_{k,t}\\): cantidad de la forma secundaria de energía \\(k\\) en el período, en su unidad física: GWh de electricidad, miles de m³ de gas, m³ de naftas, gasoil, kerosene y combustible para retropropulsión, toneladas de fueloil y gas licuado.",
+      "en": "\\(q_{k,t}\\): quantity of secondary energy form \\(k\\) in the period, in its physical unit: GWh of electricity, thousand m³ of gas, m³ of gasoline, gas oil, kerosene and jet fuel, tonnes of fuel oil and LPG."
+     },
+     {
+      "es": "\\(f_k\\): factor de conversión a TEP de cada forma: 86,00 por GWh de electricidad, 0,8300 por mil m³ de gas, 0,7607 por m³ de nafta, 0,8619 por m³ de gasoil, 0,9800 por tonelada de fueloil, 1,0950 por tonelada de gas licuado, entre otros.",
+      "en": "\\(f_k\\): conversion factor to TOE for each form: 86.00 per GWh of electricity, 0.8300 per thousand m³ of gas, 0.7607 per m³ of gasoline, 0.8619 per m³ of gas oil, 0.9800 per tonne of fuel oil, 1.0950 per tonne of LPG, among others."
+     },
+     {
+      "es": "\\(K\\): número de formas consideradas (nueve en el informe).",
+      "en": "\\(K\\): number of energy forms considered (nine in the report)."
+     }
+    ],
+    [
+     {
+      "es": "\\(ISE_t\\): indicador sintético de energía del período \\(t\\), en números índice con base 2004 = 100.",
+      "en": "\\(ISE_t\\): synthetic energy indicator for period \\(t\\), as an index number with base 2004 = 100."
+     },
+     {
+      "es": "\\(E_{2004}\\): energía total en TEP del año de referencia. El informe dice que 2004 es el año de referencia pero no detalla si el denominador es el promedio mensual de ese año; esa precisión es «lectura propia».",
+      "en": "\\(E_{2004}\\): total energy in TOE in the reference year. The report says 2004 is the reference year but does not specify whether the denominator is that year's monthly average; that detail is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "El problema de un índice de energía es que sus componentes no se pueden sumar directamente: no tiene sentido sumar gigavatios hora con metros cúbicos de gas y toneladas de fueloil. El INDEC lo resuelve con factores de conversión que expresan cada forma de energía en toneladas equivalentes de petróleo, la cantidad de petróleo que contendría la misma energía. Una vez homogeneizadas, las cantidades se suman en cada período y el total se expresa como índice con 2004 como año de referencia.",
+    "Las formas que entran al ISE son secundarias: productos que salen de los centros de transformación (centrales, refinerías, plantas de tratamiento) y van al consumo o a otros centros. Para evitar contar dos veces la misma energía, la electricidad se toma neta de la que usan las propias centrales, y al gas, el gasoil y el fueloil se les resta lo entregado a las centrales eléctricas, que ya aparece como electricidad generada. La variable es la producción, salvo en el gas, donde se toma la distribución.",
+    "El método se puede verificar con el Cuadro 1.3. Como «lectura propia», al convertir a TEP las cantidades del cuarto trimestre de 2023 y de 2022 con los factores publicados, el total pasa de unos 12,6 a unos 12,8 millones de TEP, un aumento de 1,4%, el mismo que informa el ISE. En esa suma el gas pesa alrededor de un tercio, la electricidad casi un cuarto y el gasoil algo más de un quinto.",
+    "Una consecuencia de usar contenido energético como ponderador, también «lectura propia», es que el ISE es un índice de volumen físico y no de valor agregado: un metro cúbico de gas pesa lo mismo se venda a una tarifa atrasada o a precio internacional. Eso lo hace robusto a la inflación, pero no lo hace equivalente al valor agregado del sector Electricidad, gas y agua de las cuentas nacionales."
+   ]
+  },
+  {
+   "t": "Desestacionalizar: X-13ARIMA-SEATS y la tendencia-ciclo",
+   "eq": [
+    "X_t = TC_t \\times S_t \\times I_t",
+    "XD_t = \\frac{X_t}{S_t} = TC_t \\times I_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(X_t\\): valor de la serie original en el mes \\(t\\) (por ejemplo, el ISE).",
+      "en": "\\(X_t\\): value of the original series in month \\(t\\) (for example, the ISE)."
+     },
+     {
+      "es": "\\(TC_t\\): componente de tendencia-ciclo, la evolución de fondo de la serie, que incluye las fases de expansión y contracción.",
+      "en": "\\(TC_t\\): trend-cycle component, the underlying evolution of the series, including expansion and contraction phases."
+     },
+     {
+      "es": "\\(S_t\\): componente estacional, el patrón casi estable que se repite cada año en el mismo mes por clima, feriados o días hábiles.",
+      "en": "\\(S_t\\): seasonal component, the nearly stable pattern repeated every year in the same month because of weather, holidays or working days."
+     },
+     {
+      "es": "\\(I_t\\): componente irregular, los efectos de eventos imprevisibles y no sistemáticos (una inundación, una parada técnica, una huelga).",
+      "en": "\\(I_t\\): irregular component, the effects of unpredictable and non-systematic events (a flood, a technical stoppage, a strike)."
+     }
+    ],
+    [
+     {
+      "es": "\\(XD_t\\): serie desestacionalizada, que conserva la tendencia-ciclo y el componente irregular.",
+      "en": "\\(XD_t\\): seasonally adjusted series, which keeps the trend-cycle and the irregular component."
+     },
+     {
+      "es": "La división por \\(S_t\\) corresponde al modo multiplicativo que el informe declara para el ISE; si además se ajustan Pascua o días laborables, también se divide por esos factores (en el ISE no se ajustan).",
+      "en": "Dividing by \\(S_t\\) corresponds to the multiplicative mode the report declares for the ISE; if Easter or working days are also adjusted, the series is divided by those factors too (they are not adjusted for the ISE)."
+     }
+    ]
+   ],
+   "p": [
+    "La síntesis metodológica explica el procedimiento que el INDEC usa en todas sus series. Una serie temporal se descompone en tres componentes: tendencia-ciclo, estacional e irregular. Desestacionalizar es quitar el componente estacional, el que tiene un comportamiento casi estable para cada mes o trimestre. Para el ISE el modo es multiplicativo, sobre la serie en logaritmos.",
+    "La estimación se hace con el módulo X11 del programa X-13ARIMA-SEATS, que obtiene la estacionalidad aplicando promedios móviles en forma iterativa. Para el ISE se usa un modelo ARIMA (1 0 0)(1 1 0), un filtro estacional 3x5 y corrección de valores atípicos, sin ajuste por Pascua, año bisiesto ni días de actividad. Como el ISE es un agregado, el INDEC usa el método directo: desestacionaliza la serie total, en lugar de desestacionalizar cada componente y luego sumarlos (método indirecto).",
+    "La tendencia-ciclo se estima con el método H13 modificado de Dagum (1996), un posprocesamiento de la serie desestacionalizada en tres pasos: extender la serie con un año de pronósticos de un modelo (0 1 1)(0 0 1)12, corregir con más rigor los valores extremos y aplicar un filtro de Henderson de 13 términos. El INDEC publica siempre la desestacionalizada junto con la tendencia-ciclo, porque el componente irregular puede oscurecer la lectura de corto plazo; la tendencia-ciclo permite detectar antes los puntos de giro.",
+    "Dos advertencias del informe importan para el análisis de coyuntura. Los factores estacionales se reestiman cada vez que entra un dato nuevo, de modo que los valores desestacionalizados ya publicados se revisan. Y, por las no linealidades del ajuste, la serie desestacionalizada no tiene por qué sumar lo mismo que la original."
+   ]
+  },
+  {
+   "t": "El cuarto trimestre: electricidad, gas y combustibles",
+   "p": [
+    "El ISE de la serie original subió 1,4% en el cuarto trimestre de 2023 contra el mismo período de 2022 y cerró el año con un aumento acumulado de 2,2%, después de 3,6% en 2022. En la serie desestacionalizada cayó 1,3% contra el tercer trimestre, mientras la tendencia-ciclo subió 0,5%. A lo largo de 2023 las variaciones interanuales fueron 10,1%, -3,3%, 2,3% y 1,4% por trimestre.",
+    "La estacionalidad del sector es marcada. El ISE original llegó a 135,9 en el tercer trimestre de 2023 y a 111,6 en el primero; el índice del gas distribuido, a 158,2 y 83,9. Como «lectura propia», el pico de invierno corresponde a la calefacción residencial con gas. Por eso la variación desestacionalizada es la que permite comparar trimestres consecutivos.",
+    "Por componentes, la generación neta de electricidad del Sistema Interconectado Nacional cayó 0,6% interanual en el cuarto trimestre, a 34.864,2 GWh, por una menor generación térmica, con más generación nuclear e hidráulica. El gas distribuido, neto de centrales, subió 2,8%, principalmente por más gas entregado a usuarios residenciales. Los derivados del petróleo, medidos en TEP, subieron 1,4%, con las principales incidencias positivas en combustible para retropropulsión y en fueloil neto de centrales: el primero pasó de 422,3 a 491,8 miles de m³ y el segundo de 321,4 a 361,8 miles de toneladas.",
+    "Comparado con el PIB del mismo trimestre, que cayó 1,4% interanual según el informe de avance del nivel de actividad, el ISE creció. Como «lectura propia», la energía no siempre sigue al producto en el corto plazo: buena parte de la demanda de gas y electricidad es residencial y depende del clima, y el ISE mide volumen físico y no valor agregado."
+   ]
+  },
+  {
+   "t": "Autogeneración y cogeneración en la minería y la industria",
+   "eq": [
+    "A_t = A^{MEM}_t + A^{AC}_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(A_t\\): energía eléctrica autogenerada total en el período \\(t\\) por los establecimientos del panel, en MWh.",
+      "en": "\\(A_t\\): total self-generated electricity in period \\(t\\) by the panel establishments, in MWh."
+     },
+     {
+      "es": "\\(A^{MEM}_t\\): parte despachada (vendida) al Mercado Eléctrico Mayorista, en MWh.",
+      "en": "\\(A^{MEM}_t\\): part dispatched (sold) to the Wholesale Electricity Market, in MWh."
+     },
+     {
+      "es": "\\(A^{AC}_t\\): parte destinada al autoconsumo del propio establecimiento, en MWh.",
+      "en": "\\(A^{AC}_t\\): part used for the establishment's own consumption, in MWh."
+     }
+    ]
+   ],
+   "p": [
+    "El informe distingue dos formas de generación en establecimientos cuyo negocio no es la electricidad. La autogeneración produce electricidad como producto secundario, con maquinaria independiente de la del proceso principal. La cogeneración, en cambio, convierte en electricidad el calor residual del propio proceso productivo, como vapor o gases, que de otro modo se desperdiciaría. El panel releva 90 establecimientos de la minería y la industria; todos los que cogeneran son industriales.",
+    "En el cuarto trimestre de 2023 la energía autogenerada total cayó 3,6% interanual, a 3.868.636 MWh, porque la despachada al MEM cayó 21,5% (a 644.803 MWh) y la destinada a autoconsumo subió 1,0% (a 3.223.833 MWh). Las dos ramas fueron en direcciones opuestas: en la minería la autogeneración cayó 13,9%, con bajas de 20,3% en lo despachado y de 11,1% en el autoconsumo; en la industria subió 7,6%, porque el autoconsumo creció 11,1% aunque lo despachado al MEM cayó 25,6%.",
+    "La energía cogenerada en la industria tuvo una variación negativa cercana a cero en el trimestre (314.628 MWh). Su apertura entre MEM y autoconsumo no se publica por el secreto estadístico: con pocos establecimientos, mostrar el dato permitiría identificar a una empresa. Como «lectura propia», la caída de lo despachado al MEM junto con un autoconsumo estable o creciente sugiere que los establecimientos priorizaron cubrir su propia demanda antes que vender excedentes, pero el informe no indaga las razones."
+   ]
+  },
+  {
+   "t": "Biocombustibles: el desplome del biodiésel",
+   "p": [
+    "La producción de biodiésel cayó 76,1% en el cuarto trimestre de 2023, de 463.815 a 110.640 toneladas, y los despachos al mercado interno bajaron 58,6%, a 82.462 toneladas. La caída fue creciente a lo largo del año: la producción ya había caído 61,9% en el primer trimestre, y en diciembre fue de apenas 21.628 toneladas, 78,1% menos que un año antes. Las exportaciones del trimestre no se publican por secreto estadístico, y en varios meses de 2023 fueron nulas.",
+    "El bioetanol, en cambio, se mantuvo: la producción subió 0,3% en el cuarto trimestre, a 325.489 m³, con una caída de 1,4% en el de caña y un aumento de 1,6% en el de maíz. Los despachos al mercado interno de bioetanol bajaron 8,9%.",
+    "El informe no explica el desplome del biodiésel. Como «lectura propia», en 2022 buena parte de la producción se exportaba (453.696 toneladas en el primer trimestre de ese año), y la desaparición casi total de las exportaciones en 2023 es el candidato natural para explicar la caída de la producción. Esa hipótesis excede lo que el informe documenta."
+   ]
+  },
+  {
+   "t": "Qué esperan las empresas",
+   "p": [
+    "La encuesta cualitativa capta las expectativas de corto plazo de un conjunto representativo de empresas del sector, como complemento de los indicadores cuantitativos. Para el primer trimestre de 2024, en comparación con el mismo período de 2023, en el sector petrolero 70,0% de las firmas esperaba que la demanda interna no variara, 20,0% que aumentara y 10,0% que disminuyera. En el gasífero, 66,7% esperaba estabilidad y 33,3% un aumento. En electricidad, 40,0% esperaba un aumento, 40,0% estabilidad y 20,0% una caída.",
+    "En exportaciones, la mayoría de las firmas no exporta o espera exportar lo mismo: no exportaría 40,0% de las petroleras, 50,0% de las gasíferas y 80,0% de las eléctricas. En inversión, 80,0% de las petroleras, todas las gasíferas y 60,0% de las eléctricas preveían invertir, con destino principal a aumentar la producción o ampliar el servicio y a mejorar la calidad del producto.",
+    "Como «lectura propia», estos porcentajes deben leerse con cuidado. Son proporciones de firmas, no de producción, y la muestra parece chica: porcentajes como 66,7% y 33,3% en el gas o 40,0% y 20,0% en electricidad son compatibles con pocos casos. Sirven como indicador de clima, no como pronóstico."
+   ]
+  },
+  {
+   "t": "Lectura crítica",
+   "p": [
+    "Lo que sigue es «lectura propia». El ISE es un índice transparente y fácil de reproducir: con las cantidades y los factores publicados se recupera su variación. Pero ponderar por contenido energético tiene un costo. Un TEP de gas residencial pesa lo mismo que un TEP de combustible para aviones, aunque su valor económico y su relación con la actividad sean muy distintos. Además, el índice mide formas secundarias de energía y no la extracción de petróleo y gas, que el informe no cubre.",
+    "La serie desestacionalizada de una variable tan dependiente del clima tiene además un componente irregular grande: un invierno frío o una ola de calor mueven el ISE sin que cambie la actividad. Por eso el INDEC insiste en leerla junto con la tendencia-ciclo, que en 2023 se mantuvo prácticamente plana, entre 120,0 y 121,3 puntos.",
+    "Por último, el informe describe sin explicar: no atribuye causas al desplome del biodiésel, a la caída de la autogeneración minera ni a la menor generación térmica. Para el estudio del ciclo, su valor está en el método del índice y del ajuste estacional, y en una fotografía del sector justo antes del cambio de política económica de fines de 2023."
+   ]
+  }
+ ],
+ "claves": [
+  "El ISE suma electricidad, gas y derivados del petróleo convertidos a toneladas equivalentes de petróleo, con base 2004 = 100.",
+  "Para no duplicar, la electricidad es neta del uso de las centrales y al gas, gasoil y fueloil se les resta lo entregado a centrales.",
+  "En el cuarto trimestre de 2023 el ISE subió 1,4% interanual, cayó 1,3% desestacionalizado y su tendencia-ciclo subió 0,5%; el año cerró en 2,2%.",
+  "El INDEC desestacionaliza con X-13ARIMA-SEATS (módulo X11) y estima la tendencia-ciclo con un filtro de Henderson de 13 términos.",
+  "La autogeneración en minería e industria cayó 3,6%: lo despachado al MEM bajó 21,5% y el autoconsumo subió 1,0%.",
+  "La producción de biodiésel se desplomó 76,1% en el trimestre; el bioetanol subió 0,3%.",
+  "Las expectativas de las empresas son proporciones de firmas, no de producción: sirven como indicador de clima."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Cómo resuelve el INDEC el problema de sumar en el ISE productos medidos en GWh, metros cúbicos y toneladas?",
+    "en": "How does INDEC solve the problem of adding products measured in GWh, cubic metres and tonnes in the ISE?"
+   },
+   "op": {
+    "es": [
+     "Ponderando cada producto por su precio de 2004",
+     "Convirtiendo cada forma de energía a toneladas equivalentes de petróleo con factores fijos",
+     "Promediando las variaciones porcentuales de cada producto sin ponderar",
+     "Usando solo la electricidad como indicador"
+    ],
+    "en": [
+     "Weighting each product by its 2004 price",
+     "Converting each energy form to tonnes of oil equivalent with fixed factors",
+     "Averaging each product's percentage change without weights",
+     "Using only electricity as the indicator"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Cada forma se expresa en TEP con un factor de conversión (86,00 por GWh, 0,8300 por mil m³ de gas, etc.); luego se suman y el total se expresa como índice base 2004.",
+    "en": "Each form is expressed in TOE with a conversion factor (86.00 per GWh, 0.8300 per thousand m³ of gas, etc.); they are then added and the total is expressed as an index with base 2004."
+   },
+   "id": "crec-ciclo-08-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué al gas, el gasoil y el fueloil se les resta lo entregado a las centrales eléctricas?",
+    "en": "Why are deliveries to power plants subtracted from gas, gas oil and fuel oil?"
+   },
+   "op": {
+    "es": [
+     "Porque las centrales no pagan impuestos",
+     "Porque ese consumo es estacional",
+     "Para no contar dos veces la misma energía, que ya aparece como electricidad generada",
+     "Porque esos datos son confidenciales"
+    ],
+    "en": [
+     "Because power plants pay no taxes",
+     "Because that consumption is seasonal",
+     "To avoid counting the same energy twice, since it already appears as generated electricity",
+     "Because those data are confidential"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El combustible quemado en centrales se transforma en electricidad, que ya entra al índice. Tomar cantidades netas evita la duplicación.",
+    "en": "Fuel burned in power plants is transformed into electricity, which already enters the index. Taking net quantities avoids double counting."
+   },
+   "id": "crec-ciclo-08-q2"
+  },
+  {
+   "q": {
+    "es": "En el cuarto trimestre de 2023 el ISE subió 1,4% interanual pero cayó 1,3% desestacionalizado. ¿Cómo se concilian?",
+    "en": "In Q4 2023 the ISE rose 1.4% year on year but fell 1.3% seasonally adjusted. How are they reconciled?"
+   },
+   "op": {
+    "es": [
+     "Comparan contra períodos distintos: el mismo trimestre de 2022 y el tercer trimestre de 2023 sin estacionalidad",
+     "Uno está a precios corrientes y el otro a precios constantes",
+     "La desestacionalizada excluye la electricidad",
+     "Es un error del informe"
+    ],
+    "en": [
+     "They compare against different periods: the same quarter of 2022 and Q3 2023 without seasonality",
+     "One is at current prices and the other at constant prices",
+     "The seasonally adjusted series excludes electricity",
+     "It is an error in the report"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La interanual compara con el cuarto trimestre de 2022; la desestacionalizada, con el tercero de 2023 tras quitar la estacionalidad. Pueden tener signos distintos sin contradicción.",
+    "en": "Year-on-year compares with Q4 2022; seasonally adjusted compares with Q3 2023 after removing seasonality. They can have different signs without contradiction."
+   },
+   "id": "crec-ciclo-08-q3"
+  },
+  {
+   "q": {
+    "es": "En la descomposición multiplicativa que usa el INDEC, ¿qué componentes conserva la serie desestacionalizada?",
+    "en": "In the multiplicative decomposition INDEC uses, which components does the seasonally adjusted series keep?"
+   },
+   "op": {
+    "es": [
+     "Solo la tendencia-ciclo",
+     "La estacional y la irregular",
+     "Solo la irregular",
+     "La tendencia-ciclo y la irregular"
+    ],
+    "en": [
+     "Only the trend-cycle",
+     "The seasonal and the irregular",
+     "Only the irregular",
+     "The trend-cycle and the irregular"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Desestacionalizar quita solo el componente estacional; la irregular queda, y por eso el INDEC publica también la tendencia-ciclo, que la suaviza.",
+    "en": "Seasonal adjustment removes only the seasonal component; the irregular remains, which is why INDEC also publishes the trend-cycle, which smooths it."
+   },
+   "id": "crec-ciclo-08-q4"
+  },
+  {
+   "q": {
+    "es": "¿Por qué los valores desestacionalizados del ISE ya publicados pueden revisarse?",
+    "en": "Why can already-published seasonally adjusted ISE values be revised?"
+   },
+   "op": {
+    "es": [
+     "Porque cambia el año base cada trimestre",
+     "Porque los factores estacionales del método X-11 se reestiman cada vez que entra un dato nuevo",
+     "Porque cambian los factores de conversión a TEP",
+     "Porque se agregan empresas a la encuesta cualitativa"
+    ],
+    "en": [
+     "Because the base year changes every quarter",
+     "Because X-11 seasonal factors are re-estimated each time a new observation arrives",
+     "Because the TOE conversion factors change",
+     "Because firms are added to the qualitative survey"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Los promedios móviles del X-11 usan los datos disponibles; al incorporar uno nuevo cambian los factores estimados y, con ellos, los valores desestacionalizados anteriores.",
+    "en": "X-11 moving averages use the available data; adding a new observation changes the estimated factors and, with them, earlier seasonally adjusted values."
+   },
+   "id": "crec-ciclo-08-q5"
+  },
+  {
+   "q": {
+    "es": "¿Qué diferencia la cogeneración de la autogeneración de energía eléctrica según el informe?",
+    "en": "What distinguishes cogeneration from self-generation of electricity according to the report?"
+   },
+   "op": {
+    "es": [
+     "La cogeneración convierte en electricidad el calor residual del proceso productivo; la autogeneración usa maquinaria independiente del proceso principal",
+     "La cogeneración se vende siempre al MEM",
+     "La autogeneración solo existe en la minería",
+     "No hay diferencia: son sinónimos"
+    ],
+    "en": [
+     "Cogeneration turns waste heat from the production process into electricity; self-generation uses machinery independent of the main process",
+     "Cogeneration is always sold to the MEM",
+     "Self-generation exists only in mining",
+     "There is no difference: they are synonyms"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "En la cogeneración la electricidad sale simultáneamente con la producción, aprovechando vapor o gases que se desperdiciarían; en la autogeneración, la electricidad es un producto secundario con equipos propios.",
+    "en": "In cogeneration electricity is produced simultaneously with output, using steam or gases that would otherwise be wasted; in self-generation, electricity is a secondary product from dedicated equipment."
+   },
+   "id": "crec-ciclo-08-q6"
+  },
+  {
+   "q": {
+    "es": "En el cuarto trimestre de 2023, ¿por qué cayó la autogeneración total de la minería y la industria pese a que el autoconsumo subió?",
+    "en": "In Q4 2023, why did total self-generation in mining and manufacturing fall even though own consumption rose?"
+   },
+   "op": {
+    "es": [
+     "Porque la cogeneración se restó del total",
+     "Porque cambió el panel de establecimientos",
+     "Porque la energía despachada al MEM cayó 21,5%, más que lo que subió el autoconsumo (1,0%)",
+     "Porque la industria dejó de autogenerar"
+    ],
+    "en": [
+     "Because cogeneration was subtracted from the total",
+     "Because the panel of establishments changed",
+     "Because energy dispatched to the MEM fell 21.5%, more than own consumption rose (1.0%)",
+     "Because manufacturing stopped self-generating"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El total es la suma de lo despachado al MEM y el autoconsumo. La caída de 21,5% en lo despachado pesó más que la suba de 1,0% del autoconsumo, y el total bajó 3,6%.",
+    "en": "The total is the sum of what is dispatched to the MEM and own consumption. The 21.5% fall in dispatched energy outweighed the 1.0% rise in own consumption, and the total fell 3.6%."
+   },
+   "id": "crec-ciclo-08-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué componente del informe tuvo la caída más fuerte en el cuarto trimestre de 2023?",
+    "en": "Which component of the report had the steepest decline in Q4 2023?"
+   },
+   "op": {
+    "es": [
+     "La generación neta de electricidad",
+     "El gas distribuido",
+     "La producción de bioetanol",
+     "La producción de biodiésel"
+    ],
+    "en": [
+     "Net electricity generation",
+     "Distributed gas",
+     "Bioethanol production",
+     "Biodiesel production"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La producción de biodiésel cayó 76,1%, de 463.815 a 110.640 toneladas. La generación eléctrica cayó 0,6%, el gas subió 2,8% y el bioetanol 0,3%.",
+    "en": "Biodiesel production fell 76.1%, from 463,815 to 110,640 tonnes. Electricity generation fell 0.6%, gas rose 2.8% and bioethanol 0.3%."
+   },
+   "id": "crec-ciclo-08-q8"
+  }
+ ],
+ "palabras": 1997,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es una tonelada equivalente de petróleo y para qué se usa en un índice de energía?",
+    "en": "What is a tonne of oil equivalent and what is it used for in an energy index?"
+   },
+   "a": {
+    "es": "Es la energía que contiene una tonelada de petróleo; sirve como unidad común para sumar electricidad, gas y combustibles medidos en unidades distintas. INDEC (2024) la usa para construir el ISE.",
+    "en": "It is the energy contained in a tonne of oil; it serves as a common unit to add electricity, gas and fuels measured in different units. INDEC (2024) uses it to build the ISE."
+   },
+   "id": "crec-ciclo-08-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se construye el indicador sintético de energía (ISE)?",
+    "en": "How is the synthetic energy indicator (ISE) built?"
+   },
+   "a": {
+    "es": "Se convierten a TEP nueve formas secundarias de energía, netas de lo usado por las centrales, se suman en cada período y el total se expresa como índice con base 2004 = 100. INDEC (2024).",
+    "en": "Nine secondary energy forms, net of power-plant use, are converted to TOE, added in each period, and the total is expressed as an index with base 2004 = 100. INDEC (2024)."
+   },
+   "id": "crec-ciclo-08-t2"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Con qué método desestacionaliza el INDEC sus series?",
+    "en": "What method does INDEC use to seasonally adjust its series?"
+   },
+   "a": {
+    "es": "Con el módulo X11 de X-13ARIMA-SEATS, que estima la estacionalidad con promedios móviles iterativos; la tendencia-ciclo sale de un filtro de Henderson de 13 términos sobre la serie desestacionalizada. INDEC (2024).",
+    "en": "With the X11 module of X-13ARIMA-SEATS, which estimates seasonality with iterative moving averages; the trend-cycle comes from a 13-term Henderson filter applied to the adjusted series. INDEC (2024)."
+   },
+   "id": "crec-ciclo-08-t3"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué diferencia hay entre el método directo y el indirecto de desestacionalizar un agregado?",
+    "en": "What is the difference between the direct and indirect methods of seasonally adjusting an aggregate?"
+   },
+   "a": {
+    "es": "El directo ajusta la serie agregada; el indirecto ajusta cada componente por separado y luego los pondera. Para el ISE se usa el directo. INDEC (2024).",
+    "en": "The direct method adjusts the aggregate series; the indirect one adjusts each component separately and then weights them. The direct method is used for the ISE. INDEC (2024)."
+   },
+   "id": "crec-ciclo-08-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cómo evolucionó el sector energético en el cuarto trimestre de 2023?",
+    "en": "How did the energy sector evolve in Q4 2023?"
+   },
+   "a": {
+    "es": "El ISE subió 1,4% interanual y 2,2% en el año; la electricidad cayó 0,6%, el gas distribuido subió 2,8% y los derivados del petróleo 1,4%. INDEC (2024).",
+    "en": "The ISE rose 1.4% year on year and 2.2% for the year; electricity fell 0.6%, distributed gas rose 2.8% and oil products 1.4%. INDEC (2024)."
+   },
+   "id": "crec-ciclo-08-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué pasó con el biodiésel en 2023?",
+    "en": "What happened to biodiesel in 2023?"
+   },
+   "a": {
+    "es": "Su producción cayó todo el año y en el cuarto trimestre se desplomó 76,1%; los despachos internos bajaron 58,6% y las exportaciones fueron nulas en varios meses. INDEC (2024).",
+    "en": "Its production fell all year and collapsed 76.1% in Q4; domestic dispatches fell 58.6% and exports were zero in several months. INDEC (2024)."
+   },
+   "id": "crec-ciclo-08-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué limitación tiene ponderar un índice de energía por contenido energético?",
+    "en": "What limitation does weighting an energy index by energy content have?"
+   },
+   "a": {
+    "es": "Mide volumen físico y no valor: un TEP de gas residencial pesa igual que uno de combustible de aviación. El método es de INDEC (2024); la crítica es lectura propia.",
+    "en": "It measures physical volume, not value: one TOE of residential gas weighs the same as one of jet fuel. The method is INDEC (2024); the critique is own reading."
+   },
+   "id": "crec-ciclo-08-t7"
+  }
+ ]
+}
