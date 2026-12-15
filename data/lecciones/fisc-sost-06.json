@@ -1,0 +1,545 @@
+{
+ "id": "fisc-sost-06",
+ "cat": "fisc-sost",
+ "orden": 6,
+ "minutos": 15,
+ "titulo": "Del presupuesto al déficit: los clasificadores presupuestarios y la cuenta ahorro-inversión-financiamiento",
+ "bajada": "Cómo se registra una sola vez cada peso del Estado nacional, por qué un sueldo puede ser gasto de capital y un préstamo a una provincia sube el déficit, y qué va por encima y por debajo de la línea.",
+ "fuentes": [
+  1136
+ ],
+ "cita": "Secretaría de Hacienda, Oficina Nacional de Presupuesto (2003), «Manual de clasificaciones presupuestarias para el Sector Público Nacional», quinta edición, Ministerio de Economía, Buenos Aires",
+ "intro": "Para discutir si un gobierno gasta mucho, en qué y cómo lo financia, primero hay que saber cómo se cuenta. El «Manual de clasificaciones presupuestarias» es el diccionario oficial de esas cuentas en la Argentina: 246 páginas que se apoyan en la Ley 24.156 de Administración Financiera, en su quinta edición, de 2003. La mayor parte son catálogos de códigos para consultar, no para leer. Este brief se queda con lo que sirve para interpretar un presupuesto: la lógica de registrar una sola vez y clasificar muchas, la definición de recursos y gastos como fuentes y usos de fondos, los clasificadores que más se usan en el análisis económico, la regla de las fuentes de financiamiento y la cuenta ahorro-inversión-financiamiento, de la que salen el resultado primario y el financiero. Los montos de los ejemplos son inventados y están marcados como «lectura propia».",
+ "secciones": [
+  {
+   "t": "Registrar una vez, clasificar muchas",
+   "p": [
+    "Una clasificación presupuestaria agrupa recursos o gastos según un criterio: quién gasta, en qué, para qué, dónde, con qué dinero. El requisito que ordena todo el sistema es que cada transacción se registre una sola vez y que de ese registro se obtengan todas las salidas de información que se necesiten, tanto para administrar como para compilar las Cuentas Nacionales y las Estadísticas de las Finanzas Públicas.",
+    "Para lograrlo se distinguen dos tipos de clasificadores. Los primarios son los que se cargan al registrar: institucional, por rubros de recursos, por objeto del gasto, por localización geográfica, por tipo de moneda, por fuente de financiamiento y por categoría programática. Los derivados salen solos, por combinación de los anteriores: por finalidad y función, y por naturaleza económica de los recursos y de los gastos. Nadie carga «gasto de capital» en un formulario; el sistema lo deduce.",
+    "Como «lectura propia», ese diseño tiene una ventaja de control: si los agregados que mira un economista fueran una carga aparte, podrían no coincidir con la contabilidad. Al ser derivados, un error en el déficit es un error en el registro o en la regla de conversión, y se puede rastrear."
+   ]
+  },
+  {
+   "t": "Recursos y gastos como fuentes y usos de fondos",
+   "eq": [
+    "\\begin{gathered} R = Y_c + \\Delta A^{-} + \\Delta P^{+} \\\\ G = G_c + \\Delta A^{+} + \\Delta P^{-} \\end{gathered}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(R\\): recursos en sentido amplio: toda transacción que es fuente de fondos, en pesos del período.",
+      "en": "\\(R\\): resources in the broad sense: every transaction that is a source of funds, in pesos of the period."
+     },
+     {
+      "es": "\\(G\\): gastos en sentido amplio: toda transacción que es uso de fondos, en pesos del período.",
+      "en": "\\(G\\): expenditure in the broad sense: every transaction that is a use of funds, in pesos of the period."
+     },
+     {
+      "es": "\\(Y_c\\): ingresos corrientes, los «resultados positivos» (impuestos, tasas, contribuciones, rentas).",
+      "en": "\\(Y_c\\): current revenue, the «positive results» (taxes, fees, contributions, property income)."
+     },
+     {
+      "es": "\\(G_c\\): gastos corrientes, los «resultados negativos» (sueldos, insumos, intereses, transferencias corrientes).",
+      "en": "\\(G_c\\): current expenditure, the «negative results» (wages, inputs, interest, current transfers)."
+     },
+     {
+      "es": "\\(\\Delta A^{-}\\) y \\(\\Delta A^{+}\\): disminución e incremento de activos (vender un edificio o cobrar un préstamo; construir una ruta o prestar).",
+      "en": "\\(\\Delta A^{-}\\) and \\(\\Delta A^{+}\\): decrease and increase in assets (selling a building or collecting a loan; building a road or lending)."
+     },
+     {
+      "es": "\\(\\Delta P^{+}\\) y \\(\\Delta P^{-}\\): incremento y disminución de pasivos (colocar un bono; amortizarlo). \\(\\Delta\\) indica variación en el período. El Manual lo define en palabras; la notación es «lectura propia».",
+      "en": "\\(\\Delta P^{+}\\) and \\(\\Delta P^{-}\\): increase and decrease in liabilities (issuing a bond; repaying it). \\(\\Delta\\) denotes the change over the period. The Manual defines this in words; the notation is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "El Manual usa una definición amplia. Es recurso todo lo que aporta un medio de financiamiento y es gasto todo lo que implica una aplicación financiera. Emitir un bono es un recurso; amortizarlo, un gasto. Con esa definición, los totales del presupuesto mezclan impuestos con deuda, y por eso el total «de recursos» o «de gastos» no dice nada sobre el déficit.",
+    "La clasificación económica separa lo que la definición amplia junta. Cada lado se parte en tres: corriente, de capital y financiero. Los ingresos corrientes incluyen impuestos directos e indirectos, contribuciones a la seguridad social, tasas y regalías, venta de bienes y servicios, rentas de la propiedad y transferencias. Los recursos de capital son ventas de activos, transferencias para inversión y ciertos reintegros de préstamos. Las fuentes financieras son el endeudamiento y la baja de activos financieros, y cubren lo que no alcanzan a pagar las dos primeras."
+   ]
+  },
+  {
+   "t": "Las cuatro preguntas del gasto",
+   "p": [
+    "La primera es quién gasta. El clasificador institucional ordena las jurisdicciones, que no tienen personalidad jurídica, y las entidades que sí la tienen: organismos descentralizados, instituciones de seguridad social, universidades nacionales y empresas del Estado. La segunda es en qué. El clasificador por objeto tiene nueve incisos: personal, bienes de consumo, servicios no personales, bienes de uso, transferencias, activos financieros, servicio de la deuda, otros gastos y gastos figurativos.",
+    "La tercera es para qué. La clasificación funcional tiene 5 finalidades y 30 funciones: administración gubernamental, defensa y seguridad, servicios sociales, servicios económicos y deuda pública. La unidad que se clasifica es la actividad u obra, que recibe una sola finalidad-función: si un área cumple varias, sus gastos administrativos van a la más relevante. Las jubilaciones y pensiones van siempre a seguridad social y los intereses a deuda pública, sea cual sea el programa. Las amortizaciones de deuda y los gastos figurativos no tienen función.",
+    "La cuarta es con qué plan. La clasificación programática asigna fondos a programas, subprogramas, proyectos, actividades y obras. El Manual aclara que usarla es condición necesaria pero no suficiente para tener un presupuesto por programas: falta vincular el dinero con recursos físicos y producción. Como «lectura propia», es una advertencia vigente: un listado de programas con montos no informa qué se produjo con ellos.",
+    "Hay también un clasificador geográfico, con una regla que conviene conocer antes de comparar provincias: los sueldos se imputan donde se presta el servicio, las obras donde se ubican y las transferencias donde reside el beneficiario. Lo que abarca a todas las jurisdicciones, como los intereses de la deuda interna en títulos, figura como «Nacional»."
+   ]
+  },
+  {
+   "t": "Cuándo un sueldo es inversión: el cruce que define el carácter económico",
+   "eq": [
+    "K = \\sum_{i \\in \\mathcal{C}} g_{i,\\,\\mathrm{proy}} + \\sum_{i \\in \\mathcal{U}} g_i - M_{\\mathrm{def}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(K\\): inversión real directa, en pesos del ejercicio.",
+      "en": "\\(K\\): direct real investment, in pesos of the fiscal year."
+     },
+     {
+      "es": "\\(g_i\\): gasto registrado en la partida \\(i\\) del clasificador por objeto.",
+      "en": "\\(g_i\\): expenditure recorded under item \\(i\\) of the object classifier."
+     },
+     {
+      "es": "\\(\\mathcal{C}\\): partidas que en principio son corrientes (remuneraciones, bienes de consumo, servicios no personales, intereses capitalizables).",
+      "en": "\\(\\mathcal{C}\\): items that are in principle current (wages, consumption goods, non-personal services, capitalisable interest)."
+     },
+     {
+      "es": "\\(\\mathrm{proy}\\): la parte imputada a la categoría programática «proyecto» que el Estado ejecuta por administración directa.",
+      "en": "\\(\\mathrm{proy}\\): the part charged to the programme category «project» that the State executes directly."
+     },
+     {
+      "es": "\\(\\mathcal{U}\\): partidas de bienes de uso (inmuebles, construcciones, maquinaria, activos intangibles).",
+      "en": "\\(\\mathcal{U}\\): capital-goods items (real estate, construction, machinery, intangible assets)."
+     },
+     {
+      "es": "\\(M_{\\mathrm{def}}\\): equipos militares comprados por la función defensa, que pasan a gasto corriente.",
+      "en": "\\(M_{\\mathrm{def}}\\): military equipment bought under the defence function, which is moved to current expenditure."
+     },
+     {
+      "es": "\\(\\sum_{i \\in \\cdot}\\): suma sobre las partidas de cada grupo. La fórmula resume la regla de conversión del Manual y omite el incremento de existencias; es «lectura propia».",
+      "en": "\\(\\sum_{i \\in \\cdot}\\): sum over the items in each group. The formula summarises the Manual's conversion rule and omits inventory accumulation; it is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "El carácter económico no se deduce solo del objeto del gasto. El Manual cruza tres clasificadores. Del programático toma la categoría «proyecto»: los sueldos, insumos y servicios que se usan para construir con medios propios aumentan el activo del Estado, así que pasan de corrientes a gastos de capital, como «producción propia».",
+    "Del funcional toma la defensa: siguiendo los criterios de las Cuentas Nacionales que el Manual recoge, los equipos militares, que por su objeto serían bienes de uso, se clasifican como gasto de consumo. El efecto va en sentido contrario.",
+    "Como «lectura propia», esto tiene dos consecuencias. La masa salarial por objeto y las remuneraciones de la clasificación económica no tienen por qué coincidir, y comparar una con otra lleva a conclusiones falsas. Y la categoría «proyecto» es una frontera sensible: si un gobierno tiene una regla que excluye la inversión del límite de gasto, tiene incentivos para llamar proyecto a lo que es funcionamiento."
+   ]
+  },
+  {
+   "t": "Con qué plata: la fuente de financiamiento",
+   "p": [
+    "El gasto también se clasifica según el recurso que lo paga. Son siete fuentes: cinco internas (Tesoro Nacional, recursos propios, recursos con afectación específica, transferencias internas y crédito interno) y dos externas (transferencias y crédito). El Tesoro es de libre disponibilidad; los recursos propios son de los organismos descentralizados, y los afectados financian fines específicos de la Administración Central.",
+    "La justificación es que ni los recursos ni los gastos son indistintos. El Manual formula una regla general de prudencia: recursos permanentes para gastos permanentes, transitorios para transitorios y por única vez para gastos por única vez. La clasificación también permite controlar el artículo 56 de la Ley 24.156, que restringe el uso del crédito público para pagar gastos operativos, con algunas excepciones reglamentarias.",
+    "La regla técnica es que la fuente se conserva: si el recurso pasa de una institución a otra, quien gasta usa la fuente original. Hay dos excepciones. Cuando un organismo descentralizado le transfiere a otro, el receptor registra «transferencias internas», para no sobrestimar lo que gasta con recursos propios. Y cuando un organismo cede fondos al Tesoro, pierden su origen y se vuelven de libre disponibilidad.",
+    "Como «lectura propia», el control tiene un límite conocido: el dinero es fungible. Si un impuesto afectado paga una obra que se iba a hacer igual, en los hechos libera rentas generales para otra cosa, aunque el registro muestre lo contrario."
+   ]
+  },
+  {
+   "t": "La cuenta ahorro-inversión-financiamiento",
+   "eq": [
+    "AH = IC - GC",
+    "\\begin{gathered} RF = (IC + RK) - (GC + GK) + CF - GF \\\\ RP = (IC + RK) - GP + CF - GF \\end{gathered}",
+    "RF + FF - AF = 0"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(AH\\): resultado económico: ahorro si es positivo, desahorro si es negativo.",
+      "en": "\\(AH\\): economic balance: saving if positive, dissaving if negative."
+     },
+     {
+      "es": "\\(IC\\): ingresos corrientes.",
+      "en": "\\(IC\\): current revenue."
+     },
+     {
+      "es": "\\(GC\\): gastos corrientes, incluidos los intereses de la deuda. Las siglas de esta sección son «lectura propia»; los renglones son los de la cuenta del Manual, en pesos del período.",
+      "en": "\\(GC\\): current expenditure, including debt interest. The abbreviations in this section are «own reading»; the lines are those of the Manual's account, in pesos of the period."
+     }
+    ],
+    [
+     {
+      "es": "\\(RF\\): resultado financiero: superávit si es positivo, déficit o necesidad de financiamiento si es negativo.",
+      "en": "\\(RF\\): overall (financial) balance: surplus if positive, deficit or financing need if negative."
+     },
+     {
+      "es": "\\(RP\\): resultado primario.",
+      "en": "\\(RP\\): primary balance."
+     },
+     {
+      "es": "\\(IC\\) y \\(GC\\): ingresos y gastos corrientes, como en la ecuación anterior.",
+      "en": "\\(IC\\) and \\(GC\\): current revenue and current expenditure, as in the previous equation."
+     },
+     {
+      "es": "\\(RK\\): recursos de capital.",
+      "en": "\\(RK\\): capital revenue."
+     },
+     {
+      "es": "\\(GK\\): gastos de capital.",
+      "en": "\\(GK\\): capital expenditure."
+     },
+     {
+      "es": "\\(GP\\): total de gastos primarios. El cuadro del Manual no lo define; que sea el gasto total menos los intereses de la deuda es «lectura propia», según el uso habitual.",
+      "en": "\\(GP\\): total primary expenditure. The Manual's table does not define it; taking it as total expenditure minus debt interest is «own reading», following common usage."
+     },
+     {
+      "es": "\\(CF\\) y \\(GF\\): contribuciones figurativas recibidas y gastos figurativos hechos, es decir, transferencias entre instituciones que consolidan en el Presupuesto de la Administración Nacional.",
+      "en": "\\(CF\\) and \\(GF\\): intra-government contributions received and intra-government expenditure made, i.e. transfers between institutions that consolidate in the National Administration Budget."
+     }
+    ],
+    [
+     {
+      "es": "\\(RF\\): resultado financiero, lo que queda por encima de la línea.",
+      "en": "\\(RF\\): overall balance, what is above the line."
+     },
+     {
+      "es": "\\(FF\\): fuentes financieras: endeudamiento, otros pasivos y baja de activos financieros, incluida la caída de disponibilidades.",
+      "en": "\\(FF\\): financial sources: borrowing, other liabilities and reductions in financial assets, including falls in cash balances."
+     },
+     {
+      "es": "\\(AF\\): aplicaciones financieras: amortización de deuda, otros pasivos que se cancelan e incremento de activos financieros, incluida la suba de disponibilidades. El cierre en cero es «lectura propia»: se sigue de que toda diferencia va a disponibilidades, deuda u otros activos y pasivos.",
+      "en": "\\(AF\\): financial applications: debt repayment, other liabilities settled and increases in financial assets, including rises in cash balances. The zero-sum closure is «own reading»: it follows from any gap going to cash, debt or other assets and liabilities."
+     }
+    ]
+   ],
+   "p": [
+    "La cuenta pone frente a frente la clasificación económica de los recursos y la de los gastos, y la cruza con la institucional: una columna por subsector. Es consolidada: no suma las transferencias figurativas dentro del sector público, para no contar dos veces el mismo peso. De las empresas públicas muestra solo el superávit o déficit operativo, sin abrir sus ingresos y gastos, porque considera que su actividad no es comparable con la del resto del Estado. Los bancos oficiales quedan afuera, salvo por sus actividades cuasifiscales.",
+    "Los resultados se obtienen en cascada. Ingresos corrientes menos gastos corrientes da el ahorro. Al sumar recursos y gastos de capital se llega al resultado financiero, el más relevante para el Manual. Por encima de la línea está la política fiscal en sentido estricto; por debajo, las fuentes y aplicaciones financieras, que conectan lo fiscal con lo monetario y determinan la evolución de la deuda.",
+    "Un ejemplo, que es «lectura propia». Un gobierno tiene ingresos corrientes por 100, gastos corrientes por 95, de los cuales 8 son intereses, recursos de capital por 2 y gastos de capital por 12. Ahorra 5. Su resultado financiero es 102 menos 107: un déficit de 5. Sin intereses, el gasto es 99 y el resultado primario, un superávit de 3. Si además vencen 15 de deuda, necesita fuentes por 20. El mismo Estado ahorra, tiene superávit primario y tiene déficit financiero; no hay contradicción, son tres preguntas distintas."
+   ]
+  },
+  {
+   "t": "Lo que sube o baja de la línea: política o liquidez",
+   "p": [
+    "Comprar activos financieros puede ser gasto o puede ser financiamiento, según el motivo. Si la Administración Nacional presta a una provincia o aporta capital a una empresa pública, lo hace por política: el préstamo va arriba de la línea, como gasto de capital, y aumenta el déficit aunque sea reembolsable. Si una empresa pública o una institución financiera coloca excedentes, administra liquidez, y la operación va abajo.",
+    "La regla es simétrica: el recupero de un préstamo hecho por política y la venta de acciones con ese mismo fin son recursos de capital, y mejoran el resultado. Las disponibilidades también cuentan: usar caja es una fuente de financiamiento, y acumularla, una aplicación.",
+    "Siguiendo el ejemplo, y como «lectura propia», un préstamo de 4 a una provincia por motivos de política lleva el déficit de 5 a 9. Si la misma operación se registrara como colocación de liquidez, el déficit seguiría en 5 y las aplicaciones financieras subirían 4. La necesidad de fondos es idéntica; cambia el indicador que sale en los diarios. Por la misma razón, vender una empresa pública reduce el déficit del año sin que haya mejorado la situación fiscal permanente."
+   ]
+  },
+  {
+   "t": "Del déficit al equilibrio macroeconómico",
+   "eq": [
+    "I_p + I_g = S_p + S_g + S_e"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(I_p\\): inversión privada.",
+      "en": "\\(I_p\\): private investment."
+     },
+     {
+      "es": "\\(I_g\\): inversión pública.",
+      "en": "\\(I_g\\): public investment."
+     },
+     {
+      "es": "\\(S_p\\): ahorro privado.",
+      "en": "\\(S_p\\): private saving."
+     },
+     {
+      "es": "\\(S_g\\): ahorro público, el resultado económico de la cuenta.",
+      "en": "\\(S_g\\): public saving, the economic balance in the account."
+     },
+     {
+      "es": "\\(S_e\\): ahorro externo, igual al déficit de la cuenta corriente de la balanza de pagos. Todo medido en pesos del período; el Manual enuncia la condición en palabras y los símbolos son «lectura propia».",
+      "en": "\\(S_e\\): foreign saving, equal to the current account deficit of the balance of payments. All measured in pesos of the period; the Manual states the condition in words and the symbols are «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "El Manual cierra vinculando la cuenta con la macroeconomía. En una economía cerrada y sin Estado, el ahorro iguala a la inversión. Con sector público, si el ahorro público no alcanza para cubrir la inversión pública, hace falta ahorro privado para financiar el presupuesto. En una economía abierta se agrega el ahorro externo, que es el déficit de cuenta corriente.",
+    "Por eso importa distinguir ahorro de resultado financiero. Como «lectura propia», en el ejemplo el Estado ahorra 5 e invierte 12 con recursos de capital por 2: el déficit financia inversión, no consumo. Un déficit del mismo tamaño con desahorro corriente compromete más el futuro, porque deja deuda sin dejar activos. La identidad, de todos modos, no dice qué causa qué: un déficit fiscal mayor puede ir acompañado de más ahorro privado, menos inversión privada o más déficit externo.",
+    "Lo que sigue también es «lectura propia». El Manual es una norma contable, no un estudio: no trae datos ni evalúa resultados, y en la descripción de las fuentes internas dice por error «crédito externo» donde el catálogo pone crédito interno. Es de 2003, y los códigos y el tratamiento de algunas partidas pueden haber cambiado; para trabajar con presupuestos actuales hay que consultar la versión vigente. Lo que perdura es el método: antes de discutir un déficit, preguntar qué instituciones cubre, en qué momento registra (presupuestado, devengado o caja) y qué operaciones quedaron de cada lado de la línea."
+   ]
+  }
+ ],
+ "claves": [
+  "Cada transacción se registra una sola vez con los clasificadores primarios; los de finalidad y función y los económicos se derivan por combinación.",
+  "En sentido amplio, recurso es toda fuente de fondos y gasto todo uso: emitir deuda es un recurso y amortizarla, un gasto.",
+  "El gasto se lee por institución, objeto (9 incisos), función (5 finalidades y 30 funciones), programa, lugar, fuente y carácter económico.",
+  "Los sueldos e insumos de un proyecto ejecutado por el Estado son gasto de capital; los equipos militares de defensa, gasto corriente.",
+  "La fuente de financiamiento se conserva aunque el recurso cambie de institución, con dos excepciones.",
+  "Ahorro es ingresos corrientes menos gastos corrientes; el resultado financiero suma los recursos y gastos de capital.",
+  "Un préstamo por motivos de política va arriba de la línea y sube el déficit; una colocación de liquidez va abajo.",
+  "La inversión pública y privada se financia con ahorro privado, público y externo."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Qué distingue a un clasificador primario de uno derivado?",
+    "en": "What distinguishes a primary classifier from a derived one?"
+   },
+   "op": {
+    "es": [
+     "El primario se usa al registrar cada transacción; el derivado surge de combinar otros",
+     "El primario es para recursos y el derivado para gastos",
+     "El primario lo usa el Congreso y el derivado la Tesorería",
+     "El primario se expresa en pesos y el derivado en porcentaje del PIB"
+    ],
+    "en": [
+     "The primary one is used when recording each transaction; the derived one results from combining others",
+     "The primary one is for revenue and the derived one for expenditure",
+     "The primary one is used by Congress and the derived one by the Treasury",
+     "The primary one is in pesos and the derived one in percent of GDP"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Los clasificadores funcional y económico se arman automáticamente a partir de los primarios; por eso alcanza con registrar una vez.",
+    "en": "The functional and economic classifiers are built automatically from the primary ones; that is why recording once is enough."
+   },
+   "id": "fisc-sost-06-q1"
+  },
+  {
+   "q": {
+    "es": "Los salarios de una cuadrilla estatal que construye un puente como «proyecto» de ejecución directa, ¿qué son en la clasificación económica?",
+    "en": "Wages of a public crew building a bridge as a directly executed «project»: what are they in the economic classification?"
+   },
+   "op": {
+    "es": [
+     "Gasto corriente, porque son remuneraciones",
+     "Aplicación financiera",
+     "Gasto de capital, porque aumentan el activo del Estado",
+     "Transferencia de capital"
+    ],
+    "en": [
+     "Current expenditure, because they are wages",
+     "A financial application",
+     "Capital expenditure, because they increase the State's assets",
+     "A capital transfer"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La categoría programática «proyecto» convierte remuneraciones, insumos y servicios en inversión real directa, como producción propia.",
+    "en": "The programme category «project» turns wages, inputs and services into direct real investment, as own production."
+   },
+   "id": "fisc-sost-06-q2"
+  },
+  {
+   "q": {
+    "es": "La Administración Nacional le presta a una provincia por razones de política. ¿Dónde se registra?",
+    "en": "The National Administration lends to a province for policy reasons. Where is it recorded?"
+   },
+   "op": {
+    "es": [
+     "Debajo de la línea, porque es reembolsable",
+     "Arriba de la línea, como gasto de capital: aumenta el déficit",
+     "No se registra hasta que la provincia incumple",
+     "Como gasto figurativo"
+    ],
+    "en": [
+     "Below the line, because it is repayable",
+     "Above the line, as capital expenditure: it raises the deficit",
+     "It is not recorded until the province defaults",
+     "As intra-government expenditure"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Lo que decide es el propósito: las operaciones con fines de política van sobre la línea y las de administración de liquidez, debajo.",
+    "en": "Purpose decides: policy-motivated operations go above the line and liquidity-management ones below."
+   },
+   "id": "fisc-sost-06-q3"
+  },
+  {
+   "q": {
+    "es": "Ingresos corrientes 100, gastos corrientes 95 (con 8 de intereses), recursos de capital 2 y gastos de capital 12. ¿Cuáles son el resultado financiero y el primario?",
+    "en": "Current revenue 100, current expenditure 95 (including 8 of interest), capital revenue 2 and capital expenditure 12. What are the overall and primary balances?"
+   },
+   "op": {
+    "es": [
+     "+5 y +13",
+     "-5 y -13",
+     "-10 y -2",
+     "-5 y +3"
+    ],
+    "en": [
+     "+5 and +13",
+     "-5 and -13",
+     "-10 and -2",
+     "-5 and +3"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Recursos 102 menos gastos 107 da -5; sin los 8 de intereses, el gasto es 99 y el resultado primario, +3. El ahorro es 5. Ejemplo propio.",
+    "en": "Revenue 102 minus expenditure 107 gives -5; without the 8 of interest, expenditure is 99 and the primary balance +3. Saving is 5. Own example."
+   },
+   "id": "fisc-sost-06-q4"
+  },
+  {
+   "q": {
+    "es": "¿Por qué la cuenta consolidada excluye las contribuciones y los gastos figurativos de los totales?",
+    "en": "Why does the consolidated account exclude intra-government contributions and expenditure from the totals?"
+   },
+   "op": {
+    "es": [
+     "Porque no tienen respaldo legal",
+     "Porque son operaciones en moneda extranjera",
+     "Porque son transferencias dentro del sector público y se contarían dos veces",
+     "Porque corresponden a ejercicios anteriores"
+    ],
+    "en": [
+     "Because they have no legal basis",
+     "Because they are foreign-currency operations",
+     "Because they are transfers within the public sector and would be counted twice",
+     "Because they belong to previous fiscal years"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Lo que una institución registra como gasto figurativo, otra lo recibe como contribución figurativa; sumarlos inflaría recursos y gastos.",
+    "en": "What one institution records as intra-government expenditure, another receives as a contribution; adding them would inflate revenue and expenditure."
+   },
+   "id": "fisc-sost-06-q5"
+  },
+  {
+   "q": {
+    "es": "¿Qué regla general propone el Manual para combinar recursos y gastos?",
+    "en": "What general rule does the Manual propose for matching revenue and expenditure?"
+   },
+   "op": {
+    "es": [
+     "Que todo gasto se pague con rentas generales",
+     "Recursos permanentes para gastos permanentes, transitorios para transitorios y por única vez para los de única vez",
+     "Que el crédito público financie los gastos operativos",
+     "Que cada provincia reciba lo que aporta"
+    ],
+    "en": [
+     "That all expenditure be paid from general revenue",
+     "Permanent revenue for permanent expenditure, transitory for transitory and one-off for one-off",
+     "That public credit finance operating expenditure",
+     "That each province receive what it contributes"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Es el fundamento de clasificar por fuente; además, la ley restringe el uso del crédito para gastos operativos.",
+    "en": "It is the rationale for classifying by source; in addition, the law restricts the use of credit for operating expenditure."
+   },
+   "id": "fisc-sost-06-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué función corresponde a las amortizaciones de la deuda pública?",
+    "en": "Which function corresponds to public debt repayments of principal?"
+   },
+   "op": {
+    "es": [
+     "Ninguna: son aplicaciones financieras y no se clasifican por función",
+     "Servicios económicos",
+     "Deuda pública, igual que los intereses",
+     "Administración fiscal"
+    ],
+    "en": [
+     "None: they are financial applications and are not classified by function",
+     "Economic services",
+     "Public debt, like interest",
+     "Fiscal administration"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La finalidad deuda pública solo incluye intereses y gastos; la amortización reduce un pasivo y queda fuera de la clasificación funcional.",
+    "en": "The public debt purpose only includes interest and charges; repayment reduces a liability and is left out of the functional classification."
+   },
+   "id": "fisc-sost-06-q7"
+  },
+  {
+   "q": {
+    "es": "Según la condición de equilibrio del Manual, si el ahorro interno total no cubre la inversión total, ¿qué ocurre?",
+    "en": "According to the Manual's equilibrium condition, what happens if total domestic saving does not cover total investment?"
+   },
+   "op": {
+    "es": [
+     "Suben los gastos figurativos",
+     "El resultado primario pasa a ser negativo",
+     "Las disponibilidades del Tesoro aumentan",
+     "Hay déficit de cuenta corriente, financiado con ahorro externo"
+    ],
+    "en": [
+     "Intra-government expenditure rises",
+     "The primary balance turns negative",
+     "The Treasury's cash balances increase",
+     "There is a current account deficit, financed by foreign saving"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La inversión privada y pública se financia con ahorro privado, público y externo; este último es el déficit de cuenta corriente.",
+    "en": "Private and public investment is financed by private, public and foreign saving; the latter is the current account deficit."
+   },
+   "id": "fisc-sost-06-q8"
+  }
+ ],
+ "palabras": 1818,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué diferencia hay entre el ahorro público y el resultado financiero?",
+    "en": "What is the difference between public saving and the overall balance?"
+   },
+   "a": {
+    "es": "El ahorro es ingresos corrientes menos gastos corrientes; el resultado financiero agrega los recursos y gastos de capital. Manual de clasificaciones presupuestarias, Secretaría de Hacienda (2003).",
+    "en": "Saving is current revenue minus current expenditure; the overall balance adds capital revenue and expenditure. Manual de clasificaciones presupuestarias, Secretaría de Hacienda (2003)."
+   },
+   "id": "fisc-sost-06-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué se ubica por encima y qué por debajo de la línea en las cuentas fiscales?",
+    "en": "What goes above and what goes below the line in the fiscal accounts?"
+   },
+   "a": {
+    "es": "Arriba, los recursos y gastos corrientes y de capital; abajo, las fuentes y aplicaciones financieras, que explican la evolución de la deuda. Secretaría de Hacienda (2003).",
+    "en": "Above, current and capital revenue and expenditure; below, financial sources and applications, which explain the evolution of debt. Secretaría de Hacienda (2003)."
+   },
+   "id": "fisc-sost-06-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué un préstamo del Estado nacional a una provincia puede aumentar el déficit si se va a devolver?",
+    "en": "Why can a loan from the national State to a province raise the deficit if it will be repaid?"
+   },
+   "a": {
+    "es": "Porque se hace con fines de política y no de liquidez, así que se registra como gasto de capital, arriba de la línea. Secretaría de Hacienda (2003), sobre el manual del FMI.",
+    "en": "Because it is made for policy rather than liquidity purposes, so it is recorded as capital expenditure, above the line. Secretaría de Hacienda (2003), drawing on the IMF manual."
+   },
+   "id": "fisc-sost-06-t3"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Cuándo el pago de salarios públicos se cuenta como inversión?",
+    "en": "When are public wages counted as investment?"
+   },
+   "a": {
+    "es": "Cuando se imputan a un proyecto que el Estado ejecuta por su cuenta: al aumentar el activo, pasan a gasto de capital. Secretaría de Hacienda (2003).",
+    "en": "When they are charged to a project the State executes itself: since they increase assets, they become capital expenditure. Secretaría de Hacienda (2003)."
+   },
+   "id": "fisc-sost-06-t4"
+  },
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Cómo se logra que un mismo gasto se pueda analizar por destino, función y efecto económico sin registrarlo varias veces?",
+    "en": "How can the same expenditure be analysed by destination, function and economic effect without recording it several times?"
+   },
+   "a": {
+    "es": "Se registra una vez con clasificadores primarios y las demás clasificaciones se derivan por combinación. Secretaría de Hacienda (2003).",
+    "en": "It is recorded once with primary classifiers and the other classifications are derived by combination. Secretaría de Hacienda (2003)."
+   },
+   "id": "fisc-sost-06-t5"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "En una economía abierta con Estado, ¿con qué se financia la inversión total?",
+    "en": "In an open economy with a government, what finances total investment?"
+   },
+   "a": {
+    "es": "Con ahorro privado, ahorro público y ahorro externo, que equivale al déficit de cuenta corriente. Condición de equilibrio citada por la Secretaría de Hacienda (2003).",
+    "en": "With private saving, public saving and foreign saving, which equals the current account deficit. Equilibrium condition cited by Secretaría de Hacienda (2003)."
+   },
+   "id": "fisc-sost-06-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Por qué vender una empresa pública puede mejorar el déficit del año sin mejorar la situación fiscal?",
+    "en": "Why can selling a public company improve the year's deficit without improving the fiscal position?"
+   },
+   "a": {
+    "es": "Si la venta se hace por política, es un recurso de capital y va arriba de la línea, pero es por única vez y reduce activos. Es «lectura propia» sobre las reglas de Secretaría de Hacienda (2003).",
+    "en": "If the sale is policy-driven, it is capital revenue and goes above the line, but it is one-off and reduces assets. This is «own reading» on the rules of Secretaría de Hacienda (2003)."
+   },
+   "id": "fisc-sost-06-t7"
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "id": "crec-ciclo-11",
+ "cat": "crec-ciclo",
+ "orden": 13,
+ "minutos": 15,
+ "titulo": "Cómo se mide la actividad mes a mes: la metodología del EMAE",
+ "bajada": "Qué indicador usa el INDEC para cada sector, cómo se reparte un PIB trimestral entre tres meses (Boot-Feibes-Lisman, Denton, Fernández y Chow-Lin) y por qué el dato mensual se revisa.",
+ "fuentes": [
+  1203
+ ],
+ "cita": "INDEC (2016), «Metodología del Estimador Mensual de Actividad Económica (EMAE). Base año 2004», Metodología INDEC n.º 20, Dirección Nacional de Cuentas Nacionales, Buenos Aires, agosto de 2016",
+ "intro": "El PIB se publica por trimestre, pero las decisiones de política y de mercado no esperan tres meses. El Estimador Mensual de Actividad Económica (EMAE) es la respuesta del INDEC: un indicador provisorio de la evolución del PIB a precios constantes de 2004, con frecuencia mensual y un rezago de 50 a 60 días. Este brief sigue su nota metodológica de 2016 para responder tres preguntas. Primero, con qué información se arma un «PIB mensual» cuando buena parte de los datos todavía no existe. Segundo, cómo se logra que los doce datos mensuales del año sean coherentes con los cuatro trimestrales de las cuentas nacionales, que es un problema estadístico con solución conocida: la desagregación temporal. Tercero, qué cuidados impone eso al que lee el dato: revisiones, sectores medidos por empleo y diferencias con el PIB.",
+ "secciones": [
+  {
+   "t": "Qué es el EMAE: un Laspeyres que imita al PIB",
+   "eq": [
+    "E_t = 100 \\times \\frac{\\sum_{j} V_{j,0}\\,\\dfrac{q_{j,t}}{q_{j,0}} - F_t + T_t}{\\bar{Y}_{0}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(E_t\\): nivel del EMAE en el mes \\(t\\), número índice con base 100 en 2004.",
+      "en": "\\(E_t\\): EMAE level in month \\(t\\), an index number with base 100 in 2004."
+     },
+     {
+      "es": "\\(j\\): actividad económica (las letras A a P de la clasificación, o sus ramas); \\(\\sum_j\\) suma sobre todas.",
+      "en": "\\(j\\): economic activity (letters A to P of the classification, or their branches); \\(\\sum_j\\) adds over all of them."
+     },
+     {
+      "es": "\\(V_{j,0}\\): valor agregado bruto a precios básicos de la actividad \\(j\\) en el año base, en pesos de 2004 por mes; es la ponderación fija del índice.",
+      "en": "\\(V_{j,0}\\): gross value added at basic prices of activity \\(j\\) in the base year, in 2004 pesos per month; it is the fixed weight of the index."
+     },
+     {
+      "es": "\\(q_{j,t}/q_{j,0}\\): indicador de volumen de la actividad \\(j\\) en el mes \\(t\\) relativo al año base (toneladas, pasajeros, puestos de trabajo, etc.).",
+      "en": "\\(q_{j,t}/q_{j,0}\\): volume indicator of activity \\(j\\) in month \\(t\\) relative to the base year (tonnes, passengers, jobs, etc.)."
+     },
+     {
+      "es": "\\(F_t\\): servicios de intermediación financiera medidos indirectamente (SIFMI), a precios de 2004, que se deducen para no contarlos dos veces (el motivo es «lectura propia»; el documento solo dice que se deducen).",
+      "en": "\\(F_t\\): financial intermediation services indirectly measured (FISIM), at 2004 prices, deducted to avoid double counting (the reason is «own reading»; the document only says they are deducted)."
+     },
+     {
+      "es": "\\(T_t\\): impuestos netos de subsidios a los productos, a precios de 2004.",
+      "en": "\\(T_t\\): taxes less subsidies on products, at 2004 prices."
+     },
+     {
+      "es": "\\(\\bar{Y}_{0}\\): PIB mensual promedio de 2004. El documento describe el índice en palabras, sin fórmula: esta escritura es «lectura propia».",
+      "en": "\\(\\bar{Y}_{0}\\): average monthly GDP in 2004. The document describes the index in words, with no formula: this way of writing it is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "El EMAE es un índice de Laspeyres: congela las ponderaciones de las cuentas nacionales de 2004 y deja variar las cantidades. Para cada actividad se toma el valor agregado del año base y se lo extrapola con un indicador de volumen; la suma de los sectores, menos los servicios financieros medidos indirectamente y más los impuestos netos de subsidios a los productos, da el agregado. Es la misma arquitectura del PIB trimestral, replicada hasta donde lo permite la información disponible en un período más corto.",
+    "La publicación trae tres series: la original, que se lee contra el mismo mes del año anterior; la desestacionalizada y la tendencia-ciclo, que se leen contra el mes inmediato anterior.",
+    "El propio INDEC pone el límite: el EMAE se elabora con información parcial y provisoria, o con indicadores alternativos a los del cálculo trimestral. El PIB se cierra y difunde unos 30 días después, con más datos, así que es habitual que la variación trimestral de ambos no coincida. Conviene pensarlo como un anticipo del PIB, no como un PIB mensual."
+   ]
+  },
+  {
+   "t": "El peso de cada sector en 2004",
+   "p": [
+    "Saber qué pondera cada sector permite juzgar cuánto puede mover el índice. En 2004 la industria manufacturera representaba 18,9% del PIB; el comercio y las reparaciones, 12,4%; las actividades inmobiliarias, empresariales y de alquiler, 11%; el agro, 8,1%; transporte, almacenamiento y comunicaciones, 6,1%; minas y canteras, 5,0%; y la administración pública y defensa, 4,4%.",
+    "Les seguían enseñanza (3,5%), construcción (3,1%), intermediación financiera (3,1%), servicios sociales y de salud (2,7%), otros servicios (2,5%), electricidad, gas y agua (1,8%), hoteles y restaurantes (1,4%), servicio doméstico (0,6%) y pesca (0,3%). Como «lectura propia», la suma da 84,9%; el resto corresponde a los impuestos netos de subsidios, descontados los SIFMI.",
+    "La consecuencia práctica, también «lectura propia»: una caída de 10% en la industria resta casi 1,9 puntos al índice de manera directa, y una del mismo tamaño en la construcción, unos 0,3. Pero la construcción arrastra a otros sectores, como el alquiler de maquinaria, que el EMAE estima en parte con la producción de la construcción."
+   ]
+  },
+  {
+   "t": "Cuatro maneras de medir un sector sin tener su valor agregado",
+   "eq": [
+    "\\frac{V_{c,t}}{V_{c,0}} = \\alpha\\,\\frac{I_t}{I_0} + (1-\\alpha)\\,\\frac{L_t}{L_0}",
+    "A_{i,t} = Q_{i,t} - X_{i,t}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(V_{c,t}/V_{c,0}\\): valor agregado de la construcción en el mes \\(t\\) relativo al año base.",
+      "en": "\\(V_{c,t}/V_{c,0}\\): construction value added in month \\(t\\) relative to the base year."
+     },
+     {
+      "es": "\\(I_t/I_0\\): Indicador Sintético de la Actividad de la Construcción (ISAC) relativo al año base.",
+      "en": "\\(I_t/I_0\\): Synthetic Indicator of Construction Activity (ISAC) relative to the base year."
+     },
+     {
+      "es": "\\(L_t/L_0\\): ocupados de la construcción registrados en el SIPA, relativos al año base.",
+      "en": "\\(L_t/L_0\\): construction workers registered in SIPA (social security records), relative to the base year."
+     },
+     {
+      "es": "\\(\\alpha\\): participación del excedente en el valor agregado del sector, entre 0 y 1; el complemento \\(1-\\alpha\\) es la de las remuneraciones y el ingreso mixto. El documento no publica el valor, y la fórmula es «lectura propia» de su descripción.",
+      "en": "\\(\\alpha\\): share of operating surplus in the sector's value added, between 0 and 1; the complement \\(1-\\alpha\\) is that of wages and mixed income. The document does not publish the value, and the formula is «own reading» of its description."
+     }
+    ],
+    [
+     {
+      "es": "\\(A_{i,t}\\): ventas aparentes del producto industrial nacional \\(i\\) al mercado interno en el mes \\(t\\).",
+      "en": "\\(A_{i,t}\\): apparent sales of domestic industrial product \\(i\\) to the home market in month \\(t\\)."
+     },
+     {
+      "es": "\\(Q_{i,t}\\): producción industrial mensual estimada del producto \\(i\\).",
+      "en": "\\(Q_{i,t}\\): estimated monthly industrial output of product \\(i\\)."
+     },
+     {
+      "es": "\\(X_{i,t}\\): exportaciones del producto \\(i\\). Sobre \\(A_{i,t}\\) se aplican los márgenes de comercio de cada producto. La notación es «lectura propia»; el cálculo es el del documento.",
+      "en": "\\(X_{i,t}\\): exports of product \\(i\\). Each product's trade margins are applied to \\(A_{i,t}\\). The notation is «own reading»; the calculation is the document's."
+     }
+    ]
+   ],
+   "p": [
+    "El capítulo sectorial parece un inventario de fuentes, pero detrás hay cuatro estrategias. La primera es medir cantidades y valuarlas a precios del año base: los desembarcos de pesca por especie, los volúmenes de petróleo y gas, la energía generada por cada central, los metros cúbicos de agua, los pasajeros y las toneladas-kilómetro. En el agro se sigue una canasta de 19 productos que reunía 71,8% del valor agregado del sector, y la producción de ciclo anual se reparte en el año con coeficientes mensuales según el avance de las labores.",
+    "La segunda es deflactar valores: las primas de seguros patrimoniales y de vida por su índice de precios, o las importaciones por los precios del comercio exterior. La tercera es derivar un sector de otro. El comercio mayorista y minorista usa la «corriente de bienes»: se calculan las ventas aparentes de cuatro grupos de productos y se les aplican márgenes. Así, lo que pasa en la industria, el agro y las importaciones se traslada al comercio.",
+    "La cuarta es usar el empleo registrado en el Sistema Integrado Previsional Argentino (SIPA) como indicador de producción. Se usa en la administración pública, la enseñanza, la salud, la minería metalífera, la radio y televisión, la informática, la seguridad y la limpieza. La construcción combina dos indicadores: el ISAC aproxima el excedente y los ocupados, las remuneraciones.",
+    "La industria merece una nota. El cálculo trimestral se apoya en la Encuesta Industrial Mensual, que no está lista cuando cierra el EMAE y que releva la variación de existencias solo por trimestre. Por eso el EMAE usa la evolución de los rubros del Estimador Mensual Industrial (EMI). El INDEC lo señala como uno de los casos más relevantes de indicador alternativo, y es justo en el sector de mayor peso."
+   ]
+  },
+  {
+   "t": "Cuando el dato de empleo llega incompleto",
+   "eq": [
+    "\\hat{L}_{j,t} = L^{(k)}_{j,t}\\,\\left(1 + \\delta_{j,k}\\right)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\hat{L}_{j,t}\\): puestos de trabajo corregidos del sector \\(j\\) en el mes \\(t\\), los que usa el EMAE.",
+      "en": "\\(\\hat{L}_{j,t}\\): corrected jobs in sector \\(j\\) in month \\(t\\), the figure EMAE uses."
+     },
+     {
+      "es": "\\(L^{(k)}_{j,t}\\): puestos que figuran en el SIPA cuando se lo consulta \\(k\\) meses después del mes \\(t\\).",
+      "en": "\\(L^{(k)}_{j,t}\\): jobs shown in SIPA when it is consulted \\(k\\) months after month \\(t\\)."
+     },
+     {
+      "es": "\\(\\delta_{j,k}\\): margen de subestimación del sector \\(j\\) a los \\(k\\) meses, como proporción; es positivo y baja al crecer \\(k\\). El documento dice que se estima estadísticamente con la evidencia reciente, sin publicar fórmula ni valores: esta forma multiplicativa es «lectura propia».",
+      "en": "\\(\\delta_{j,k}\\): under-reporting margin of sector \\(j\\) after \\(k\\) months, as a proportion; it is positive and falls as \\(k\\) grows. The document says it is estimated statistically from recent evidence, without publishing a formula or values: this multiplicative form is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "Los empleadores presentan tarde sus declaraciones previsionales. El número de puestos que muestra el SIPA para un mes dado se corrige al alza con el tiempo y tarda más de un año en llegar a un valor que pueda considerarse definitivo, sobre todo en el empleo privado. Quien comparara el último mes, incompleto, con el mismo mes del año anterior, ya completo, vería una caída del empleo que no existe.",
+    "Como el sesgo es sistemático, se puede medir y corregir: el INDEC estima el margen de subestimación en los meses inmediatamente posteriores al de referencia y ajusta con él los valores más recientes. Como «lectura propia», el supuesto es que el patrón de demora es estable; si en una crisis las empresas se atrasan más que lo usual, la corrección queda corta."
+   ]
+  },
+  {
+   "t": "El problema central: repartir un trimestre en tres meses",
+   "eq": [
+    "\\begin{gathered} \\min_{y_t}\\; \\Phi = \\sum_{t=2}^{3N} (y_t - y_{t-1})^2 \\\\ \\text{s.a.}\\;\\; \\frac{1}{3}\\sum_{t \\in T} y_t = Y_T \\;\\; \\forall T \\end{gathered}",
+    "\\begin{gathered} \\min_{y_t}\\; \\Phi^{D} = \\sum_{t=2}^{3N} \\big[(y_t - x_t) - (y_{t-1} - x_{t-1})\\big]^2 \\\\ \\text{s.a.}\\;\\; \\frac{1}{3}\\sum_{t \\in T} y_t = Y_T \\;\\; \\forall T \\end{gathered}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(y_t\\): serie mensual conciliada que se busca, con \\(t = 1, \\dots, 3N\\) meses.",
+      "en": "\\(y_t\\): reconciled monthly series being sought, with \\(t = 1, \\dots, 3N\\) months."
+     },
+     {
+      "es": "\\(Y_T\\): serie trimestral publicada, con \\(T = 1, \\dots, N\\) trimestres.",
+      "en": "\\(Y_T\\): published quarterly series, with \\(T = 1, \\dots, N\\) quarters."
+     },
+     {
+      "es": "\\(N\\): cantidad de trimestres; \\(3N\\), la de meses.",
+      "en": "\\(N\\): number of quarters; \\(3N\\), number of months."
+     },
+     {
+      "es": "\\(\\Phi\\): medida de variabilidad que se minimiza: la suma de los cambios mensuales al cuadrado.",
+      "en": "\\(\\Phi\\): variability measure being minimised: the sum of squared monthly changes."
+     },
+     {
+      "es": "\\(\\min_{y_t}\\) y «s.a.»: elegir los valores mensuales que hacen mínima esa suma, «sujeto a» la restricción temporal.",
+      "en": "\\(\\min_{y_t}\\) and «s.a.»: choose the monthly values that minimise that sum, «subject to» the temporal constraint."
+     },
+     {
+      "es": "\\(\\frac{1}{3}\\sum_{t \\in T} y_t = Y_T\\): el promedio de los tres meses del trimestre \\(T\\) tiene que dar el dato trimestral; \\(\\forall T\\) significa «en todos los trimestres». El original escribe la suma de \\(t=1\\) a 3; acá se indica que son los meses de cada trimestre.",
+      "en": "\\(\\frac{1}{3}\\sum_{t \\in T} y_t = Y_T\\): the average of the three months of quarter \\(T\\) must equal the quarterly figure; \\(\\forall T\\) means «in every quarter». The original writes the sum from \\(t=1\\) to 3; here it is made explicit that these are the months of each quarter."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\Phi^{D}\\): función objetivo de Denton: suma de los cambios mensuales, al cuadrado, de la diferencia entre la serie buscada y el indicador.",
+      "en": "\\(\\Phi^{D}\\): Denton's objective function: sum of squared monthly changes in the gap between the series sought and the indicator."
+     },
+     {
+      "es": "\\(x_t\\): indicador mensual relacionado, observado (por ejemplo, la estimación mensual del sector).",
+      "en": "\\(x_t\\): related monthly indicator, observed (for example, the sector's monthly estimate)."
+     },
+     {
+      "es": "\\(y_t - x_t\\): corrección que se le hace al indicador en el mes \\(t\\); Denton busca que cambie lo menos posible de un mes a otro.",
+      "en": "\\(y_t - x_t\\): correction applied to the indicator in month \\(t\\); Denton seeks to change it as little as possible from month to month."
+     },
+     {
+      "es": "\\(y_t\\), \\(Y_T\\), \\(N\\) y la restricción temporal: igual que en la ecuación anterior.",
+      "en": "\\(y_t\\), \\(Y_T\\), \\(N\\) and the temporal constraint: as in the previous equation."
+     }
+    ]
+   ],
+   "p": [
+    "Cuando el INDEC publica el PIB trimestral, el indicador mensual de cada actividad tiene que ajustarse para que el promedio de sus tres meses coincida con el dato trimestral. A eso lo llama conciliación, y se hace letra por letra. Hay infinitas ternas de meses que cumplen la restricción; hace falta un criterio para elegir una.",
+    "La solución ingenua, asignar a cada mes el valor del trimestre, cumple la restricción pero crea un escalón artificial. Un ejemplo, que es «lectura propia»: con dos trimestres en 100 y 106, no cambia nada dentro de cada uno y entre marzo y abril hay un salto de 6. Boot, Feibes y Lisman (1967) eligen, entre todas las series que respetan los promedios, la que menos varía mes a mes. En el ejemplo da 98,7; 99,7; 101,6; 104,4; 106,3 y 107,3: los promedios siguen siendo 100 y 106, y el aumento se reparte. El método se usa cuando no existe ningún indicador mensual relacionado.",
+    "Si hay un indicador, conviene conservar su perfil. Denton (1971) minimiza los cambios de la corrección, no los de la serie: si el indicador cayó en febrero, la serie conciliada también tenderá a caer. Con los mismos trimestres y un indicador de 98, 100, 102, 101, 103 y 105, que promedia 100 y 103, el resultado es 97,4; 99,8; 102,8; 103,2; 106,2 y 108,6 («lectura propia»). La corrección pasa gradualmente de -0,6 a 3,6, en lugar de saltar de 0 a 3 entre marzo y abril."
+   ]
+  },
+  {
+   "t": "Cuando el indicador está en otras unidades: Fernández y Chow-Lin",
+   "eq": [
+    "Y_T = b\\,X_T + U_T",
+    "\\begin{gathered} \\min_{y,\\beta}\\; (y - x\\beta)'\\,D'D\\,(y - x\\beta) \\\\ \\text{s.a.}\\;\\; \\frac{1}{3}\\sum_{t \\in T} y_t = Y_T \\;\\; \\forall T \\end{gathered}",
+    "\\begin{gathered} u_t = u_{t-1} + \\varepsilon_t \\quad \\text{(Fernández)} \\\\ u_t = \\varepsilon_t \\quad \\text{(Chow-Lin, ruido blanco)} \\end{gathered}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(Y_T\\): serie trimestral publicada de la actividad en el trimestre \\(T\\).",
+      "en": "\\(Y_T\\): published quarterly series of the activity in quarter \\(T\\)."
+     },
+     {
+      "es": "\\(X_T\\): indicador mensual relacionado, llevado a frecuencia trimestral.",
+      "en": "\\(X_T\\): related monthly indicator, converted to quarterly frequency."
+     },
+     {
+      "es": "\\(b\\): coeficiente estimado por mínimos cuadrados: cuántas unidades de la serie trimestral corresponden a una unidad del indicador.",
+      "en": "\\(b\\): least-squares coefficient: how many units of the quarterly series correspond to one unit of the indicator."
+     },
+     {
+      "es": "\\(U_T\\): residuo trimestral, la parte de la serie que el indicador no explica.",
+      "en": "\\(U_T\\): quarterly residual, the part of the series the indicator does not explain."
+     }
+    ],
+    [
+     {
+      "es": "\\(y\\): vector con los \\(3N\\) valores mensuales conciliados que se buscan.",
+      "en": "\\(y\\): vector with the \\(3N\\) reconciled monthly values being sought."
+     },
+     {
+      "es": "\\(x\\): vector con los \\(3N\\) valores del indicador mensual.",
+      "en": "\\(x\\): vector with the \\(3N\\) values of the monthly indicator."
+     },
+     {
+      "es": "\\(\\beta\\): el coeficiente que el texto llama \\(b\\); en la fórmula del documento aparece como \\(\\beta\\).",
+      "en": "\\(\\beta\\): the coefficient the text calls \\(b\\); in the document's formula it appears as \\(\\beta\\)."
+     },
+     {
+      "es": "\\(D\\): matriz de primeras diferencias: al multiplicar un vector devuelve sus cambios de un mes al siguiente.",
+      "en": "\\(D\\): first-difference matrix: multiplying a vector by it returns its month-to-month changes."
+     },
+     {
+      "es": "\\('\\) (prima): transposición. \\((\\cdot)'D'D(\\cdot)\\) es la suma de los cambios mensuales al cuadrado de \\(y - x\\beta\\).",
+      "en": "\\('\\) (prime): transpose. \\((\\cdot)'D'D(\\cdot)\\) is the sum of squared monthly changes of \\(y - x\\beta\\)."
+     },
+     {
+      "es": "\\(Y_T\\): dato trimestral, que el promedio de los tres meses debe reproducir en todos los trimestres (\\(\\forall T\\)).",
+      "en": "\\(Y_T\\): quarterly figure, which the average of the three months must reproduce in every quarter (\\(\\forall T\\))."
+     }
+    ],
+    [
+     {
+      "es": "\\(u_t\\): perturbación mensual: la parte de \\(y_t\\) que no explica \\(b\\,x_t\\).",
+      "en": "\\(u_t\\): monthly disturbance: the part of \\(y_t\\) not explained by \\(b\\,x_t\\)."
+     },
+     {
+      "es": "\\(u_{t-1}\\): la perturbación del mes anterior.",
+      "en": "\\(u_{t-1}\\): the previous month's disturbance."
+     },
+     {
+      "es": "\\(\\varepsilon_t\\): ruido blanco: shock de media cero, varianza constante y sin correlación entre meses.",
+      "en": "\\(\\varepsilon_t\\): white noise: a zero-mean shock with constant variance and no correlation across months."
+     },
+     {
+      "es": "La primera forma es un proceso integrado de orden 1: los desvíos se acumulan. El documento enuncia los dos casos en palabras; las ecuaciones son «lectura propia».",
+      "en": "The first form is an integrated process of order 1: deviations accumulate. The document states both cases in words; the equations are «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "Denton resta el indicador de la serie, y eso supone que ambos se miden en la misma escala. Si el indicador son puestos de trabajo y la serie es valor agregado en millones de pesos, la resta no significa nada. Como «lectura propia», en el ejemplo anterior basta multiplicar el indicador por diez para que la serie conciliada salte entre 85 y 121 alrededor de promedios de 100 y 106.",
+    "Fernández (1981) lo resuelve con un coeficiente: estima por mínimos cuadrados la relación entre la serie trimestral y el indicador trimestralizado, y minimiza los cambios de la diferencia entre la serie mensual y el indicador ya convertido a las unidades correctas. El INDEC destaca esa ventaja.",
+    "Chow y Lin (1971) plantean el problema como econometría. Suponen que la relación lineal que vale por trimestre vale también por mes, dan una estructura estadística a las perturbaciones y buscan el estimador lineal insesgado de mínima varianza de cada mes. Lo que hay que elegir es cómo se comportan los residuos, por ejemplo como ruido blanco. Fernández resulta un caso particular: el de perturbaciones integradas de orden 1.",
+    "La elección importa. Como «lectura propia», con ruido blanco los desvíos mensuales no tienen memoria, la corrección se reparte pareja dentro de cada trimestre y vuelve el escalón entre trimestres; con perturbaciones integradas la corrección se desliza suavemente. Para cada componente, el INDEC eligió el método que minimizaba cierta medida de volatilidad, sin precisar cuál."
+   ]
+  },
+  {
+   "t": "Desestacionalizar por partes y suavizar",
+   "eq": [
+    "E^{sa}_t = \\sum_{j} \\mathcal{S}\\,(y_{j,t})"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(E^{sa}_t\\): indicador mensual agregado ajustado por estacionalidad, en el mes \\(t\\).",
+      "en": "\\(E^{sa}_t\\): seasonally adjusted aggregate monthly indicator, in month \\(t\\)."
+     },
+     {
+      "es": "\\(y_{j,t}\\): serie mensual conciliada del componente \\(j\\), a precios de 2004.",
+      "en": "\\(y_{j,t}\\): reconciled monthly series of component \\(j\\), at 2004 prices."
+     },
+     {
+      "es": "\\(\\mathcal{S}(\\cdot)\\): operación de desestacionalizar una serie. En el método directo se aplicaría una sola vez, a la suma.",
+      "en": "\\(\\mathcal{S}(\\cdot)\\): the operation of seasonally adjusting a series. Under the direct method it would be applied just once, to the sum."
+     },
+     {
+      "es": "\\(\\sum_j\\): suma sobre los componentes, con el mismo nivel de desagregación que se usa para el PIB trimestral. La notación es «lectura propia».",
+      "en": "\\(\\sum_j\\): sum over components, at the same level of disaggregation used for quarterly GDP. The notation is «own reading»."
+     }
+    ]
+   ],
+   "p": [
+    "El ajuste estacional es indirecto: se desestacionaliza cada componente y después se agregan. El INDEC le atribuye tres ventajas frente a ajustar el total de una vez: satisface criterios deseables de suavidad, permite explicar los movimientos del agregado por los de sus partes y, al trimestralizarlo, difiere menos del PIB desestacionalizado.",
+    "Sobre la serie desestacionalizada se aplica un segundo suavizado para estimar la tendencia de largo plazo. Su función es ayudar a identificar posibles puntos de giro, es decir, cuándo la economía pasa de expansión a recesión o al revés."
+   ]
+  },
+  {
+   "t": "Cómo leer el dato: revisiones y límites",
+   "p": [
+    "Toda técnica de desagregación temporal produce revisiones. Cuando se agrega un trimestre, las mensualizaciones cambian aunque los datos trimestrales históricos no se hayan tocado, y el efecto se concentra en los extremos de la serie. Se ve en el ejemplo de Boot, Feibes y Lisman: si llega un tercer trimestre de 103, el sexto mes pasa de 107,3 a 106,3 sin que haya cambiado ningún dato anterior («lectura propia»). El último mes, el que todos miran, es el más frágil.",
+    "Lo que sigue es «lectura propia». Primero, los sectores medidos por empleo suponen productividad constante: si en una recesión las empresas retienen personal, el EMAE muestra menos caída que la real, y si producen más con la misma gente, no lo registra. Administración pública, enseñanza y salud suman 10,6% del PIB de 2004, y no son los únicos. Segundo, el servicio doméstico y otras actividades sin indicador siguen al resto por construcción, así que no aportan información independiente sobre el ciclo.",
+    "Tercero, la base 2004 envejece: cuanto más se alejan los precios relativos y la estructura productiva de los de ese año, menos representativas son las ponderaciones. Cuarto, el documento tiene descuidos menores, como participaciones pública y privada en salud que suman 100,6% (32,8% y 67,8%), y deja sin informar los métodos elegidos por sector. Aun así, hace explícito algo que se olvida al leer un titular: el dato mensual de actividad es una estimación con supuestos, no un recuento."
+   ]
+  }
+ ],
+ "claves": [
+  "El EMAE es un índice de Laspeyres con base 2004 que anticipa la evolución del PIB con 50 a 60 días de rezago; el PIB trimestral llega unos 30 días después, con más datos.",
+  "Se arma extrapolando el valor agregado de 2004 de cada sector con cantidades, valores deflactados, datos de otros sectores o empleo registrado.",
+  "La industria, el sector de mayor peso (18,9%), se estima con el EMI porque la Encuesta Industrial Mensual no llega a tiempo.",
+  "El empleo del SIPA se corrige porque las declaraciones tardías lo subestiman en los meses recientes.",
+  "La conciliación exige que el promedio de los tres meses iguale al dato trimestral: Boot-Feibes-Lisman sin indicador; Denton, Fernández o Chow-Lin con indicador.",
+  "Fernández agrega un coeficiente que convierte unidades y es un caso particular de Chow-Lin con perturbaciones integradas de orden 1.",
+  "El ajuste estacional es indirecto: se desestacionaliza cada componente y luego se agrega.",
+  "Cada trimestre nuevo revisa los meses ya publicados, sobre todo los últimos."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Por qué la variación trimestral del EMAE suele diferir de la del PIB?",
+    "en": "Why does the quarterly change in the EMAE usually differ from that of GDP?"
+   },
+   "op": {
+    "es": [
+     "Porque el EMAE se mide a precios corrientes",
+     "Porque usa información parcial, provisoria o indicadores alternativos, y el PIB se cierra unos 30 días después con más datos",
+     "Porque el EMAE excluye los servicios",
+     "Porque usan años base distintos"
+    ],
+    "en": [
+     "Because the EMAE is measured at current prices",
+     "Because it uses partial or provisional information or alternative indicators, and GDP closes about 30 days later with more data",
+     "Because the EMAE excludes services",
+     "Because they use different base years"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Ambos usan precios de 2004 y la misma arquitectura; lo que cambia es la información disponible al cierre.",
+    "en": "Both use 2004 prices and the same architecture; what changes is the information available at closing."
+   },
+   "id": "crec-ciclo-11-q1"
+  },
+  {
+   "q": {
+    "es": "¿Qué condición tienen que cumplir los datos mensuales conciliados?",
+    "en": "What condition must the reconciled monthly figures satisfy?"
+   },
+   "op": {
+    "es": [
+     "Que crezcan todos los meses",
+     "Que coincidan con el indicador mensual relacionado",
+     "Que no tengan estacionalidad",
+     "Que el promedio de los tres meses del trimestre iguale al dato trimestral publicado"
+    ],
+    "en": [
+     "That they grow every month",
+     "That they match the related monthly indicator",
+     "That they have no seasonality",
+     "That the average of the quarter's three months equals the published quarterly figure"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Es la restricción de consistencia temporal, común a todos los métodos de desagregación que usa el INDEC.",
+    "en": "It is the temporal-consistency constraint, common to all the disaggregation methods INDEC uses."
+   },
+   "id": "crec-ciclo-11-q2"
+  },
+  {
+   "q": {
+    "es": "No hay ningún indicador mensual para un sector. ¿Qué método corresponde?",
+    "en": "There is no monthly indicator for a sector. Which method applies?"
+   },
+   "op": {
+    "es": [
+     "Boot, Feibes y Lisman: la serie de mínima variabilidad que respeta los promedios trimestrales",
+     "Denton: conservar el perfil del indicador",
+     "Chow-Lin: regresión contra el indicador",
+     "Fernández: coeficiente de mínimos cuadrados"
+    ],
+    "en": [
+     "Boot, Feibes and Lisman: the minimum-variability series that respects quarterly averages",
+     "Denton: preserving the indicator's profile",
+     "Chow-Lin: regression on the indicator",
+     "Fernández: least-squares coefficient"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Los otros tres necesitan un indicador mensual relacionado; Boot, Feibes y Lisman solo usa la serie trimestral y un criterio de suavidad.",
+    "en": "The other three need a related monthly indicator; Boot, Feibes and Lisman only uses the quarterly series and a smoothness criterion."
+   },
+   "id": "crec-ciclo-11-q3"
+  },
+  {
+   "q": {
+    "es": "¿Qué resuelve el método de Fernández que el de Denton no resuelve bien?",
+    "en": "What does Fernández's method solve that Denton's does not handle well?"
+   },
+   "op": {
+    "es": [
+     "La estacionalidad de la serie",
+     "La falta de datos trimestrales",
+     "Que el indicador esté en unidades distintas de las de la serie trimestral",
+     "La demora de las declaraciones previsionales"
+    ],
+    "en": [
+     "The seasonality of the series",
+     "The lack of quarterly data",
+     "That the indicator is in units different from those of the quarterly series",
+     "The delay in social security filings"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Incorpora una relación lineal con un coeficiente estimado por mínimos cuadrados, que traduce el indicador a la escala de la serie.",
+    "en": "It includes a linear relation with a least-squares coefficient, which translates the indicator into the scale of the series."
+   },
+   "id": "crec-ciclo-11-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué relación hay entre Fernández y Chow-Lin?",
+    "en": "What is the relationship between Fernández and Chow-Lin?"
+   },
+   "op": {
+    "es": [
+     "Son métodos opuestos: uno usa indicador y el otro no",
+     "Fernández es un caso particular de Chow-Lin con perturbaciones integradas de orden 1",
+     "Chow-Lin es un caso particular de Boot, Feibes y Lisman",
+     "Fernández no impone la restricción trimestral"
+    ],
+    "en": [
+     "They are opposite methods: one uses an indicator and the other does not",
+     "Fernández is a special case of Chow-Lin with disturbances integrated of order 1",
+     "Chow-Lin is a special case of Boot, Feibes and Lisman",
+     "Fernández does not impose the quarterly constraint"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Los dos parten de una regresión lineal; difieren en el supuesto sobre los residuos, que en Fernández siguen un proceso integrado de orden 1.",
+    "en": "Both start from a linear regression; they differ in the assumption on residuals, which in Fernández follow a process integrated of order 1."
+   },
+   "id": "crec-ciclo-11-q5"
+  },
+  {
+   "q": {
+    "es": "¿Por qué se corrige el empleo del SIPA de los últimos meses?",
+    "en": "Why is SIPA employment for the latest months corrected?"
+   },
+   "op": {
+    "es": [
+     "Porque el SIPA no incluye empleo privado",
+     "Porque el empleo tiene estacionalidad",
+     "Porque los salarios se atrasan frente a la inflación",
+     "Porque las declaraciones se presentan con demora y el dato reciente subestima los puestos"
+    ],
+    "en": [
+     "Because SIPA does not include private employment",
+     "Because employment is seasonal",
+     "Because wages lag behind inflation",
+     "Because filings are submitted late and the recent figure underestimates jobs"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El número de puestos se corrige al alza durante más de un año; el INDEC estima ese margen de subestimación y lo aplica a los meses recientes.",
+    "en": "The number of jobs is revised upward for more than a year; INDEC estimates that under-reporting margin and applies it to recent months."
+   },
+   "id": "crec-ciclo-11-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué ventaja tiene desestacionalizar el EMAE por el método indirecto?",
+    "en": "What is an advantage of seasonally adjusting the EMAE with the indirect method?"
+   },
+   "op": {
+    "es": [
+     "Permite explicar los movimientos del agregado por los de sus componentes",
+     "Evita las revisiones",
+     "Hace innecesario conciliar con el PIB",
+     "Elimina el componente irregular"
+    ],
+    "en": [
+     "It makes it possible to explain movements in the aggregate by those of its components",
+     "It avoids revisions",
+     "It makes reconciliation with GDP unnecessary",
+     "It removes the irregular component"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Como el total ajustado es la suma de componentes ajustados, cada movimiento se puede atribuir; además, trimestralizado difiere menos del PIB desestacionalizado.",
+    "en": "Since the adjusted total is the sum of adjusted components, each movement can be attributed; also, when converted to quarters it differs less from seasonally adjusted GDP."
+   },
+   "id": "crec-ciclo-11-q7"
+  },
+  {
+   "q": {
+    "es": "Se publica un trimestre nuevo y los trimestres anteriores no cambian. ¿Qué pasa con los meses ya publicados?",
+    "en": "A new quarter is published and earlier quarters do not change. What happens to the months already published?"
+   },
+   "op": {
+    "es": [
+     "Quedan fijos, porque sus trimestres no cambiaron",
+     "Cambian todos en la misma proporción",
+     "Se revisan, sobre todo los del extremo de la serie",
+     "Solo cambia la serie desestacionalizada"
+    ],
+    "en": [
+     "They stay fixed, because their quarters did not change",
+     "They all change in the same proportion",
+     "They are revised, especially those at the end of the series",
+     "Only the seasonally adjusted series changes"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Las revisiones son comunes a todas las técnicas de desagregación temporal y su magnitud se concentra en los extremos.",
+    "en": "Revisions are common to all temporal disaggregation techniques and their size is concentrated at the ends."
+   },
+   "id": "crec-ciclo-11-q8"
+  }
+ ],
+ "palabras": 1717,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué mide un estimador mensual de actividad y en qué se diferencia del PIB?",
+    "en": "What does a monthly activity estimator measure, and how does it differ from GDP?"
+   },
+   "a": {
+    "es": "Es un índice Laspeyres que anticipa la evolución del PIB a precios constantes con información parcial y provisoria; el PIB trimestral se cierra después, con más datos. INDEC (2016), metodología del EMAE.",
+    "en": "It is a Laspeyres index that anticipates GDP at constant prices with partial, provisional information; quarterly GDP closes later, with more data. INDEC (2016), EMAE methodology."
+   },
+   "id": "crec-ciclo-11-t1"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se convierte una serie trimestral en mensual si no hay ningún indicador relacionado?",
+    "en": "How is a quarterly series converted into a monthly one when there is no related indicator?"
+   },
+   "a": {
+    "es": "Se elige la serie que menos varía mes a mes entre las que respetan los promedios trimestrales: método de Boot, Feibes y Lisman (1967), según INDEC (2016).",
+    "en": "By choosing the series with the least month-to-month variation among those that respect the quarterly averages: the method of Boot, Feibes and Lisman (1967), as described by INDEC (2016)."
+   },
+   "id": "crec-ciclo-11-t2"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Qué minimiza el método de Denton al conciliar una serie mensual con una trimestral?",
+    "en": "What does Denton's method minimise when reconciling a monthly series with a quarterly one?"
+   },
+   "a": {
+    "es": "Los cambios mensuales, al cuadrado, de la diferencia entre la serie buscada y el indicador, con lo que conserva el perfil del indicador. Denton (1971), en INDEC (2016).",
+    "en": "The squared monthly changes in the gap between the series sought and the indicator, so it preserves the indicator's profile. Denton (1971), in INDEC (2016)."
+   },
+   "id": "crec-ciclo-11-t3"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Qué supuesto distingue a Fernández dentro de la familia de Chow-Lin?",
+    "en": "Which assumption sets Fernández apart within the Chow-Lin family?"
+   },
+   "a": {
+    "es": "Que las perturbaciones de la regresión entre la serie y el indicador son integradas de orden 1; con otro supuesto, como ruido blanco, se obtiene otro caso de Chow-Lin. INDEC (2016).",
+    "en": "That the disturbances of the regression between the series and the indicator are integrated of order 1; another assumption, such as white noise, gives another case of Chow-Lin. INDEC (2016)."
+   },
+   "id": "crec-ciclo-11-t4"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué el empleo registrado de los últimos meses parece caer aunque no caiga?",
+    "en": "Why does registered employment in the latest months appear to fall even when it does not?"
+   },
+   "a": {
+    "es": "Porque las declaraciones previsionales se presentan con demora y el dato se completa durante más de un año. INDEC (2016) estima ese margen y corrige los meses recientes.",
+    "en": "Because social security filings arrive late and the figure is completed over more than a year. INDEC (2016) estimates that margin and corrects recent months."
+   },
+   "id": "crec-ciclo-11-t5"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué diferencia hay entre desestacionalizar un agregado por el método directo y por el indirecto?",
+    "en": "What is the difference between seasonally adjusting an aggregate directly and indirectly?"
+   },
+   "a": {
+    "es": "El directo ajusta el total; el indirecto ajusta cada componente y suma, lo que permite explicar el agregado por sus partes. El EMAE usa el indirecto. INDEC (2016).",
+    "en": "The direct method adjusts the total; the indirect one adjusts each component and adds up, which makes it possible to explain the aggregate by its parts. The EMAE uses the indirect one. INDEC (2016)."
+   },
+   "id": "crec-ciclo-11-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué problema tiene medir la producción de un sector con su empleo?",
+    "en": "What is the problem with measuring a sector's output by its employment?"
+   },
+   "a": {
+    "es": "Supone productividad constante: si las empresas retienen personal en una recesión, se subestima la caída. Es «lectura propia» sobre el uso del SIPA en la metodología del EMAE, INDEC (2016).",
+    "en": "It assumes constant productivity: if firms hoard labour in a recession, the fall is underestimated. This is «own reading» on the use of SIPA in the EMAE methodology, INDEC (2016)."
+   },
+   "id": "crec-ciclo-11-t7"
+  }
+ ]
+}
