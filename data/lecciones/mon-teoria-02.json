@@ -1,0 +1,554 @@
+{
+ "id": "mon-teoria-02",
+ "cat": "mon-teoria",
+ "orden": 1,
+ "minutos": 15,
+ "titulo": "Elección de activos: rendimiento, riesgo y por qué la liquidez es tan difícil de medir",
+ "bajada": "El capítulo 2 de Economía monetaria de Arnaudo: qué compone el rendimiento de un activo, cómo se elige una cartera cuando hay riesgo, un ejercicio con 20 acciones de la Bolsa de Buenos Aires en 1985 y una crítica a M1, M2 y demás medidas de liquidez.",
+ "fuentes": [
+  1222
+ ],
+ "cita": "Aldo A. Arnaudo, Economía monetaria, 2.ª ed. revisada y actualizada (CEMLA, México, 1988), cap. II: «Elección de activos»",
+ "intro": "Después de mostrar en el capítulo 1 quién crea los activos financieros, Arnaudo pasa a quién quiere tenerlos y por qué. Un activo se parece a un bien en que da utilidad, a través de su rendimiento, pero casi siempre trae además algo desagradable: riesgo. Toda la teoría de la elección de activos está en esa dicotomía. El capítulo arma el cuadro de quién posee qué, descompone rendimiento y riesgo, plantea la elección de cartera por media y varianza y la aplica a acciones argentinas de 1985. Al final se pregunta si se puede resumir todo en una sola variable, la liquidez, y su respuesta es escéptica: el concepto es impreciso y ningún agregado reemplaza el análisis de cada activo con su volumen y su rendimiento.",
+ "secciones": [
+  {
+   "t": "Quién tiene qué: riqueza nacional y riqueza privada",
+   "eq": [
+    "\\begin{gathered} \\text{capital nacional} = V + K \\\\ \\text{capital privado} = V + K + T \\end{gathered}",
+    "{}^{A}T = E - V - R"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(V\\): oro y divisas de la autoridad monetaria.",
+      "en": "\\(V\\): gold and foreign exchange held by the monetary authority."
+     },
+     {
+      "es": "\\(K\\): capital físico de las empresas (bienes durables de producción).",
+      "en": "\\(K\\): firms' physical capital (durable production goods)."
+     },
+     {
+      "es": "\\(T\\): títulos de la deuda pública en circulación, todos a precios corrientes.",
+      "en": "\\(T\\): outstanding government securities; all at current prices."
+     }
+    ],
+    [
+     {
+      "es": "\\({}^{A}T\\): títulos públicos en poder de la autoridad monetaria (el superíndice \\(A\\) indica ese sector).",
+      "en": "\\({}^{A}T\\): government securities held by the monetary authority (superscript \\(A\\) denotes that sector)."
+     },
+     {
+      "es": "\\(E\\): moneda emitida; \\(V\\): oro y divisas; \\(R\\): redescuento, los préstamos del banco central a los bancos.",
+      "en": "\\(E\\): currency issued; \\(V\\): gold and foreign exchange; \\(R\\): rediscount, the central bank's loans to banks."
+     },
+     {
+      "es": "La igualdad es el balance del banco central: la emisión que no respaldan divisas ni redescuentos financió al gobierno.",
+      "en": "The equality is the central bank's balance sheet: issuance not backed by foreign exchange or rediscounts financed the government."
+     }
+    ]
+   ],
+   "p": [
+    "Siguiendo a Tobin (1969), Arnaudo ordena los activos en una tabla: cada fila es un activo y cada columna un sector, con signo positivo si lo posee y negativo si lo debe. Cada activo financiero suma cero, porque lo que uno tiene otro lo debe. Al consolidar toda la economía solo quedan los activos reales: capital físico, oro y divisas. Manejar deudas no agrega recursos productivos.",
+    "Vista desde los particulares la cuenta cambia (primera ecuación). Si las familias consideran riqueza los títulos públicos, el capital privado supera al nacional en el monto de la deuda del Estado, incluida la parte que compró el banco central con emisión (segunda ecuación). Un individuo perfectamente racional descontaría los impuestos futuros con que se pagará esa deuda, y entonces los títulos no serían riqueza neta. Arnaudo cree que en la práctica no lo hace: pesan el horizonte limitado, la falta de impuestos con ese destino específico y que quienes tienen los títulos no son los mismos que pagan.",
+    "Los intermediarios, en cambio, tienen activos netos nulos. De ahí salen dos conclusiones: no crean riqueza neta propia, y sus operaciones descansan en los activos reales del sector privado, los títulos públicos y la moneda. Los dos últimos los puede variar el Estado: son los instrumentos de la política fiscal y la monetaria."
+   ]
+  },
+  {
+   "t": "De qué está hecho un rendimiento",
+   "eq": [
+    "\\text{dinero: } -\\dot p",
+    "\\text{acciones: } r' - \\dot r - c_A",
+    "\\text{títulos: } i'_T - \\dot i_T - \\dot p - c_T",
+    "i_P = i'_P - c_P - (1 + i'_P)\\,\\frac{n}{100}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\dot p\\): tasa de cambio del nivel general de precios (inflación). El dinero no paga interés, así que su rendimiento es la inflación con signo negativo.",
+      "en": "\\(\\dot p\\): rate of change of the general price level (inflation). Money pays no interest, so its return is minus inflation."
+     }
+    ],
+    [
+     {
+      "es": "\\(r'\\): rendimiento nominal de la acción; \\(r\\): su rendimiento de mercado.",
+      "en": "\\(r'\\): the share's nominal return; \\(r\\): its market return."
+     },
+     {
+      "es": "\\(\\dot r\\): variación proporcional del rendimiento de mercado; si sube, la cotización cae y hay pérdida de capital.",
+      "en": "\\(\\dot r\\): proportional change in the market return; if it rises, the price falls and there is a capital loss."
+     },
+     {
+      "es": "\\(c_A\\): costo de transacción por unidad. No aparece la inflación porque se supone que el precio de las acciones acompaña al de los bienes. Se supone también que no hay insolvencia.",
+      "en": "\\(c_A\\): transaction cost per unit. Inflation does not appear because share prices are assumed to move with goods prices. No insolvency is assumed either."
+     }
+    ],
+    [
+     {
+      "es": "\\(i'_T\\): tasa de interés nominal del título, la pactada en la emisión; \\(i_T\\): tasa de mercado.",
+      "en": "\\(i'_T\\): the security's nominal interest rate, set at issue; \\(i_T\\): market rate."
+     },
+     {
+      "es": "\\(\\dot i_T\\): variación proporcional de la tasa de mercado; con signo negativo es la ganancia de capital.",
+      "en": "\\(\\dot i_T\\): proportional change in the market rate; with a negative sign it is the capital gain."
+     },
+     {
+      "es": "\\(\\dot p\\): inflación; \\(c_T\\): costo de transacción de los títulos.",
+      "en": "\\(\\dot p\\): inflation; \\(c_T\\): transaction cost of securities."
+     }
+    ],
+    [
+     {
+      "es": "\\(i_P\\): rendimiento esperado de un préstamo bancario por unidad prestada, con precios estables.",
+      "en": "\\(i_P\\): expected return on a bank loan per unit lent, with stable prices."
+     },
+     {
+      "es": "\\(i'_P\\): tasa nominal que cobra el banco; \\(c_P\\): costo de transacción.",
+      "en": "\\(i'_P\\): nominal rate charged by the bank; \\(c_P\\): transaction cost."
+     },
+     {
+      "es": "\\(n\\): porcentaje de clientes que resultan insolventes; en ese caso se pierden el capital y los intereses, \\(1 + i'_P\\).",
+      "en": "\\(n\\): percentage of customers who turn out insolvent; in that case principal and interest, \\(1 + i'_P\\), are lost."
+     }
+    ]
+   ],
+   "p": [
+    "Cinco cosas mueven el rendimiento: el interés nominal, las ganancias o pérdidas de capital, el cambio en el valor real, la insolvencia del deudor y los costos de transacción. Cada activo combina solo algunas. El dinero no paga interés ni tiene costos, pero pierde con la inflación (primera ecuación). Las acciones suman ganancias de capital y se supone que quedan protegidas de los precios (segunda). Los títulos cargan con todo menos la insolvencia (tercera).",
+    "El precio de un título es el cociente entre su tasa nominal y la de mercado. Por eso, cuando la tasa de mercado sube, el tenedor pierde capital. Los préstamos no tienen ese problema porque no cotizan, pero sí el de la incobrabilidad: el banco descuenta de la tasa los costos y la pérdida esperada (cuarta ecuación).",
+    "El riesgo tiene cuatro fuentes: la facilidad de venta, la insolvencia, las fluctuaciones de mercado y los cambios en el valor real. La primera es distinta de las otras: no nace de no saber cuánto rendirá el activo, sino de que solo el dinero se cambia al instante por cualquier cosa. Las demás tienen sentido solo hacia el futuro; hacia el pasado, lo incierto ya ocurrió o no ocurrió."
+   ]
+  },
+  {
+   "t": "Medir el riesgo: cinco carteras de préstamos con el mismo rendimiento",
+   "p": [
+    "Si el riesgo fuera objetivamente medible, funcionaría como un seguro: su costo se cargaría a la tasa y los rendimientos netos se igualarían. El caso que interesa es el otro, donde cada uno forma una apreciación subjetiva. Arnaudo adopta la varianza del rendimiento como medida, y aclara que nadie piensa así en la práctica: es un elemento teórico útil.",
+    "Una nota al pie lo ilustra con cinco carteras de 1000 préstamos con tasas nominales de entre 11% y 15% y distinta morosidad. Todas rinden en promedio 10%, pero su riesgo es muy distinto. La cartera A cobra 15% y pierde por completo 43 préstamos; la D cobra 12% y recupera el 75% de los 54 que fallan. El autor informa varianzas de 645,3 y 170,0. A igual rendimiento, dice, siempre se prefiere el menor riesgo.",
+    "Lectura propia: rehaciendo la cuenta, esas cifras no son varianzas sino promedios de los rendimientos al cuadrado, sin restar el cuadrado de la media. La varianza de A es 544,2 y la de D, 69,9. Como la media es la misma en las cinco, la corrección es de unos 100 puntos para todas y el ordenamiento no cambia, pero la distancia relativa entre carteras es bastante mayor que la que muestra el libro."
+   ]
+  },
+  {
+   "t": "La cartera óptima: de «todo al que más rinde» a la diversificación",
+   "eq": [
+    "\\begin{gathered} B = \\sum_j i_j A_j \\\\ \\sigma^2 = \\sum_j \\sum_k A_j A_k\\, \\sigma_{i_j} \\sigma_{i_k}\\, r_{i_j i_k} \\end{gathered}",
+    "\\begin{gathered} \\min_{A_j}\\; \\sigma^2 \\quad \\text{sujeto a} \\\\ \\sum_j A_j = \\bar A, \\quad \\sum_j i_j A_j = B_n \\end{gathered}",
+    "\\frac{T^{*}}{\\bar A} = \\frac{i_T}{2\\sigma_{i_T}^2} \\left( - \\frac{\\partial U / \\partial B_u}{\\partial U / \\partial \\sigma_u^2} \\right)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(B\\): ingreso esperado de la cartera; \\(\\sigma^2\\): su varianza, la medida del riesgo.",
+      "en": "\\(B\\): expected income of the portfolio; \\(\\sigma^2\\): its variance, the measure of risk."
+     },
+     {
+      "es": "\\(A_j, A_k\\): monto colocado en los activos \\(j\\) y \\(k\\); \\(i_j\\): rendimiento esperado por unidad del activo \\(j\\).",
+      "en": "\\(A_j, A_k\\): amount placed in assets \\(j\\) and \\(k\\); \\(i_j\\): expected return per unit of asset \\(j\\)."
+     },
+     {
+      "es": "\\(\\sigma_{i_j}, \\sigma_{i_k}\\): desvíos estándar de esos rendimientos; \\(r_{i_j i_k}\\): correlación entre ambos, de -1 a 1.",
+      "en": "\\(\\sigma_{i_j}, \\sigma_{i_k}\\): standard deviations of those returns; \\(r_{i_j i_k}\\): correlation between them, from -1 to 1."
+     },
+     {
+      "es": "\\(\\sum_j \\sum_k\\): suma sobre todos los pares de activos, incluido cada uno consigo mismo.",
+      "en": "\\(\\sum_j \\sum_k\\): sum over all pairs of assets, including each one with itself."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\min_{A_j}\\): elegir los montos que hacen mínima la varianza \\(\\sigma^2\\) de la ecuación anterior.",
+      "en": "\\(\\min_{A_j}\\): choose the amounts that minimize the variance \\(\\sigma^2\\) of the previous equation."
+     },
+     {
+      "es": "\\(\\bar A\\): capital total disponible, fijo; \\(B_n\\): nivel de ingreso esperado que se quiere alcanzar.",
+      "en": "\\(\\bar A\\): total available capital, fixed; \\(B_n\\): target level of expected income."
+     },
+     {
+      "es": "\\(A_j, i_j\\): monto y rendimiento esperado de cada activo, como arriba.",
+      "en": "\\(A_j, i_j\\): amount and expected return of each asset, as above."
+     }
+    ],
+    [
+     {
+      "es": "\\(T^{*}\\): monto óptimo en títulos cuando la única alternativa es el dinero; \\(\\bar A\\): capital total. El cociente es la proporción en títulos.",
+      "en": "\\(T^{*}\\): optimal amount in securities when money is the only alternative; \\(\\bar A\\): total capital. The ratio is the share in securities."
+     },
+     {
+      "es": "\\(i_T\\) y \\(\\sigma_{i_T}^2\\): rendimiento esperado y varianza de los títulos.",
+      "en": "\\(i_T\\) and \\(\\sigma_{i_T}^2\\): expected return and variance of securities."
+     },
+     {
+      "es": "\\(U\\): utilidad; \\(B_u\\) y \\(\\sigma_u^2\\): rendimiento y varianza por unidad de capital (la \\(u\\) indica «unitario»).",
+      "en": "\\(U\\): utility; \\(B_u\\) and \\(\\sigma_u^2\\): return and variance per unit of capital (\\(u\\) means 'per unit')."
+     },
+     {
+      "es": "\\(\\partial\\): derivada parcial. El paréntesis es la tasa marginal de sustitución: cuánta varianza se acepta por más rendimiento. Es positivo porque el riesgo reduce la utilidad.",
+      "en": "\\(\\partial\\): partial derivative. The bracket is the marginal rate of substitution: how much variance is accepted for more return. It is positive because risk lowers utility."
+     }
+    ]
+   ],
+   "p": [
+    "Con previsión perfecta la respuesta es trivial: poner todo en el activo que más rinde. Arnaudo marca lo irreal del resultado. Nadie tendría dinero, dominado por cualquier activo de rendimiento positivo; habría un solo tipo de activo y no se podría explicar por qué la gente diversifica.",
+    "Con riesgo, la utilidad sube con el ingreso esperado y baja con la varianza, al menos para quienes evitan el riesgo. La primera ecuación muestra lo importante: el riesgo de la cartera depende de las correlaciones, no solo del riesgo de cada activo. El problema se resuelve en dos pasos. Primero se busca, para cada ingreso esperado, la combinación de menor varianza (segunda ecuación), lo que da la curva de oportunidades eficientes. Después se elige el punto donde esa curva es tangente a la curva de indiferencia más alta.",
+    "Una regulación que limita el riesgo, como los topes del banco central al crédito por cliente, corta la curva por arriba. Si el banco quería estar por encima del tope, termina en un punto menos deseable para él.",
+    "El caso de dos activos, dinero sin riesgo y títulos, da una regla cuando importan el rendimiento y el riesgo por unidad de capital (tercera ecuación). La proporción en títulos sube con su rendimiento y baja con su varianza, y no depende del tamaño del capital. Lectura propia: es el resultado que explica por qué se tiene dinero aunque rinda menos, y vale con precios estables, como supone el autor; con inflación, el dinero también tiene riesgo."
+   ]
+  },
+  {
+   "t": "La aplicación: 20 acciones en la Bolsa de Buenos Aires, 1985",
+   "p": [
+    "Arnaudo toma el rendimiento mensual (la diferencia de cotización entre comienzo y fin de mes) de veinte sociedades que cotizaron en 1985. Primero descarta las dominadas, las que tienen menos rendimiento y más varianza que otra. Quedan seis, que el cuadro identifica con las primeras letras del nombre. La de menor riesgo, FI, rinde 6,1% con una varianza de 1.374,2; la de mayor rendimiento, MO, 26,8% con 7.814,6.",
+    "Con las correlaciones calcula la cartera de mínimo riesgo para cada rendimiento. Para obtener 7% alcanza con dos acciones (86,2% de FI y 13,8% de LE); entre 10% y 20% entran las seis; para 26% quedan tres, casi todo en AC y MO. La varianza informada es mínima cerca del 8%, con 1.108,9, y sube hasta 5.044,1. Diversificar sirvió, pero menos de lo ideal: no hubo ninguna correlación negativa. Las seis van de 0,620 a 0,959, algo que el autor atribuye a un mercado incipiente donde todo se mueve junto.",
+    "Lectura propia: al rehacer el cálculo con los datos del cuadro aparece un problema. Las varianzas informadas coinciden con contar una sola vez cada par de acciones, cuando el doble sumatorio las cuenta dos veces. Con la fórmula completa, la cartera de 8% tiene una varianza de unos 1.335 y no de 1.108,9, y la de 20%, de unos 4.207 y no de 2.591,0. El beneficio de diversificar existe, pero es mucho menor que el publicado, y las proporciones óptimas también serían otras.",
+    "Lectura propia: hay además dos detalles. El texto menciona entre las seleccionadas a TE y SI, pero el cuadro usa ES y DA, probablemente una errata. Y son rendimientos nominales de un solo año, con a lo sumo doce observaciones por acción: buena ilustración del método, evidencia débil sobre el mercado."
+   ]
+  },
+  {
+   "t": "¿Se puede medir la liquidez?",
+   "eq": [
+    "\\begin{gathered} M_0 = E \\\\ M_1 = {}^{F}E + {}^{E}E + {}^{F}D_V + {}^{E}D_V \\end{gathered}",
+    "\\begin{gathered} M_2 = M_1 + D_P \\\\ M_3 = M_2 + D_F \\\\ M_4 = M_3 + {}^{F}T \\end{gathered}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(M_0\\): base monetaria, igual a toda la moneda emitida, \\(E\\).",
+      "en": "\\(M_0\\): monetary base, equal to all currency issued, \\(E\\)."
+     },
+     {
+      "es": "\\(M_1\\): dinero, la moneda y los depósitos a la vista (\\(D_V\\)) del público.",
+      "en": "\\(M_1\\): money, the public's currency and demand deposits (\\(D_V\\))."
+     },
+     {
+      "es": "Superíndices \\(F\\) y \\(E\\) a la izquierda: en poder de familias y de empresas. Ojo: \\(E\\) como superíndice es «empresas» y como letra principal es «moneda emitida».",
+      "en": "Left superscripts \\(F\\) and \\(E\\): held by households and by firms. Note: \\(E\\) as a superscript means 'firms' and as a main letter 'currency issued'."
+     }
+    ],
+    [
+     {
+      "es": "\\(M_2\\): dinero más depósitos a plazo en bancos (\\(D_P\\)).",
+      "en": "\\(M_2\\): money plus time deposits in banks (\\(D_P\\))."
+     },
+     {
+      "es": "\\(M_3\\): agrega los depósitos en entidades financieras no bancarias (\\(D_F\\)).",
+      "en": "\\(M_3\\): adds deposits in non-bank financial institutions (\\(D_F\\))."
+     },
+     {
+      "es": "\\(M_4\\): agrega los títulos públicos en poder de las familias (\\({}^{F}T\\)). \\(M_1\\): como arriba.",
+      "en": "\\(M_4\\): adds government securities held by households (\\({}^{F}T\\)). \\(M_1\\): as above."
+     }
+    ]
+   ],
+   "p": [
+    "Sería cómodo resumir todos los activos en una sola variable. La pregunta de Arnaudo es si el dinero es el activo líquido o apenas el más líquido. Si es lo primero, la liquidez es la cantidad de dinero sobre el producto. Pero eso supone que nada lo sustituye. Los agregados más amplios (ecuaciones de arriba) no resuelven el problema: suman con igual peso cosas distintas y no dicen qué pasa cuando un componente sube y otro baja, que es el caso interesante.",
+    "Si es lo segundo, la liquidez es un atributo de grado. Una medida es el poder de realización: qué parte del valor al vencimiento se obtendría vendiendo hoy. Para el dinero es siempre uno. Permite comparar activos, pero no sumarlos, y deja afuera el rendimiento, la insolvencia y los cambios de valor.",
+    "Newlyn propone una medida agregada: comparar en el tiempo los vencimientos de los activos con las necesidades de efectivo de quienes los tienen. Cuanto mayor es la brecha, mayores las tasas de interés que piden. Una consecuencia es que la liquidez no depende solo del dinero: si el gobierno canjea títulos largos por otros más cortos, la liquidez sube y las tasas bajan sin emitir. El límite es que crear a la vez activos y pasivos no puede aumentar la liquidez indefinidamente, porque ambas curvas se mueven juntas.",
+    "De ahí su lectura de Keynes: que la tasa de interés sea el precio de desprenderse de liquidez vale bien en un mundo de dos activos. Con muchos activos sustitutos, cambiar la cantidad de dinero mueve mucho menos las tasas, en línea con el informe Radcliffe, que el autor cita. Su conclusión es de método: no hay un número que resuma la liquidez, y hay que seguir los volúmenes y rendimientos de cada activo dentro de un marco conjunto. Lectura propia: es la misma cautela que hoy cabe ante cualquier agregado monetario usado como termómetro único."
+   ]
+  }
+ ],
+ "claves": [
+  "Los activos financieros se cancelan al consolidar: la riqueza nacional es capital físico más reservas; la privada suma la deuda pública si la gente no descuenta impuestos futuros.",
+  "El rendimiento combina interés nominal, ganancia de capital, valor real, insolvencia y costos de transacción.",
+  "Cuando sube la tasa de mercado, quien tiene títulos pierde capital; quien tiene dinero pierde con la inflación.",
+  "Con certeza se pone todo en el activo que más rinde; el riesgo es lo que explica la diversificación y la tenencia de dinero.",
+  "El riesgo de una cartera depende de las correlaciones entre activos, no solo del riesgo de cada uno.",
+  "Entre dinero y títulos, la proporción óptima en títulos sube con su rendimiento, baja con su varianza y no depende del capital total.",
+  "En la Bolsa de Buenos Aires de 1985 las seis acciones elegidas tuvieron correlaciones de 0,620 a 0,959: poco margen para diversificar.",
+  "La liquidez no se deja resumir en un agregado: M1, M2 y siguientes suman con igual peso activos distintos."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Por qué la riqueza privada puede superar a la nacional según Arnaudo?",
+    "en": "Why can private wealth exceed national wealth according to Arnaudo?"
+   },
+   "op": {
+    "es": [
+     "Porque los bancos crean riqueza neta",
+     "Porque el capital físico se deprecia",
+     "Porque los particulares consideran riqueza los títulos públicos sin descontar los impuestos futuros",
+     "Porque el oro pertenece a las familias"
+    ],
+    "en": [
+     "Because banks create net wealth",
+     "Because physical capital depreciates",
+     "Because private agents count government securities as wealth without discounting future taxes",
+     "Because gold belongs to households"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Con agentes totalmente racionales la deuda pública no sería riqueza neta; el autor cree que en la práctica sí la perciben así.",
+    "en": "With fully rational agents public debt would not be net wealth; the author thinks in practice people do perceive it so."
+   },
+   "id": "mon-teoria-02-q1"
+  },
+  {
+   "q": {
+    "es": "Sube la tasa de interés de mercado. ¿Qué le pasa a quien tiene un título con tasa nominal fija?",
+    "en": "The market interest rate rises. What happens to the holder of a security with a fixed nominal rate?"
+   },
+   "op": {
+    "es": [
+     "Sufre una pérdida de capital",
+     "Obtiene una ganancia de capital",
+     "Nada, porque la tasa es fija",
+     "Recibe un interés mayor"
+    ],
+    "en": [
+     "Suffers a capital loss",
+     "Makes a capital gain",
+     "Nothing, because the rate is fixed",
+     "Receives higher interest"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El precio es el cociente entre la tasa nominal y la de mercado: si sube el denominador, baja el precio.",
+    "en": "The price is the ratio of the nominal to the market rate: if the denominator rises, the price falls."
+   },
+   "id": "mon-teoria-02-q2"
+  },
+  {
+   "q": {
+    "es": "Con rendimientos ciertos y conocidos, ¿qué cartera es óptima y qué problema tiene ese resultado?",
+    "en": "With certain, known returns, which portfolio is optimal and what is wrong with that result?"
+   },
+   "op": {
+    "es": [
+     "Repartir por partes iguales; no maximiza la utilidad",
+     "Tener solo dinero; no rinde nada",
+     "Imitar al mercado; exige demasiada información",
+     "Todo en el activo de mayor rendimiento; no explica por qué se tiene dinero ni por qué se diversifica"
+    ],
+    "en": [
+     "Split equally; it does not maximize utility",
+     "Hold only money; it yields nothing",
+     "Copy the market; it requires too much information",
+     "Everything in the highest-return asset; it cannot explain money holding or diversification"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La incorporación del riesgo es lo que vuelve razonable tener varios activos a la vez.",
+    "en": "Adding risk is what makes holding several assets at once reasonable."
+   },
+   "id": "mon-teoria-02-q3"
+  },
+  {
+   "q": {
+    "es": "Dos acciones tienen el mismo rendimiento y la misma varianza. ¿Cuándo conviene combinarlas?",
+    "en": "Two shares have the same return and the same variance. When does it pay to combine them?"
+   },
+   "op": {
+    "es": [
+     "Nunca, porque el promedio es igual",
+     "Cuando su correlación es menor que uno: la cartera tiene menos varianza",
+     "Solo si la correlación es exactamente uno",
+     "Solo si una de ellas no tiene riesgo"
+    ],
+    "en": [
+     "Never, because the average is the same",
+     "When their correlation is below one: the portfolio has less variance",
+     "Only if the correlation is exactly one",
+     "Only if one of them is riskless"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "La varianza de la cartera incluye las correlaciones de cada par; cuanto más bajas, mayor la ganancia de diversificar.",
+    "en": "Portfolio variance includes each pair's correlations; the lower they are, the greater the gain from diversifying."
+   },
+   "id": "mon-teoria-02-q4"
+  },
+  {
+   "q": {
+    "es": "En el modelo de dinero y títulos con rendimiento y riesgo unitarios, ¿qué pasa con la proporción en títulos si se duplica el capital?",
+    "en": "In the money-and-securities model with unit return and risk, what happens to the share in securities if capital doubles?"
+   },
+   "op": {
+    "es": [
+     "Se duplica",
+     "Se reduce a la mitad",
+     "No cambia",
+     "Pasa a ser cero"
+    ],
+    "en": [
+     "It doubles",
+     "It halves",
+     "It does not change",
+     "It becomes zero"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La proporción depende del rendimiento, la varianza y las preferencias, no del monto total. Sí cambia el monto en títulos.",
+    "en": "The share depends on return, variance and preferences, not on the total amount. The amount in securities does change."
+   },
+   "id": "mon-teoria-02-q5"
+  },
+  {
+   "q": {
+    "es": "¿Qué encontró Arnaudo en las correlaciones de las seis acciones seleccionadas de 1985?",
+    "en": "What did Arnaudo find in the correlations of the six selected 1985 shares?"
+   },
+   "op": {
+    "es": [
+     "Todas positivas, lo que limita la diversificación",
+     "Todas negativas",
+     "Cercanas a cero",
+     "Positivas y negativas en partes iguales"
+    ],
+    "en": [
+     "All positive, which limits diversification",
+     "All negative",
+     "Close to zero",
+     "Half positive and half negative"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Van de 0,620 a 0,959; el autor lo considera propio de mercados incipientes.",
+    "en": "They range from 0.620 to 0.959; the author sees it as typical of incipient markets."
+   },
+   "id": "mon-teoria-02-q6"
+  },
+  {
+   "q": {
+    "es": "¿Cuál es la objeción principal a medir la liquidez con agregados como M2 o M3?",
+    "en": "What is the main objection to measuring liquidity with aggregates such as M2 or M3?"
+   },
+   "op": {
+    "es": [
+     "Que no hay datos para calcularlos",
+     "Que excluyen los depósitos a la vista",
+     "Que siempre crecen al mismo ritmo",
+     "Que suman activos distintos sin un índice de comparación y no dicen nada cuando sus partes se mueven en sentido opuesto"
+    ],
+    "en": [
+     "That there are no data to compute them",
+     "That they exclude demand deposits",
+     "That they always grow at the same rate",
+     "That they add up different assets without a comparison index and say nothing when their parts move in opposite directions"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El autor sostiene que ese tipo de agregación no está teóricamente muy bien fundado y tiene aplicación limitada.",
+    "en": "The author argues that this kind of aggregation is not theoretically well founded and has limited application."
+   },
+   "id": "mon-teoria-02-q7"
+  },
+  {
+   "q": {
+    "es": "En el enfoque de Newlyn, ¿qué efecto tiene canjear títulos públicos largos por otros de vencimiento más corto?",
+    "en": "In Newlyn's approach, what is the effect of swapping long government securities for shorter ones?"
+   },
+   "op": {
+    "es": [
+     "Ninguno, porque no hay emisión",
+     "Aumenta la liquidez y bajan las tasas de interés",
+     "Reduce la liquidez y suben las tasas",
+     "Aumenta la cantidad de dinero"
+    ],
+    "en": [
+     "None, because no money is issued",
+     "It raises liquidity and lowers interest rates",
+     "It reduces liquidity and raises rates",
+     "It increases the money supply"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Sube la curva de vencimientos y se acerca a las necesidades de efectivo, sin que cambie la cantidad de dinero.",
+    "en": "The maturity curve shifts up, closer to cash needs, with no change in the quantity of money."
+   },
+   "id": "mon-teoria-02-q8"
+  }
+ ],
+ "palabras": 1612,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Los títulos públicos son riqueza neta para el sector privado?",
+    "en": "Are government securities net wealth for the private sector?"
+   },
+   "a": {
+    "es": "En rigor no, si la gente descuenta los impuestos futuros que pagarán la deuda. Arnaudo (1988, cap. II) cree que en la práctica sí los cuenta como riqueza, por horizontes cortos y porque quienes los tienen no son los mismos que tributan.",
+    "en": "Strictly no, if people discount the future taxes that will repay the debt. Arnaudo (1988, ch. II) believes that in practice they do count them as wealth, because of short horizons and because holders are not the same people as taxpayers."
+   },
+   "id": "mon-teoria-02-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Qué determina el rendimiento real de un bono?",
+    "en": "What determines a bond's real return?"
+   },
+   "a": {
+    "es": "La tasa nominal pactada, menos la suba proporcional de la tasa de mercado (que es pérdida de capital), menos la inflación y los costos de transacción. Es la descomposición de Arnaudo (1988, cap. II).",
+    "en": "The agreed nominal rate, minus the proportional rise in the market rate (a capital loss), minus inflation and transaction costs. This is Arnaudo's (1988, ch. II) decomposition."
+   },
+   "id": "mon-teoria-02-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué diversificar reduce el riesgo de una cartera?",
+    "en": "Why does diversifying reduce a portfolio's risk?"
+   },
+   "a": {
+    "es": "Porque la varianza total depende de cómo se mueven juntos los activos: si no están perfectamente correlacionados, las pérdidas de unos se compensan en parte con otros. Arnaudo (1988, cap. II) lo deriva y lo aplica a acciones argentinas.",
+    "en": "Because total variance depends on how assets move together: if not perfectly correlated, losses in some are partly offset by others. Arnaudo (1988, ch. II) derives it and applies it to Argentine shares."
+   },
+   "id": "mon-teoria-02-t3"
+  },
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Por qué alguien tendría dinero si otros activos rinden más?",
+    "en": "Why would anyone hold money if other assets yield more?"
+   },
+   "a": {
+    "es": "Porque no tiene riesgo de mercado: quien evita el riesgo combina dinero y títulos según el rendimiento, la varianza y sus preferencias. Con certeza, el dinero estaría siempre dominado. Arnaudo (1988, cap. II).",
+    "en": "Because it has no market risk: a risk-averse agent mixes money and securities according to return, variance and preferences. Under certainty, money would always be dominated. Arnaudo (1988, ch. II)."
+   },
+   "id": "mon-teoria-02-t4"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se construye una frontera eficiente con acciones?",
+    "en": "How is an efficient frontier built with shares?"
+   },
+   "a": {
+    "es": "Se descartan las acciones dominadas, se estiman medias, varianzas y correlaciones, y se minimiza la varianza para cada rendimiento. Arnaudo (1988, cap. II) lo hace con veinte acciones de Buenos Aires de 1985 y quedan seis, todas con correlación positiva.",
+    "en": "Drop dominated shares, estimate means, variances and correlations, and minimize variance for each return. Arnaudo (1988, ch. II) does so with twenty Buenos Aires shares from 1985; six remain, all positively correlated."
+   },
+   "id": "mon-teoria-02-t5"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué problema tienen M1, M2 y M3 como medida de liquidez?",
+    "en": "What is wrong with M1, M2 and M3 as measures of liquidity?"
+   },
+   "a": {
+    "es": "Suman activos con distinto grado de sustitución del dinero como si fueran equivalentes, y no informan cuando sus componentes se mueven en sentido contrario. Arnaudo (1988, cap. II) propone seguir volúmenes y rendimientos de cada activo.",
+    "en": "They add assets with different degrees of substitutability for money as if equivalent, and are uninformative when components move in opposite directions. Arnaudo (1988, ch. II) proposes tracking each asset's volume and return."
+   },
+   "id": "mon-teoria-02-t6"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Puede un gobierno aumentar la liquidez sin emitir dinero?",
+    "en": "Can a government raise liquidity without issuing money?"
+   },
+   "a": {
+    "es": "Sí, por ejemplo canjeando deuda larga por corta: los vencimientos se acercan a las necesidades de efectivo y bajan las tasas. Arnaudo (1988, cap. II) lo deduce del concepto de liquidez de Newlyn.",
+    "en": "Yes, for example by swapping long debt for short: maturities move closer to cash needs and rates fall. Arnaudo (1988, ch. II) deduces it from Newlyn's concept of liquidity."
+   },
+   "id": "mon-teoria-02-t7"
+  }
+ ]
+}

@@ -1,0 +1,453 @@
+{
+ "id": "mon-teoria-01",
+ "cat": "mon-teoria",
+ "orden": 1,
+ "minutos": 15,
+ "titulo": "Intermediación financiera: de dónde salen los activos financieros y por qué crecen más que el producto",
+ "bajada": "El capítulo 1 de Economía monetaria de Arnaudo: autofinanciación, financiación directa e indirecta, cómo se crea el dinero, qué distingue a un banco de otro intermediario y una fórmula para el crecimiento de los instrumentos primarios, con datos argentinos.",
+ "fuentes": [
+  1222
+ ],
+ "cita": "Aldo A. Arnaudo, Economía monetaria, 2.ª ed. revisada y actualizada (CEMLA, México, 1988), cap. I: «Intermediación financiera»",
+ "intro": "Aldo Arnaudo, economista de Córdoba, escribió este manual pensando en América Latina, con la Argentina como caso principal: la primera edición, de 1972, ganó el Premio Rodrigo Gómez, instituido por los bancos centrales de la región. Su punto de partida lo separa de los textos centrados en la cantidad de dinero. Hay, dice, dos maneras de entrar a la economía monetaria: por la creación de medios de pago (el enfoque monetario) o por el proceso que lleva el ahorro hacia la inversión y los instrumentos que lo hacen posible (el enfoque financiero). Arnaudo elige la segunda porque contiene a la primera: basta con eliminar lo que no sea estrictamente monetario. El capítulo 1 arma las piezas: por qué existen los activos financieros, cómo se registran, quién los crea y qué determina que el sector financiero crezca más rápido que la economía real.",
+ "secciones": [
+  {
+   "t": "Sin separación entre ahorro e inversión no hay finanzas",
+   "eq": [
+    "\\begin{gathered} {}^{F}S - {}^{F}I = P + T \\\\ = \\left({}^{E}I - {}^{E}S\\right) + \\left({}^{G}I - {}^{G}S\\right) \\end{gathered}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(S\\) e \\(I\\): ahorro e inversión del período, en unidades de moneda. El superíndice a la izquierda indica el sector.",
+      "en": "\\(S\\) and \\(I\\): saving and investment in the period, in currency units. The left superscript denotes the sector."
+     },
+     {
+      "es": "\\(F, E, G\\) (superíndices): familias, empresas y gobierno. En el ejemplo, las familias tienen superávit y los otros dos sectores, déficit.",
+      "en": "\\(F, E, G\\) (superscripts): households, firms and government. In the example, households run a surplus and the other two sectors a deficit."
+     },
+     {
+      "es": "\\(P\\): préstamos a las empresas; \\(T\\): títulos emitidos por el gobierno. Son los instrumentos primarios creados en el período.",
+      "en": "\\(P\\): loans to firms; \\(T\\): securities issued by the government. They are the primary instruments created in the period."
+     },
+     {
+      "es": "Lectura propia: el libro presenta esta igualdad como un cuadro de fuentes y usos por sector; acá está escrita en una sola línea.",
+      "en": "Our own reading: the book presents this equality as a table of sources and uses by sector; here it is written in a single line."
+     }
+    ]
+   ],
+   "p": [
+    "Toda inversión se paga de una de tres formas. La autofinanciación usa ahorro de la propia unidad: en una empresa, reservas para amortización y utilidades no distribuidas. La financiación directa es un préstamo del ahorrador al inversor. La financiación indirecta pone en el medio a un intermediario que contrae deudas con unos y presta a otros.",
+    "Si cada sector invirtiera exactamente lo que ahorra, no habría activos financieros. Aparecen porque las unidades que ahorran no son las que invierten. En la financiación directa no se crea moneda, que solo cambia de manos, pero sí nace un activo nuevo: el instrumento primario, un préstamo si el deudor es privado o un título si es el gobierno. La ecuación dice que su monto es igual al superávit de las familias y, a la vez, a la suma de los déficit de empresas y gobierno.",
+    "Con un intermediario, las familias tienen depósitos y el banco tiene los préstamos y los títulos. El volumen bruto de activos se duplica en el esquema de Arnaudo, pero los instrumentos primarios no cambian: lo que se agrega son instrumentos indirectos. El intermediario no solo conecta a las partes, también armoniza plazos. Recibe depósitos mucho más cortos que los préstamos que otorga y asume el riesgo de renovarlos. Arnaudo llama «importantísima» a esta segunda función. El costo es la diferencia entre las tasas de interés que cobra y las que paga."
+   ]
+  },
+  {
+   "t": "El caso argentino: cómo se financiaron 58 empresas",
+   "p": [
+    "El Cuadro I.1 aplica el esquema a las fuentes y usos de fondos de 58 empresas manufactureras argentinas entre 1941 y 1967, en porcentaje de la inversión real para sortear la inflación. En 1965, por ejemplo, el 30,7% de la inversión fue a bienes de capital y el 69,3% a inventarios. Del lado de las fuentes, las amortizaciones y previsiones aportaron 63,0 y otros rubros de ahorro bruto 19,6; el capital propio, 15,7; los préstamos bancarios, 17,7; los financieros, 15,8, y otros préstamos, 7,1.",
+    "Las fuentes suman más de 100 porque las empresas también adquieren activos financieros: ese año, 3,2 en depósitos a la vista y 35,8 en crédito a otras empresas. Este último rubro, aclara el autor, se cancelaría si se incluyera a todas las empresas, porque el crédito de una es la deuda de otra.",
+    "Lectura propia: el cuadro es muy volátil de un año a otro, así que conviene no sacar tendencias de un año aislado, pero el contraste entre extremos es llamativo. Los préstamos bancarios pasan de -6,6% de la inversión en 1941 a 30,7% en 1967, y los financieros de -1,5% a 20,1%. Son 58 sociedades anónimas, y el propio Arnaudo condiciona su uso a que sea representativa del sector."
+   ]
+  },
+  {
+   "t": "Cómo se crea dinero y qué papel juega el sector externo",
+   "p": [
+    "Hasta acá la moneda solo circulaba. Arnaudo distingue dos vías de emisión. La primera es la compra de oro o divisas: quien las vende ahorró parte de su ingreso, así que hay una contrapartida en el sector real, como en la financiación directa. La segunda es la monetización de un préstamo al Estado (títulos) o a los bancos (redescuento): no hay vínculo inmediato con una operación real, como en la financiación indirecta. La otra forma del dinero, los depósitos a la vista, la crean los bancos cuando reciben moneda o cuando acreditan un préstamo.",
+    "El régimen cambiario decide cuánto controla el banco central la primera vía. Con tipo de cambio fijo se compromete a comprar y vender a un precio dado; con flotación, opera como un comprador o vendedor más, y se habla de intervención. Si la inflación interna supera a la externa y el tipo de cambio no se ajusta, la moneda se sobrevalúa y se pierden reservas.",
+    "Hay una sutileza contable útil para leer un balance de banco central. La emisión atribuida al sector externo no implica siempre una compra neta de divisas: si la autoridad compra y vende la misma cantidad pero paga más de lo que cobra, emite igual, por la diferencia de cambio. Al revés, una devaluación genera ganancias contables. Arnaudo recuerda que la revaluación del oro de 1935, al crearse el Banco Central, sirvió para cancelar deuda pública, pagar la participación del Estado en su capital y absorber activos morosos de los bancos.",
+    "El patrón oro solo permitía emitir contra oro; el patrón cambio oro sumó las divisas convertibles, y después se admitió emitir contra deuda del gobierno o de los bancos, con un tope ligado a las reservas. Si ese tope es suficiente, dice el autor, es más una cuestión de preferencia que un problema estrictamente económico, y en la práctica muchas veces se suspendió o se violó."
+   ]
+  },
+  {
+   "t": "Cuentas financieras: el mapa de quién le presta a quién",
+   "p": [
+    "Para medir todo esto se usan las cuentas financieras, el complemento de las cuentas nacionales. Tienen tres elementos: sectores, activos y operaciones. Si registran tenencias en un momento dado son cuentas de capital financiero; si registran variaciones en un período, son cuentas de fluir de fondos, según la presentación que popularizó la Reserva Federal norteamericana. En teoría el flujo sale de restar dos stocks; en la práctica suele estimarse el flujo primero.",
+    "El Cuadro I.3 presenta el fluir de fondos argentino de 1984, expresado según el libro en millones de australes. La columna de totales muestra el principio básico: los activos creados igualan a los pasivos, 7.034.765 de cada lado. En términos netos, los sectores que aportaron fondos suman 2.729.703, y de ese total el sector externo puso 2.137.564 y los particulares 562.679. Los que recibieron fueron el gobierno (1.398.503), los bancos (852.199) y el banco central (479.001).",
+    "Lectura propia: es decir, casi cuatro de cada cinco unidades de financiamiento neto vinieron del exterior. El detalle ayuda a entenderlo: la mayor parte de lo que el gobierno sumó como deuda quedó registrada como activo del sector externo. El cuadro no separa crédito nuevo de intereses impagos ni de ajustes por inflación y tipo de cambio, de modo que no alcanza para hablar de entrada de fondos frescos."
+   ]
+  },
+  {
+   "t": "¿Son distintos los bancos?",
+   "p": [
+    "Una discusión clásica es si alcanza con mirar el sector monetario (banco central y bancos comerciales) o si hay que incluir a los demás intermediarios. Dos rasgos distinguen a los bancos: sus depósitos a la vista se aceptan como medio de pago y sus reservas están en el banco central, mientras que los demás intermediarios tienen las suyas en los bancos.",
+    "A favor de la diferencia, Arnaudo menciona tres argumentos. Solo el sistema monetario crea dinero. Los bancos pueden expandir mucho más el crédito, porque parte de lo prestado vuelve al sistema como depósito y permite prestar de nuevo, mientras que el préstamo de un intermediario no bancario termina depositado en los bancos. Y los bancos financian la producción corriente, a corto plazo, mientras que los otros financian la acumulación de capital, a plazos más largos.",
+    "En contra hay otros tantos. La expansión del crédito está limitada en ambos casos por la voluntad del público de endeudarse, que depende de la tasa de interés. El origen último de la intermediación es el mismo proceso productivo, y ni siquiera los bancos pueden crear dinero para sus propios gastos. Y los activos de unos y otros son sustitutos. Cuánto lo son es una cuestión empírica: cuanto más próximos, menos sentido tiene separar los sectores.",
+    "El autor no cierra el debate, pero saca una regla de método que ordena el resto del libro: limitar el análisis al sector monetario es «una posición excesivamente parcial y limitada»."
+   ]
+  },
+  {
+   "t": "Por qué lo financiero crece más rápido que lo real",
+   "eq": [
+    "dA_p = I - S^{I} = dK - S^{I}",
+    "dA_p = dK - (gK - iA_p)",
+    "\\dot A_p = \\frac{K}{A_p}\\left(\\dot K - g\\right) + i"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(A_p\\): volumen de instrumentos primarios (deuda de las unidades que invierten); \\(dA_p\\): su aumento en el período.",
+      "en": "\\(A_p\\): stock of primary instruments (debt of the units that invest); \\(dA_p\\): its increase over the period."
+     },
+     {
+      "es": "\\(I\\): inversión; \\(K\\): capital físico; \\(dK\\): su aumento, igual a la inversión.",
+      "en": "\\(I\\): investment; \\(K\\): physical capital; \\(dK\\): its increase, equal to investment."
+     },
+     {
+      "es": "\\(S^{I}\\): ahorro propio de las unidades inversoras, que se supone usado por completo para autofinanciarse.",
+      "en": "\\(S^{I}\\): own saving of the investing units, assumed to be fully used for self-financing."
+     }
+    ],
+    [
+     {
+      "es": "\\(g\\): tasa a la que se retribuye el capital físico, por unidad y por período.",
+      "en": "\\(g\\): rate of return on physical capital, per unit and per period."
+     },
+     {
+      "es": "\\(i\\): tasa de interés que cobra el endeudamiento primario, menor que \\(g\\).",
+      "en": "\\(i\\): interest rate earned by primary debt, lower than \\(g\\)."
+     },
+     {
+      "es": "\\(gK - iA_p\\): lo que rinde el capital menos los intereses pagados; es el ahorro \\(S^{I}\\) de la ecuación anterior. \\(K, A_p, dK, dA_p\\): como arriba.",
+      "en": "\\(gK - iA_p\\): the return on capital minus interest paid; it is the saving \\(S^{I}\\) of the previous equation. \\(K, A_p, dK, dA_p\\): as above."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\dot A_p\\) y \\(\\dot K\\): tasas de crecimiento por unidad de tiempo de los instrumentos primarios y del capital; el punto indica tasa de crecimiento.",
+      "en": "\\(\\dot A_p\\) and \\(\\dot K\\): growth rates per unit of time of primary instruments and capital; the dot denotes a growth rate."
+     },
+     {
+      "es": "\\(K/A_p\\): capital por unidad de deuda, la inversa del coeficiente de endeudamiento; mayor que uno si hay autofinanciamiento.",
+      "en": "\\(K/A_p\\): capital per unit of debt, the inverse of the leverage ratio; above one if there is self-financing."
+     },
+     {
+      "es": "\\(g, i\\): retribución del capital y tasa de interés, como arriba.",
+      "en": "\\(g, i\\): return on capital and interest rate, as above."
+     }
+    ]
+   ],
+   "p": [
+    "Arnaudo parte de que el crecimiento económico trae crecimiento financiero, aunque registra que para otros (Gurley y Shaw, McKinnon, Goldsmith) la causalidad va al revés. Lo que se endeudan las unidades inversoras es la inversión que no cubren con ahorro propio (primera ecuación). Si ese ahorro es lo que rinde el capital menos los intereses (segunda ecuación), se llega a la tasa de crecimiento de los instrumentos primarios (tercera ecuación).",
+    "La fórmula deja tres resultados. Con algo de autofinanciamiento, cada punto adicional de crecimiento del capital suma más de un punto al de los instrumentos primarios. Una mayor retribución del capital lo frena, porque genera más fondos propios. Una mayor tasa de interés lo acelera, porque los reduce. Con una retribución de 0,10 y un interés de 0,08, los instrumentos primarios recién crecen cuando el capital crece a más de 0,06 si la relación entre capital y deuda es 2, o de aproximadamente 0,05 si es 1,5.",
+    "Lectura propia: que respondan más que proporcionalmente no significa que siempre crezcan más que el capital. Con los números del autor, la fórmula da un crecimiento financiero superior al del capital solo si este crece a más de 0,12 en el primer caso y de 0,14 en el segundo. La conclusión de que «corrientemente» lo financiero crece más necesita entonces algo más que esta ecuación.",
+    "Ese algo está en los instrumentos indirectos. A medida que la economía se desarrolla, los intermediarios operan entre sí y aparecen otros, como los fondos comunes de inversión, que solo colocan en activos ya existentes. Así, los activos totales crecen más rápido que los primarios. La especialización acerca los mercados, ofrece más combinaciones de plazo, rendimiento y riesgo, y permite diversificar."
+   ]
+  },
+  {
+   "t": "Cuarenta años de Argentina: lo que hacen la inflación y la represión financiera",
+   "p": [
+    "La evidencia es descriptiva: la Gráfica I.1 sigue algunas relaciones financieras entre 1940 y 1980. La suma de moneda y depósitos a la vista pasó de cerca del 20% del producto en 1940 a más del 30% a mediados de los años cincuenta. Después cayó de forma sistemática y, con la inflación muy alta del final, llegó a un tercio de los valores máximos. En paralelo subió la velocidad de rotación de los depósitos.",
+    "Para los activos con interés, el autor mira el aumento de las tenencias en relación con la inversión, no con el producto. La razón es de medición: con tasas reales negativas, el ahorro nuevo muchas veces no alcanza ni para reponer el valor real de lo ya ahorrado. ¿Por qué alguien ahorra a tasa real negativa? Por aceptación tácita de lo que equivale a un impuesto, porque los montos son chicos para otra colocación o por la dificultad de colocar afuera.",
+    "Las reformas de 1946, con represión financiera y eliminación de títulos públicos y cédulas hipotecarias, hundieron ese ahorro durante años. La liberalización parcial de mediados de los sesenta y la total de mediados de los setenta lo recuperaron. Lectura propia: es una comparación de épocas, sin estimación econométrica ni control por otros factores."
+   ]
+  }
+ ],
+ "claves": [
+  "Los activos financieros nacen porque quienes ahorran y quienes invierten son unidades distintas; con autofinanciación completa no existirían.",
+  "Los instrumentos primarios financian inversión no autofinanciada; los indirectos aparecen cuando media un intermediario, sin cambiar el monto de los primarios.",
+  "El intermediario también transforma plazos: toma depósitos cortos, presta más largo y asume el riesgo de renovación.",
+  "El dinero se emite comprando divisas o monetizando deuda del Estado o de los bancos; parte de la emisión «externa» puede ser solo diferencia de cambio.",
+  "Bancos y otros intermediarios difieren en grado: si sus activos son sustitutos próximos, mirar solo el dinero es demasiado limitado.",
+  "Los instrumentos primarios crecen más rápido con más inversión, menor retribución del capital y mayor tasa de interés.",
+  "En Argentina, moneda y depósitos a la vista subieron de cerca del 20% a más del 30% del producto hasta mediados de los cincuenta y después cayeron a un tercio del máximo.",
+  "La represión financiera de 1946 deprimió el ahorro en activos con interés; la liberalización posterior lo recuperó."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Por qué Arnaudo prefiere el enfoque financiero al monetario?",
+    "en": "Why does Arnaudo prefer the financial approach to the monetary one?"
+   },
+   "op": {
+    "es": [
+     "Porque la evidencia empírica ya descartó el enfoque monetario",
+     "Porque el financiero incluye al monetario, que se obtiene eliminando lo que no es dinero",
+     "Porque el dinero no influye en la economía real",
+     "Porque los bancos centrales no pueden medir el dinero"
+    ],
+    "en": [
+     "Because empirical evidence has already ruled out the monetary approach",
+     "Because the financial approach includes the monetary one, obtained by removing what is not money",
+     "Because money does not influence the real economy",
+     "Because central banks cannot measure money"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El autor aclara que la verificación empírica está lejos de resolverse; elige el enfoque más amplio porque contiene al otro.",
+    "en": "The author notes that the empirical question is far from settled; he picks the broader approach because it contains the other."
+   },
+   "id": "mon-teoria-01-q1"
+  },
+  {
+   "q": {
+    "es": "Si se agrega un intermediario entre familias y empresas, sin cambiar ahorro ni inversión, ¿qué ocurre?",
+    "en": "If an intermediary is added between households and firms, with saving and investment unchanged, what happens?"
+   },
+   "op": {
+    "es": [
+     "Suben los instrumentos primarios y los indirectos",
+     "Bajan los instrumentos primarios",
+     "Sube el volumen bruto de activos financieros, pero los instrumentos primarios quedan iguales",
+     "No cambia ningún volumen de activos"
+    ],
+    "en": [
+     "Both primary and indirect instruments rise",
+     "Primary instruments fall",
+     "Gross financial assets rise, but primary instruments stay the same",
+     "No asset volume changes"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Aparecen depósitos, que son instrumentos indirectos; la deuda originaria de las unidades inversoras es la misma.",
+    "en": "Deposits appear, which are indirect instruments; the original debt of the investing units is unchanged."
+   },
+   "id": "mon-teoria-01-q2"
+  },
+  {
+   "q": {
+    "es": "¿Cuál es la segunda función de los intermediarios, que el autor llama importantísima?",
+    "en": "What is the intermediaries' second function, which the author calls extremely important?"
+   },
+   "op": {
+    "es": [
+     "Armonizar plazos: tomar depósitos cortos y prestar a plazos más largos",
+     "Fijar el tipo de cambio",
+     "Recaudar impuestos para el gobierno",
+     "Emitir moneda contra oro"
+    ],
+    "en": [
+     "Matching maturities: taking short deposits and lending at longer terms",
+     "Setting the exchange rate",
+     "Collecting taxes for the government",
+     "Issuing currency against gold"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Al hacerlo, el intermediario asume el riesgo de que los depósitos no se renueven.",
+    "en": "In doing so, the intermediary bears the risk that deposits are not renewed."
+   },
+   "id": "mon-teoria-01-q3"
+  },
+  {
+   "q": {
+    "es": "El banco central compra y vende la misma cantidad de divisas, pero compra más caro. ¿Qué pasa con la emisión por el sector externo?",
+    "en": "The central bank buys and sells the same amount of foreign exchange but buys at a higher price. What happens to external-sector money issuance?"
+   },
+   "op": {
+    "es": [
+     "Es nula, porque no hubo compra neta",
+     "Es negativa, porque perdió dinero",
+     "No se puede registrar",
+     "Es positiva, aunque las reservas no hayan cambiado"
+    ],
+    "en": [
+     "It is zero, because there was no net purchase",
+     "It is negative, because it lost money",
+     "It cannot be recorded",
+     "It is positive, even though reserves did not change"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Entrega más moneda de la que recibe. Por eso conviene separar la variación de reservas de las diferencias de cambio.",
+    "en": "It hands out more currency than it receives. That is why changes in reserves should be separated from exchange-rate differences."
+   },
+   "id": "mon-teoria-01-q4"
+  },
+  {
+   "q": {
+    "es": "¿Por qué los bancos pueden expandir el crédito más que otros intermediarios?",
+    "en": "Why can banks expand credit more than other intermediaries?"
+   },
+   "op": {
+    "es": [
+     "Porque cobran tasas más altas",
+     "Porque parte de lo prestado vuelve al sistema bancario como depósito y permite nuevos préstamos",
+     "Porque no necesitan reservas",
+     "Porque prestan a plazos más largos"
+    ],
+    "en": [
+     "Because they charge higher rates",
+     "Because part of what is lent returns to the banking system as deposits and allows new loans",
+     "Because they need no reserves",
+     "Because they lend at longer terms"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Los préstamos de un intermediario no bancario también terminan depositados en los bancos, no en él.",
+    "en": "Loans by a non-bank intermediary also end up deposited in banks, not with that intermediary."
+   },
+   "id": "mon-teoria-01-q5"
+  },
+  {
+   "q": {
+    "es": "En la fórmula de crecimiento de los instrumentos primarios, ¿qué efecto tiene una mayor retribución del capital, con lo demás constante?",
+    "en": "In the growth formula for primary instruments, what is the effect of a higher return on capital, all else equal?"
+   },
+   "op": {
+    "es": [
+     "Los acelera, porque se invierte más",
+     "Ninguno",
+     "Los frena, porque genera más fondos propios para autofinanciarse",
+     "Los acelera, porque sube la tasa de interés"
+    ],
+    "en": [
+     "It speeds them up, because investment rises",
+     "None",
+     "It slows them, because it generates more own funds for self-financing",
+     "It speeds them up, because the interest rate rises"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Más rendimiento significa más ahorro propio y menos necesidad de deuda. La tasa de interés opera al revés.",
+    "en": "A higher return means more own saving and less need for debt. The interest rate works the other way."
+   },
+   "id": "mon-teoria-01-q6"
+  },
+  {
+   "q": {
+    "es": "En el fluir de fondos argentino de 1984, ¿qué sector fue el mayor aportante neto de financiamiento?",
+    "en": "In Argentina's 1984 flow of funds, which sector was the largest net provider of finance?"
+   },
+   "op": {
+    "es": [
+     "Los particulares",
+     "Los bancos",
+     "El gobierno",
+     "El sector externo"
+    ],
+    "en": [
+     "Private individuals and firms",
+     "Banks",
+     "The government",
+     "The external sector"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Figura con 2.137.564 sobre un total de 2.729.703; los particulares aportaron 562.679 y el gobierno fue el mayor receptor neto.",
+    "en": "It shows 2,137,564 out of a total of 2,729,703; the private sector provided 562,679 and the government was the largest net recipient."
+   },
+   "id": "mon-teoria-01-q7"
+  },
+  {
+   "q": {
+    "es": "¿Por qué Arnaudo compara el aumento de los activos con interés con la inversión y no usa su stock sobre el producto?",
+    "en": "Why does Arnaudo compare the increase in interest-bearing assets with investment rather than using their stock over output?"
+   },
+   "op": {
+    "es": [
+     "Porque con tasas reales negativas el stock se licúa y puede ocultar el ahorro nuevo",
+     "Porque no hay datos de producto",
+     "Porque el stock siempre es constante",
+     "Porque así lo exige la Reserva Federal"
+    ],
+    "en": [
+     "Because with negative real rates the stock is eroded and may hide new saving",
+     "Because there are no output data",
+     "Because the stock is always constant",
+     "Because the Federal Reserve requires it"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El ahorro nuevo muchas veces no alcanza para reponer el valor real de lo ya acumulado; el flujo mide mejor el esfuerzo de ahorro.",
+    "en": "New saving often fails to restore the real value of what is already accumulated; the flow better measures the saving effort."
+   },
+   "id": "mon-teoria-01-q8"
+  }
+ ],
+ "palabras": 1846,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Por qué existen los activos financieros?",
+    "en": "Why do financial assets exist?"
+   },
+   "a": {
+    "es": "Porque quienes ahorran no son los mismos que invierten: el que tiene déficit emite una deuda que el que tiene superávit guarda como activo. Con autofinanciación completa no habría ninguno. Es el punto de partida de Arnaudo (1988, cap. I).",
+    "en": "Because those who save are not those who invest: the deficit unit issues a debt that the surplus unit holds as an asset. With full self-financing there would be none. This is Arnaudo's (1988, ch. I) starting point."
+   },
+   "id": "mon-teoria-01-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué diferencia hay entre un instrumento primario y uno indirecto?",
+    "en": "What is the difference between a primary and an indirect instrument?"
+   },
+   "a": {
+    "es": "El primario es la deuda original de quien invierte (un préstamo a una empresa, un título público); el indirecto es la deuda que emite un intermediario para fondearse, como un depósito. Arnaudo (1988, cap. I) muestra que la intermediación agrega los segundos sin alterar los primeros.",
+    "en": "A primary one is the original debt of whoever invests (a loan to a firm, a government security); an indirect one is the debt an intermediary issues to fund itself, such as a deposit. Arnaudo (1988, ch. I) shows that intermediation adds the latter without altering the former."
+   },
+   "id": "mon-teoria-01-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué puede haber emisión por el sector externo sin que suban las reservas?",
+    "en": "Why can there be external-sector money issuance without reserves rising?"
+   },
+   "a": {
+    "es": "Porque el banco central puede comprar divisas más caras de lo que las vende: la diferencia de cambio, o el costo de un seguro de cambio, se paga con emisión. Lo señala Arnaudo (1988, cap. I) al distinguir reservas de resultados cambiarios.",
+    "en": "Because the central bank may buy foreign exchange at a higher price than it sells: the exchange difference, or the cost of exchange insurance, is paid with new money. Arnaudo (1988, ch. I) notes it when separating reserves from exchange-rate results."
+   },
+   "id": "mon-teoria-01-t3"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Son los bancos esencialmente distintos de otros intermediarios financieros?",
+    "en": "Are banks essentially different from other financial intermediaries?"
+   },
+   "a": {
+    "es": "Crean medios de pago y pueden expandir más el crédito, pero ambos están limitados por la demanda de crédito y sus activos son sustitutos. Arnaudo (1988, cap. I) deja abierta la cuestión empírica y rechaza limitar el análisis al sector monetario.",
+    "en": "They create means of payment and can expand credit further, but both are limited by credit demand and their assets are substitutes. Arnaudo (1988, ch. I) leaves the empirical question open and rejects limiting analysis to the monetary sector."
+   },
+   "id": "mon-teoria-01-t4"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Qué determina el ritmo al que crece la deuda de los inversores con el resto de la economía?",
+    "en": "What determines how fast investors' debt to the rest of the economy grows?"
+   },
+   "a": {
+    "es": "Sube con el crecimiento del capital y la tasa de interés, y baja con la retribución del capital, que alimenta el autofinanciamiento; el efecto del capital es mayor cuanto menos endeudadas están las unidades. Es la fórmula de Arnaudo (1988, cap. I).",
+    "en": "It rises with capital growth and the interest rate, and falls with the return on capital, which feeds self-financing; the effect of capital is larger the less indebted units are. This is Arnaudo's (1988, ch. I) formula."
+   },
+   "id": "mon-teoria-01-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cómo evolucionó la tenencia de dinero en Argentina entre 1940 y 1980?",
+    "en": "How did money holdings evolve in Argentina between 1940 and 1980?"
+   },
+   "a": {
+    "es": "Moneda y depósitos a la vista subieron de cerca del 20% a más del 30% del producto hasta mediados de los cincuenta y luego cayeron hasta un tercio del máximo, por la inflación y los cambios en los medios de pago. Datos de Arnaudo (1988, cap. I).",
+    "en": "Currency and demand deposits rose from about 20% to over 30% of output until the mid-1950s and then fell to a third of the peak, owing to inflation and changes in payments. Data from Arnaudo (1988, ch. I)."
+   },
+   "id": "mon-teoria-01-t6"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Por qué la gente ahorra en pesos aunque la tasa real sea negativa?",
+    "en": "Why do people save in local currency even when the real rate is negative?"
+   },
+   "a": {
+    "es": "Por aceptar tácitamente un impuesto sobre el ahorro, por tener montos chicos para otra colocación y por el difícil acceso a activos externos. Es la respuesta de Arnaudo (1988, cap. I), que agrega que con mercados libres el ahorro financiero sí responde al rendimiento.",
+    "en": "Because they tacitly accept a tax on saving, have amounts too small for alternatives and find foreign assets hard to access. That is Arnaudo's (1988, ch. I) answer, adding that with free markets financial saving does respond to returns."
+   },
+   "id": "mon-teoria-01-t7"
+  }
+ ]
+}
