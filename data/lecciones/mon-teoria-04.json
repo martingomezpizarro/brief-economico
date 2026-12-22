@@ -1,0 +1,448 @@
+{
+ "id": "mon-teoria-04",
+ "cat": "mon-teoria",
+ "orden": 1,
+ "minutos": 15,
+ "titulo": "Instrumentos de control monetario: redescuento, mercado abierto, encajes y tasas reguladas",
+ "bajada": "El capítulo 4 de Economía monetaria de Arnaudo: qué distingue a los instrumentos próximos de los últimos, entre qué límites se mueve la tasa de redescuento, cuándo una compra de títulos es de verdad una operación de mercado abierto, encajes medios y marginales, la evasión de las tasas reguladas y cómo llega cada medida a los préstamos y al dinero.",
+ "fuentes": [
+  1222
+ ],
+ "cita": "Aldo A. Arnaudo, Economía monetaria, 2.ª ed. revisada y actualizada (CEMLA, México, 1988), cap. IV: «Instrumentos de control monetario»",
+ "intro": "Si el dinero es endógeno, como sostuvo el capítulo 3, ¿qué puede hacer el banco central? Mover las variables que maneja y esperar que la reacción de bancos y público lleve el efecto hasta donde quiere. Arnaudo llama instrumentos próximos a esas variables (redescuento, operaciones de mercado abierto, encajes y tasas reguladas) e instrumentos últimos a las variables financieras que importan para el sector privado: la cantidad de dinero, los préstamos bancarios y su tasa. El capítulo describe cada instrumento con ejemplos argentinos y después sigue, con las funciones de comportamiento del capítulo anterior, el camino de cada medida hasta los instrumentos últimos. La advertencia del final es modesta: esas relaciones permiten seguir el orden de los efectos, pero no medirlos, y a veces ni siquiera saber su dirección, sin conocer empíricamente a los bancos.",
+ "secciones": [
+  {
+   "t": "Instrumentos próximos, últimos y metas",
+   "p": [
+    "La cadena va de la autoridad monetaria a los instrumentos próximos, de ahí al sector financiero, donde están los instrumentos últimos, y de ahí al sector privado no financiero, donde están las metas: producto, ocupación, sector externo, precios. El primer tramo es el mecanismo de trasmisión interno, el que estudia este capítulo; el segundo, el externo. Elegir los mejores instrumentos próximos para lograr ciertos valores de los últimos es la técnica monetaria, quizás la parte más importante de la política monetaria.",
+    "Arnaudo separa dos eficacias. La técnica mide si el efecto sobre las variables financieras más cercanas se parece al buscado; la económica, si llega a las metas. El redescuento es técnicamente muy eficiente para mover el volumen de dinero, pero el efecto de la base sobre la economía es difícil de discernir. Cambiar tasas de interés tiene efectos más rápidos e identificables, pero se logra con instrumentos de poca eficacia técnica, como el mercado abierto o las tasas reguladas. Y la eficacia cae a medida que la medida se aleja de la base, porque aparecen intereses contrarios, sobre todo de los propios intermediarios.",
+    "Cada instrumento tiene un efecto liquidez, sobre el volumen de activos, y un efecto rendimiento, sobre las tasas, en distinta proporción. La clasificación del capítulo es por el objetivo inmediato: modificar la base (redescuento y mercado abierto), la capacidad de préstamo de los bancos (encajes), el costo del endeudamiento (tasas reguladas) y el precio de los títulos (mercado abierto). La persuasión moral no es un instrumento aparte, sino un ingrediente normal de cualquier acción."
+   ]
+  },
+  {
+   "t": "Redescuento: entre qué límites se mueve la tasa",
+   "eq": [
+    "i_D\\,(1 + a_D)\\,\\frac{D_P}{D_V + D_P} < i_R < i_P - c_P"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(i_R\\): tasa de redescuento, la que cobra el banco central por prestar a los bancos.",
+      "en": "\\(i_R\\): rediscount rate, what the central bank charges to lend to banks."
+     },
+     {
+      "es": "\\(i_D\\): tasa de interés que pagan los bancos por los depósitos a plazo.",
+      "en": "\\(i_D\\): interest rate banks pay on time deposits."
+     },
+     {
+      "es": "\\(a_D\\): el texto no lo define en este punto; lectura propia: es el efectivo mínimo sobre los depósitos, que encarece cada peso captado.",
+      "en": "\\(a_D\\): the text does not define it here; own reading: the reserve requirement on deposits, which makes each peso raised costlier."
+     },
+     {
+      "es": "\\(D_P/(D_V + D_P)\\): proporción de depósitos a plazo en el total; los depósitos a la vista no pagan interés.",
+      "en": "\\(D_P/(D_V + D_P)\\): share of time deposits in the total; demand deposits pay no interest."
+     },
+     {
+      "es": "\\(i_P\\): tasa de los préstamos al público; \\(c_P\\): costo de administrarlos por unidad, que se supone constante.",
+      "en": "\\(i_P\\): rate on loans to the public; \\(c_P\\): per-unit cost of administering them, assumed constant."
+     }
+    ]
+   ],
+   "p": [
+    "El redescuento es el préstamo del banco central a los bancos. Hay dos maneras de manejarlo. En una, el banco central fija el volumen y elige una tasa atractiva: el efecto primario es sobre la liquidez. En la otra, fija la tasa y atiende todos los pedidos: el efecto primario es sobre el costo del endeudamiento. Para el autor, con inflación suele dominar la primera y con estabilidad, la segunda. Si fija el volumen, los pedidos superan casi siempre el monto, y el problema es repartirlo sin favoritismo: dárselo solo a bancos oficiales o fijar requisitos selectivos.",
+    "Para que haya pedidos, el redescuento tiene que convenirles a los bancos, y la tasa queda entre dos extremos (ecuación). El inferior es lo que le cuesta al banco cada peso que presta con fondos propios de depósitos; el superior, el punto en que prestar con redescuento ya no deja ganancia. Cuanto más lejos estén, más margen tiene el banco central, y más pedidos habrá cuanto más cerca esté la tasa del límite inferior.",
+    "Si el redescuento no es una operación normal sino un auxilio para cubrir faltantes de encaje, su tasa suele superar \\(i_P - c_P\\) y funciona como sustituto de la tasa penal. Si existe una tasa penal, el redescuento no puede costar más que ella."
+   ]
+  },
+  {
+   "t": "Operaciones de mercado abierto: no toda compra de títulos lo es",
+   "p": [
+    "Comprar y vender títulos públicos para regular el mercado monetario requiere un stock grande de títulos en manos de los intermediarios. Eso depende de cómo se financia el déficit: con inflación nadie quiere títulos y el prestamista obligado es el banco central, salvo que los títulos tengan cláusulas antinflacionarias. Por eso, en los países menos desarrollados el instrumento era casi desconocido.",
+    "La Gráfica IV.1 distingue seis operaciones. El banco central puede ser agente financiero de la Tesorería (operación 1) o comprar títulos para sí con emisión (operación 2), a veces solo porque el Estado no consigue otra financiación. Tener títulos en el balance no alcanza: si los compró porque nadie más los quería, mal podrá venderlos después. Solo es mercado abierto la compra o venta con propósito de regulación a intermediarios que usan sus fondos para colocaciones (operación 5), no la que usa fondos del encaje, que equivale a un depósito remunerado en el banco central.",
+    "Sus propósitos son cambiar la base, el nivel de la tasa o su estructura temporal. Las compras bajan la tasa de los títulos y las ventas la suben, y las tasas bancarias tienden a seguirla, salvo que la tasa de depósitos esté fijada. A mediados de 1969 el banco central argentino compró títulos para que su renta no superara el 12%, frenando la caída de las cotizaciones; a fines de julio tenía más del 10% de la emisión. Las compras y ventas simultáneas de títulos de distintos plazos no cambian la base y buscan mover la estructura temporal, con éxito probable a corto plazo y menos a largo."
+   ]
+  },
+  {
+   "t": "Encajes: medios, marginales y penales",
+   "p": [
+    "Los encajes nacieron como coeficientes de solvencia, para que los bancos pudieran atender retiros normales; hoy se usan para regular la cantidad de dinero. Pueden ser medios, sobre todos los depósitos, o marginales, sobre su aumento entre dos fechas. Subir el medio obliga a recortar préstamos de golpe y genera reclamos; el marginal puede llegar a tomar todos los depósitos adicionales, es más aceptado y se coordina mejor con otros instrumentos, pero es más complejo y discrimina contra bancos con depósitos estacionales. Usado mucho tiempo, el sistema se vuelve confuso.",
+    "El Cuadro IV.1, con los encajes argentinos de fines de 1986, es el ejemplo. Sobre depósitos a la vista, los no remunerados eran 17% en bancos nacionales y 88,5% o 89,5% en los privados; sobre depósitos a plazo con tasa no regulada, de 3% a 0% según el plazo. A eso se sumaban encajes remunerados marginales del 27% y de 27-60%, y uno de 43% sobre los depósitos con tasa no regulada. Los bancos provinciales y municipales figuraban con 0% o no podían captar esos depósitos.",
+    "Frente al redescuento y al mercado abierto, los encajes afectan a todos los bancos a la vez, no pueden cambiarse seguido sin alterar el negocio y mueven mucho los volúmenes; por eso una buena política combina instrumentos. Ante un faltante, el banco toma un préstamo interbancario o paga una tasa penal, que para serlo debe superar \\(i_P - c_P\\), el rendimiento neto de prestar. En la Argentina de 1969 la tasa penal iba del 15% al 25%, con una tasa general de préstamos del 14%, y los préstamos interbancarios no podían superar 15 días."
+   ]
+  },
+  {
+   "t": "Tasas reguladas: el ingenio de los intermediarios",
+   "p": [
+    "Fijar una tasa es distinto de influir en ella con otros instrumentos. Una tasa regulada es un máximo para quien cobra y solo tiene sentido si está por debajo de la de mercado. Como con cualquier precio máximo, el cumplimiento se deteriora rápido. Si se regula solo un activo, el ahorro se va a sus sustitutos con tasa libre, por ejemplo de bancos con tasas máximas a intermediarios extrabancarios con tasas libres.",
+    "La eficacia es mayor cuanto más limitada la regulación. Si solo se fija la tasa de las cajas de ahorro, pocos depositantes se mudan. Si se regulan muchas tasas, aparecen formas ocultas de cobro. En Argentina en 1964-1965, con inflación de alrededor del 25% anual y una tasa regulada de préstamos de alrededor del 15%, los bancos exigían un saldo mínimo de depósitos proporcional al préstamo, el apoyo previo, y cobraban comisiones adicionales. La tasa efectiva que pagaba el deudor quedaba entre 20% y 40%: el doble o el triple del costo nominal."
+   ]
+  },
+  {
+   "t": "Cómo llega una medida a los préstamos y al dinero",
+   "eq": [
+    "dE = d\\,{}^{B}E^{d} + d\\,{}^{B}T^{d} + dP^{d}",
+    "\\frac{dP^{d}}{dE} = \\frac{1}{1 + \\frac{d\\,{}^{B}E^{d}}{dP^{d}} + \\frac{d\\,{}^{B}T^{d}}{dP^{d}}}",
+    "dP = \\left(1 + \\frac{d\\,{}^{B}E}{dP} + \\frac{d\\,{}^{B}T}{dP}\\right)^{-1} \\left(1 - \\frac{d\\,{}^{F}D_V}{d\\,{}^{F}E} - \\frac{dD_P}{d\\,{}^{F}E} - \\frac{d\\,{}^{F}T}{d\\,{}^{F}E}\\right)^{-1} dE"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(dE\\): fondos adicionales que la medida da a los bancos (más redescuento, compras de títulos o menos encaje).",
+      "en": "\\(dE\\): additional funds the measure gives banks (more rediscount, securities purchases or a lower requirement)."
+     },
+     {
+      "es": "\\(d\\,{}^{B}E^{d}, d\\,{}^{B}T^{d}, dP^{d}\\): cambios en la demanda de los bancos de reservas, títulos y préstamos.",
+      "en": "\\(d\\,{}^{B}E^{d}, d\\,{}^{B}T^{d}, dP^{d}\\): changes in banks' demand for reserves, securities and loans."
+     }
+    ],
+    [
+     {
+      "es": "\\(dP^{d}/dE\\): préstamos que los bancos están dispuestos a dar por cada peso adicional de fondos.",
+      "en": "\\(dP^{d}/dE\\): loans banks are willing to grant per additional peso of funds."
+     },
+     {
+      "es": "\\(d\\,{}^{B}E^{d}/dP^{d}\\) y \\(d\\,{}^{B}T^{d}/dP^{d}\\): cuánto más efectivo y cuántos más títulos quieren por cada peso más de préstamos; cuanto mayores, menos se presta.",
+      "en": "\\(d\\,{}^{B}E^{d}/dP^{d}\\) and \\(d\\,{}^{B}T^{d}/dP^{d}\\): how much more cash and securities they want per extra peso of loans; the larger, the less is lent."
+     }
+    ],
+    [
+     {
+      "es": "\\(dP\\): aumento de los préstamos bancarios en el nuevo equilibrio; \\({}^{B}E, {}^{B}T\\): reservas y títulos de los bancos.",
+      "en": "\\(dP\\): increase in bank loans in the new equilibrium; \\({}^{B}E, {}^{B}T\\): banks' reserves and securities."
+     },
+     {
+      "es": "\\({}^{F}E\\): moneda de las familias (superíndice \\(F\\)), que reciben todo el efectivo de los nuevos préstamos.",
+      "en": "\\({}^{F}E\\): households' currency (superscript \\(F\\)), who receive all the cash from new loans."
+     },
+     {
+      "es": "\\(d\\,{}^{F}D_V/d\\,{}^{F}E\\), \\(dD_P/d\\,{}^{F}E\\), \\(d\\,{}^{F}T/d\\,{}^{F}E\\): depósitos a la vista, a plazo y títulos que las familias suman por cada peso adicional de efectivo; si vuelven a los bancos, permiten prestar de nuevo.",
+      "en": "\\(d\\,{}^{F}D_V/d\\,{}^{F}E\\), \\(dD_P/d\\,{}^{F}E\\), \\(d\\,{}^{F}T/d\\,{}^{F}E\\): demand deposits, time deposits and securities households add per extra peso of cash; if they return to banks, they allow lending again."
+     },
+     {
+      "es": "Se supone una oferta de préstamos de las empresas infinitamente elástica.",
+      "en": "An infinitely elastic supply of loans by firms is assumed."
+     }
+    ]
+   ],
+   "p": [
+    "Arnaudo sigue tres instrumentos últimos: la cantidad de dinero, los préstamos bancarios y su tasa. Redescuento, mercado abierto y encajes empiezan igual: le dan o le quitan fondos a los bancos, que los reparten entre reservas, títulos y préstamos (primera ecuación). La parte que va a préstamos depende de cuánto efectivo y títulos quieren por cada peso prestado (segunda). Con redescuento o encajes las tres demandas se mueven juntas; con mercado abierto los bancos no vuelven a comprar títulos, pero cambia la relación préstamos/títulos y con ella las reservas.",
+    "¿Qué es más eficaz, el mercado abierto o los encajes? Depende de si la reserva adicional por el cambio en la composición de la cartera es menor que la suma de reservas y títulos que se suman con un cambio de encaje. Los préstamos vuelven en parte como depósitos y el proceso sigue (tercera ecuación). El primer factor se parece a la inversa del encaje del multiplicador; el segundo, a la parte que el público retiene. Si parte del efectivo nuevo va a depósitos a plazo o títulos, el dinero crece menos que los préstamos.",
+    "Por el lado del rendimiento, la tasa de redescuento no mueve directamente la de los préstamos, sino a través de la liquidez. Una operación de mercado abierto que cambia la tasa de los títulos mueve la demanda de préstamos directamente y por reasignación de cartera, y en equilibrio la nueva tasa de los préstamos se despeja igualando esa demanda con la oferta de préstamos de las empresas. El autor cierra con cautela: sin conocer empíricamente a los bancos, estas relaciones no dan medidas, y a veces ni la dirección."
+   ]
+  },
+  {
+   "t": "Intermediarios no bancarios y crédito entre empresas",
+   "p": [
+    "Si el banco central trata a los intermediarios no bancarios como un sistema aparte y no regulado, ¿facilitan o debilitan la política? Arnaudo dice que hay opiniones opuestas. Si los mercados están conectados, los cambios en los activos bancarios arrastran a los no bancarios y la política se refuerza. En un mercado desarrollado, eso exige que el instrumento principal sea el mercado abierto: subir encajes recorta préstamos bancarios, pero, al no mover la tasa, aumenta los de los intermediarios; vender títulos tiene efecto liquidez y rendimiento a la vez.",
+    "Una política restrictiva tampoco termina en los préstamos. Las empresas que quedan cortas crean sustitutos lejanos del dinero, como cheques sin fondos para presentar más adelante o plazos más largos en el crédito entre empresas. Lectura propia: el capítulo no tiene trabajo econométrico; las cifras argentinas son ilustraciones institucionales."
+   ]
+  }
+ ],
+ "claves": [
+  "Los instrumentos próximos son los que maneja el banco central; los últimos, las variables financieras que importan al sector privado; las metas, las variables reales.",
+  "Para Arnaudo, el redescuento es técnicamente muy eficiente pero de eficacia económica dudosa; mover tasas es más eficaz económicamente pero técnicamente difícil.",
+  "La tasa de redescuento queda entre el costo de los fondos propios del banco y el rendimiento neto de prestar.",
+  "Solo es mercado abierto la compra o venta de títulos con fines de regulación a intermediarios que usan sus fondos para colocaciones.",
+  "Los encajes marginales permiten políticas restrictivas más aceptadas que subir los medios, pero son más complejos y pueden discriminar.",
+  "Las tasas reguladas se evaden: en Argentina en 1964-1965 una tasa nominal de 15% llegaba a una efectiva de 20% a 40%.",
+  "Cuántos préstamos genera un peso de fondos depende de cuánto efectivo y títulos quieren los bancos por peso prestado.",
+  "Con intermediarios no bancarios conectados, el mercado abierto refuerza la política; subir encajes puede desviar préstamos hacia ellos."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Qué llama Arnaudo instrumentos últimos?",
+    "en": "What does Arnaudo call ultimate instruments?"
+   },
+   "op": {
+    "es": [
+     "Las variables que maneja directamente el banco central",
+     "Las metas reales de producto y empleo",
+     "Las variables financieras, como dinero, préstamos y su tasa, que influyen en las decisiones privadas",
+     "Las normas legales sobre emisión"
+    ],
+    "en": [
+     "Variables the central bank controls directly",
+     "Real goals for output and employment",
+     "Financial variables, such as money, loans and their rate, that shape private decisions",
+     "Legal rules on issuance"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Los próximos son los que maneja la autoridad; los últimos, las variables del sector financiero que esos instrumentos mueven; las metas están fuera del sector financiero.",
+    "en": "Proximate ones are those the authority controls; ultimate ones, the financial-sector variables they move; goals lie outside the financial sector."
+   },
+   "id": "mon-teoria-04-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el redescuento es técnicamente eficiente pero de eficacia económica dudosa?",
+    "en": "Why is rediscount technically efficient but of doubtful economic effectiveness?"
+   },
+   "op": {
+    "es": [
+     "Porque mueve con facilidad el volumen de dinero, pero el efecto de la base sobre la economía es difícil de discernir",
+     "Porque no afecta la base monetaria",
+     "Porque solo cambia tasas de interés",
+     "Porque los bancos nunca lo usan"
+    ],
+    "en": [
+     "Because it easily moves the money stock, but the base's effect on the economy is hard to discern",
+     "Because it does not affect the monetary base",
+     "Because it only changes interest rates",
+     "Because banks never use it"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Arnaudo contrapone eficacia técnica (sobre variables financieras cercanas) y económica (sobre las metas).",
+    "en": "Arnaudo contrasts technical effectiveness (on nearby financial variables) with economic effectiveness (on goals)."
+   },
+   "id": "mon-teoria-04-q2"
+  },
+  {
+   "q": {
+    "es": "En los límites de la tasa de redescuento, ¿qué representa \\(i_P - c_P\\)?",
+    "en": "In the rediscount rate bounds, what does \\(i_P - c_P\\) represent?"
+   },
+   "op": {
+    "es": [
+     "El costo de captar depósitos",
+     "La tasa penal máxima legal",
+     "La tasa de los títulos",
+     "El rendimiento neto de prestar al público: por encima, el redescuento no deja ganancia"
+    ],
+    "en": [
+     "The cost of raising deposits",
+     "The maximum legal penalty rate",
+     "The securities rate",
+     "The net return on lending to the public: above it, rediscount yields no profit"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Donde: \\(i_P\\) es la tasa de los préstamos y \\(c_P\\), su costo de administración por unidad. Es el límite superior; el inferior es el costo de los fondos de depósitos.",
+    "en": "Where: \\(i_P\\) is the loan rate and \\(c_P\\) its per-unit administration cost. It is the upper bound; the lower one is the cost of deposit funds."
+   },
+   "id": "mon-teoria-04-q3"
+  },
+  {
+   "q": {
+    "es": "¿Cuál de estas operaciones es, para Arnaudo, una operación de mercado abierto?",
+    "en": "Which of these is, for Arnaudo, an open market operation?"
+   },
+   "op": {
+    "es": [
+     "El banco central compra títulos porque el Gobierno no consigue otra financiación",
+     "El banco central compra o vende títulos, con fines de regulación, a intermediarios que usan sus fondos para colocaciones",
+     "El banco central coloca títulos como agente de la Tesorería",
+     "Los bancos compran títulos con fondos del encaje"
+    ],
+    "en": [
+     "The central bank buys securities because the government finds no other financing",
+     "The central bank buys or sells securities, for regulation, to intermediaries using their placement funds",
+     "The central bank places securities as Treasury agent",
+     "Banks buy securities with reserve funds"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Es la operación 5 de la Gráfica IV.1. Comprar con fondos del encaje equivale a un depósito remunerado en el banco central.",
+    "en": "It is operation 5 in Chart IV.1. Buying with reserve funds is equivalent to an interest-bearing deposit at the central bank."
+   },
+   "id": "mon-teoria-04-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué ventaja tienen los encajes marginales sobre los medios?",
+    "en": "What advantage do marginal reserve requirements have over average ones?"
+   },
+   "op": {
+    "es": [
+     "Son más simples de administrar",
+     "No afectan a ningún banco",
+     "Permiten una política restrictiva menos objetable, que puede tomar todos los depósitos adicionales",
+     "Favorecen a los bancos con depósitos estacionales"
+    ],
+    "en": [
+     "They are simpler to administer",
+     "They affect no bank",
+     "They allow a less objectionable restrictive policy that can absorb all additional deposits",
+     "They favor banks with seasonal deposits"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Subir el encaje medio obliga a recortar de golpe; el marginal no. Sus problemas son la complejidad y la discriminación contra bancos con depósitos fluctuantes.",
+    "en": "Raising the average ratio forces abrupt cuts; the marginal one does not. Its drawbacks are complexity and discrimination against banks with fluctuating deposits."
+   },
+   "id": "mon-teoria-04-q5"
+  },
+  {
+   "q": {
+    "es": "En Argentina en 1964-1965, ¿cómo se evadía la tasa regulada de préstamos?",
+    "en": "In Argentina in 1964-1965, how was the regulated loan rate evaded?"
+   },
+   "op": {
+    "es": [
+     "Con préstamos en moneda extranjera",
+     "Con el apoyo previo (un saldo mínimo de depósitos) y comisiones adicionales",
+     "Con redescuentos del banco central",
+     "No se evadía"
+    ],
+    "en": [
+     "With foreign-currency loans",
+     "With «apoyo previo» (a minimum deposit balance) and extra commissions",
+     "With central bank rediscounts",
+     "It was not evaded"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Con esas prácticas la tasa efectiva quedaba entre 20% y 40%, contra una nominal de alrededor de 15%.",
+    "en": "With these practices the effective rate was between 20% and 40%, against a nominal one of about 15%."
+   },
+   "id": "mon-teoria-04-q6"
+  },
+  {
+   "q": {
+    "es": "Según la fórmula de trasmisión, ¿qué reduce los préstamos que genera un peso de fondos adicionales?",
+    "en": "According to the transmission formula, what reduces the loans generated by an extra peso of funds?"
+   },
+   "op": {
+    "es": [
+     "Que los bancos quieran más efectivo y más títulos por cada peso prestado",
+     "Que la tasa de redescuento sea baja",
+     "Que las familias depositen todo en los bancos",
+     "Que la oferta de préstamos sea muy elástica"
+    ],
+    "en": [
+     "Banks wanting more cash and securities per peso lent",
+     "A low rediscount rate",
+     "Households depositing everything in banks",
+     "A very elastic loan supply"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Esos dos cocientes están en el denominador de \\(dP^{d}/dE\\). Donde: \\(dP^{d}\\) es el cambio en los préstamos que desean dar los bancos y \\(dE\\), los fondos adicionales.",
+    "en": "Those two ratios are in the denominator of \\(dP^{d}/dE\\). Where: \\(dP^{d}\\) is the change in loans banks wish to grant and \\(dE\\) the additional funds."
+   },
+   "id": "mon-teoria-04-q7"
+  },
+  {
+   "q": {
+    "es": "Con intermediarios no bancarios no regulados, ¿qué puede pasar si se suben los encajes bancarios?",
+    "en": "With unregulated non-bank intermediaries, what can happen if bank reserve requirements rise?"
+   },
+   "op": {
+    "es": [
+     "Caen también los préstamos no bancarios",
+     "Sube la tasa de los títulos de inmediato",
+     "Desaparecen los intermediarios",
+     "Caen los préstamos bancarios, pero aumentan los de los intermediarios"
+    ],
+    "en": [
+     "Non-bank loans fall too",
+     "The securities rate rises immediately",
+     "Intermediaries disappear",
+     "Bank loans fall, but intermediaries' loans rise"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Como el encaje no mueve directamente la tasa, el crédito se desvía. Por eso Arnaudo prefiere el mercado abierto en mercados desarrollados.",
+    "en": "Since the requirement does not move the rate directly, credit is diverted. Hence Arnaudo prefers open market operations in developed markets."
+   },
+   "id": "mon-teoria-04-q8"
+  }
+ ],
+ "palabras": 1718,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué diferencia hay entre instrumentos próximos y últimos de la política monetaria?",
+    "en": "What is the difference between proximate and ultimate monetary policy instruments?"
+   },
+   "a": {
+    "es": "Los próximos los maneja el banco central (redescuento, mercado abierto, encajes, tasas reguladas); los últimos son las variables financieras que esos instrumentos mueven y que importan al sector privado (dinero, préstamos, su tasa). Arnaudo (1988, cap. IV).",
+    "en": "Proximate ones are run by the central bank (rediscount, open market, reserve requirements, regulated rates); ultimate ones are the financial variables they move that matter to the private sector (money, loans, their rate). Arnaudo (1988, ch. IV)."
+   },
+   "id": "mon-teoria-04-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Entre qué valores puede estar la tasa de redescuento para que los bancos la usen?",
+    "en": "Between what values can the rediscount rate lie for banks to use it?"
+   },
+   "a": {
+    "es": "Entre el costo de prestar con fondos de depósitos y el rendimiento neto de prestar al público, \\(i_P - c_P\\). Cuanto más separados los límites, más margen tiene el banco central. Arnaudo (1988, cap. IV).",
+    "en": "Between the cost of lending deposit funds and the net return on lending to the public, \\(i_P - c_P\\). The further apart the bounds, the more room the central bank has. Arnaudo (1988, ch. IV)."
+   },
+   "id": "mon-teoria-04-t2"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Por qué tener títulos públicos no le asegura a un banco central poder hacer mercado abierto?",
+    "en": "Why doesn't holding government securities guarantee a central bank can run open market operations?"
+   },
+   "a": {
+    "es": "Porque si los compró a falta de otro comprador, mal podrá venderlos después. Hace falta un stock grande de títulos en manos de intermediarios, lo que exige estabilidad o cláusulas antinflacionarias. Arnaudo (1988, cap. IV).",
+    "en": "Because if it bought them for lack of other buyers, it can hardly sell them later. A large stock in intermediaries' hands is needed, which requires stability or inflation clauses. Arnaudo (1988, ch. IV)."
+   },
+   "id": "mon-teoria-04-t3"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué las tasas reguladas pierden eficacia?",
+    "en": "Why do regulated interest rates lose effectiveness?"
+   },
+   "a": {
+    "es": "Como todo precio máximo, su cumplimiento se deteriora rápido: el ahorro se va a sustitutos con tasa libre y aparecen cobros ocultos. Cuanto más limitada la regulación, más eficaz. Arnaudo (1988, cap. IV).",
+    "en": "Like any price ceiling, compliance erodes fast: saving moves to free-rate substitutes and hidden charges appear. The narrower the regulation, the more effective. Arnaudo (1988, ch. IV)."
+   },
+   "id": "mon-teoria-04-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto pagaba de verdad un deudor bancario argentino en 1964-1965?",
+    "en": "How much did an Argentine bank borrower really pay in 1964-1965?"
+   },
+   "a": {
+    "es": "Entre 20% y 40%, contra una tasa regulada de alrededor de 15%, por el apoyo previo y las comisiones adicionales, con inflación de alrededor del 25%. Arnaudo (1988, cap. IV).",
+    "en": "Between 20% and 40%, against a regulated rate of about 15%, due to compensating balances and extra commissions, with inflation of about 25%. Arnaudo (1988, ch. IV)."
+   },
+   "id": "mon-teoria-04-t5"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Qué hizo el banco central argentino en el mercado abierto a mediados de 1969?",
+    "en": "What did Argentina's central bank do in the open market in mid-1969?"
+   },
+   "a": {
+    "es": "Compró títulos para que su renta no superara el 12% y frenar la caída de las cotizaciones; a fines de julio tenía más del 10% de la emisión. Arnaudo (1988, cap. IV).",
+    "en": "It bought securities so their yield would not exceed 12% and to halt falling prices; by end-July it held over 10% of the issue. Arnaudo (1988, ch. IV)."
+   },
+   "id": "mon-teoria-04-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Se puede medir cuánto cambian los préstamos ante un cambio de encaje con la teoría?",
+    "en": "Can theory measure how much loans change after a reserve requirement change?"
+   },
+   "a": {
+    "es": "No: las relaciones permiten seguir el orden de los efectos, pero sin conocimiento empírico de los bancos no dan magnitudes y a veces ni la dirección. Es la advertencia final de Arnaudo (1988, cap. IV).",
+    "en": "No: the relations let one trace the order of effects, but without empirical knowledge of banks they give no magnitudes and sometimes not even the direction. This is Arnaudo's (1988, ch. IV) closing caveat."
+   },
+   "id": "mon-teoria-04-t7"
+  }
+ ]
+}

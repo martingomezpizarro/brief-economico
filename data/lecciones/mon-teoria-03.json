@@ -1,0 +1,502 @@
+{
+ "id": "mon-teoria-03",
+ "cat": "mon-teoria",
+ "orden": 1,
+ "minutos": 15,
+ "titulo": "Oferta monetaria: por qué la cantidad de dinero no la decide solo el banco central",
+ "bajada": "El capítulo 3 de Economía monetaria de Arnaudo: las limitaciones del multiplicador bancario, de dónde sale la base monetaria, cómo eligen los bancos entre reservas, títulos y préstamos, y un equilibrio del mercado monetario con seis activos y varias tasas de interés.",
+ "fuentes": [
+  1222
+ ],
+ "cita": "Aldo A. Arnaudo, Economía monetaria, 2.ª ed. revisada y actualizada (CEMLA, México, 1988), cap. III: «Oferta monetaria»",
+ "intro": "El manual tradicional cuenta la oferta de dinero en dos pasos: el banco central fija la base monetaria y un multiplicador fijo la convierte en dinero en manos del público. Arnaudo dice que ese esquema es demasiado simple. Acepta, con reservas, que la emisión la maneja el banco central, pero sostiene que la cantidad de dinero sale también de lo que deciden los bancos y de cómo reparte el público su riqueza entre activos. Siguiendo a Brunner, arma una teoría del comportamiento bancario a partir de las reservas que los bancos desean tener, que no tienen por qué coincidir con el mínimo legal. Con ella reconstruye el multiplicador como un caso particular, con todos sus supuestos a la vista, y después plantea el equilibrio conjunto de varios mercados de activos y varias tasas de interés. La conclusión es que el dinero es en gran medida endógeno: depende del conjunto de tasas de interés y del comportamiento de tres grupos de agentes.",
+ "secciones": [
+  {
+   "t": "Lo que el multiplicador deja afuera",
+   "p": [
+    "La teoría del multiplicador nació con la difusión de los bancos centrales en la década de 1920-30: toda emisión o retiro de circulante producía un cambio proporcional del dinero y de los préstamos. En sus fórmulas el dinero depende de la base, de los encajes mínimos y, en las versiones más completas, de cómo reparte el público sus activos. El comportamiento de los bancos no tiene ninguna relevancia. Esa es la primera crítica de Arnaudo: excesivo automatismo y omisión de las decisiones bancarias.",
+    "Hay más. Si el dinero lo fija el banco central, los modelos macro lo tratan como una magnitud exógena y le dan una oferta inelástica a la tasa de interés. Pero la oferta de dinero no tiene, a diferencia de la demanda, una operación concreta que la represente en la vida cotidiana; son los bancos los que operan con activos monetarios, y al mirar su conducta esa inelasticidad desaparece. Además, el multiplicador necesita una oferta de préstamos del público perfectamente elástica a la tasa vigente, algo que el autor llama tan severo como irreal; en el corto plazo, donde las tasas suelen ser rígidas por ley o institución, a lo sumo da un límite máximo, bastante teórico, para la expansión.",
+    "Por último, los depósitos a plazo reciben un tratamiento deficiente: quedan fuera de la definición de dinero aunque en la práctica se mueven muy ligados a los otros activos monetarios. De ahí la propuesta: en lugar de una oferta y una demanda globales de dinero, estudiar ofertas y demandas de distintos activos, con una tasa de interés para cada mercado. Los banqueros dicen que ellos fijan el volumen de préstamos y, de manera indirecta, el de dinero; los bancos centrales dicen lo contrario. El enfoque busca darle un lugar más equitativo a la posición de los banqueros."
+   ]
+  },
+  {
+   "t": "De dónde sale la base monetaria",
+   "eq": [
+    "E = V + {}^{A}T",
+    "E = V + {}^{A}T + R"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(E\\): moneda emitida por la autoridad monetaria; el autor la asimila a la base monetaria (incluye los depósitos de los bancos en el banco central).",
+      "en": "\\(E\\): currency issued by the monetary authority; the author treats it as the monetary base (including banks' deposits at the central bank)."
+     },
+     {
+      "es": "\\(V\\): oro y divisas en poder de la autoridad monetaria; en el capítulo se los toma como un valor constante.",
+      "en": "\\(V\\): gold and foreign exchange held by the monetary authority; the chapter takes them as a constant value."
+     },
+     {
+      "es": "\\({}^{A}T\\): títulos públicos en poder de la autoridad monetaria (el superíndice \\(A\\) indica ese sector). La igualdad vale cuando no hay redescuento.",
+      "en": "\\({}^{A}T\\): government securities held by the monetary authority (superscript \\(A\\) denotes that sector). The equality holds when there is no rediscount."
+     }
+    ],
+    [
+     {
+      "es": "\\(R\\): redescuento, los préstamos del banco central a los bancos. Con redescuento, la emisión depende también de cuánto piden los bancos.",
+      "en": "\\(R\\): rediscount, the central bank's loans to banks. With rediscount, issuance also depends on how much banks request."
+     },
+     {
+      "es": "\\(E, V, {}^{A}T\\): como en la ecuación anterior.",
+      "en": "\\(E, V, {}^{A}T\\): as in the previous equation."
+     }
+    ]
+   ],
+   "p": [
+    "El banco central crea base con tres operaciones típicas: compra y venta de oro y divisas, redescuentos y adelantos a los bancos, y compra de títulos o adelantos al Estado (primera y segunda ecuación). Lo puede hacer porque es prestamista de última instancia: puede prestar sin un depósito previo. Cuando obliga a los bancos a depositar en él parte de los encajes, su pasivo crece y base y emisión dejan de coincidir; Arnaudo las asimila sumando esos depósitos a la moneda.",
+    "El Cuadro III.2 reparte la creación de base entre las fuentes para Argentina, Brasil, Chile y Uruguay por décadas desde 1950. En Argentina el sector externo pasó de 4,38% en 1951-1960 a 18,83% en 1961-1970 y a 29,41% en 1971-1978; en Brasil, de 0,52% a 40,47% y a 49,13%. Para el autor, la tendencia sistemática es el peso creciente del sector externo. Lectura propia: Chile no la sigue, porque su sector externo restó base en los dos últimos períodos (−2,87% y −30,75%) mientras el crédito al Gobierno superaba el 100%.",
+    "La ley limita al banco central de tres maneras: prohíbe operaciones (comprar inmuebles que no use o acciones), limitaba el volumen total con el patrón oro, ya en desuso, y pone topes a operaciones concretas, sobre todo a la monetización de deuda del Estado. En Argentina, donde el redescuento era poco común, la emisión se destinó sobre todo a cubrir el déficit fiscal. Dentro de esos límites, la base es una magnitud fija para el sector privado e independiente de la tasa de interés, salvo que los directivos del banco central la miren al decidir."
+   ]
+  },
+  {
+   "t": "Cuánto efectivo quieren tener los bancos",
+   "eq": [
+    "{}^{B}E^{d} = L(i_R, i_P, i_T, R, P/T) + [a_V + a'_V(a_V)]\\,D_V + [a_P + a'_P(a_P)]\\,D_P"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\({}^{B}E^{d}\\): demanda de efectivo de los bancos para reservas (el superíndice \\(B\\) indica el sistema bancario; \\(d\\), demanda).",
+      "en": "\\({}^{B}E^{d}\\): banks' demand for cash reserves (superscript \\(B\\) denotes the banking system; \\(d\\), demand)."
+     },
+     {
+      "es": "\\(L(\\cdot)\\): reservas autónomas, las que no dependen de los depósitos: operaciones secundarias y, sobre todo, motivos especulativos y pedidos imprevistos de buenos clientes.",
+      "en": "\\(L(\\cdot)\\): autonomous reserves, those unrelated to deposits: minor operations and, above all, speculative motives and unexpected requests from good customers."
+     },
+     {
+      "es": "\\(i_R\\): tasa de redescuento; \\(i_P\\): tasa de los préstamos bancarios; \\(i_T\\): tasa de los títulos públicos.",
+      "en": "\\(i_R\\): rediscount rate; \\(i_P\\): bank loan rate; \\(i_T\\): government securities rate."
+     },
+     {
+      "es": "\\(R\\): monto de redescuento obtenido; \\(P/T\\): relación entre préstamos y títulos en la cartera del banco.",
+      "en": "\\(R\\): amount of rediscount obtained; \\(P/T\\): ratio of loans to securities in the bank's portfolio."
+     },
+     {
+      "es": "\\(a_V, a_P\\): efectivos mínimos legales sobre depósitos a la vista \\((D_V)\\) y a plazo \\((D_P)\\), como proporción de cada depósito.",
+      "en": "\\(a_V, a_P\\): legal reserve requirements on demand \\((D_V)\\) and time \\((D_P)\\) deposits, as a share of each."
+     },
+     {
+      "es": "\\(a'_V(a_V), a'_P(a_P)\\): efectivo adicional de seguridad sobre el mínimo legal; depende del propio mínimo y crece menos que él.",
+      "en": "\\(a'_V(a_V), a'_P(a_P)\\): additional safety cash above the legal minimum; it depends on the minimum itself and grows less than it."
+     }
+    ]
+   ],
+   "p": [
+    "El supuesto corriente es que los bancos desean exactamente el encaje legal. Arnaudo lo discute. Para que eso ocurra harían falta previsión perfecta de los movimientos de depósitos y acceso fácil y barato al redescuento o al call money, o penalidades muy leves por quedar cortos. Ninguna condición se cumple, así que los bancos guardan un margen de seguridad. Ese margen no depende de la tasa de interés pero sí del encaje: con encajes altos el margen es proporcionalmente menor, porque mantenerlo cuesta más rentabilidad. Y cuanto más dura la penalidad, mayor el margen.",
+    "La ecuación junta las dos partes. De ella salen cuatro conclusiones. Las reservas caen cuando suben las tasas activas, porque el efectivo no rinde, y la elasticidad es mayor a tasas bajas. Crecen con el monto de redescuento obtenido y con la tasa de redescuento: si los fondos del banco central son caros, conviene tener más efectivo propio. Crecen con la proporción de préstamos sobre títulos, porque los títulos se venden rápido y los préstamos no. Y cambian menos que el encaje legal, porque el margen de seguridad compensa en parte.",
+    "El ejemplo argentino: en el trienio anterior a 1967, con tasas altas, las reservas fueron bajas y los préstamos máximos. Con datos de fin de año, las deficiencias de reservas de 1964-1966 llegaron a cerca del 30%, y el número de bancos en esa situación era el 50% del total; tras las bajas de tasas de 1967 y 1968, las deficiencias bajaron al 5% y los bancos en falta, al 20%."
+   ]
+  },
+  {
+   "t": "Un banco frente a tres colocaciones y el multiplicador como caso especial",
+   "eq": [
+    "{}^{B}E^{d}(i_P, i_T) + {}^{B}T^{d}(i_P, i_T) + P^{d}(i_P, i_T) = D_V + D_P",
+    "\\frac{dE}{dD_V} = \\frac{d\\,{}^{B}E^{d}}{dD_V} + \\frac{d\\,{}^{P}E^{d}}{dD_V} = a + b",
+    "\\frac{d({}^{P}E + D_V)}{dE} = \\frac{1 + b}{a + b}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\({}^{B}E^{d}, {}^{B}T^{d}, P^{d}\\): demandas del banco de reservas en efectivo, títulos públicos y préstamos (colocaciones que compra o concede).",
+      "en": "\\({}^{B}E^{d}, {}^{B}T^{d}, P^{d}\\): the bank's demands for cash reserves, government securities and loans (placements it buys or grants)."
+     },
+     {
+      "es": "\\(i_P, i_T\\): tasas de interés de préstamos y de títulos; para un banco en competencia están dadas por el mercado.",
+      "en": "\\(i_P, i_T\\): loan and securities interest rates; for a competitive bank they are set by the market."
+     },
+     {
+      "es": "\\(D_V + D_P\\): depósitos a la vista y a plazo, los fondos a repartir. El capital propio fijo se omite.",
+      "en": "\\(D_V + D_P\\): demand and time deposits, the funds to allocate. Fixed own capital is omitted."
+     }
+    ],
+    [
+     {
+      "es": "\\(E\\): moneda emitida, que deben tener los bancos o el público.",
+      "en": "\\(E\\): currency issued, which must be held by banks or the public."
+     },
+     {
+      "es": "\\({}^{P}E^{d}\\): moneda que desea tener el público (superíndice \\(P\\)); \\(D_V\\): depósitos a la vista.",
+      "en": "\\({}^{P}E^{d}\\): currency the public wishes to hold (superscript \\(P\\)); \\(D_V\\): demand deposits."
+     },
+     {
+      "es": "\\(a\\): encaje legal, igual a las reservas deseadas por unidad de depósito (sin reservas autónomas ni margen de seguridad).",
+      "en": "\\(a\\): legal reserve ratio, equal to desired reserves per unit of deposits (no autonomous reserves or safety margin)."
+     },
+     {
+      "es": "\\(b\\): moneda que el público quiere tener por cada peso de depósitos a la vista, una proporción estable que no depende de las tasas.",
+      "en": "\\(b\\): currency the public wants per peso of demand deposits, a stable ratio independent of interest rates."
+     }
+    ],
+    [
+     {
+      "es": "\\({}^{P}E + D_V\\): dinero o medios de pago en poder del público, circulante más depósitos a la vista.",
+      "en": "\\({}^{P}E + D_V\\): money held by the public, currency plus demand deposits."
+     },
+     {
+      "es": "\\(\\frac{1+b}{a+b}\\): multiplicador bancario, cuánto dinero genera cada peso de base; \\(a\\) y \\(b\\) como en la ecuación anterior.",
+      "en": "\\(\\frac{1+b}{a+b}\\): the bank multiplier, how much money each peso of base generates; \\(a\\) and \\(b\\) as in the previous equation."
+     }
+    ]
+   ],
+   "p": [
+    "Para elegir, el banco aplica las reglas de rendimiento y riesgo del capítulo 2, con una diferencia: no reparte una riqueza neta positiva sino un monto neto nulo, porque todo lo que coloca lo debe. Los préstamos rinden más y el banco puede influir en su tasa con comisiones o exigiendo saldos mínimos; los títulos rinden menos, pero se venden rápido y sustituyen reservas. Ningún activo domina a los otros, así que para cada par de tasas hay una cartera óptima (primera ecuación).",
+    "Con el mercado de préstamos en competencia, el banco toma la tasa y ajusta cantidades. Con competencia imperfecta, su oferta de préstamos tiene pendiente negativa y el banco fija también la tasa. Si sube la tasa de los títulos, sustituye reservas y préstamos por títulos, y más reservas que préstamos. La elasticidad de la demanda de préstamos es bastante mayor que la de títulos, salvo que haya expectativas de cambio de tasas en un sentido, porque entonces manda la especulación con títulos.",
+    "El multiplicador aparece si se agregan cuatro supuestos: reservas deseadas iguales al encaje legal, ninguna compra de títulos, oferta de depósitos infinitamente elástica y préstamos sin restricción, y una proporción fija entre circulante y depósitos. Con ellos, la condición de que la moneda emitida la tenga alguien da la segunda ecuación, y de ahí la tercera, la fórmula corriente. Arnaudo muestra así que cada supuesto es una restricción sobre la conducta de bancos o público."
+   ]
+  },
+  {
+   "t": "Equilibrio del mercado monetario: seis activos y tasas que no se pueden fijar todas",
+   "eq": [
+    "E = {}^{B}E^{d} + {}^{F}E^{d} + {}^{E}E^{d}, \\quad R = R^{o}, \\quad D_V^{o} = {}^{F}D_V^{d} + {}^{E}D_V^{d}, \\quad D_P^{o} = D_P^{d}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(E\\): moneda emitida (base monetaria); \\({}^{B}E^{d}, {}^{F}E^{d}, {}^{E}E^{d}\\): moneda que desean bancos, familias y empresas.",
+      "en": "\\(E\\): currency issued (monetary base); \\({}^{B}E^{d}, {}^{F}E^{d}, {}^{E}E^{d}\\): currency desired by banks, households and firms."
+     },
+     {
+      "es": "\\(R\\): redescuento que da el banco central a la tasa que fija; \\(R^{o}\\): redescuento que piden los bancos (la oferta, porque para ellos es una deuda).",
+      "en": "\\(R\\): rediscount the central bank grants at the rate it sets; \\(R^{o}\\): rediscount requested by banks (the supply, since for them it is a debt)."
+     },
+     {
+      "es": "\\(D_V^{o}, D_P^{o}\\): depósitos a la vista y a plazo que ofrecen los bancos; \\(D^{d}\\): los que demandan familias \\((F)\\) y empresas \\((E)\\). Las empresas no tienen depósitos a plazo.",
+      "en": "\\(D_V^{o}, D_P^{o}\\): demand and time deposits supplied by banks; \\(D^{d}\\): those demanded by households \\((F)\\) and firms \\((E)\\). Firms hold no time deposits."
+     },
+     {
+      "es": "Completan el sistema las igualdades de títulos y de préstamos; el superíndice \\(o\\) indica oferta y \\(d\\), demanda.",
+      "en": "The system is completed by the securities and loans equalities; superscript \\(o\\) denotes supply and \\(d\\), demand."
+     }
+    ]
+   ],
+   "p": [
+    "En el modelo básico el banco central crea base solo por redescuento, a una tasa que fija. Los bancos reparten depósitos y redescuento entre reservas, títulos y préstamos; las familias eligen moneda, depósitos y títulos según la tasa de los depósitos a plazo y la de los títulos; las empresas toman préstamos. Hay seis mercados: moneda, depósitos a la vista, redescuento, depósitos a plazo, títulos y préstamos (la ecuación muestra cuatro), y cuatro tasas, de las que la de redescuento es exógena.",
+    "La cuenta es la clave del capítulo. Las seis igualdades están sujetas a cuatro restricciones: las tres de balance de bancos, familias y empresas, y la de que la base es igual al redescuento. Quedan dos ecuaciones independientes para tres tasas. Por eso una tasa tiene que depender de las otras o estar fijada desde afuera, típicamente la de depósitos a plazo o la de préstamos. Lo mismo pasa si la base sale de fijar el monto de redescuento, de comprar divisas o de comprar títulos del Estado.",
+    "Dos conclusiones. No hay una relación sencilla entre base y dinero. Y el dinero en poder del público depende de todo el conjunto de tasas: si las tasas quedan fijadas lejos del equilibrio, la cantidad de dinero puede diferir mucho de la que habría con tasas libres. Para Arnaudo, en Argentina el gran crecimiento de los activos extrabancarios se explica, sobre todo, por la política de fijar tasas rígidas para depósitos y préstamos bancarios. La Gráfica III.2 ilustra un sistema convencional en 1936-1942, sin inflación ni redescuentos: la tasa de los préstamos fue muy estable, por la posición oligopólica de los grandes bancos, y los cambios en la demanda de crédito se absorbieron con títulos y reservas en exceso."
+   ]
+  },
+  {
+   "t": "Intermediarios no bancarios",
+   "p": [
+    "Para sumar un intermediario que toma depósitos a plazo de las familias y presta a las empresas, Arnaudo agrega su oferta de depósitos y su demanda de préstamos, sus reservas y títulos, su restricción de balance, y las tasas no bancarias como argumentos en las decisiones del público. Aparecen dos tasas nuevas pero una sola relación independiente.",
+    "Si sus depósitos y préstamos no sustituyen a los bancarios, el intermediario es un mero corredor y su margen es la diferencia entre las dos tasas. Si son sustitutos, sus tasas siguen a las de los demás activos del público. Lectura propia: el capítulo no tiene estimación econométrica; los datos argentinos y del Cuadro III.2 son descriptivos, y el propio autor advierte que medir cuánto cambia el dinero ante un cambio de base o de encajes exige investigar empíricamente estas funciones de comportamiento."
+   ]
+  }
+ ],
+ "claves": [
+  "Para Arnaudo la base monetaria la controla el banco central, pero la cantidad de dinero depende también de bancos y público.",
+  "El multiplicador olvida el comportamiento bancario, supone una oferta de préstamos perfectamente elástica y trata mal a los depósitos a plazo.",
+  "La base se crea comprando divisas, redescontando a bancos o comprando títulos del Estado; en Argentina sirvió sobre todo para cubrir el déficit fiscal.",
+  "Los bancos desean reservas por encima del encaje legal: un margen de seguridad que crece menos que el encaje y reservas autónomas especulativas.",
+  "Las reservas deseadas caen con las tasas activas y suben con el redescuento y con la proporción de préstamos sobre títulos.",
+  "El multiplicador (1 + b)/(a + b) es un caso particular con supuestos fuertes sobre bancos y público.",
+  "Con seis mercados y cuatro restricciones solo quedan dos ecuaciones independientes: una tasa debe fijarse desde afuera o depender de otras.",
+  "Fijar tasas lejos del equilibrio cambia la cantidad de dinero y empuja el crecimiento de los intermediarios extrabancarios."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Cuál es la primera crítica de Arnaudo a la teoría del multiplicador bancario?",
+    "en": "What is Arnaudo's first criticism of bank multiplier theory?"
+   },
+   "op": {
+    "es": [
+     "Que sobrestima el papel del banco central en la emisión",
+     "Su excesivo automatismo y la omisión de las decisiones de los bancos",
+     "Que ignora la demanda de dinero del público",
+     "Que solo vale con patrón oro"
+    ],
+    "en": [
+     "That it overstates the central bank's role in issuance",
+     "Its excessive automatism and omission of banks' decisions",
+     "That it ignores the public's demand for money",
+     "That it only holds under the gold standard"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "En las fórmulas del multiplicador el dinero depende de la base, los encajes y la conducta del público; los bancos no deciden nada.",
+    "en": "In multiplier formulas money depends on the base, reserve ratios and the public's behavior; banks decide nothing."
+   },
+   "id": "mon-teoria-03-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué los bancos desean reservas por encima del encaje legal?",
+    "en": "Why do banks want reserves above the legal requirement?"
+   },
+   "op": {
+    "es": [
+     "Porque la ley los obliga a duplicar el encaje",
+     "Porque el efectivo rinde más que los títulos",
+     "Porque no prevén perfectamente los retiros y quedar cortos tiene costo",
+     "Porque el redescuento es siempre gratuito"
+    ],
+    "en": [
+     "Because the law forces them to double the requirement",
+     "Because cash yields more than securities",
+     "Because they cannot perfectly foresee withdrawals and falling short is costly",
+     "Because rediscount is always free"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Para desear solo el mínimo legal harían falta previsión perfecta y acceso barato al redescuento o penalidades leves; no se cumplen.",
+    "en": "Desiring just the legal minimum would require perfect foresight and cheap rediscount access or mild penalties; these do not hold."
+   },
+   "id": "mon-teoria-03-q2"
+  },
+  {
+   "q": {
+    "es": "Si sube el encaje legal, ¿qué pasa con el margen de seguridad de los bancos según Arnaudo?",
+    "en": "If the legal reserve ratio rises, what happens to banks' safety margin according to Arnaudo?"
+   },
+   "op": {
+    "es": [
+     "Sube en la misma proporción",
+     "Desaparece",
+     "No cambia",
+     "Es proporcionalmente menor, porque mantenerlo cuesta más rentabilidad"
+    ],
+    "en": [
+     "It rises in the same proportion",
+     "It disappears",
+     "It does not change",
+     "It is proportionally smaller, because keeping it costs more profitability"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Por eso las reservas deseadas por unidad de depósito cambian menos que el encaje legal.",
+    "en": "Hence desired reserves per unit of deposits change less than the legal ratio."
+   },
+   "id": "mon-teoria-03-q3"
+  },
+  {
+   "q": {
+    "es": "Con un encaje \\(a = 0{,}2\\) y una relación circulante/depósitos \\(b = 0{,}3\\), ¿cuánto vale el multiplicador \\((1+b)/(a+b)\\)?",
+    "en": "With a reserve ratio \\(a = 0.2\\) and a currency/deposit ratio \\(b = 0.3\\), what is the multiplier \\((1+b)/(a+b)\\)?"
+   },
+   "op": {
+    "es": [
+     "2,6",
+     "5",
+     "1,5",
+     "3,3"
+    ],
+    "en": [
+     "2.6",
+     "5",
+     "1.5",
+     "3.3"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "\\((1+0{,}3)/(0{,}2+0{,}3) = 1{,}3/0{,}5 = 2{,}6\\). Donde: \\(a\\) es el encaje legal y \\(b\\), la moneda que el público tiene por peso de depósitos a la vista. Ejemplo numérico propio.",
+    "en": "\\((1+0.3)/(0.2+0.3) = 1.3/0.5 = 2.6\\). Where: \\(a\\) is the legal reserve ratio and \\(b\\) the currency the public holds per peso of demand deposits. Own numerical example."
+   },
+   "id": "mon-teoria-03-q4"
+  },
+  {
+   "q": {
+    "es": "¿Por qué los títulos públicos le sirven al banco aunque rindan menos que los préstamos?",
+    "en": "Why are government securities useful to a bank even though they yield less than loans?"
+   },
+   "op": {
+    "es": [
+     "Porque no tienen ningún riesgo de precio",
+     "Porque se venden rápido y sustituyen reservas en efectivo",
+     "Porque el banco puede fijar su tasa",
+     "Porque el banco central obliga a comprarlos"
+    ],
+    "en": [
+     "Because they carry no price risk",
+     "Because they sell quickly and substitute for cash reserves",
+     "Because the bank can set their rate",
+     "Because the central bank forces their purchase"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Los bancos casi no tienen poder sobre el mercado de títulos, pero su rápida realización los vuelve una cobertura ante faltantes de efectivo.",
+    "en": "Banks have almost no power over the securities market, but quick realization makes them a hedge against cash shortfalls."
+   },
+   "id": "mon-teoria-03-q5"
+  },
+  {
+   "q": {
+    "es": "En el modelo con seis mercados de activos, ¿por qué no se pueden determinar las tres tasas de interés libres?",
+    "en": "In the six-asset-market model, why can't the three free interest rates all be determined?"
+   },
+   "op": {
+    "es": [
+     "Porque falta la demanda de dinero",
+     "Porque las tasas son siempre iguales entre sí",
+     "Porque las cuatro restricciones dejan solo dos ecuaciones independientes",
+     "Porque el banco central fija todas las tasas"
+    ],
+    "en": [
+     "Because money demand is missing",
+     "Because rates are always equal",
+     "Because the four constraints leave only two independent equations",
+     "Because the central bank sets all rates"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Las tres restricciones de balance y la igualdad entre base y redescuento reducen las seis igualdades a dos independientes; una tasa debe fijarse desde afuera o depender de otras.",
+    "en": "The three balance constraints and the base-equals-rediscount condition reduce six equalities to two independent ones; one rate must be set from outside or depend on others."
+   },
+   "id": "mon-teoria-03-q6"
+  },
+  {
+   "q": {
+    "es": "Según el Cuadro III.2, ¿qué pasó con la participación del sector externo en la creación de base en Argentina?",
+    "en": "According to Table III.2, what happened to the external sector's share in base creation in Argentina?"
+   },
+   "op": {
+    "es": [
+     "Cayó de 29,41% a 4,38%",
+     "Se mantuvo cerca de 18%",
+     "Fue negativa en todo el período",
+     "Subió de 4,38% en 1951-1960 a 29,41% en 1971-1978"
+    ],
+    "en": [
+     "It fell from 29.41% to 4.38%",
+     "It stayed around 18%",
+     "It was negative throughout",
+     "It rose from 4.38% in 1951-1960 to 29.41% in 1971-1978"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Pasó por 18,83% en 1961-1970; el autor lo lee como el peso creciente de las transacciones internacionales.",
+    "en": "It went through 18.83% in 1961-1970; the author reads it as the growing weight of international transactions."
+   },
+   "id": "mon-teoria-03-q7"
+  },
+  {
+   "q": {
+    "es": "¿A qué atribuye Arnaudo el fuerte crecimiento del sistema extrabancario en Argentina?",
+    "en": "To what does Arnaudo attribute the strong growth of Argentina's non-bank system?"
+   },
+   "op": {
+    "es": [
+     "A la política de fijar tasas bancarias rígidas y lejos del equilibrio",
+     "Solo a la mayor complejidad financiera",
+     "A la creación del banco central en 1935",
+     "A la ausencia de encajes"
+    ],
+    "en": [
+     "To the policy of fixing bank rates rigidly and far from equilibrium",
+     "Only to greater financial complexity",
+     "To the creation of the central bank in 1935",
+     "To the absence of reserve requirements"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "No niega la inflación ni la complejidad financiera, pero dice que pesó de forma preponderante la rigidez de las tasas bancarias.",
+    "en": "He does not deny inflation or financial complexity, but says the rigidity of bank rates weighed most."
+   },
+   "id": "mon-teoria-03-q8"
+  }
+ ],
+ "palabras": 1652,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿La cantidad de dinero la fija el banco central?",
+    "en": "Does the central bank set the quantity of money?"
+   },
+   "a": {
+    "es": "Solo en parte. Fija la base, pero el dinero en poder del público depende también de los bancos y de cómo reparte el público su riqueza, y del conjunto de tasas de interés. Es la tesis de Arnaudo (1988, cap. III).",
+    "en": "Only partly. It sets the base, but money held by the public also depends on banks, on how the public allocates wealth and on the whole set of interest rates. This is Arnaudo's (1988, ch. III) thesis."
+   },
+   "id": "mon-teoria-03-t1"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Qué supuestos esconde el multiplicador bancario?",
+    "en": "What assumptions does the bank multiplier hide?"
+   },
+   "a": {
+    "es": "Reservas deseadas iguales al encaje legal, ningún título en cartera, depósitos y préstamos sin restricción, y una relación fija entre circulante y depósitos. Arnaudo (1988, cap. III) lo deriva así de su modelo de comportamiento bancario.",
+    "en": "Desired reserves equal to the legal ratio, no securities, unrestricted deposits and loans, and a fixed currency/deposit ratio. Arnaudo (1988, ch. III) derives it this way from his banking model."
+   },
+   "id": "mon-teoria-03-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿De qué depende la demanda de reservas de un banco?",
+    "en": "What does a bank's reserve demand depend on?"
+   },
+   "a": {
+    "es": "Del encaje legal más un margen de seguridad, y de reservas autónomas que bajan con las tasas activas y suben con el redescuento y con la proporción de préstamos sobre títulos. Arnaudo (1988, cap. III), siguiendo a Brunner.",
+    "en": "On the legal requirement plus a safety margin, and on autonomous reserves that fall with lending rates and rise with rediscount and the loans-to-securities ratio. Arnaudo (1988, ch. III), following Brunner."
+   },
+   "id": "mon-teoria-03-t3"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Por qué un banco no reparte riqueza como una familia?",
+    "en": "Why doesn't a bank allocate wealth like a household?"
+   },
+   "a": {
+    "es": "Porque reparte un monto neto nulo: todo lo que coloca lo debe a sus depositantes. Las reglas de rendimiento y riesgo son las mismas, pero aplicadas a fondos ajenos. Arnaudo (1988, cap. III).",
+    "en": "Because it allocates a net amount of zero: all it places it owes to depositors. The return-and-risk rules are the same, applied to others' funds. Arnaudo (1988, ch. III)."
+   },
+   "id": "mon-teoria-03-t4"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cuántas tasas de interés puede determinar un mercado monetario con seis activos?",
+    "en": "How many interest rates can a monetary market with six assets determine?"
+   },
+   "a": {
+    "es": "Dos independientes: las seis igualdades de oferta y demanda tienen cuatro restricciones. Una tercera tasa debe fijarse desde afuera o depender de las otras. Arnaudo (1988, cap. III).",
+    "en": "Two independent ones: the six supply-demand equalities face four constraints. A third rate must be set from outside or depend on the others. Arnaudo (1988, ch. III)."
+   },
+   "id": "mon-teoria-03-t5"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cómo respondieron las reservas de los bancos argentinos a las tasas en los años sesenta?",
+    "en": "How did Argentine banks' reserves respond to rates in the 1960s?"
+   },
+   "a": {
+    "es": "Con tasas altas antes de 1967 las reservas fueron bajas: las deficiencias llegaron a cerca del 30% en 1964-1966. Tras las bajas de 1967 y 1968 cayeron al 5%. Arnaudo (1988, cap. III).",
+    "en": "With high rates before 1967 reserves were low: deficiencies reached about 30% in 1964-1966. After the 1967-1968 cuts they fell to 5%. Arnaudo (1988, ch. III)."
+   },
+   "id": "mon-teoria-03-t6"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Qué efecto tiene fijar tasas bancarias lejos del equilibrio?",
+    "en": "What does fixing bank rates far from equilibrium do?"
+   },
+   "a": {
+    "es": "Hace que la cantidad de dinero difiera de la que habría con tasas libres y desvía ahorro hacia intermediarios con tasas no reguladas. Arnaudo (1988, cap. III) lo usa para explicar el crecimiento extrabancario argentino.",
+    "en": "It makes the money stock differ from what free rates would yield and diverts saving toward intermediaries with unregulated rates. Arnaudo (1988, ch. III) uses it to explain Argentina's non-bank growth."
+   },
+   "id": "mon-teoria-03-t7"
+  }
+ ]
+}
