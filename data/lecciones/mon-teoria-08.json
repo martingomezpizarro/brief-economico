@@ -1,0 +1,479 @@
+{
+ "id": "mon-teoria-08",
+ "cat": "mon-teoria",
+ "orden": 1,
+ "minutos": 15,
+ "titulo": "Mecanismos externos de transmisión: crédito, inversión, saldos reales y efectos financieros de la inflación",
+ "bajada": "El capítulo 8 de Economía monetaria de Arnaudo: cómo pasan los instrumentos financieros al sector real. El costo y la disponibilidad del crédito sobre la inversión de las empresas y de las familias, el apalancamiento y el riesgo en la estructura de financiamiento, los saldos monetarios reales sobre el producto y el consumo (con datos argentinos de 1950-63) y lo que la inflación hace con la rentabilidad de las empresas.",
+ "fuentes": [
+  1222
+ ],
+ "cita": "Aldo A. Arnaudo, Economía monetaria, 2.ª ed. revisada y actualizada (CEMLA, México, 1988), cap. VIII: «Mecanismos externos de trasmisión»",
+ "intro": "La política monetaria opera en dos tramos. El primero va de los instrumentos próximos que maneja la autoridad (encajes, redescuento, mercado abierto) a los instrumentos últimos, y queda dentro del sector financiero: Arnaudo lo llamó mecanismo interno de transmisión y lo estudió en los capítulos anteriores. El segundo va de los instrumentos últimos a las metas de política, que están en el sector real: producto, empleo, inversión, consumo. Esos son los mecanismos externos de transmisión, tema del capítulo 8. El autor agrupa los instrumentos últimos en dos clases: el costo y la disponibilidad del crédito, que actúan sobre todo sobre el gasto en bienes durables de producción y de consumo, y el volumen real de dinero, con efectos más amplios y menos evidentes sobre el producto y el consumo. El capítulo arma una teoría de la decisión de inversión de la empresa con fondos propios, acciones y préstamos de bancos e intermediarios, muestra cómo la mueven los cambios en el costo y en la disponibilidad del crédito, discute la relación entre saldos reales, producto y consumo con un ejercicio para Argentina, y termina con los efectos financieros de la inflación sobre la rentabilidad de las empresas manufactureras argentinas.",
+ "secciones": [
+  {
+   "t": "Instrumentos últimos y canales hacia el sector real",
+   "p": [
+    "Arnaudo adapta la clasificación de De Leeuw y Gramlich y de Argy. Del lado financiero están los rendimientos y tasas de los activos y la liquidez; los canales de transmisión son el costo y la disponibilidad del crédito y el volumen real de dinero; las metas son la inversión, el producto y el consumo. Siguiendo la teoría general, el consumo depende del producto y de la riqueza neta y no de variables financieras, de modo que el gasto que estas pueden mover directamente es la inversión, sea de empresas o de familias en bienes durables.",
+    "Dos aclaraciones. Las metas se expresan en producción y no en empleo, aunque ambas están vinculadas: en la práctica todo programa monetario se presenta en variables de producción. Y las corrientes de producción se toman a precios constantes; si los precios cambian por un exceso de demanda o por un sistema exógeno como el del capítulo anterior, el valor nominal deja de ser independiente del real. Cuando la inflación es continua hay que formular las relaciones en términos reales y monetarios, y el autor elige dos efectos de la inflación para el final: sobre la rentabilidad de los activos físicos de las empresas y la indexación de activos financieros."
+   ]
+  },
+  {
+   "t": "Financiamiento de la inversión y apalancamiento",
+   "eq": [
+    "{}^{E}I^d = dA^o(r,\\, i_P,\\, i_F) + dP^o(r,\\, i_P,\\, i_F) + dF^o(r,\\, i_P,\\, i_F)",
+    "r = \\frac{dY}{dK}\\cdot\\frac{K}{{}^{E}E + {}^{E}D_v + {}^{E}P + K}",
+    "r = \\frac{dY}{dK} + \\frac{K - A}{A}\\left[\\frac{dY}{dK} - \\left(\\frac{P}{P+F}\\,i_P + \\frac{F}{P+F}\\,i_F\\right)\\right]"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\({}^{E}I^d\\): demanda de inversión de las empresas (el superíndice \\(E\\) a la izquierda indica el sector empresas).",
+      "en": "\\({}^{E}I^d\\): firms' investment demand (left superscript \\(E\\) marks the business sector)."
+     },
+     {
+      "es": "\\(dA^o, dP^o, dF^o\\): ofertas adicionales de las empresas de acciones, de deuda con bancos (préstamos bancarios) y de deuda con intermediarios financieros no bancarios.",
+      "en": "\\(dA^o, dP^o, dF^o\\): firms' additional supply of equities, of debt to banks (bank loans) and of debt to non-bank financial intermediaries."
+     },
+     {
+      "es": "\\(r\\): rendimiento de las acciones; \\(i_P\\): tasa de los préstamos bancarios; \\(i_F\\): tasa de los préstamos de intermediarios financieros.",
+      "en": "\\(r\\): return on equities; \\(i_P\\): bank loan rate; \\(i_F\\): rate on loans from financial intermediaries."
+     }
+    ],
+    [
+     {
+      "es": "\\(dY/dK\\): productividad marginal del capital, que aproxima la productividad esperada de la inversión nueva.",
+      "en": "\\(dY/dK\\): marginal productivity of capital, a proxy for the expected productivity of new investment."
+     },
+     {
+      "es": "\\(K\\): capital físico de las empresas.",
+      "en": "\\(K\\): firms' physical capital."
+     },
+     {
+      "es": "\\({}^{E}E, {}^{E}D_v\\): moneda y depósitos a la vista de las empresas; \\({}^{E}P\\): crédito neto entre empresas (a nivel agregado es cero, solo existe para una firma individual). Este caso supone que todo se financia con acciones, cuyo total \\(A\\) iguala la suma de esos activos.",
+      "en": "\\({}^{E}E, {}^{E}D_v\\): firms' currency and demand deposits; \\({}^{E}P\\): net inter-firm credit (zero in the aggregate, it only exists for an individual firm). This case assumes everything is equity-financed, so total equity \\(A\\) equals the sum of these assets."
+     }
+    ],
+    [
+     {
+      "es": "\\(A\\): monto de acciones (capital propio); \\(K - A\\): parte del capital financiada con deuda.",
+      "en": "\\(A\\): amount of equity; \\(K - A\\): part of capital financed with debt."
+     },
+     {
+      "es": "\\(P, F\\): deudas con bancos y con intermediarios financieros; el paréntesis es la tasa promedio del endeudamiento, ponderada por el peso de cada fuente.",
+      "en": "\\(P, F\\): debts to banks and to financial intermediaries; the parenthesis is the average borrowing rate, weighted by each source's share."
+     },
+     {
+      "es": "Este caso toma una inversión física sin requerimientos de activos financieros.",
+      "en": "This case considers physical investment with no financial-asset requirements."
+     }
+    ]
+   ],
+   "p": [
+    "Una vez que un proyecto es rentable, su tamaño depende de las fuentes de financiamiento. Arnaudo supone que los fondos internos y las acciones se remuneran igual y que no los afectan directamente los instrumentos últimos; lo que importa es la financiación indirecta, a través de bancos e intermediarios. Para invertir con fondos propios el rendimiento tiene que superar las tasas de los depósitos y de los títulos, que son colocaciones alternativas, y en general también las tasas de los préstamos (salvo inversiones indivisibles mayores que los fondos propios). Tasas muy altas pueden llevar a cancelar préstamos en vez de tomarlos.",
+    "Si la empresa financia con acciones también sus activos financieros, el rendimiento de las acciones es menor que la productividad marginal: las acciones se remuneran en la proporción entre capital físico y activos totales. Si en cambio se endeuda, la fórmula reproduce el principio de la teoría financiera de la firma: endeudarse a tasas menores que la productividad del capital aumenta la rentabilidad del capital propio. El autor advierte que llevada al límite la fórmula diría que el rendimiento de las acciones tiende a infinito cuando las acciones tienden a cero, lo que no describe ninguna conducta real y además vale para una firma, no para el conjunto."
+   ]
+  },
+  {
+   "t": "Riesgo y estructura de financiamiento",
+   "eq": [
+    "\\sigma^2 = \\sigma\\!\\left[\\frac{dP + dF}{I}\\right], \\qquad \\frac{d\\sigma^2}{d\\left[(dP + dF)/I\\right]} > 0"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\sigma^2\\): riesgo financiero del empresario, medido como varianza del beneficio.",
+      "en": "\\(\\sigma^2\\): the entrepreneur's financial risk, measured as the variance of profit."
+     },
+     {
+      "es": "\\(dP + dF\\): préstamos nuevos de bancos e intermediarios; \\(I\\): volumen de inversión. El cociente es la proporción de la inversión financiada con deuda.",
+      "en": "\\(dP + dF\\): new loans from banks and intermediaries; \\(I\\): investment volume. The ratio is the debt-financed share of investment."
+     },
+     {
+      "es": "\\(d\\): diferencial (cambio pequeño); la desigualdad dice que el riesgo crece con el endeudamiento.",
+      "en": "\\(d\\): differential (small change); the inequality says risk rises with leverage."
+     }
+    ]
+   ],
+   "p": [
+    "La decisión realista contrasta dos cosas. Por un lado, las oportunidades: con fondos internos fijos, el beneficio del capital propio crece con la proporción de deuda mientras la empresa usa primero el crédito más barato (el bancario) y luego el de los intermediarios, hasta un máximo fijado por su capacidad de endeudamiento, que depende de los fondos propios. En la gráfica VIII.1 eso es una línea quebrada cuya pendiente es la diferencia entre la productividad del capital y la tasa de cada fuente. Arnaudo le marca límites: las tasas observadas incluyen plazo, solvencia del deudor, costos de transacción e impuestos, como muestra el cuadro VIII.1 para Argentina en 1966, con tasas que van de 16,9% en préstamos de bancos a las empresas más solventes a valores mucho más altos en documentos de intermediarios no bancarios; las capacidades de endeudamiento con cada fuente pueden ser interdependientes; y el empresario no siempre conoce la frontera.",
+    "Por el otro, los deseos. Lindbeck da tres razones por las que la composición del financiamiento importa: con más deuda el beneficio fluctúa más porque el interés es un costo fijo y crece la probabilidad de quiebra; los empresarios, sobre todo de firmas medianas y pequeñas, arriesgan menos con fondos ajenos por la condena social de la quiebra; y endeudarse mucho le da a los acreedores voz en las decisiones. Con curvas de indiferencia entre beneficio y riesgo, el óptimo es la tangencia entre la frontera de endeudamiento y la curva de deseos más alta, que fija a la vez el volumen de inversión y su reparto entre acciones, préstamos bancarios y préstamos de intermediarios. Cuando los administradores tienen el control y las nuevas acciones diluyen ese control, emitirlas funciona como un endeudamiento de costo variable; con un mercado bursátil desarrollado la decisión debería ser conjunta sobre inversión y ambas fuentes."
+   ]
+  },
+  {
+   "t": "Bienes durables de consumo",
+   "p": [
+    "Para las familias, la compra de viviendas, autos y artículos del hogar se financia de manera distinta: la relación entre fondos propios e inversión es mucho menor que en las empresas y no se aplica el riesgo financiero, porque el deudor conoce el servicio del préstamo y puede compararlo con su ingreso esperado. La financiación la dan intermediarios especializados, normalmente no los bancos comerciales, y sus condiciones pueden pesar más en la demanda que pequeños cambios de precios relativos.",
+    "La demanda de estos bienes es bastante inelástica a la tasa de interés, porque cambios moderados de tasa alteran poco el servicio del préstamo: la elasticidad de la cuota de amortización respecto de la tasa es menor que uno y decrece con el plazo. Un cambio de tasa puede tener, sin embargo, un efecto psicológico mayor que el que justifica su efecto sobre la cuota."
+   ]
+  },
+  {
+   "t": "Costo y disponibilidad del crédito",
+   "p": [
+    "La autoridad monetaria puede mover la disponibilidad de crédito o su costo, y los dos cambios desplazan distinto la frontera de endeudamiento. Un cambio en la disponibilidad la traslada a la derecha o a la izquierda sin cambiar su inclinación; un cambio en el costo la rota hacia arriba o hacia abajo sin cambiar la disponibilidad. Cambios simultáneos suelen ser acumulativos.",
+    "El efecto de la disponibilidad depende de la situación de la empresa. Si no usa toda su capacidad de endeudamiento bancario, la disponibilidad no afecta la inversión. Si la usa entera (racionamiento), una expansión la aumenta y una restricción la reduce según cuánto esté dispuesta a endeudarse con intermediarios. Si además ya usa crédito de intermediarios, una restricción del crédito bancario reduce la inversión en más que el monto restringido. El efecto costo es más fuerte y menos condicionado: subir las tasas reduce la inversión, salvo que la empresa esté en su máximo de endeudamiento y la inversión siga siendo atractiva; si una tasa sube y la otra baja, el resultado no es predecible.",
+    "En los durables de consumo la variable relevante es la disponibilidad y no el costo, y sus efectos son fuertes porque las familias no pueden sustituir la financiación de los intermediarios por fondos propios o crédito bancario. Por eso cambios globales de costo y disponibilidad pesan más en los durables de consumo que en los bienes de capital: las empresas acceden al crédito con más facilidad."
+   ]
+  },
+  {
+   "t": "Saldos reales, producto y consumo",
+   "eq": [
+    "d\\left(\\frac{Y}{E}\\right) = a\\left[\\left(\\frac{Y}{E}\\right)^{*} - \\frac{Y}{E}\\right], \\qquad 0 < a \\leq 1"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(Y\\): producto (gasto) nacional; \\(E\\): riqueza monetaria, aproximada provisoriamente por la moneda emitida.",
+      "en": "\\(Y\\): national output (spending); \\(E\\): monetary wealth, provisionally approximated by currency issued."
+     },
+     {
+      "es": "\\((Y/E)^{*}\\): relación deseada (de equilibrio) entre producto y saldos monetarios; \\(Y/E\\) sin asterisco es la observada.",
+      "en": "\\((Y/E)^{*}\\): desired (equilibrium) output-to-money ratio; \\(Y/E\\) without asterisk is the observed one."
+     },
+     {
+      "es": "\\(d(\\cdot)\\): cambio por unidad de tiempo; \\(a\\): velocidad de ajuste, la fracción de la discrepancia que se corrige en el período (como máximo, toda).",
+      "en": "\\(d(\\cdot)\\): change per unit of time; \\(a\\): speed of adjustment, the share of the gap closed within the period (at most, all of it)."
+     }
+    ]
+   ],
+   "p": [
+    "El canal postulado entre activos financieros y producto es el de los saldos monetarios reales sobre el gasto: habría una relación estable entre producto y riqueza monetaria, y un cambio no deseado en ella, por ejemplo por un aumento de la moneda, se corrige moviendo el producto nominal. Cuánto de eso es producto real y cuánto precios depende de si hay plena ocupación y de cómo reaccionan los precios a los excesos de demanda. Arnaudo le ve dos problemas: qué es la riqueza monetaria (lo más correcto sería la base monetaria, sin la deuda pública, pero la evidencia muestra más bien una relación entre producto y dinero) y que la relación es una forma reducida que no dice el orden de causalidad, así que es difícil refutar a quien sostenga que va del producto al dinero. Si se acepta en el largo plazo y con plena ocupación, la receta es expandir la base de manera estable a la tasa histórica de crecimiento.",
+    "Con el consumo el argumento es otro: además de la propensión a consumir el producto habría una propensión a consumir la riqueza, que suaviza el consumo porque la riqueza fluctúa mucho menos que el producto. Como la base monetaria solo cambia de manera no compensada con el endeudamiento público, el efecto vía consumo no difiere del de la política fiscal. Pero con inflación los saldos reales sí importan en el corto plazo: un salto de precios no acompañado por los activos monetarios deprime el consumo, efecto reforzado por la ilusión monetaria, porque las familias miran los activos monetarios brutos y no los netos."
+   ]
+  },
+  {
+   "t": "Efectos financieros de la inflación",
+   "p": [
+    "Si todas las relaciones fueran homogéneas en valores monetarios y todos los activos y rendimientos nominales crecieran con los precios, la inflación sería neutral. Tiene efectos financieros cuando ese paralelismo se rompe. Por cantidades, porque los activos no crecen al mismo ritmo: aunque la base suba igual que los precios, la oferta de préstamos bancarios suele crecer más y las demandas de reservas, dinero y depósitos a plazo, menos. Por rendimientos, porque la inflación funciona como un impuesto o subsidio que puede volverlos negativos y llevar a sustituir activos por bienes.",
+    "Para las empresas, con tasa real negativa el crédito da un beneficio adicional igual al monto de préstamos por la diferencia entre inflación y tasa nominal, y el equilibrio individual es el racionamiento con uso total de la capacidad de endeudamiento; la colocación de acciones se ve perjudicada. Pero la inflación también deteriora los activos financieros en moneda de la empresa, de modo que lo que cuenta es su posición financiera neta. Con gran variabilidad de precios nominales y relativos los activos financieros pierden atractivo; para paliarlo se recurre a activos indexados con tasa real, tema que el autor deja fuera del capítulo."
+   ]
+  },
+  {
+   "t": "El trabajo empírico y lectura propia",
+   "p": [
+    "Dos ejercicios argentinos. Primero, con datos de Eneas Gay para 1950-63 (gráfica VIII.2), Arnaudo grafica el consumo privado real no explicado por los salarios de los asalariados ni por los beneficios de las empresas contra la cantidad de dinero real en manos del sector privado retrasada un período, en miles de millones de pesos de 1960. Los puntos muestran una relación positiva, con una elasticidad media del consumo respecto de los saldos monetarios de 0,154. Es una dispersión de años, no una regresión con errores estándar.",
+    "Segundo, con su propio estudio de 58 empresas manufactureras argentinas en 1946-67, con inflación de 20-25% anual (promedio de 22,2% excluyendo 1959, año atípico), descompone la rentabilidad del capital propio en la rentabilidad corregida por el costo del endeudamiento y por el efecto de la inflación sobre la posición financiera neta, y los beneficios o pérdidas de capital por la inflación. La rentabilidad corregida fue siempre menor que la productividad marginal del capital pese a tasas reales negativas, porque las empresas tenían posición financiera neta positiva; los beneficios de capital se movieron muchas veces en sentido opuesto, y no aparece un patrón entre ellos y la tasa de inflación. La simpatía empresaria por la inflación se explicaría por las tasas reales negativas.",
+    "Lectura propia. El capítulo es una versión temprana del canal del crédito: distingue racionamiento de costo, asimetrías entre empresas y familias y el papel del balance de la firma, ideas que la literatura posterior formalizó como canal de préstamos bancarios y acelerador financiero. Dos cuidados. Los ejercicios empíricos son descriptivos y no permiten separar el efecto de los saldos reales del ciclo, ni descartar la causalidad inversa que el propio autor reconoce. Y el análisis de la inversión es de equilibrio parcial de una firma: el apalancamiento que favorece a una empresa no se agrega, como el autor advierte, al conjunto de la economía."
+   ]
+  }
+ ],
+ "claves": [
+  "Los mecanismos externos de transmisión van de los instrumentos últimos (financieros) a las metas en el sector real.",
+  "El costo y la disponibilidad del crédito mueven sobre todo la inversión en durables de producción y de consumo; el consumo corriente depende del producto y la riqueza.",
+  "Endeudarse a tasas menores que la productividad del capital sube la rentabilidad del capital propio, pero el riesgo financiero crece con el endeudamiento.",
+  "Lindbeck: más deuda implica beneficios más volátiles, aversión a arriesgar fondos ajenos y pérdida de control frente a los acreedores.",
+  "Un cambio en la disponibilidad traslada la frontera de endeudamiento; un cambio en el costo la rota. El efecto costo es más fuerte en empresas; la disponibilidad domina en durables de consumo.",
+  "El canal de saldos reales sobre el producto es una forma reducida sin orden de causalidad claro.",
+  "Con inflación, los saldos reales afectan el consumo de corto plazo; en Argentina 1950-63 la elasticidad media fue 0,154.",
+  "En 58 empresas argentinas 1946-67, la rentabilidad corregida quedó debajo de la productividad del capital pese a tasas reales negativas, por su posición financiera neta positiva."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Qué son los mecanismos externos de transmisión monetaria?",
+    "en": "What are external monetary transmission mechanisms?"
+   },
+   "op": {
+    "es": [
+     "Los que van de los instrumentos próximos a los últimos dentro del sector financiero",
+     "Los que van de los instrumentos últimos del sector financiero a las metas en el sector real",
+     "Los canales del tipo de cambio hacia el exterior",
+     "Las operaciones del banco central con otros bancos centrales"
+    ],
+    "en": [
+     "Those running from proximate to ultimate instruments within the financial sector",
+     "Those running from the financial sector's ultimate instruments to targets in the real sector",
+     "Exchange-rate channels to the rest of the world",
+     "Central bank operations with other central banks"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El tramo interno queda dentro del sector financiero; el externo conecta con producto, inversión y consumo.",
+    "en": "The internal leg stays within the financial sector; the external one connects to output, investment and consumption."
+   },
+   "id": "mon-teoria-08-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué, según Arnaudo, las variables financieras afectan directamente solo la inversión y no el consumo corriente?",
+    "en": "Why, according to Arnaudo, do financial variables directly affect only investment and not current consumption?"
+   },
+   "op": {
+    "es": [
+     "Porque el consumo depende del producto y la riqueza neta",
+     "Porque las familias no tienen acceso al crédito",
+     "Porque el consumo es exógeno",
+     "Porque la inversión no depende de la tasa de interés"
+    ],
+    "en": [
+     "Because consumption depends on output and net wealth",
+     "Because households have no access to credit",
+     "Because consumption is exogenous",
+     "Because investment does not depend on the interest rate"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Sigue a la teoría general: el gasto modificable por variables financieras es la inversión, de empresas o en durables de consumo.",
+    "en": "He follows general theory: the spending financial variables can change is investment, by firms or in consumer durables."
+   },
+   "id": "mon-teoria-08-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué principio de la teoría financiera de la firma recoge la fórmula del rendimiento con deuda?",
+    "en": "Which principle of the financial theory of the firm does the return-with-debt formula capture?"
+   },
+   "op": {
+    "es": [
+     "Que la estructura de capital es irrelevante",
+     "Que las acciones siempre rinden menos que la deuda",
+     "Que endeudarse a tasas menores que la productividad del capital eleva la rentabilidad del capital propio",
+     "Que la inversión se financia solo con fondos internos"
+    ],
+    "en": [
+     "That capital structure is irrelevant",
+     "That equities always yield less than debt",
+     "That borrowing at rates below capital productivity raises the return on equity",
+     "That investment is financed only internally"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Es el efecto palanca; el autor advierte que no puede extenderse al infinito ni al conjunto de la economía.",
+    "en": "It is the leverage effect; the author warns it cannot be pushed to infinity nor applied to the economy as a whole."
+   },
+   "id": "mon-teoria-08-q3"
+  },
+  {
+   "q": {
+    "es": "¿Cuál NO es una de las razones de Lindbeck por las que la composición del financiamiento importa?",
+    "en": "Which is NOT one of Lindbeck's reasons why financing composition matters?"
+   },
+   "op": {
+    "es": [
+     "El beneficio fluctúa más con más deuda",
+     "Los empresarios arriesgan menos con fondos ajenos por la condena social de la quiebra",
+     "Mucha deuda da a los acreedores voz en las decisiones",
+     "La deuda paga impuestos más altos que las acciones"
+    ],
+    "en": [
+     "Profit fluctuates more with more debt",
+     "Entrepreneurs risk less with other people's money because of the social stigma of bankruptcy",
+     "Heavy debt gives creditors a say in decisions",
+     "Debt is taxed more heavily than equity"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Las tres razones del capítulo son volatilidad y riesgo de quiebra, aversión a arriesgar fondos ajenos y pérdida de control; los impuestos no figuran entre ellas.",
+    "en": "The chapter's three reasons are volatility and bankruptcy risk, aversion to risking others' funds, and loss of control; taxes are not among them."
+   },
+   "id": "mon-teoria-08-q4"
+  },
+  {
+   "q": {
+    "es": "¿Cómo afecta un encarecimiento del crédito a la frontera de posibilidades de endeudamiento?",
+    "en": "How does a rise in the cost of credit affect the borrowing-possibilities frontier?"
+   },
+   "op": {
+    "es": [
+     "La traslada hacia la izquierda sin cambiar su pendiente",
+     "La traslada hacia la derecha",
+     "No la mueve",
+     "La rota hacia abajo sin cambiar la disponibilidad"
+    ],
+    "en": [
+     "It shifts it left without changing its slope",
+     "It shifts it right",
+     "It does not move it",
+     "It rotates it downward without changing availability"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La disponibilidad traslada la frontera; el costo la rota.",
+    "en": "Availability shifts the frontier; cost rotates it."
+   },
+   "id": "mon-teoria-08-q5"
+  },
+  {
+   "q": {
+    "es": "Si una empresa ya usa crédito de intermediarios y se restringe el crédito bancario, ¿qué pasa con su inversión?",
+    "en": "If a firm already uses intermediary credit and bank credit is restricted, what happens to its investment?"
+   },
+   "op": {
+    "es": [
+     "Cae en más que el monto de crédito bancario restringido",
+     "No cambia",
+     "Sube",
+     "Cae exactamente en el monto restringido"
+    ],
+    "en": [
+     "It falls by more than the restricted bank credit",
+     "It does not change",
+     "It rises",
+     "It falls by exactly the restricted amount"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Al tener que reemplazar crédito barato por uno más caro, la inversión baja más que la restricción.",
+    "en": "Having to replace cheap credit with dearer credit, investment falls by more than the restriction."
+   },
+   "id": "mon-teoria-08-q6"
+  },
+  {
+   "q": {
+    "es": "En la inversión en durables de consumo, ¿qué variable del crédito es la relevante para Arnaudo?",
+    "en": "In consumer-durables investment, which credit variable matters for Arnaudo?"
+   },
+   "op": {
+    "es": [
+     "El costo",
+     "El plazo exclusivamente",
+     "La disponibilidad",
+     "Ninguna"
+    ],
+    "en": [
+     "Cost",
+     "Maturity alone",
+     "Availability",
+     "None"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La demanda es poco elástica a la tasa porque la cuota cambia poco; en cambio las familias no pueden sustituir la financiación de los intermediarios.",
+    "en": "Demand is rate-inelastic because the instalment changes little; households cannot substitute away from intermediary financing."
+   },
+   "id": "mon-teoria-08-q7"
+  },
+  {
+   "q": {
+    "es": "En el estudio de 58 empresas argentinas (1946-67), ¿por qué la rentabilidad corregida quedó debajo de la productividad del capital pese a tasas reales negativas?",
+    "en": "In the study of 58 Argentine firms (1946-67), why did adjusted profitability stay below capital productivity despite negative real rates?"
+   },
+   "op": {
+    "es": [
+     "Porque las empresas no se endeudaban",
+     "Porque tenían posición financiera neta positiva y la inflación erosionaba sus activos en moneda",
+     "Porque los salarios subieron más que los precios",
+     "Porque el tipo de cambio se apreció"
+    ],
+    "en": [
+     "Because firms did not borrow",
+     "Because they had a positive net financial position and inflation eroded their money assets",
+     "Because wages rose faster than prices",
+     "Because the exchange rate appreciated"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Lo que pesa es la posición financiera neta: con más activos que deudas en moneda, la inflación quita más de lo que da la tasa real negativa.",
+    "en": "What matters is the net financial position: with more money assets than debts, inflation takes away more than the negative real rate gives."
+   },
+   "id": "mon-teoria-08-q8"
+  }
+ ],
+ "palabras": 2071,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué distingue el mecanismo interno del externo en la transmisión monetaria?",
+    "en": "What distinguishes the internal from the external monetary transmission mechanism?"
+   },
+   "a": {
+    "es": "El interno va de los instrumentos próximos de la autoridad a los instrumentos últimos y queda dentro del sector financiero; el externo va de esos instrumentos últimos a las metas del sector real. Arnaudo (1988, cap. VIII).",
+    "en": "The internal one runs from the authority's proximate instruments to ultimate instruments inside the financial sector; the external one runs from those ultimate instruments to real-sector targets. Arnaudo (1988, ch. VIII)."
+   },
+   "id": "mon-teoria-08-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo influye el endeudamiento sobre la rentabilidad del capital propio?",
+    "en": "How does borrowing affect the return on equity?"
+   },
+   "a": {
+    "es": "La rentabilidad de las acciones es la productividad del capital más la proporción de deuda sobre acciones por la diferencia entre esa productividad y la tasa promedio de los préstamos: endeudarse barato la eleva. Arnaudo (1988, cap. VIII).",
+    "en": "The equity return is capital productivity plus the debt-to-equity ratio times the gap between that productivity and the average loan rate: cheap borrowing raises it. Arnaudo (1988, ch. VIII)."
+   },
+   "id": "mon-teoria-08-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Qué determina la estructura óptima de financiamiento de una inversión?",
+    "en": "What determines the optimal financing structure of an investment?"
+   },
+   "a": {
+    "es": "La tangencia entre la frontera de posibilidades de endeudamiento (beneficio según la proporción de deuda) y la curva de indiferencia beneficio-riesgo más alta; el riesgo crece con el endeudamiento. Arnaudo (1988, cap. VIII).",
+    "en": "The tangency between the borrowing-possibilities frontier (profit by debt share) and the highest profit-risk indifference curve; risk rises with leverage. Arnaudo (1988, ch. VIII)."
+   },
+   "id": "mon-teoria-08-t3"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿En qué se diferencian los efectos de cambiar el costo o la disponibilidad del crédito?",
+    "en": "How do changes in the cost and in the availability of credit differ in their effects?"
+   },
+   "a": {
+    "es": "La disponibilidad traslada la frontera de endeudamiento y solo pesa si la empresa está racionada; el costo la rota y es más fuerte y menos condicionado sobre la inversión de las empresas. Arnaudo (1988, cap. VIII).",
+    "en": "Availability shifts the borrowing frontier and only matters if the firm is rationed; cost rotates it and has a stronger, less conditional effect on business investment. Arnaudo (1988, ch. VIII)."
+   },
+   "id": "mon-teoria-08-t4"
+  },
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Por qué la demanda de bienes durables de consumo es poco sensible a la tasa de interés?",
+    "en": "Why is consumer-durables demand insensitive to the interest rate?"
+   },
+   "a": {
+    "es": "Porque cambios moderados de tasa alteran poco la cuota: la elasticidad de la cuota de amortización respecto de la tasa es menor que uno y decrece con el plazo; lo que importa es la disponibilidad. Arnaudo (1988, cap. VIII).",
+    "en": "Because moderate rate changes barely move the instalment: its elasticity to the rate is below one and falls with maturity; availability is what matters. Arnaudo (1988, ch. VIII)."
+   },
+   "id": "mon-teoria-08-t5"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Cuál es el problema del canal de saldos reales hacia el producto?",
+    "en": "What is the problem with the real-balances channel to output?"
+   },
+   "a": {
+    "es": "Es una forma reducida: no dice si la causalidad va del dinero al producto o al revés ni cuáles son las variables exógenas, y no está claro si la riqueza monetaria es la base o el dinero del público. Arnaudo (1988, cap. VIII).",
+    "en": "It is a reduced form: it does not say whether causality runs from money to output or the reverse nor which variables are exogenous, and it is unclear whether monetary wealth is the base or money held by the public. Arnaudo (1988, ch. VIII)."
+   },
+   "id": "mon-teoria-08-t6"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Qué relación muestra la evidencia argentina de 1950-63 entre saldos reales y consumo?",
+    "en": "What relation does Argentine 1950-63 evidence show between real balances and consumption?"
+   },
+   "a": {
+    "es": "Con datos de Gay, el consumo real no explicado por salarios y beneficios crece con el dinero real del sector privado retrasado un período, con una elasticidad media de 0,154; es una dispersión de puntos, no una regresión formal. Arnaudo (1988, cap. VIII).",
+    "en": "Using Gay's data, real consumption not explained by wages and profits rises with lagged real private money holdings, with an average elasticity of 0.154; it is a scatter, not a formal regression. Arnaudo (1988, ch. VIII)."
+   },
+   "id": "mon-teoria-08-t7"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Por qué la inflación no benefició tanto como se cree a las empresas manufactureras argentinas de 1946-67?",
+    "en": "Why did inflation not benefit Argentine manufacturing firms in 1946-67 as much as believed?"
+   },
+   "a": {
+    "es": "Porque, pese a tasas reales negativas, tenían posición financiera neta positiva: su rentabilidad corregida quedó debajo de la productividad del capital y los beneficios de capital no siguieron un patrón con la inflación. Arnaudo (1988, cap. VIII).",
+    "en": "Because, despite negative real rates, they had a positive net financial position: adjusted profitability stayed below capital productivity and capital gains showed no pattern with inflation. Arnaudo (1988, ch. VIII)."
+   },
+   "id": "mon-teoria-08-t8"
+  }
+ ]
+}

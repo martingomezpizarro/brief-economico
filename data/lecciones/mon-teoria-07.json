@@ -1,0 +1,544 @@
+{
+ "id": "mon-teoria-07",
+ "cat": "mon-teoria",
+ "orden": 1,
+ "minutos": 15,
+ "titulo": "Precios nominales e inflación: dinero pasivo, presión inflacionaria, propagación y expectativas",
+ "bajada": "El capítulo 7 de Economía monetaria de Arnaudo: por qué la teoría cuantitativa no alcanza para explicar los precios, qué es el dinero pasivo, cómo se mide una presión inflacionaria, cuáles son los mecanismos que la propagan y bajo qué condición las expectativas vuelven inestable el ajuste de precios, hasta la frontera entre inflación crónica e hiperinflación.",
+ "fuentes": [
+  1222
+ ],
+ "cita": "Aldo A. Arnaudo, Economía monetaria, 2.ª ed. revisada y actualizada (CEMLA, México, 1988), cap. VII: «Precios nominales e inflación»",
+ "intro": "Hasta el capítulo 6 Arnaudo tomó los precios como constantes. En el capítulo 7 los abre y, casi sin querer, termina en la inflación, que define como un aumento persistente en el tiempo del nivel de precios. La distinción que ordena todo el capítulo la toma de Arthur Lewis: una cosa es el desequilibrio básico que origina un aumento de precios (la presión inflacionaria, que es siempre un exceso de demanda en algún mercado) y otra el mecanismo de propagación que hace que ese aumento se transmita en el tiempo aun después de que la causa original desapareció. Sin esa separación, dice el autor, el análisis cae en la confusión. El recorrido va de la teoría cuantitativa, leída como teoría del nivel de precios, a la idea de dinero pasivo; de ahí a la medición de la presión inflacionaria con excesos de demanda en bienes y trabajo, al bache inflacionario keynesiano, a los mecanismos de propagación (precios rígidos a la baja, costos, conflicto por el salario real, impuestos inflexibles) y, por último, a una función dinámica de precios en la que las expectativas pueden convertir un ajuste estable en uno explosivo. Cierra con la diferencia entre la inflación crónica, a la que una sociedad puede acostumbrarse, y la hiperinflación, en la que el dinero deja de servir.",
+ "secciones": [
+  {
+   "t": "Dinero activo y dinero pasivo",
+   "p": [
+    "La teoría cuantitativa sostiene que los precios nominales dependen de la cantidad de dinero: si la demanda para transacciones no cambia (porque no cambian la producción ni las tasas de interés) y la velocidad de circulación es constante, hay proporcionalidad entre precios y dinero según la identidad conocida entre dinero por velocidad y precios por transacciones. La posición contraria trata al dinero como una variable determinada por el sistema económico: si los precios se fijan por otro mecanismo, la cantidad de dinero tiene que adaptarse, porque de lo contrario debería subir la velocidad o caer el volumen de transacciones y con él el producto.",
+    "Arnaudo llama dinero activo al caso convencional, en el que la autoridad monetaria fija discrecionalmente la cantidad de dinero, y dinero pasivo al caso en que algunos o todos los precios nominales son datos y la cantidad de dinero se acomoda (cita a Olivera, «El dinero pasivo», 1968). Distingue tres variantes: el patrón mercancía, donde se fija el precio monetario de un bien, como el oro en el patrón oro; el patrón salarios, donde el dato es el salario nominal por unidad; y el patrón crédito, donde el punto de partida es una tasa de interés dada. En los tres casos hace falta una autoridad monetaria permisiva. El esquema sirve tanto para saltos de precios de una sola vez (el encarecimiento del petróleo para un país importador) como para aumentos persistentes."
+   ]
+  },
+  {
+   "t": "La teoría cuantitativa como teoría del nivel de precios",
+   "eq": [
+    "q_i = Q_i^d(p'_1,\\dots,p'_{n-1}) - Q_i^o(p'_1,\\dots,p'_{n-1}) = 0, \\quad i = 1,\\dots,n",
+    "\\sum_{i=1}^{n} Q_i^d\\,p_i - \\sum_{i=1}^{n} Q_i^o\\,p_i = \\sum_{i=1}^{n} p_i\\,q_i = p_n \\sum_{i=1}^{n} p'_i\\,q_i = 0",
+    "v\\,({}^{P}E + {}^{P}D_v) = p_n \\sum_{i=1}^{n} p'^{*}_i\\,Q^{*}_i",
+    "p = \\frac{\\sum_{i} p_n\\,p'_i\\,Q_i}{\\sum_{i} Q_i} = p_n\\,\\frac{\\sum_{i} p'_i\\,Q_i}{\\sum_{i} Q_i}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(q_i\\): exceso de demanda (positivo o negativo) del bien \\(i\\); en equilibrio es cero.",
+      "en": "\\(q_i\\): excess demand (positive or negative) for good \\(i\\); zero in equilibrium."
+     },
+     {
+      "es": "\\(Q_i^d, Q_i^o\\): cantidades demandada y ofrecida del bien \\(i\\). Hay \\(n\\) bienes finales; los servicios de los factores y los bienes intermedios se pueden asimilar a ellos.",
+      "en": "\\(Q_i^d, Q_i^o\\): quantities demanded and supplied of good \\(i\\). There are \\(n\\) final goods; factor services and intermediate goods can be treated like them."
+     },
+     {
+      "es": "\\(p'_i = p_i/p_n\\): precio relativo del bien \\(i\\) medido en unidades del bien \\(n\\), que hace de numerario.",
+      "en": "\\(p'_i = p_i/p_n\\): relative price of good \\(i\\) in units of good \\(n\\), the numéraire."
+     }
+    ],
+    [
+     {
+      "es": "\\(p_i\\): precio nominal (en dinero) del bien \\(i\\); \\(p_n\\) es el precio nominal del numerario.",
+      "en": "\\(p_i\\): nominal (money) price of good \\(i\\); \\(p_n\\) is the numéraire's nominal price."
+     },
+     {
+      "es": "La ecuación es la ley de Say: el valor de lo demandado iguala al de lo ofrecido, no hay ahorro no deseado y el dinero solo sirve para transacciones. Por eso las \\(n\\) ecuaciones determinan solo \\(n-1\\) precios relativos.",
+      "en": "The equation is Say's law: the value demanded equals the value supplied, there is no undesired saving and money only serves transactions. Hence the \\(n\\) equations pin down only \\(n-1\\) relative prices."
+     }
+    ],
+    [
+     {
+      "es": "\\(v\\): velocidad de circulación del dinero (si se incluyeran solo bienes finales, sería la velocidad ingreso).",
+      "en": "\\(v\\): velocity of circulation of money (if only final goods were included, it would be income velocity)."
+     },
+     {
+      "es": "\\({}^{P}E + {}^{P}D_v\\): moneda y depósitos a la vista en poder del sector privado no financiero. El superíndice \\(P\\) no figura en la lista de sectores del libro; leerlo como «público» es lectura propia.",
+      "en": "\\({}^{P}E + {}^{P}D_v\\): currency and demand deposits held by the non-financial private sector. Superscript \\(P\\) is not in the book's list of sectors; reading it as 'the public' is our own interpretation."
+     },
+     {
+      "es": "\\(p'^{*}_i, Q^{*}_i\\): precios relativos y cantidades de equilibrio, que vienen del sector real.",
+      "en": "\\(p'^{*}_i, Q^{*}_i\\): equilibrium relative prices and quantities, given by the real sector."
+     }
+    ],
+    [
+     {
+      "es": "\\(p\\): nivel de precios, un promedio de los precios nominales ponderado por las cantidades \\(Q_i\\); resulta proporcional a \\(p_n\\).",
+      "en": "\\(p\\): price level, an average of nominal prices weighted by quantities \\(Q_i\\); it is proportional to \\(p_n\\)."
+     }
+    ]
+   ],
+   "p": [
+    "La versión más simple supone una economía cuyo equilibrio en bienes depende solo de precios relativos y en la que rige la ley de Say. Los mercados determinan cantidades y precios relativos; el precio nominal del numerario, y con él todos los demás y el nivel de precios, lo fija la ecuación cuantitativa. Un cambio en la cantidad de dinero cambia en la misma proporción todos los precios nominales: hay homogeneidad de los precios respecto del dinero. La versión de stocks (dinero deseado por unidad de ingreso, con velocidad ingreso constante) llega a lo mismo.",
+    "Arnaudo le marca tres dificultades. Primero, dicotomiza por completo el sector real del monetario: si se duplican dinero y precios, las cantidades no cambian. Segundo, no explica el mecanismo de transmisión: si el dinero sube 10% porque creció el crédito bancario a las empresas, no hay razón para que ellas suban remuneraciones y precios en la misma proporción. Tercero, no hay una teoría de la demanda de dinero sino una relación técnica de pagos. Las extensiones posibles son dos: hacer que la cantidad de dinero dependa de la tasa de los títulos, con lo que hay una cadena entre actividad, tasas, dinero y precios aunque la emisión quede fija; o, como Friedman, postular una demanda agregada estable de activos que depende de sus rendimientos y de la relación entre riqueza física y humana."
+   ]
+  },
+  {
+   "t": "Tres medidas de la velocidad",
+   "p": [
+    "La velocidad de rotación de los depósitos a la vista divide las extracciones del período por el saldo promedio. Solo es representativa si los depósitos pesan mucho en el dinero: en Estados Unidos componen casi el 80% del dinero, en Argentina apenas el 30%. La velocidad ingreso divide el producto por el dinero promedio; no mide la circulación efectiva en el proceso productivo, sino un cociente de promedios, y no se sabe si representa una relación técnica estable. Ambas incluyen las transacciones de los intermediarios no bancarios, cuyos motivos para tener dinero son otros. La velocidad no financiera excluye esas operaciones y pondera la rotación de familias y empresas. El interés de medirla por sector está en las diferencias: según McGouldrick, el dinero de las empresas circula cuatro o cinco veces más rápido que el de las familias, lo que muestra los límites del análisis agregado de la velocidad."
+   ]
+  },
+  {
+   "t": "Presión inflacionaria y bache inflacionario",
+   "eq": [
+    "\\sum_i p_i\\,[\\,Q_i^d(p_1,\\dots,p_n) - Q_i^o(p_1,\\dots,p_n)\\,] = \\sum_i p_i\\,q_i(p_1,\\dots,p_n), \\quad q_i > 0",
+    "I - S = p\\,(C^d + I^d - Y^o) + w\\,(N^d - N^o)",
+    "\\frac{dS}{dY} < \\frac{dS\\,(1+\\dot{p})}{dY\\,(1+\\dot{p})} > \\frac{dI}{dY}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(p_i\\): precio corriente del bien o factor \\(i\\); \\(Q_i^d, Q_i^o\\): cantidades demandada y ofrecida.",
+      "en": "\\(p_i\\): current price of good or factor \\(i\\); \\(Q_i^d, Q_i^o\\): quantities demanded and supplied."
+     },
+     {
+      "es": "\\(q_i\\): exceso de demanda del mercado \\(i\\). La suma se toma sobre los mercados con exceso positivo, que son los que generan presión inflacionaria.",
+      "en": "\\(q_i\\): excess demand in market \\(i\\). The sum runs over markets with positive excess demand, the ones that create inflationary pressure."
+     }
+    ],
+    [
+     {
+      "es": "\\(I, S\\): inversión y ahorro, en valores esperados del período (no necesariamente de equilibrio).",
+      "en": "\\(I, S\\): investment and saving, as expected values for the period (not necessarily equilibrium ones)."
+     },
+     {
+      "es": "\\(p\\): precio de los bienes (se suponen fijos los precios relativos de consumo e inversión).",
+      "en": "\\(p\\): price of goods (relative prices of consumption and investment goods are held fixed)."
+     },
+     {
+      "es": "\\(C^d, I^d\\): demandas de bienes de consumo y de inversión; \\(Y^o\\): oferta de producción.",
+      "en": "\\(C^d, I^d\\): demand for consumption and investment goods; \\(Y^o\\): supply of output."
+     },
+     {
+      "es": "\\(w\\): salario nominal; \\(N^d, N^o\\): demanda y oferta de trabajo.",
+      "en": "\\(w\\): nominal wage; \\(N^d, N^o\\): labour demand and supply."
+     }
+    ],
+    [
+     {
+      "es": "\\(dS/dY\\): propensión marginal a ahorrar del producto inicial; \\(dI/dY\\): tasa marginal (constante) de inversión.",
+      "en": "\\(dS/dY\\): marginal propensity to save out of initial output; \\(dI/dY\\): marginal (constant) rate of investment."
+     },
+     {
+      "es": "\\(\\dot{p}\\): tasa de aumento de los precios (el punto indica tasa de crecimiento por unidad de tiempo); el término del medio es la propensión a ahorrar del producto inflacionado \\(Y(1+\\dot{p})\\).",
+      "en": "\\(\\dot{p}\\): rate of price increase (the dot marks growth rate per unit of time); the middle term is the propensity to save out of inflated output \\(Y(1+\\dot{p})\\)."
+     }
+    ]
+   ],
+   "p": [
+    "Hay presión inflacionaria cuando al precio corriente la demanda supera a la oferta en un bien, un servicio o un factor. Arnaudo distingue tres conceptos de demanda (compras planeadas, compras óptimas y órdenes de compra) y dos de oferta (ventas planeadas y bienes disponibles). Las órdenes y los bienes disponibles son lo único que se puede medir, pero igualarlos no elimina la presión si, por ejemplo, se cubre la demanda bajando existencias por debajo de lo deseado: lo que define el exceso de demanda es la diferencia entre compras y ventas planeadas.",
+    "A nivel macroeconómico, con capital fijo en el corto plazo, la presión se reduce a dos mercados, bienes y trabajo. Restando los ingresos de empresas y familias del gasto se obtiene que la suma de los excesos de demanda en ambos mercados es igual a la diferencia entre inversión y ahorro. Pero es una medida conjunta que puede esconder un exceso en un mercado compensado por un defecto en el otro: la igualdad entre ahorro e inversión es condición necesaria, no suficiente, para la estabilidad de precios.",
+    "Con producto real fijo y sin exceso de demanda en trabajo, sale la teoría keynesiana del bache inflacionario. El exceso de demanda en bienes infla el producto nominal y la inflación se autoliquida si la propensión a ahorrar del producto inflacionado es mayor que la del producto inicial y mayor que la tasa marginal de inversión: a medida que crece el producto monetario el ahorro crece más que la inversión y la brecha se cierra. El caso típico es una economía de guerra con plena ocupación y salarios administrados. Con dos mercados, la gráfica de Hansen muestra que puede haber presión inflacionaria en bienes y deflacionaria en trabajo a la vez; la estabilidad requeriría que las tres curvas se corten en la misma relación entre precios y salarios."
+   ]
+  },
+  {
+   "t": "Mecanismos de propagación",
+   "p": [
+    "¿Por qué un aumento de precios no basta para volver al equilibrio? Arnaudo agrupa las razones en mecanismos de propagación. El primero es la inflexibilidad de los precios a la baja: un exceso de oferta no baja precios, y si un sector rígido sube, los demás tienen que subir para mantener los precios relativos. El ejemplo son los alimentos: un alza agrícola, aun circunstancial, empuja los salarios nominales mucho antes de que la producción reaccione, y cuando el precio relativo se corrige, lo hace a un nivel nominal más alto.",
+    "El segundo son los costos. La teoría del ciclo veía costos crecientes con la producción (horas extra) y precios que suben en las expansiones. La visión más reciente, propia de estructuras oligopólicas, es la opuesta: el empleo es poco flexible, casi todos los costos son fijos y el costo unitario real sube cuando cae la actividad. El tercero es la lucha de los asalariados por mantener un salario real por encima del de equilibrio (Hansen): aun eliminado el exceso de demanda en bienes, el conflicto perpetúa la inflación hasta que se resuelve por medios distintos del mercado. Relacionado con esto, la distribución del ingreso opera subiendo ingresos nominales y no bajando precios, y lo mismo pasa con las ganancias del cambio técnico: si no hay una política de ingresos, cuanto mayor la tasa de cambio técnico, más frecuentes las presiones acumulativas. Por último, un sistema impositivo inflexible: si el gasto público crece con los precios y la elasticidad de los impuestos al producto nominal no es mayor que uno, la inflación no se autoliquida."
+   ]
+  },
+  {
+   "t": "La función dinámica de precios y el papel de las expectativas",
+   "eq": [
+    "\\dot{p} = f\\,q(p,\\,p^{+}), \\quad f > 0",
+    "p^{+} = p + g\\,p\\,\\dot{p} = p\\,(1 + g\\,\\dot{p})",
+    "\\dot{p} \\simeq \\frac{f\\,(p - p^{*})\\left(\\dfrac{Dq}{Dp} + \\dfrac{Dq}{Dp^{+}}\\right)}{1 - f\\,g\\,p\\,\\dfrac{Dq}{Dp^{+}}}",
+    "\\frac{1}{f} > g\\,p\\,\\frac{Dq}{Dp^{+}}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\dot{p}\\): tasa de aumento del precio por período.",
+      "en": "\\(\\dot{p}\\): rate of price increase per period."
+     },
+     {
+      "es": "\\(q(p, p^{+})\\): exceso de demanda en el mercado de bienes, que depende del precio corriente \\(p\\) y del esperado para el período siguiente \\(p^{+}\\) (el libro lo define como consumo más inversión menos oferta, con el mercado de trabajo dado).",
+      "en": "\\(q(p, p^{+})\\): excess demand in the goods market, depending on the current price \\(p\\) and the price expected next period \\(p^{+}\\) (the book defines it as consumption plus investment minus supply, with the labour market given)."
+     },
+     {
+      "es": "\\(f\\): coeficiente de flexibilidad del precio ante un exceso de demanda; mayor \\(f\\), más rápido reacciona el precio.",
+      "en": "\\(f\\): coefficient of price flexibility to excess demand; the larger \\(f\\), the faster the price reacts."
+     }
+    ],
+    [
+     {
+      "es": "\\(p^{+}\\): precio esperado para el período siguiente.",
+      "en": "\\(p^{+}\\): price expected for next period."
+     },
+     {
+      "es": "\\(g\\): coeficiente de expectativas, la proporción del aumento observado que se espera que se repita; suele estar entre 0 y 1, y puede superar 1 si se prevé una aceleración.",
+      "en": "\\(g\\): expectations coefficient, the share of the observed increase expected to repeat; usually between 0 and 1, and above 1 if acceleration is expected."
+     }
+    ],
+    [
+     {
+      "es": "\\(p^{*}\\): precio de equilibrio; con exceso de demanda \\(p - p^{*} < 0\\).",
+      "en": "\\(p^{*}\\): equilibrium price; with excess demand \\(p - p^{*} < 0\\)."
+     },
+     {
+      "es": "\\(Dq/Dp\\): reacción de la demanda excedente al precio corriente (negativa, la relación normal de demanda).",
+      "en": "\\(Dq/Dp\\): response of excess demand to the current price (negative, the normal demand relation)."
+     },
+     {
+      "es": "\\(Dq/Dp^{+}\\): reacción al precio esperado (positiva, por compras anticipadas). La \\(D\\) indica derivada parcial; el símbolo \\(\\simeq\\) señala que es una aproximación lineal alrededor del equilibrio.",
+      "en": "\\(Dq/Dp^{+}\\): response to the expected price (positive, because of anticipated purchases). \\(D\\) marks a partial derivative; \\(\\simeq\\) signals a linear approximation around equilibrium."
+     }
+    ],
+    [
+     {
+      "es": "\\(1/f\\): grado de insensibilidad del precio al exceso de demanda.",
+      "en": "\\(1/f\\): degree of price insensitivity to excess demand."
+     },
+     {
+      "es": "\\(g\\,p\\,Dq/Dp^{+}\\): fuerza desestabilizadora de las expectativas, el coeficiente de expectativas por el valor del exceso de demanda que genera un aumento esperado de precios.",
+      "en": "\\(g\\,p\\,Dq/Dp^{+}\\): destabilizing force of expectations, the expectations coefficient times the value of the excess demand generated by an expected price rise."
+     }
+    ]
+   ],
+   "p": [
+    "Para explicar por qué un aumento inicial es seguido por otros, Arnaudo trabaja por períodos. Sin expectativas, un exceso de demanda sube el precio y el mercado converge. Pero las decisiones dependen también de los precios esperados, y un aumento esperado puede crear exceso de demanda aunque el precio corriente sea de equilibrio. La tasa de aumento del precio depende del exceso de demanda, y las expectativas se forman agregando al precio actual una proporción \\(g\\) del aumento observado.",
+    "Con expectativas estáticas (\\(g = 0\\)) y un efecto depresivo del precio corriente mayor que el efecto expansivo del precio esperado, el denominador es uno y un exceso de demanda trae un alza de precios que lleva al equilibrio; con \\(g\\) negativo la conclusión no cambia. El problema aparece cuando se esperan aumentos (\\(g > 0\\)): si el denominador se vuelve negativo, el ajuste deja de ser estabilizador. Para evitarlo, la insensibilidad del precio al exceso de demanda tiene que superar la fuerza desestabilizadora de las expectativas. Y si el efecto del precio esperado supera al del precio corriente, situación asociada a un exceso generalizado de demanda, habrá inflación cualquiera sea \\(g\\).",
+    "La fórmula separa los dos componentes de un proceso inflacionario: las presiones (el exceso de demanda del numerador) y el sesgo inflacionario o inercia, medido por \\(g\\). Arnaudo agrega que con varios mercados los precios dependen también de precios y excesos de demanda pasados en otros mercados; el caso más conocido es el de los salarios nominales atados al costo de vida reciente, que no se mueve exactamente con el nivel general de precios."
+   ]
+  },
+  {
+   "t": "Inflación crónica e hiperinflación",
+   "p": [
+    "Si las expectativas no anticipan sistemáticamente aumentos mayores que los observados (\\(g < 1\\)), la inflación avanza a una velocidad regulada por variables exógenas y excesos de demanda que no se sostienen todo el tiempo. Así se explica la inflación crónica, incluso a tasas elevadas: los gobiernos cambian cada tanto la unidad monetaria, y la sociedad puede acostumbrarse al aumento sostenido de precios y salarios, aunque, advierte el autor, acostumbramiento no es lo mismo que conveniencia.",
+    "Las inflaciones de los años veinte y de la posguerra, en cambio, terminaron en el abandono del dinero. Arnaudo no define la hiperinflación por un umbral de tasa (cita el criterio de Cagan, más de 50% mensual) sino por el colapso del sistema monetario. Con inflación baja, la elasticidad-precio de la demanda de dinero es cercana a uno; si los precios suben más rápido, el dinero pierde su función de reserva de valor y la elasticidad baja; si pierde la de medio de pago, cae radicalmente y puede volverse negativa. En una inflación alta y prolongada la demanda de dinero crece más o menos con los precios y, si el sistema la abastece al mismo ritmo, no hay crisis de confianza. En la hiperinflación la demanda cae abruptamente, aparece un exceso de oferta de dinero, la huida hacia los bienes y el colapso del sistema."
+   ]
+  },
+  {
+   "t": "El trabajo empírico y lectura propia",
+   "p": [
+    "El capítulo es teórico. Lo empírico se limita a las medidas de velocidad: la comparación de la participación de los depósitos a la vista en el dinero de Estados Unidos y Argentina, la estimación de McGouldrick de velocidades sectoriales y la propuesta de McCall de estimar estadísticamente la rotación por sector a partir de la distribución de depósitos entre familias y empresas, con muestras de bancos o series temporales. No hay estimaciones de la función dinámica de precios ni de los mecanismos de propagación.",
+    "Lectura propia. El aporte más útil es la separación entre presión y propagación y la condición de estabilidad de la función de precios, que anticipa en lenguaje de excesos de demanda la idea de inercia de los estructuralistas latinoamericanos y de los modelos de expectativas adaptativas. Dos cuidados. El coeficiente \\(g\\) es fijo y las expectativas miran un solo período, así que el modelo no puede captar cómo cambia la formación de expectativas cuando cambia el régimen, el punto central de la crítica de expectativas racionales. Y la explicación del dinero pasivo descansa en una autoridad permisiva que el modelo no explica: queda abierto por qué el banco central valida, que es justamente donde la discusión argentina posterior puso el énfasis fiscal."
+   ]
+  }
+ ],
+ "claves": [
+  "Arnaudo separa la presión inflacionaria (exceso de demanda) del mecanismo de propagación que la perpetúa.",
+  "Con dinero pasivo los precios o salarios nominales son datos y la cantidad de dinero se acomoda; requiere una autoridad monetaria permisiva.",
+  "La teoría cuantitativa dicotomiza lo real y lo monetario, no explica la transmisión y no tiene una demanda de dinero propiamente dicha.",
+  "La suma de excesos de demanda en bienes y trabajo iguala inversión menos ahorro, pero esa igualdad es necesaria y no suficiente para la estabilidad.",
+  "El bache inflacionario se autoliquida si el ahorro crece con el producto inflacionado más que la inversión.",
+  "Propagación: precios rígidos a la baja, costos, lucha por el salario real, distribución por vía nominal e impuestos con elasticidad no mayor que uno.",
+  "Con expectativas de aumento, el ajuste de precios es estable solo si la insensibilidad del precio supera la fuerza de las expectativas.",
+  "La hiperinflación se define por el colapso del dinero como medio de pago, no por un umbral de tasa."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "Según Arnaudo, ¿qué dos problemas deben distinguirse al analizar la inflación?",
+    "en": "According to Arnaudo, which two problems must be distinguished when analysing inflation?"
+   },
+   "op": {
+    "es": [
+     "La presión inflacionaria que origina el aumento y el mecanismo que lo propaga en el tiempo",
+     "La inflación de costos y la de demanda",
+     "La inflación interna y la importada",
+     "La inflación esperada y la no esperada"
+    ],
+    "en": [
+     "The inflationary pressure that starts the rise and the mechanism that propagates it over time",
+     "Cost-push and demand-pull inflation",
+     "Domestic and imported inflation",
+     "Expected and unexpected inflation"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Siguiendo a Lewis, el desequilibrio básico (exceso de demanda) explica el inicio; la propagación explica por qué sigue aun sin la causa original.",
+    "en": "Following Lewis, the basic imbalance (excess demand) explains the start; propagation explains why it continues even without the original cause."
+   },
+   "id": "mon-teoria-07-q1"
+  },
+  {
+   "q": {
+    "es": "¿Qué caracteriza a un sistema de dinero pasivo?",
+    "en": "What characterizes a passive-money system?"
+   },
+   "op": {
+    "es": [
+     "La autoridad monetaria fija la cantidad de dinero y los precios se ajustan",
+     "Algunos precios nominales, salarios o una tasa de interés son datos y la cantidad de dinero se adapta",
+     "No existe banco central",
+     "La velocidad de circulación es constante"
+    ],
+    "en": [
+     "The monetary authority sets the quantity of money and prices adjust",
+     "Some nominal prices, wages or an interest rate are given and the quantity of money adapts",
+     "There is no central bank",
+     "Velocity is constant"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "En los patrones mercancía, salarios o crédito la cantidad de dinero se acomoda al dato, siempre que la autoridad sea permisiva.",
+    "en": "Under commodity, wage or credit standards the money stock accommodates the given magnitude, provided the authority is permissive."
+   },
+   "id": "mon-teoria-07-q2"
+  },
+  {
+   "q": {
+    "es": "¿Por qué igualar inversión y ahorro no asegura la estabilidad de precios?",
+    "en": "Why does equating investment and saving not ensure price stability?"
+   },
+   "op": {
+    "es": [
+     "Porque el ahorro siempre supera a la inversión",
+     "Porque la velocidad cambia",
+     "Porque es una medida conjunta: un exceso de demanda en bienes puede compensarse con un exceso de oferta en trabajo",
+     "Porque los impuestos son inflexibles"
+    ],
+    "en": [
+     "Because saving always exceeds investment",
+     "Because velocity changes",
+     "Because it is a joint measure: excess demand for goods can offset excess supply of labour",
+     "Because taxes are inflexible"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La suma de excesos de demanda iguala la inversión menos el ahorro, pero si el exceso en un mercado sube precios por sí mismo, la igualdad es necesaria y no suficiente.",
+    "en": "The sum of excess demands equals investment minus saving, but if excess demand in one market raises prices on its own, the equality is necessary but not sufficient."
+   },
+   "id": "mon-teoria-07-q3"
+  },
+  {
+   "q": {
+    "es": "¿Cuándo se autoliquida el bache inflacionario keynesiano?",
+    "en": "When does the Keynesian inflationary gap close by itself?"
+   },
+   "op": {
+    "es": [
+     "Cuando la inversión crece más que el ahorro",
+     "Cuando los salarios suben más que los precios",
+     "Cuando el banco central sube los encajes",
+     "Cuando la propensión a ahorrar del producto inflacionado supera la del producto inicial y la tasa marginal de inversión"
+    ],
+    "en": [
+     "When investment grows faster than saving",
+     "When wages rise faster than prices",
+     "When the central bank raises reserve requirements",
+     "When the propensity to save out of inflated output exceeds that of initial output and the marginal investment rate"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Al crecer el producto nominal el ahorro aumenta en mayor proporción que la inversión y la brecha original desaparece.",
+    "en": "As nominal output grows saving rises more than investment and the original gap disappears."
+   },
+   "id": "mon-teoria-07-q4"
+  },
+  {
+   "q": {
+    "es": "¿Cuál de estos NO figura entre los mecanismos de propagación de Arnaudo?",
+    "en": "Which of these is NOT among Arnaudo's propagation mechanisms?"
+   },
+   "op": {
+    "es": [
+     "Inflexibilidad de los precios a la baja",
+     "Lucha de los asalariados por el salario real",
+     "Un sistema impositivo con elasticidad al producto nominal no mayor que uno",
+     "La apreciación del tipo de cambio real"
+    ],
+    "en": [
+     "Downward price rigidity",
+     "Workers' struggle over the real wage",
+     "A tax system with elasticity to nominal output not above one",
+     "Real exchange-rate appreciation"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El capítulo enumera rigidez a la baja, costos, conflicto por el salario real, distribución nominal y cambio técnico, e impuestos inflexibles; el tipo de cambio no aparece como mecanismo.",
+    "en": "The chapter lists downward rigidity, costs, real-wage conflict, nominal distribution and technical change, and inflexible taxes; the exchange rate is not one of them."
+   },
+   "id": "mon-teoria-07-q5"
+  },
+  {
+   "q": {
+    "es": "En la función dinámica de precios, ¿qué ocurre con expectativas estáticas (g = 0)?",
+    "en": "In the dynamic price function, what happens with static expectations (g = 0)?"
+   },
+   "op": {
+    "es": [
+     "El precio diverge siempre",
+     "No hay exceso de demanda posible",
+     "El denominador vale uno y un exceso de demanda lleva al precio hacia el equilibrio, si el efecto del precio corriente domina",
+     "La inflación se vuelve crónica"
+    ],
+    "en": [
+     "The price always diverges",
+     "No excess demand is possible",
+     "The denominator equals one and excess demand moves the price toward equilibrium, if the current-price effect dominates",
+     "Inflation becomes chronic"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Sin expectativas de aumento no hay fuerza desestabilizadora y el ajuste es estable.",
+    "en": "With no expected increases there is no destabilizing force and adjustment is stable."
+   },
+   "id": "mon-teoria-07-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué condición asegura la estabilidad cuando se esperan aumentos de precios (g > 0)?",
+    "en": "What condition ensures stability when price rises are expected (g > 0)?"
+   },
+   "op": {
+    "es": [
+     "Que la insensibilidad del precio al exceso de demanda supere la fuerza desestabilizadora de las expectativas",
+     "Que la flexibilidad del precio sea infinita",
+     "Que el coeficiente de expectativas sea mayor que uno",
+     "Que la velocidad del dinero sea constante"
+    ],
+    "en": [
+     "That price insensitivity to excess demand exceed the destabilizing force of expectations",
+     "That price flexibility be infinite",
+     "That the expectations coefficient be above one",
+     "That money velocity be constant"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La condición compara 1/f con g por el valor del exceso de demanda inducido por el precio esperado; si se viola, el denominador se vuelve negativo.",
+    "en": "The condition compares 1/f with g times the value of excess demand induced by the expected price; if violated, the denominator turns negative."
+   },
+   "id": "mon-teoria-07-q7"
+  },
+  {
+   "q": {
+    "es": "¿Cómo caracteriza Arnaudo la hiperinflación?",
+    "en": "How does Arnaudo characterize hyperinflation?"
+   },
+   "op": {
+    "es": [
+     "Por una tasa anual superior al 100%",
+     "Por el colapso del sistema monetario, cuando el dinero pierde su función de medio de pago",
+     "Por la emisión para financiar al Estado",
+     "Por un coeficiente de expectativas negativo"
+    ],
+    "en": [
+     "By an annual rate above 100%",
+     "By the collapse of the monetary system, when money loses its means-of-payment role",
+     "By money printing to finance the state",
+     "By a negative expectations coefficient"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Aunque menciona el umbral de Cagan, la define por la huida del dinero y la caída abrupta de su demanda.",
+    "en": "Although he mentions Cagan's threshold, he defines it by the flight from money and the abrupt fall in money demand."
+   },
+   "id": "mon-teoria-07-q8"
+  }
+ ],
+ "palabras": 2092,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Qué distingue una presión inflacionaria de un mecanismo de propagación?",
+    "en": "What distinguishes inflationary pressure from a propagation mechanism?"
+   },
+   "a": {
+    "es": "La presión es el exceso de demanda que origina el aumento de precios; la propagación es lo que transmite ese aumento en el tiempo aun después de desaparecida la causa. Arnaudo (1988, cap. VII).",
+    "en": "Pressure is the excess demand that starts the price rise; propagation is what transmits the rise over time even after the cause is gone. Arnaudo (1988, ch. VII)."
+   },
+   "id": "mon-teoria-07-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es el dinero pasivo?",
+    "en": "What is passive money?"
+   },
+   "a": {
+    "es": "Un régimen en que precios, salarios o una tasa de interés son datos y la cantidad de dinero se adapta a ellos con una autoridad permisiva (patrones mercancía, salarios y crédito, siguiendo a Olivera). Arnaudo (1988, cap. VII).",
+    "en": "A regime in which prices, wages or an interest rate are given and the money stock adapts to them under a permissive authority (commodity, wage and credit standards, after Olivera). Arnaudo (1988, ch. VII)."
+   },
+   "id": "mon-teoria-07-t2"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Cuáles son las tres debilidades de la teoría cuantitativa como teoría del nivel de precios?",
+    "en": "What are the three weaknesses of the quantity theory as a theory of the price level?"
+   },
+   "a": {
+    "es": "Dicotomiza lo real y lo monetario, no explica el mecanismo de transmisión del dinero a los precios y no tiene una función de demanda de dinero sino una relación técnica de pagos. Arnaudo (1988, cap. VII).",
+    "en": "It dichotomizes the real and monetary sectors, does not explain how money is transmitted to prices, and has no money-demand function, only a technical payments relation. Arnaudo (1988, ch. VII)."
+   },
+   "id": "mon-teoria-07-t3"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Qué relación hay entre los excesos de demanda en bienes y trabajo y la brecha entre inversión y ahorro?",
+    "en": "How are excess demands for goods and labour related to the investment-saving gap?"
+   },
+   "a": {
+    "es": "Su suma, valuada a precios y salarios corrientes, es igual a la inversión menos el ahorro; por eso la igualdad de ambos es necesaria pero no suficiente para precios estables. Arnaudo (1988, cap. VII).",
+    "en": "Their sum, valued at current prices and wages, equals investment minus saving; so their equality is necessary but not sufficient for stable prices. Arnaudo (1988, ch. VII)."
+   },
+   "id": "mon-teoria-07-t4"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué un alza de precios agrícolas puede terminar en un aumento general de precios?",
+    "en": "Why can a rise in farm prices end up in a general price increase?"
+   },
+   "a": {
+    "es": "Porque pesa en el costo de vida, empuja los salarios nominales antes de que reaccione la producción y, con precios rígidos a la baja, la corrección posterior del precio relativo se hace a un nivel nominal más alto. Arnaudo (1988, cap. VII).",
+    "en": "Because it weighs on the cost of living, pushes nominal wages before output responds and, with downward-rigid prices, the later relative-price correction happens at a higher nominal level. Arnaudo (1988, ch. VII)."
+   },
+   "id": "mon-teoria-07-t5"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cuándo las expectativas vuelven inestable el ajuste de precios ante un exceso de demanda?",
+    "en": "When do expectations make price adjustment to excess demand unstable?"
+   },
+   "a": {
+    "es": "Cuando el coeficiente de expectativas por el exceso de demanda que genera un aumento esperado supera la insensibilidad del precio (la inversa de su flexibilidad): el denominador de la función dinámica se vuelve negativo. Arnaudo (1988, cap. VII).",
+    "en": "When the expectations coefficient times the excess demand created by an expected rise exceeds price insensitivity (the inverse of flexibility): the denominator of the dynamic function turns negative. Arnaudo (1988, ch. VII)."
+   },
+   "id": "mon-teoria-07-t6"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Por qué una inflación alta puede volverse crónica sin desembocar en hiperinflación?",
+    "en": "Why can high inflation become chronic without turning into hyperinflation?"
+   },
+   "a": {
+    "es": "Si las expectativas no anticipan aumentos mayores que los observados y el sistema financiero provee dinero al ritmo de los precios, la demanda de dinero crece con ellos y no hay crisis de confianza. Arnaudo (1988, cap. VII).",
+    "en": "If expectations do not anticipate rises larger than observed and the financial system supplies money in step with prices, money demand grows with them and there is no confidence crisis. Arnaudo (1988, ch. VII)."
+   },
+   "id": "mon-teoria-07-t7"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Qué condición fiscal evita que un mayor gasto público propague la inflación?",
+    "en": "What fiscal condition prevents higher public spending from propagating inflation?"
+   },
+   "a": {
+    "es": "Que la elasticidad de los impuestos respecto del producto nominal sea mayor que uno; cuanto más cerca de uno, más tarda en autoliquidarse la inflación. Arnaudo (1988, cap. VII).",
+    "en": "That the elasticity of taxes to nominal output be greater than one; the closer to one, the longer inflation takes to die out. Arnaudo (1988, ch. VII)."
+   },
+   "id": "mon-teoria-07-t8"
+  }
+ ]
+}
