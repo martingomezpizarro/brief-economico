@@ -1,0 +1,615 @@
+{
+ "id": "mon-teoria-06",
+ "cat": "mon-teoria",
+ "orden": 1,
+ "minutos": 15,
+ "titulo": "Tasa de interés: equilibrio de activos, ahorro e inversión, segmentación y estructura temporal",
+ "bajada": "El capítulo 6 de Economía monetaria de Arnaudo: cómo se determinan la tasa de los títulos y el rendimiento del capital cuando la riqueza es dada, qué agregan el ahorro y la inversión, en qué orden quedan las tasas de los mercados financieros, cuánto puede endeudarse gratis el Estado, qué pasó con los mercados regulados argentinos de 1967-69, la teoría de las expectativas y la tasa en una economía abierta.",
+ "fuentes": [
+  1222
+ ],
+ "cita": "Aldo A. Arnaudo, Economía monetaria, 2.ª ed. revisada y actualizada (CEMLA, México, 1988), cap. VI: «Tasa de interés»",
+ "intro": "En los capítulos anteriores las tasas de interés se determinaban dentro del mercado financiero. El capítulo 6 de Arnaudo introduce el sector real a través de dos tasas que hacen de puente: el rendimiento del capital físico y el interés de los títulos del Gobierno. Primero las determina con la riqueza dada, como precios que equilibran las tenencias de moneda, títulos y acciones; después pregunta qué agregan el ahorro y la inversión; luego vuelve a las tasas de los activos financieros brutos (préstamos y depósitos de bancos e intermediarios) y explica sus diferencias por riesgo, segmentación y plazo. Cierra con la apertura financiera, donde entran la tasa internacional, el riesgo país y el tipo de cambio esperado. La tesis que atraviesa el capítulo es que las tasas básicas son las de largo plazo, la de los títulos y la de las acciones, y que el resto de la constelación se ordena alrededor de ellas.",
+ "secciones": [
+  {
+   "t": "La riqueza neta y su valor",
+   "eq": [
+    "E = \\bar{V} + {}^{A}T",
+    "\\frac{E + (T - {}^{A}T)}{\\bar{p}} + \\frac{r}{i_T}\\,A"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(E\\): moneda emitida por la autoridad monetaria.",
+      "en": "\\(E\\): currency issued by the monetary authority."
+     },
+     {
+      "es": "\\(\\bar{V}\\): tenencias de oro y divisas de la autoridad monetaria, dadas (la barra indica que son fijas).",
+      "en": "\\(\\bar{V}\\): the monetary authority's gold and foreign-exchange holdings, given (the bar marks them as fixed)."
+     },
+     {
+      "es": "\\({}^{A}T\\): títulos públicos en poder de la autoridad monetaria. Se supone que no hay redescuentos.",
+      "en": "\\({}^{A}T\\): government bonds held by the monetary authority. Rediscounts are assumed away."
+     }
+    ],
+    [
+     {
+      "es": "\\(T\\): total de títulos del Gobierno; \\(T - {}^{A}T\\) es la oferta neta de títulos para el sector privado, que solo cambia con operaciones de mercado abierto.",
+      "en": "\\(T\\): total government bonds; \\(T - {}^{A}T\\) is the net supply of bonds to the private sector, which only open-market operations change."
+     },
+     {
+      "es": "\\(\\bar{p}\\): nivel de precios de los bienes, fijo en este capítulo; dividir por él expresa los activos nominales en bienes.",
+      "en": "\\(\\bar{p}\\): price level of goods, fixed in this chapter; dividing by it expresses nominal assets in goods."
+     },
+     {
+      "es": "\\(A\\): acciones, que representan todo el capital físico (\\(K = A\\)).",
+      "en": "\\(A\\): equities, which represent all physical capital (\\(K = A\\))."
+     },
+     {
+      "es": "\\(r\\): tasa de rendimiento de las acciones, igual en equilibrio competitivo a la productividad marginal del capital.",
+      "en": "\\(r\\): rate of return on equities, equal in competitive equilibrium to the marginal product of capital."
+     },
+     {
+      "es": "\\(i_T\\): tasa de interés de los títulos; \\(r/i_T\\), según una nota del autor, puede leerse como el precio unitario de las acciones si no cambian los precios de los bienes.",
+      "en": "\\(i_T\\): interest rate on bonds; \\(r/i_T\\), per an author's note, can be read as the unit price of equities if goods prices do not change."
+     }
+    ]
+   ],
+   "p": [
+    "Consolidando los activos financieros brutos, la riqueza neta de la colectividad queda en tres activos: moneda, títulos del Gobierno en manos privadas y capital físico, representado por acciones. Las cantidades de moneda y títulos las fijan el Gobierno y la autoridad monetaria, y el capital cambia lento con la acumulación, así que en una primera aproximación las tres ofertas son exógenas (primera ecuación, para la moneda).",
+    "Para sumar los tres activos hay que homogeneizarlos. Moneda y títulos están en unidades monetarias; el capital depende de los precios. Además, sus valores relativos cambian con sus remuneraciones: si sube la tasa de los títulos con el rendimiento de las acciones constante, el valor relativo de los títulos sube. Arnaudo corrige el valor de las acciones por el cociente entre su rendimiento y la tasa de los títulos, y obtiene la riqueza neta ponderada por precios y remuneraciones (segunda ecuación). La moneda no rinde, así que su valor no depende de esas tasas."
+   ]
+  },
+  {
+   "t": "Dos tasas, tres mercados",
+   "eq": [
+    "\\frac{E}{\\bar{p}} = {}^{B}E^d + {}^{N}E^d + {}^{E}E^d + {}^{F}E^d = f(\\bar{Y},\\, i_T,\\, r)",
+    "\\frac{T - {}^{A}T}{\\bar{p}} = {}^{B}T^d + {}^{N}T^d + {}^{F}T^d = g(i_T,\\, r)",
+    "\\frac{r}{i_T}\\,\\bar{A} = A^d(i_T,\\, r)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\({}^{B}E^d, {}^{N}E^d, {}^{E}E^d, {}^{F}E^d\\): moneda demandada por bancos, intermediarios no bancarios, empresas y familias (el superíndice indica el sector).",
+      "en": "\\({}^{B}E^d, {}^{N}E^d, {}^{E}E^d, {}^{F}E^d\\): currency demanded by banks, non-bank intermediaries, firms and households (superscript marks the sector)."
+     },
+     {
+      "es": "\\(\\bar{Y}\\): producto real, dado en esta etapa; entra por la demanda para transacciones.",
+      "en": "\\(\\bar{Y}\\): real output, given at this stage; it enters through transactions demand."
+     },
+     {
+      "es": "\\(f(\\cdot)\\): demanda agregada de moneda; \\(E\\), \\(\\bar{p}\\), \\(i_T\\) y \\(r\\) como en la sección anterior.",
+      "en": "\\(f(\\cdot)\\): aggregate currency demand; \\(E\\), \\(\\bar{p}\\), \\(i_T\\) and \\(r\\) as in the previous section."
+     }
+    ],
+    [
+     {
+      "es": "\\({}^{B}T^d, {}^{N}T^d, {}^{F}T^d\\): títulos demandados por bancos, intermediarios no bancarios y familias.",
+      "en": "\\({}^{B}T^d, {}^{N}T^d, {}^{F}T^d\\): bonds demanded by banks, non-bank intermediaries and households."
+     },
+     {
+      "es": "\\(g(\\cdot)\\): demanda agregada de títulos; \\(T - {}^{A}T\\) es la oferta en manos privadas.",
+      "en": "\\(g(\\cdot)\\): aggregate bond demand; \\(T - {}^{A}T\\) is the supply in private hands."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\bar{A}\\): cantidad física de acciones (capital), dada; \\((r/i_T)\\,\\bar{A}\\) es su valor.",
+      "en": "\\(\\bar{A}\\): physical quantity of equities (capital), given; \\((r/i_T)\\,\\bar{A}\\) is its value."
+     },
+     {
+      "es": "\\(A^d(\\cdot)\\): demanda de acciones, en valor.",
+      "en": "\\(A^d(\\cdot)\\): demand for equities, in value."
+     }
+    ]
+   ],
+   "p": [
+    "Las ofertas son fijas en cantidad física, no en valor, y las demandas son de valores. Arnaudo expresa las ofertas en valores y pide que se igualen con las demandas en los tres mercados. Con precios fijos e ingreso dado hay tres ecuaciones y dos incógnitas, \\(i_T\\) y \\(r\\). La sobredeterminación es aparente: el valor total de la riqueza demandada y ofrecida tiene que coincidir, como la restricción presupuestaria del consumidor, así que lo que no se demanda de un activo se demanda de los otros. Quedan dos ecuaciones independientes, y si dos mercados están en equilibrio, el tercero también."
+   ]
+  },
+  {
+   "t": "Ahorro, inversión y el puente con IS-LM",
+   "eq": [
+    "S = S(Y,\\, i_T,\\, r)",
+    "\\frac{dr(I)}{dI} < 0",
+    "r^{*} = r(I), \\qquad S(\\bar{Y},\\, r,\\, i_T) = I(r)",
+    "S(Y) = I(r)",
+    "\\dot{p}_I = \\dot{p}_I(I - S)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(S\\): ahorro, que crece con cada argumento y es en general positivo si los rendimientos lo son.",
+      "en": "\\(S\\): saving, which rises with each argument and is generally positive if returns are."
+     },
+     {
+      "es": "\\(Y\\): producto real; \\(i_T\\): tasa de los títulos; \\(r\\): rendimiento de las acciones.",
+      "en": "\\(Y\\): real output; \\(i_T\\): bond rate; \\(r\\): return on equities."
+     }
+    ],
+    [
+     {
+      "es": "\\(I\\): inversión, el ritmo de agregado de capital nuevo (\\(dK = I\\)).",
+      "en": "\\(I\\): investment, the pace at which new capital is added (\\(dK = I\\))."
+     },
+     {
+      "es": "\\(r(I)\\): productividad marginal de la inversión; la derivada negativa dice que cae cuanto más se invierte.",
+      "en": "\\(r(I)\\): marginal productivity of investment; the negative derivative says it falls the more is invested."
+     }
+    ],
+    [
+     {
+      "es": "\\(r^{*}\\): tasa de rendimiento de las acciones que equilibra el mercado de activos (los stocks).",
+      "en": "\\(r^{*}\\): return on equities that clears the asset market (stocks)."
+     },
+     {
+      "es": "\\(\\bar{Y}\\): producto dado (pleno empleo o fijado exógenamente); \\(I(r)\\): inversión que hace que la productividad marginal iguale \\(r\\).",
+      "en": "\\(\\bar{Y}\\): given output (full employment or exogenous); \\(I(r)\\): investment at which marginal productivity equals \\(r\\)."
+     }
+    ],
+    [
+     {
+      "es": "Versión keynesiana: el ahorro depende solo del producto \\(Y\\), que ahora es variable; \\(I(r)\\) como arriba.",
+      "en": "Keynesian version: saving depends only on output \\(Y\\), now variable; \\(I(r)\\) as above."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\dot{p}_I\\): velocidad de aumento de los precios de los bienes de inversión, función del exceso de demanda de esos bienes, \\(I - S\\) (nota del autor).",
+      "en": "\\(\\dot{p}_I\\): rate of increase of investment-goods prices, a function of excess demand for them, \\(I - S\\) (author's note)."
+     }
+    ]
+   ],
+   "p": [
+    "Un producto que se genera de manera continua implica ahorro, inversión y capital nuevo. La inversión ofrece acciones por todo su valor; el ahorro demanda acciones, pero también dinero y títulos, aunque Arnaudo supone primero que ese efecto riqueza sobre los activos financieros es despreciable. El ahorro depende del producto y de los rendimientos (primera ecuación); la inversión, de la productividad marginal del capital, que cae con el volumen invertido (segunda). En equilibrio, el rendimiento que piden los tenedores de activos tiene que igualar el que obtienen los empresarios en las inversiones nuevas.",
+    "Si el producto es fijo, las condiciones son la tercera ecuación. Si depende de la inversión, por un multiplicador, el producto pasa a ser endógeno: tres incógnitas (\\(Y\\), \\(i_T\\), \\(r\\)), cuatro ecuaciones (tres de activos y la de ahorro igual a inversión) y una restricción. Según una nota, el esquema es metodológicamente equivalente a IS-LM, con una diferencia: la tasa no sale de la preferencia por la liquidez sino del equilibrio de las tenencias de todos los activos, financieros y reales.",
+    "¿Y si a las tasas de equilibrio de los stocks el ahorro no iguala a la inversión? Arnaudo se inclina por que las tasas no se muevan mucho, porque lo que se agrega cada año es poco frente al stock. La discrepancia se ajusta por los precios de los bienes de capital y eventualmente de todos los bienes (última ecuación), o por el producto, como en el esquema keynesiano."
+   ]
+  },
+  {
+   "t": "El orden de las tasas y el señoraje",
+   "eq": [
+    "r > i_N > i_P > i_T",
+    "{}^{A}T < ({}^{F}E + {}^{E}E) + (a_V D_V + a_P D_P) + a_F D_F + ({}^{B}E - a_V D_V - a_P D_P) + ({}^{N}E - a_F D_F) - \\bar{V}",
+    "i_T < i_P < i_N, \\qquad i_T < i_D < i_F"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(r\\): rendimiento de las acciones (capital físico).",
+      "en": "\\(r\\): return on equities (physical capital)."
+     },
+     {
+      "es": "\\(i_N\\): tasa de los préstamos de los intermediarios financieros no bancarios, según el texto de esta página.",
+      "en": "\\(i_N\\): lending rate of non-bank financial intermediaries, per the text on this page."
+     },
+     {
+      "es": "\\(i_P\\): tasa de los préstamos bancarios; \\(i_T\\): tasa de los títulos públicos.",
+      "en": "\\(i_P\\): bank lending rate; \\(i_T\\): government bond rate."
+     }
+    ],
+    [
+     {
+      "es": "\\({}^{A}T\\): títulos en poder de la autoridad monetaria; la condición vale cuando toda la deuda pública la financia ella.",
+      "en": "\\({}^{A}T\\): bonds held by the monetary authority; the condition applies when it finances all public debt."
+     },
+     {
+      "es": "\\({}^{F}E + {}^{E}E\\): moneda en poder de familias y empresas.",
+      "en": "\\({}^{F}E + {}^{E}E\\): currency held by households and firms."
+     },
+     {
+      "es": "\\(a_V, a_P, a_F\\): efectivos mínimos (encajes) sobre depósitos a la vista, a plazo en bancos y en intermediarios no bancarios; \\(D_V, D_P, D_F\\): esos depósitos.",
+      "en": "\\(a_V, a_P, a_F\\): reserve requirements on demand deposits, bank time deposits and deposits at non-bank intermediaries; \\(D_V, D_P, D_F\\): those deposits."
+     },
+     {
+      "es": "\\({}^{B}E - a_V D_V - a_P D_P\\) y \\({}^{N}E - a_F D_F\\): reservas de bancos e intermediarios por encima de las legales.",
+      "en": "\\({}^{B}E - a_V D_V - a_P D_P\\) and \\({}^{N}E - a_F D_F\\): bank and intermediary reserves above legal requirements."
+     },
+     {
+      "es": "\\(\\bar{V}\\): moneda usada en la compra de oro y divisas, que se descuenta.",
+      "en": "\\(\\bar{V}\\): currency used to buy gold and foreign exchange, which is subtracted."
+     }
+    ],
+    [
+     {
+      "es": "\\(i_D\\): tasa de los depósitos a plazo en bancos; \\(i_F\\): tasa de los depósitos en intermediarios no bancarios. Estas desigualdades dan los límites máximos de \\(i_T\\) si el Estado tiene que pagar interés; el resto, como arriba.",
+      "en": "\\(i_D\\): rate on bank time deposits; \\(i_F\\): rate on deposits at non-bank intermediaries. These inequalities give the upper limits for \\(i_T\\) if the State must pay interest; the rest as above."
+     }
+    ]
+   ],
+   "p": [
+    "Con tantas tasas y menos ecuaciones independientes, el sistema financiero bruto no determina todas: algunas dependen de otras. Arnaudo no elige arbitrariamente cuáles, sino que llama básicas a la tasa de los títulos y al rendimiento de las acciones (y, según el caso, a la de redescuento), porque dependen de factores exógenos al sistema financiero y son más estables. Por riesgo, la tasa de los títulos queda debajo del rendimiento del capital; los bancos no prestarían a las empresas por debajo de la tasa de los títulos y las empresas no tomarían préstamos por encima del rendimiento de su capital. Si los intermediarios no bancarios prestan más caro que los bancos, sale la primera ecuación.",
+    "También hay un piso para \\(i_T\\). Si la autoridad monetaria financia toda la deuda, mientras se cumpla la segunda ecuación la tasa de los títulos puede ser nula: el Estado se endeuda gratis con el señoraje. Sin reservas excedentes, sin encajes sobre depósitos a interés y con encaje del 100% sobre los depósitos a la vista, la regla es simple: el señoraje alcanza hasta la moneda en poder del público más los depósitos a la vista, es decir, \\(M_1\\).",
+    "Si la condición no se cumple, la autoridad tiene dos caminos: subir los encajes y aceptar un margen mayor entre tasas activas y pasivas, de modo que el sector privado soporte el costo, o pagar intereses sobre las reservas, una forma indirecta de vender títulos al sistema financiero. El techo de la tasa es entonces la de los préstamos; si los títulos se colocan en el público, la de los depósitos a plazo (tercera ecuación)."
+   ]
+  },
+  {
+   "t": "Segmentación: los mercados regulados argentinos de 1967-69",
+   "p": [
+    "Las diferencias de tasas pueden explicarse por características rígidas de cada instrumento, fijadas por ley, costumbre o impuestos (comunicación de mercados), o por ofertas y demandas propias de cada activo (segmentación). A largo plazo ambas llevan a lo mismo; difieren en el ajuste. La Gráfica VI.1 compara dos casos. Con préstamos sustituibles, depósitos que no lo son y mercados libres, la tasa de préstamos es única y bancos e intermediarios se reparten el volumen; con competencia perfecta en depósitos, la tasa sería menor y los préstamos mayores. Con tasas reguladas, la cantidad de depósitos la fija la demanda a la tasa oficial, los préstamos no alcanzan a cubrir la demanda y hay racionamiento.",
+    "El ejemplo es Argentina en 1967-69, con depósitos y préstamos regulados en bancos y entidades financieras y un mercado libre de aceptaciones (un depósito a plazo con préstamo automático y reserva nula). La inflación bajó de 25% anual a 10% con tasas nominales casi constantes, subió la tasa real y la demanda de depósitos se desplazó a la derecha y la de préstamos a la izquierda. En 1968 la tasa de aceptaciones bajó a 17,8% (24,5% en 1967) y su volumen creció 36,3%, mientras los depósitos de ahorro en bancos y a plazo en entidades financieras crecieron 38,1% y 57,0%, por encima de la inflación de 13,0%. Los préstamos de bancos y entidades crecieron 49,1% y 87,5%, reemplazando a las aceptaciones, más caras. En 1969 la tasa de aceptaciones subió a 22,3% y su volumen creció 52,0%, frente a 28,8% y 64,9% de los depósitos; los préstamos crecieron 27,5% y 63,2%, parecido a los depósitos.",
+    "La segmentación por regulación suele venir con el control selectivo del crédito, que busca cambiar su reparto entre sectores o alargar sus plazos. Arnaudo deja de lado los argumentos ideológicos y distributivos y señala que la evidencia empírica no muestra con contundencia que logre aumentar la producción del sector elegido; hay experiencias de efectos neutros o negativos.",
+    "Sobre el margen entre tasas activas y pasivas: una condición suficiente para que las familias no se endeuden para comprar activos financieros es que la menor tasa pasiva supere a la mayor activa, es decir, que lo pagado por los depósitos en intermediarios no bancarios supere a la tasa de préstamos bancarios; si no, familias o empresas podrían actuar como intermediarios. El margen se compone del costo financiero (tasa de los depósitos más el costo de las reservas, distinto para bancos, que reciben depósitos a la vista sin interés) y del costo de operación y beneficio."
+   ]
+  },
+  {
+   "t": "Estructura temporal: expectativas y prima de riesgo",
+   "eq": [
+    "\\left[1 + i_n(0)\\right]^n = \\left[1 + i_1(0)\\right]\\left[1 + i_1^{+}(1)\\right]\\cdots\\left[1 + i_1^{+}(n-1)\\right]",
+    "\\left[1 + i_n(0)\\right]^n = \\left[1 + i_1(0)\\right]\\left[1 + i_1^{+}(1) + v(1)\\right]\\cdots\\left[1 + i_1^{+}(n-1) + v(n-1)\\right]",
+    "\\frac{dv(j)}{dj} > 0"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(i_n(0)\\): tasa por período de un activo a \\(n\\) períodos, vigente hoy (período 0); el subíndice es el plazo y el paréntesis, el momento.",
+      "en": "\\(i_n(0)\\): per-period rate on an \\(n\\)-period asset, prevailing today (period 0); the subscript is the term and the parenthesis the date."
+     },
+     {
+      "es": "\\(i_1(0)\\): tasa de corto plazo (un período) vigente hoy.",
+      "en": "\\(i_1(0)\\): short-term (one-period) rate prevailing today."
+     },
+     {
+      "es": "\\(i_1^{+}(j)\\): tasa de corto plazo esperada para el período \\(j\\).",
+      "en": "\\(i_1^{+}(j)\\): short-term rate expected for period \\(j\\)."
+     },
+     {
+      "es": "\\(n\\): plazo del activo largo, en períodos del activo más corto.",
+      "en": "\\(n\\): term of the long asset, in periods of the shortest asset."
+     }
+    ],
+    [
+     {
+      "es": "\\(v(j)\\): prima por el riesgo de la variabilidad de la tasa en el período \\(j\\), que se suma a la tasa esperada; el resto, como arriba.",
+      "en": "\\(v(j)\\): premium for the risk of rate variability in period \\(j\\), added to the expected rate; the rest as above."
+     }
+    ],
+    [
+     {
+      "es": "\\(dv(j)/dj > 0\\): la prima crece cuanto más lejano es el período de previsión \\(j\\).",
+      "en": "\\(dv(j)/dj > 0\\): the premium rises the further away the forecast period \\(j\\) is."
+     }
+    ]
+   ],
+   "p": [
+    "Activos iguales salvo en el plazo pueden pagar tasas distintas: es la estructura temporal, que puede ser plana, creciente, decreciente o mixta. La Gráfica VI.2 muestra tasas argentinas de 1967-69: letras de tesorería a 30, 90, 180 y 360 días, aceptaciones a 60, 90, 180 y 360 días, descuento bancario, bonos nacionales para obras públicas y préstamos de intermediarios a empresas solventes.",
+    "La teoría de las expectativas pide que el rendimiento esperado sea igual en todas las alternativas: colocar hoy a \\(n\\) períodos debe rendir lo mismo que renovar \\(n\\) veces a un período con las tasas esperadas (primera ecuación). Como la tasa larga es una especie de promedio de las cortas esperadas, las cortas varían más que la larga, la larga queda por encima de la corta cuando se esperan subas, y cambios en la oferta de títulos de distintos plazos no alteran la estructura.",
+    "Eso no siempre se verifica: a menudo la tasa larga supera a la corta sin expectativas alcistas. La corrección es reconocer que la certeza disminuye con el horizonte y sumar una prima por riesgo de tasa (segunda ecuación); si además crece con el plazo (tercera), explica una tasa larga mayor, aunque esa condición no es indispensable. La alternativa, la segmentación por plazos (bancos en el corto, aseguradoras en el largo), no le parece satisfactoria.",
+    "Arnaudo da vuelta la causalidad habitual: como sus tasas básicas son la de los títulos y la de las acciones, si la deuda pública es mayormente de largo plazo, lo explicado será la tasa corta. Admite que la cuestión está lejos de resolverse."
+   ]
+  },
+  {
+   "t": "Apertura financiera, riesgo país y tipo de cambio",
+   "p": [
+    "Ninguna economía está aislada: aun con prohibiciones, los importadores pueden colocar fondos afuera sobrefacturando o subfacturando. La apertura va de la libertad plena a la prohibición, y la influencia de la tasa internacional, de un máximo a un mínimo. Se suele decir que con apertura completa desaparece la tasa interna y rige la internacional; Arnaudo lo acepta solo en un análisis muy simplificado.",
+    "Los deudores de países desarrollados pagan la tasa internacional; los de países en desarrollo, la tasa internacional más una prima de riesgo país, como monto fijo, porcentaje o comisiones y gastos. Sin inflación en ningún país, la tasa para préstamos externos sería la internacional más la prima. Con inflaciones distintas se espera un ajuste del tipo de cambio por el diferencial; si es automático, la tasa nominal suma ese ajuste. Si no lo es, las expectativas de corrección cambiaria toman vida propia y agregan variabilidad a las tasas nominales."
+   ]
+  },
+  {
+   "t": "El trabajo empírico y lectura propia",
+   "p": [
+    "El capítulo no estima nada: es un esquema de equilibrio general de activos con dos ilustraciones descriptivas: las tasas y volúmenes de 1967-69 y la gráfica de la estructura temporal, construida con datos del Ministerio de Economía y Trabajo y de FIEL. Las cifras sirven para ver el sentido de los desplazamientos, no para medir elasticidades.",
+    "Lectura propia. Lo valioso es la manera de pensar la tasa como precio que equilibra las tenencias de todos los activos, en la línea de los modelos de cartera de Tobin y Brainard, en vez de solo oferta y demanda de dinero. Dos cuidados al leerlo. La notación de las tasas de los intermediarios no es consistente: en el orden de tasas \\(i_N\\) es la de sus préstamos e \\(i_F\\) la de sus depósitos, pero en la fórmula del margen los papeles aparecen invertidos. Y la idea de que el desequilibrio entre ahorro e inversión no mueve las tasas descansa en un supuesto de stocks grandes frente a flujos que puede fallar con riqueza financiera chica o inflación alta, justamente el caso argentino."
+   ]
+  }
+ ],
+ "claves": [
+  "Arnaudo toma como tasas básicas la de los títulos públicos y el rendimiento de las acciones; las demás se ordenan alrededor de ellas.",
+  "Con riqueza dada, tres mercados (moneda, títulos, acciones) determinan dos tasas: uno es redundante por la restricción de riqueza.",
+  "Incorporar ahorro e inversión con producto endógeno da un esquema equivalente a IS-LM, pero con la tasa fijada por el equilibrio de todos los activos.",
+  "Un desequilibrio entre ahorro e inversión se ajusta sobre todo por precios de bienes de capital o por el producto, no por las tasas.",
+  "De mayor a menor: rendimiento del capital, préstamos de intermediarios no bancarios, préstamos bancarios y títulos; el Estado puede endeudarse gratis hasta el señoraje, que en el caso simple es la moneda en poder del público más los depósitos a la vista.",
+  "En Argentina 1967-69, la baja de la inflación con tasas reguladas desplazó fondos de las aceptaciones libres a depósitos y préstamos regulados.",
+  "La teoría de las expectativas iguala la tasa larga a un promedio de las cortas esperadas; una prima creciente con el plazo explica tasas largas más altas.",
+  "Con apertura, la tasa interna suma a la internacional la prima de riesgo país y el ajuste cambiario esperado."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Por qué el sistema de tres mercados de activos (moneda, títulos, acciones) no está sobredeterminado con solo dos tasas?",
+    "en": "Why is the three-asset-market system (money, bonds, equities) not overdetermined with only two rates?"
+   },
+   "op": {
+    "es": [
+     "Porque el nivel de precios es endógeno",
+     "Porque el valor total de la riqueza demandada debe igualar al de la ofrecida, y una ecuación depende de las otras",
+     "Porque el mercado de acciones no existe",
+     "Porque la tasa de redescuento es la tercera incógnita"
+    ],
+    "en": [
+     "Because the price level is endogenous",
+     "Because the total value of wealth demanded must equal that supplied, so one equation depends on the others",
+     "Because there is no equity market",
+     "Because the rediscount rate is the third unknown"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Es como la restricción presupuestaria: lo que no se demanda de un activo se demanda de los otros, así que si dos mercados equilibran, el tercero también.",
+    "en": "It works like a budget constraint: what is not demanded of one asset is demanded of the others, so if two markets clear, the third does too."
+   },
+   "id": "mon-teoria-06-q1"
+  },
+  {
+   "q": {
+    "es": "En la riqueza neta \\(\\frac{E + (T - {}^{A}T)}{\\bar{p}} + \\frac{r}{i_T}A\\), ¿qué pasa con el valor relativo de las acciones si sube \\(i_T\\)?",
+    "en": "In net wealth \\(\\frac{E + (T - {}^{A}T)}{\\bar{p}} + \\frac{r}{i_T}A\\), what happens to the relative value of equities if \\(i_T\\) rises?"
+   },
+   "op": {
+    "es": [
+     "Sube",
+     "No cambia",
+     "Baja",
+     "Se vuelve igual al de la moneda"
+    ],
+    "en": [
+     "It rises",
+     "It does not change",
+     "It falls",
+     "It becomes equal to money's"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Se pondera por \\(r/i_T\\): si sube la tasa de los títulos \\(i_T\\) con el rendimiento \\(r\\) dado, cae el valor relativo de las acciones \\(A\\). \\(E\\) es moneda, \\(T - {}^{A}T\\) títulos privados y \\(\\bar{p}\\) los precios.",
+    "en": "It is weighted by \\(r/i_T\\): if the bond rate \\(i_T\\) rises with return \\(r\\) given, the relative value of equities \\(A\\) falls. \\(E\\) is currency, \\(T - {}^{A}T\\) private bonds and \\(\\bar{p}\\) prices."
+   },
+   "id": "mon-teoria-06-q2"
+  },
+  {
+   "q": {
+    "es": "¿En qué se diferencia el esquema de Arnaudo de IS-LM, según su propia nota?",
+    "en": "How does Arnaudo's scheme differ from IS-LM, according to his own note?"
+   },
+   "op": {
+    "es": [
+     "En que la tasa sale del equilibrio de las tenencias de todos los activos, no de la preferencia por la liquidez",
+     "En que no hay mercado de bienes",
+     "En que el producto siempre es fijo",
+     "En que ignora el ahorro"
+    ],
+    "en": [
+     "The rate comes from equilibrium in holdings of all assets, not liquidity preference",
+     "There is no goods market",
+     "Output is always fixed",
+     "It ignores saving"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Es metodológicamente equivalente, pero la teoría de la tasa se basa en el equilibrio de activos financieros y reales.",
+    "en": "It is methodologically equivalent, but the theory of the rate rests on equilibrium in financial and real assets."
+   },
+   "id": "mon-teoria-06-q3"
+  },
+  {
+   "q": {
+    "es": "Si a las tasas de equilibrio de los stocks el ahorro no iguala a la inversión, ¿por dónde se ajusta, según Arnaudo?",
+    "en": "If at stock-equilibrium rates saving does not equal investment, how does it adjust, according to Arnaudo?"
+   },
+   "op": {
+    "es": [
+     "Por fuertes cambios en la tasa de los títulos",
+     "Por la tasa de redescuento",
+     "Por el tipo de cambio",
+     "Por los precios de los bienes de capital (y quizás de todos) o por el producto"
+    ],
+    "en": [
+     "Through large changes in the bond rate",
+     "Through the rediscount rate",
+     "Through the exchange rate",
+     "Through capital-goods prices (and maybe all prices) or output"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Lo que se agrega cada año es chico frente al stock, así que las tasas casi no cambian; ajustan precios o producto.",
+    "en": "The annual addition is small relative to the stock, so rates barely move; prices or output adjust."
+   },
+   "id": "mon-teoria-06-q4"
+  },
+  {
+   "q": {
+    "es": "¿Hasta dónde puede endeudarse el Estado a tasa nula en el caso simple, sin reservas excedentes, sin encajes sobre depósitos a interés y con encaje del 100% sobre los depósitos a la vista?",
+    "en": "How far can the State borrow at zero interest in the simple case, with no excess reserves, no requirements on interest-bearing deposits and 100% reserves on demand deposits?"
+   },
+   "op": {
+    "es": [
+     "Hasta el total de depósitos a plazo",
+     "Hasta la moneda en poder del público más los depósitos a la vista, \\(M_1\\)",
+     "Hasta las reservas de oro y divisas",
+     "No puede: siempre paga la tasa internacional"
+    ],
+    "en": [
+     "Up to total time deposits",
+     "Up to currency held by the public plus demand deposits, \\(M_1\\)",
+     "Up to gold and FX reserves",
+     "It cannot: it always pays the international rate"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Es el señoraje: con esos supuestos, la deuda en poder del banco central puede llegar a \\(M_1\\) sin pagar interés.",
+    "en": "That is seigniorage: under those assumptions, debt held by the central bank can reach \\(M_1\\) without paying interest."
+   },
+   "id": "mon-teoria-06-q5"
+  },
+  {
+   "q": {
+    "es": "En Argentina, entre 1967 y 1968, ¿qué pasó con la tasa del mercado libre de aceptaciones?",
+    "en": "In Argentina between 1967 and 1968, what happened to the rate in the free acceptance market?"
+   },
+   "op": {
+    "es": [
+     "Subió de 17,8% a 24,5%",
+     "Se mantuvo en 22,3%",
+     "Bajó de 24,5% a 17,8%",
+     "Quedó regulada en 14%"
+    ],
+    "en": [
+     "It rose from 17.8% to 24.5%",
+     "It stayed at 22.3%",
+     "It fell from 24.5% to 17.8%",
+     "It was regulated at 14%"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Con la inflación bajando de 25% a 10% y tasas reguladas casi constantes, la demanda de depósitos regulados subió y la tasa libre cayó; en 1969 volvió a 22,3%.",
+    "en": "With inflation falling from 25% to 10% and nearly constant regulated rates, demand for regulated deposits rose and the free rate fell; in 1969 it went back to 22.3%."
+   },
+   "id": "mon-teoria-06-q6"
+  },
+  {
+   "q": {
+    "es": "Según la teoría de las expectativas, \\([1 + i_n(0)]^n = [1 + i_1(0)][1 + i_1^{+}(1)]\\cdots[1 + i_1^{+}(n-1)]\\). ¿Qué implica para la tasa larga \\(i_n(0)\\)?",
+    "en": "Under the expectations theory, \\([1 + i_n(0)]^n = [1 + i_1(0)][1 + i_1^{+}(1)]\\cdots[1 + i_1^{+}(n-1)]\\). What does it imply for the long rate \\(i_n(0)\\)?"
+   },
+   "op": {
+    "es": [
+     "Que siempre supera a la corta",
+     "Que varía más que las cortas",
+     "Que depende de la oferta relativa de títulos de cada plazo",
+     "Que es una especie de promedio de las cortas esperadas \\(i_1^{+}\\), y supera a la corta solo si se esperan subas"
+    ],
+    "en": [
+     "It always exceeds the short rate",
+     "It varies more than short rates",
+     "It depends on the relative supply of bonds at each maturity",
+     "It is a kind of average of expected short rates \\(i_1^{+}\\), and exceeds the short rate only if rises are expected"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Por eso las cortas varían más que la larga, y la oferta de títulos por plazo no altera la estructura; \\(i_1(0)\\) es la tasa corta de hoy, \\(i_1^{+}(j)\\) la corta esperada para el período \\(j\\) y \\(n\\) el plazo.",
+    "en": "Hence short rates vary more than the long rate, and bond supply by maturity does not change the structure; \\(i_1(0)\\) is today's short rate, \\(i_1^{+}(j)\\) the short rate expected for period \\(j\\) and \\(n\\) the term."
+   },
+   "id": "mon-teoria-06-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué agrega a la tasa internacional un deudor de un país en desarrollo con inflación propia y ajuste cambiario automático?",
+    "en": "What does a borrower from a developing country with its own inflation and automatic exchange-rate adjustment add to the international rate?"
+   },
+   "op": {
+    "es": [
+     "Solo comisiones",
+     "La prima de riesgo país y el ajuste del tipo de cambio por el diferencial de inflación",
+     "Nada: paga la tasa internacional",
+     "La tasa de redescuento local"
+    ],
+    "en": [
+     "Only fees",
+     "The country-risk premium and the exchange-rate adjustment for the inflation differential",
+     "Nothing: it pays the international rate",
+     "The local rediscount rate"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Los deudores de países desarrollados pagan la tasa internacional; los otros suman la prima de riesgo y, con ajuste automático, el ajuste cambiario.",
+    "en": "Developed-country borrowers pay the international rate; others add the risk premium and, with automatic adjustment, the exchange-rate adjustment."
+   },
+   "id": "mon-teoria-06-q8"
+  }
+ ],
+ "palabras": 1941,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Qué tasas funcionan como básicas en la constelación de tasas de interés de una economía?",
+    "en": "Which rates act as the basic ones in an economy's constellation of interest rates?"
+   },
+   "a": {
+    "es": "La de los títulos públicos y el rendimiento del capital (acciones), y según el caso la de redescuento: dependen de factores exógenos al sistema financiero y son más estables. Arnaudo (1988, cap. VI).",
+    "en": "The government bond rate and the return on capital (equities), and in some cases the rediscount rate: they depend on factors outside the financial system and are more stable. Arnaudo (1988, ch. VI)."
+   },
+   "id": "mon-teoria-06-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cómo se determinan la tasa de los títulos y el rendimiento del capital cuando la riqueza está dada?",
+    "en": "How are the bond rate and the return on capital determined when wealth is given?"
+   },
+   "a": {
+    "es": "Igualando oferta y demanda en valor de moneda, títulos y acciones; por la restricción de riqueza, dos ecuaciones son independientes y determinan \\(i_T\\) y \\(r\\). Arnaudo (1988, cap. VI).",
+    "en": "By equating supply and demand in value for money, bonds and equities; given the wealth constraint, two equations are independent and pin down \\(i_T\\) and \\(r\\). Arnaudo (1988, ch. VI)."
+   },
+   "id": "mon-teoria-06-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué un exceso de inversión sobre ahorro no mueve mucho las tasas de interés en el corto plazo?",
+    "en": "Why does an excess of investment over saving not move interest rates much in the short run?"
+   },
+   "a": {
+    "es": "Porque lo que se agrega por año es chico frente al stock de activos; el ajuste viene por precios de bienes de capital o por el producto. Arnaudo (1988, cap. VI).",
+    "en": "Because the annual addition is small relative to the stock of assets; adjustment comes through capital-goods prices or output. Arnaudo (1988, ch. VI)."
+   },
+   "id": "mon-teoria-06-t3"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Hasta dónde puede financiarse el Estado con señoraje sin pagar interés?",
+    "en": "How far can the State finance itself through seigniorage without paying interest?"
+   },
+   "a": {
+    "es": "En el caso simple, hasta la moneda en poder del público más los depósitos a la vista (el agregado M1); más allá, el costo recae en el sector privado vía encajes o se pagan intereses sobre reservas. Arnaudo (1988, cap. VI).",
+    "en": "In the simple case, up to currency held by the public plus demand deposits (the M1 aggregate); beyond that, the cost falls on the private sector via reserve requirements, or interest is paid on reserves. Arnaudo (1988, ch. VI)."
+   },
+   "id": "mon-teoria-06-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué pasó con los mercados regulados y libres en Argentina cuando la inflación bajó en 1967-69?",
+    "en": "What happened to regulated and free markets in Argentina when inflation fell in 1967-69?"
+   },
+   "a": {
+    "es": "Subió la tasa real, los depósitos regulados crecieron más que las aceptaciones libres, cuya tasa bajó de 24,5% a 17,8% en 1968, y los préstamos regulados las sustituyeron. Arnaudo (1988, cap. VI).",
+    "en": "The real rate rose, regulated deposits grew faster than free acceptances, whose rate fell from 24.5% to 17.8% in 1968, and regulated loans replaced them. Arnaudo (1988, ch. VI)."
+   },
+   "id": "mon-teoria-06-t5"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Funciona el control selectivo del crédito para aumentar la producción de un sector?",
+    "en": "Does selective credit control work to raise a sector's output?"
+   },
+   "a": {
+    "es": "La evidencia no lo muestra con contundencia; hay experiencias de efectos neutros o negativos. Arnaudo (1988, cap. VI).",
+    "en": "The evidence does not show it convincingly; there are cases of neutral or negative effects. Arnaudo (1988, ch. VI)."
+   },
+   "id": "mon-teoria-06-t6"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Por qué la tasa de largo plazo puede superar a la de corto aun sin expectativas de suba?",
+    "en": "Why can the long-term rate exceed the short-term rate even without expected increases?"
+   },
+   "a": {
+    "es": "Porque la certeza cae con el horizonte y se suma una prima por el riesgo de variación de la tasa, que puede crecer con el plazo. Arnaudo (1988, cap. VI).",
+    "en": "Because certainty falls with the horizon and a premium for interest-rate risk is added, which may rise with the term. Arnaudo (1988, ch. VI)."
+   },
+   "id": "mon-teoria-06-t7"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Qué compone la tasa de interés de un país en desarrollo financieramente abierto?",
+    "en": "What makes up the interest rate of a financially open developing country?"
+   },
+   "a": {
+    "es": "La tasa internacional más la prima de riesgo país y el ajuste o la expectativa de ajuste del tipo de cambio por el diferencial de inflación. Arnaudo (1988, cap. VI).",
+    "en": "The international rate plus the country-risk premium and the actual or expected exchange-rate adjustment for the inflation differential. Arnaudo (1988, ch. VI)."
+   },
+   "id": "mon-teoria-06-t8"
+  }
+ ]
+}

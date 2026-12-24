@@ -1,0 +1,576 @@
+{
+ "id": "mon-teoria-05",
+ "cat": "mon-teoria",
+ "orden": 1,
+ "minutos": 15,
+ "titulo": "Demanda de activos financieros: transacciones, precaución, especulación y cartera de las familias",
+ "bajada": "El capítulo 5 de Economía monetaria de Arnaudo: por qué las empresas guardan dinero y cuándo les conviene pasarlo a títulos, cuánto cuesta la reserva precautoria, la demanda especulativa de los intermediarios, cómo reparten las familias entre depósitos y títulos, qué pasa con la homogeneidad cuando hay inflación y los depósitos en moneda extranjera, con datos argentinos.",
+ "fuentes": [
+  1222
+ ],
+ "cita": "Aldo A. Arnaudo, Economía monetaria, 2.ª ed. revisada y actualizada (CEMLA, México, 1988), cap. V: «Demanda de activos financieros»",
+ "intro": "Si el intercambio fuera gratuito e instantáneo, el dinero sobraría. No lo es, y por eso empresas y familias quieren tener una cantidad acorde a sus transacciones, aunque tratan de reducirla todo lo posible porque no rinde nada frente a otras colocaciones. El capítulo 5 de Arnaudo ordena esa tensión por motivos. La demanda para transacciones, con la precaución como una parte de ella, la asigna a las empresas; la especulativa, a los bancos y a los intermediarios no bancarios. Después estudia cómo eligen las familias entre depósitos y títulos, qué cambia cuando los precios suben de manera persistente y cómo entran los depósitos en moneda extranjera. El hilo es el mismo del capítulo 2: el dinero compite con otros activos por rendimiento y riesgo, y la tasa de interés de los títulos es el precio que más pesa en esa competencia.",
+ "secciones": [
+  {
+   "t": "Por qué se demanda dinero y quién lo demanda",
+   "p": [
+    "Las operaciones económicas llevan tiempo, y hace falta un instrumento que sincronice el proceso de cambiar esfuerzos presentes o pasados por bienes. Esa es la función principal del dinero: medio de cambio. Las hiperinflaciones, que le hacen perder esa propiedad, muestran cuánto importa. Como el dinero no es un bien libre, la gente quiere tener una cantidad proporcional a sus transacciones; como no rinde, la reduce cuanto puede, pero nunca por debajo de un mínimo fijado por el carácter temporal de la actividad económica.",
+    "Arnaudo distingue tres motivos. El de transacciones nace de que los intercambios no se hacen por trueque. El de precaución es una demanda adicional para cubrir las variaciones imprevistas del producto, y por eso la trata como parte de la anterior y no como una entidad independiente. El especulativo se basa en la incertidumbre sobre la tasa de interés, no sobre el ingreso: quien espera una suba de tasas (baja de los títulos) prefiere dinero, aun perdiendo rendimiento transitoriamente.",
+    "La simplificación institucional es asignar la demanda para transacciones a las empresas, la especulativa a los bancos y a los intermediarios no bancarios. Que las familias queden fuera no es un problema para el autor: si las empresas producen y las familias cobran los pagos por sus servicios, las tenencias de las empresas dependen de las preferencias de quienes perciben ingresos, y son la otra cara de una única demanda."
+   ]
+  },
+  {
+   "t": "Transacciones: proporcionalidad y economías de escala",
+   "p": [
+    "Las transacciones son de tres tipos: bienes y servicios producidos en el período (finales o intermedios), bienes producidos antes (sobre todo usados: inmuebles y automotores) y activos financieros. Las últimas pasan por un intermediario y ya están en su demanda. Las de bienes usados, dice Arnaudo, influyen en la variabilidad de la demanda de dinero más que en sus componentes sistemáticos: son esporádicas, entre familias, se pagan muchas veces con otros activos y el dinero se tiene poco tiempo. Si la relación entre transacciones finales e intermedias es constante, algo aceptable en el corto plazo, la variable que mejor explica la demanda para transacciones es el producto nacional.",
+    "Sin posibilidad de pasar el dinero ocioso a títulos, la demanda sería homogénea de primer grado en el volumen de transacciones: el doble de operaciones, el doble de dinero. Pero no siempre se encuentra así. La primera razón son las economías de escala: las empresas grandes cuidan mucho su administración financiera y las chicas casi nada, y la intensidad de esas economías depende del proceso productivo de cada sector.",
+    "La Gráfica V.1, con datos de seis sectores manufactureros argentinos en 1967 (alimentos, textiles, productos químicos, maquinaria y aparatos eléctricos, vehículos y maquinaria, entre otros), muestra que el dinero por unidad de ventas cae a medida que crece el volumen de ventas, con pendientes bastante distintas entre sectores. Arnaudo descarta, en cambio, dos explicaciones alternativas: que el dinero sea un factor de producción sustituible por capital (el efecto sería ínfimo, porque las empresas ya lo tienen en el mínimo técnico y es más fácil sustituirlo por títulos que por activos reales) y que sea un bien de lujo cuya demanda crezca con los activos netos (difícil de conciliar con la maximización de beneficios)."
+   ]
+  },
+  {
+   "t": "Cuándo le conviene a la empresa pasar el dinero a títulos",
+   "eq": [
+    "\\sum_{i=1}^{n-1} {}^{E}T_i = s\\,Y\\left(\\frac{n-1}{n} + \\frac{n-2}{n} + \\dots + \\frac{1}{n}\\right) = \\frac{1}{2}\\,s\\,Y\\,(n-1)",
+    "\\frac{1}{2}\\,s\\,Y\\,(n-1)\\,i_T - C_T > 0",
+    "\\frac{1}{2}\\,s\\,Y\\,(n-1)\\,i_T - c_T\\,n > 0"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\({}^{E}T_i\\): títulos en poder de las empresas durante el subperíodo \\(i\\) (el superíndice \\(E\\) indica el sector empresas).",
+      "en": "\\({}^{E}T_i\\): bonds held by firms during subperiod \\(i\\) (superscript \\(E\\) marks the business sector)."
+     },
+     {
+      "es": "\\(n\\): número de subperíodos iguales en que la empresa hace sus pagos; los ingresos llegan todos al final del período.",
+      "en": "\\(n\\): number of equal subperiods in which the firm makes its payments; all receipts arrive at the end of the period."
+     },
+     {
+      "es": "\\(Y\\): ingreso nacional (valor agregado total), en pesos del período.",
+      "en": "\\(Y\\): national income (total value added), in pesos of the period."
+     },
+     {
+      "es": "\\(s\\): dinero que la empresa necesita por peso de ingreso nacional; según una nota del autor, \\(s = c\\cdot m\\cdot a\\), con \\(c\\) el dinero necesario por peso de ventas, \\(m\\) la relación entre ventas y valor agregado de la empresa y \\(a\\) su participación en el valor agregado nacional. Así, \\(s\\,Y\\) son las tenencias para transacciones sin conversión.",
+      "en": "\\(s\\): money the firm needs per peso of national income; per an author's note, \\(s = c\\cdot m\\cdot a\\), with \\(c\\) the money needed per peso of sales, \\(m\\) the ratio of sales to the firm's value added and \\(a\\) its share of national value added. So \\(s\\,Y\\) is transactions holdings without conversion."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\tfrac{1}{2}\\,s\\,Y\\,(n-1)\\): volumen total de títulos mantenido en el período (primera ecuación).",
+      "en": "\\(\\tfrac{1}{2}\\,s\\,Y\\,(n-1)\\): total bond holdings over the period (first equation)."
+     },
+     {
+      "es": "\\(i_T\\): tasa de interés de los títulos, proporcional a un subperíodo.",
+      "en": "\\(i_T\\): interest rate on bonds, per subperiod."
+     },
+     {
+      "es": "\\(C_T\\): costo fijo e indivisible de administrar la conversión durante todo el período, por ejemplo una oficina financiera.",
+      "en": "\\(C_T\\): fixed, indivisible cost of running the conversion over the whole period, e.g. a finance office."
+     }
+    ],
+    [
+     {
+      "es": "\\(c_T\\): costo constante de cada compra o venta de títulos, sin importar el monto (por ejemplo, la comisión de un corredor).",
+      "en": "\\(c_T\\): constant cost of each purchase or sale of bonds, whatever the amount (e.g. a broker's fee)."
+     },
+     {
+      "es": "\\(c_T\\,n\\): costo total con una compra y \\(n-1\\) ventas; el resto de los símbolos, como en las ecuaciones anteriores.",
+      "en": "\\(c_T\\,n\\): total cost with one purchase and \\(n-1\\) sales; other symbols as in the previous equations."
+     }
+    ]
+   ],
+   "p": [
+    "Arnaudo sigue el análisis clásico de Tobin (1956) con un caso sencillo: la empresa cobra todo al final del período y paga insumos y factores de manera uniforme en \\(n\\) subperíodos. Si puede comprar títulos, le conviene guardar en efectivo solo lo del primer subperíodo e invertir el resto, vendiendo en cada subperíodo lo que necesita pagar. El volumen total invertido a lo largo del período es la primera ecuación.",
+    "La operación conviene solo si el interés ganado supera el costo de hacerla. Con un costo fijo de administración la condición es la segunda ecuación; con un costo por operación, la tercera. De ahí sale el resultado central: la tasa de interés importa no solo porque afecta la ganancia, y una tasa más alta lleva a administrar el dinero con más cuidado, sino porque una tasa suficientemente alta vence la barrera del costo y suma más empresas al mercado de títulos. La demanda de dinero para transacciones queda negativamente asociada con la tasa de interés."
+   ]
+  },
+  {
+   "t": "Precaución: el costo de quedarse corto",
+   "eq": [
+    "k\\,(s\\,Y)\\,i_T + \\Pr\\left[(E - s\\,Y) > k\\,(s\\,Y)\\right]\\cdot D",
+    "k\\,(s\\,Y)\\,i_T + \\frac{1}{2}\\,k^{-2}\\left(\\sigma_Y/\\bar{Y}\\right)^2 D",
+    "\\left({}^{E}E^d + {}^{E}D_V^d\\right) = f(Y,\\, i_T)",
+    "\\frac{d\\left({}^{E}E^d + {}^{E}D_V^d\\right)}{dY} = s > 0, \\qquad \\frac{d\\left({}^{E}E^d + {}^{E}D_V^d\\right)}{di_T} < 0"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(k\\): proporción adicional de las tenencias mínimas para transacciones que la empresa guarda por precaución.",
+      "en": "\\(k\\): extra share of minimum transactions holdings the firm keeps as a precaution."
+     },
+     {
+      "es": "\\(s\\,Y\\): tenencias mínimas para transacciones; \\(i_T\\): tasa de interés de los títulos, el rendimiento al que se renuncia.",
+      "en": "\\(s\\,Y\\): minimum transactions holdings; \\(i_T\\): interest rate on bonds, the return forgone."
+     },
+     {
+      "es": "\\(E\\): erogaciones efectivas de la empresa en el período.",
+      "en": "\\(E\\): the firm's actual outlays in the period."
+     },
+     {
+      "es": "\\(\\Pr[\\cdot]\\): probabilidad de que las erogaciones superen lo previsto en más que la reserva precautoria.",
+      "en": "\\(\\Pr[\\cdot]\\): probability that outlays exceed the forecast by more than the precautionary reserve."
+     },
+     {
+      "es": "\\(D\\): costo estimado de la falta de dinero y de la consiguiente cesación de pagos; se supone medible y constante.",
+      "en": "\\(D\\): estimated cost of running out of money and the resulting default; assumed measurable and constant."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\sigma_Y\\): el texto habla de la variabilidad del ingreso; lectura propia: su desvío estándar.",
+      "en": "\\(\\sigma_Y\\): the text speaks of income variability; own reading: its standard deviation."
+     },
+     {
+      "es": "\\(\\bar{Y}\\): ingreso medio o esperado; \\(\\sigma_Y/\\bar{Y}\\) es así un coeficiente de variación.",
+      "en": "\\(\\bar{Y}\\): mean or expected income; \\(\\sigma_Y/\\bar{Y}\\) is thus a coefficient of variation."
+     },
+     {
+      "es": "\\(k^{-2}\\): la cota viene de la ley de los grandes números (la nota del autor remite a un manual de estadística); el resto, como arriba.",
+      "en": "\\(k^{-2}\\): the bound comes from the law of large numbers (the author's note cites a statistics textbook); the rest as above."
+     }
+    ],
+    [
+     {
+      "es": "\\({}^{E}E^d\\): moneda (efectivo) demandada por las empresas; \\({}^{E}D_V^d\\): depósitos a la vista demandados por las empresas.",
+      "en": "\\({}^{E}E^d\\): currency demanded by firms; \\({}^{E}D_V^d\\): demand deposits demanded by firms."
+     },
+     {
+      "es": "\\(f(\\cdot)\\): función de demanda de dinero para transacciones, incluida la precaución; \\(Y\\) e \\(i_T\\) como arriba.",
+      "en": "\\(f(\\cdot)\\): demand function for transactions money, precaution included; \\(Y\\) and \\(i_T\\) as above."
+     }
+    ],
+    [
+     {
+      "es": "\\(d(\\cdot)/dY = s\\): cuánto sube la demanda por cada peso adicional de ingreso; es positiva.",
+      "en": "\\(d(\\cdot)/dY = s\\): how much demand rises per extra peso of income; it is positive."
+     },
+     {
+      "es": "\\(d(\\cdot)/di_T < 0\\): la demanda cae cuando sube la tasa de los títulos.",
+      "en": "\\(d(\\cdot)/di_T < 0\\): demand falls when the bond rate rises."
+     }
+    ]
+   ],
+   "p": [
+    "El análisis de Tobin supone que la empresa conoce exactamente la secuencia de cobros y pagos. Como en la práctica no es así (aparecen gastos o negocios imprevistos, o un cliente no paga a tiempo), la empresa agrega una reserva. Pero el principio no cambia: sigue prefiriendo un activo que rinde, y la reserva será la mínima compatible con su interés. Ese mínimo pesa dos costos: el rendimiento perdido por tener dinero de más, fácil de medir, y el costo de quedarse corto, que en el extremo es una cesación de pagos (primera ecuación).",
+    "Arnaudo muestra que ese costo esperado a lo sumo llega a la segunda ecuación. De ella salen los signos: la demanda precautoria cae con la tasa de los títulos, que no altera el riesgo, y sube con la variabilidad del ingreso y con el perjuicio de una cesación de pagos, que sí lo alteran. Como intervienen el nivel del ingreso y su variabilidad, la relación con el ingreso no sería lineal; en el corto plazo, con poca variabilidad, lo que más pesa son los cambios en el costo de la falta de dinero.",
+    "Las dos últimas ecuaciones resumen la demanda para transacciones de las empresas, previstas e imprevistas: crece con el ingreso y cae con la tasa de interés de los títulos."
+   ]
+  },
+  {
+   "t": "Moneda o depósitos: un dato institucional que también se mueve",
+   "p": [
+    "Hasta acá se supuso que la moneda en poder del público y los depósitos a la vista son sustitutos perfectos. Para quien los usa quizás no importe, pero para la política monetaria sí, porque otras variables financieras cambian con esa distribución. La respuesta más simple es que depende de costumbres y de la confianza en los bancos, y que no la gobiernan los instrumentos corrientes. Arnaudo acepta que no hay cambios bruscos salvo en pánicos bancarios, pero advierte que sería arriesgado suponerla rígida: cuando los bancos llegan a regiones o estratos nuevos, la relación entre depósitos y dinero sube.",
+    "El ejemplo argentino es la política de apertura de casas bancarias tras la nacionalización de los depósitos de 1945. En 1946 había unas novecientas casas y la moneda en manos del público era algo más del 70% de los depósitos a la vista. Hasta 1958, cuando la política restrictiva se cambia por una liberal, las casas habían crecido solo en doscientas y la relación moneda a depósitos había subido a más o menos 160%. En los diez años siguientes las casas aumentaron en seiscientas y la relación bajó a alrededor del 115%."
+   ]
+  },
+  {
+   "t": "Especulación: la tasa vigente contra la tasa normal",
+   "eq": [
+    "\\left({}^{B}E^d + {}^{N}E^d\\right)' = f\\left[i_T(t),\\, i_T^{+}(t)\\right]",
+    "\\frac{d\\left({}^{B}E^d + {}^{N}E^d\\right)'}{d\\left(i_T - i_T^{+}\\right)} < 0"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\({}^{B}E^d\\): moneda demandada por los bancos; \\({}^{N}E^d\\): moneda demandada por los intermediarios financieros no bancarios.",
+      "en": "\\({}^{B}E^d\\): currency demanded by banks; \\({}^{N}E^d\\): currency demanded by non-bank financial intermediaries."
+     },
+     {
+      "es": "\\((\\cdot)'\\): el texto no lo define; lectura propia: el apóstrofo marca la parte especulativa de esa demanda.",
+      "en": "\\((\\cdot)'\\): not defined in the text; own reading: the prime marks the speculative part of that demand."
+     },
+     {
+      "es": "\\(i_T(t)\\): tasa de interés de los títulos observada en el período \\(t\\).",
+      "en": "\\(i_T(t)\\): bond interest rate observed in period \\(t\\)."
+     },
+     {
+      "es": "\\(i_T^{+}(t)\\): tasa normal esperada, el nivel en que los intermediarios creen que la tasa se va a establecer.",
+      "en": "\\(i_T^{+}(t)\\): expected normal rate, the level intermediaries believe the rate will settle at."
+     }
+    ],
+    [
+     {
+      "es": "\\(i_T - i_T^{+}\\): diferencia entre la tasa vigente y la normal; la derivada negativa dice que, cuanto más alta la vigente respecto de la normal, menos dinero se quiere (se compran títulos).",
+      "en": "\\(i_T - i_T^{+}\\): gap between the current and the normal rate; the negative derivative says that the higher the current rate relative to normal, the less money is wanted (bonds are bought)."
+     }
+    ]
+   ],
+   "p": [
+    "Los intermediarios eligen entre títulos y préstamos según riesgo y rendimiento, y en situaciones normales el dinero casi no entra en su cartera. Pero creen poder ganar algo más por conocer mejor el mercado y las tasas futuras. No hace falta que acierten: basta con que actúen según sus expectativas. Para que la especulación no se neutralice, Arnaudo supone que solo ellos prevén bien la marcha del mercado o que tienen información exclusiva, por ejemplo de una medida del Gobierno.",
+    "Con la gráfica de Newlyn (Gráfica V.2): si la tasa vigente está por debajo del margen normal, esperan que suba y que los títulos bajen, y se quedan con dinero; si está por encima, esperan que baje y compran títulos, y la demanda de dinero es negativa; dentro del margen normal, la demanda especulativa es nula. Es errática, sensible a la confianza y a la política, propia del muy corto plazo y, según una nota del autor, nula en el largo plazo. Si la tasa normal se forma extrapolando tasas pasadas, la demanda depende de la tasa presente y de un conjunto de tasas anteriores."
+   ]
+  },
+  {
+   "t": "Las familias: sustitución entre activos financieros",
+   "eq": [
+    "\\frac{D_i^d}{\\sum_i D_i} = a_i\\left[\\frac{1}{1+i_i}\\right] + a_i'\\left\\{1 - \\sum_{k\\neq i} a_k\\left[\\frac{1}{1+i_k}\\right]\\right\\}, \\qquad \\sum_i a_i' = 1"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(D_i^d\\): demanda del activo financiero \\(i\\) (depósitos a plazo en bancos, depósitos en intermediarios no bancarios, títulos, etc.).",
+      "en": "\\(D_i^d\\): demand for financial asset \\(i\\) (bank time deposits, deposits at non-bank intermediaries, bonds, etc.)."
+     },
+     {
+      "es": "\\(\\sum_i D_i\\): monto total que se decidió colocar en activos financieros, de modo que el cociente es la participación del activo \\(i\\).",
+      "en": "\\(\\sum_i D_i\\): total amount allocated to financial assets, so the ratio is asset \\(i\\)'s share."
+     },
+     {
+      "es": "\\(i_i\\): tasa de interés del activo \\(i\\); \\(1/(1+i_i)\\) es su precio dado ese rendimiento.",
+      "en": "\\(i_i\\): interest rate on asset \\(i\\); \\(1/(1+i_i)\\) is its price given that return."
+     },
+     {
+      "es": "\\(a_i\\): parte de la participación que depende de la tasa del propio activo.",
+      "en": "\\(a_i\\): part of the share that depends on the asset's own rate."
+     },
+     {
+      "es": "\\(a_i'\\): parte adicional que proviene de la redistribución provocada por cambios en las tasas de los demás activos; las \\(a_i'\\) suman 1.",
+      "en": "\\(a_i'\\): additional part coming from the reallocation caused by changes in the other assets' rates; the \\(a_i'\\) sum to 1."
+     },
+     {
+      "es": "\\(k\\): índice de los demás activos, distintos de \\(i\\).",
+      "en": "\\(k\\): index of the other assets, other than \\(i\\)."
+     }
+    ]
+   ],
+   "p": [
+    "Además del dinero, las familias pueden tener depósitos a plazo en bancos, depósitos en intermediarios no bancarios y títulos. Son sustitutos entre sí según rendimiento y riesgo, pero hay barreras institucionales: los depósitos de ahorro, por ejemplo, son en buena parte cuentas chicas de personas sin acceso a otras operaciones. Los depósitos a plazo y los títulos solo tienen el riesgo de la tasa de interés (nulo en el primero, positivo en el segundo); la tasa más alta de los intermediarios no bancarios se debe a otros riesgos, como la falta de garantía estatal. Cada demanda sube con su propia tasa y baja con las de los activos alternativos.",
+    "El supuesto usual es una decisión en dos etapas: primero cuánto de la riqueza va a activos reales, financieros y externos, una decisión de más largo plazo; después, cómo se reparte el monto financiero, una decisión de corto plazo influida por la autoridad monetaria. Si las demandas son homogéneas en ese monto, lo que pierde un activo cuando baja su tasa lo ganan los otros. La ecuación es una forma simple que cumple esa condición; el autor la apoya en Brainard y Tobin (1968).",
+    "La Gráfica V.3 ilustra el caso argentino de 1975-77 con tres fenómenos. La suba sistemática de las tasas nominales hizo caer la moneda y los depósitos a la vista, que no rinden. Las grandes fluctuaciones de los valores ajustables, de mayor riesgo, frenaron su participación pese a rendir más, y cuando su rentabilidad bajó, su participación también. Y la brecha creciente entre la tasa de los depósitos a plazo y aceptaciones y la de la caja de ahorro llevó a una participación creciente de los primeros. Las letras de tesorería tuvieron un lanzamiento exitoso y después perdieron terreno al dejar de ser competitivas."
+   ]
+  },
+  {
+   "t": "Inflación y moneda extranjera",
+   "p": [
+    "Con un cambio único y pequeño del nivel de precios vale el principio de homogeneidad: la demanda de dinero crece en la misma proporción que los precios, tanto la de transacciones como, si los intermediarios piensan en ganancias reales, la especulativa. Los activos financieros que compiten con los reales y con los externos no son homogéneos, porque los precios alteran su rendimiento relativo, pero con cambios chicos el efecto sería imperceptible.",
+    "Otra cosa es una inflación permanente, importante y esperada. Crea una expectativa de pérdida de valor de los activos financieros frente a los reales y vuelve positivo el riesgo del dinero, que antes era nulo. La sustitución contra el dinero, sobre todo hacia activos reales, hace que la elasticidad de la demanda respecto de los precios quede por debajo de uno.",
+    "Para los depósitos en moneda extranjera Arnaudo hace tres supuestos: son la única forma de activo externo, están en instituciones del país y estas no pueden prestar en moneda extranjera, porque eso crearía un circuito paralelo y, de manera imperfecta, dos monedas (lo que una nota llama dolarización o sustitución de monedas). En la práctica los toma la autoridad monetaria. Pagan la tasa internacional, exógena, con un riesgo de insolvencia que a efectos prácticos es nulo; por eso dominarían a los activos nacionales de igual tasa y fijarían un piso a su rendimiento, y la autoridad lo evita con plazos, montos mínimos o tratamiento impositivo. Un estudio de Ramírez Rojas para Argentina en 1980-1984 relaciona la inversa de la proporción de depósitos en moneda extranjera sobre los activos financieros nacionales con el diferencial de rendimiento, medido por la diferencia de inflación entre Estados Unidos y Argentina, y encuentra una correlación negativa."
+   ]
+  },
+  {
+   "t": "El trabajo empírico y lectura propia",
+   "p": [
+    "El capítulo no estima ninguna ecuación. Su evidencia son tres gráficas: el corte transversal de 1967 por sector y tamaño de empresa, construido con datos de un trabajo anterior del propio Arnaudo (1971) sobre el efecto escala; la serie de tenencias y tasas de 1975-77 del Banco Central, y el estudio citado de Ramírez Rojas. Sirven para mostrar signos y órdenes de magnitud, no para medir elasticidades.",
+    "Lectura propia. La versión del modelo de Tobin es lineal en \\(n\\) con costos dados, y no deriva el número óptimo de conversiones; la versión habitual de Baumol y Tobin obtiene una demanda proporcional a la raíz cuadrada del ingreso y del costo de transacción, que es otra forma de expresar las economías de escala que la Gráfica V.1 muestra con datos. En la ecuación de cartera, como \\(1/(1+i_i)\\) cae cuando sube \\(i_i\\), para que la participación de un activo aumente con su propia tasa, como afirma el texto, \\(a_i\\) tendría que ser negativo; el capítulo no lo aclara. Y la notación de las tasas no es del todo uniforme entre capítulos: conviene leer las funciones de demanda de las familias con el cuadro de activos del capítulo 2 a mano."
+   ]
+  }
+ ],
+ "claves": [
+  "Arnaudo asigna la demanda para transacciones (con la precaución como parte) a las empresas y la especulativa a bancos e intermediarios no bancarios.",
+  "Con conversión a títulos, la demanda para transacciones cae con la tasa de interés: una tasa alta vence el costo de administrar y suma empresas al mercado de títulos.",
+  "La reserva precautoria pesa el rendimiento perdido contra el costo esperado de una cesación de pagos; sube con la variabilidad del ingreso.",
+  "En Argentina 1946-1968, la apertura de casas bancarias acompañó una caída de la relación moneda/depósitos a la vista de 160% a alrededor de 115%.",
+  "La demanda especulativa depende de la diferencia entre la tasa vigente y la normal esperada: es errática y propia del muy corto plazo.",
+  "Las familias reparten un monto financiero dado entre activos según sus tasas; lo que pierde uno lo ganan los demás.",
+  "Con inflación persistente y esperada, la elasticidad de la demanda de dinero respecto de los precios queda por debajo de uno.",
+  "Los depósitos en moneda extranjera fijarían un piso al rendimiento de los activos nacionales si no se los limitara."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Por qué Arnaudo trata la demanda por precaución como parte de la de transacciones?",
+    "en": "Why does Arnaudo treat precautionary demand as part of transactions demand?"
+   },
+   "op": {
+    "es": [
+     "Porque la deciden los bancos y no las empresas",
+     "Porque responde a las variaciones imprevistas del producto con los mismos elementos que la de transacciones",
+     "Porque no depende de la tasa de interés",
+     "Porque es nula en el corto plazo"
+    ],
+    "en": [
+     "Because banks, not firms, decide it",
+     "Because it responds to unforeseen output changes with the same elements as transactions demand",
+     "Because it does not depend on the interest rate",
+     "Because it is zero in the short run"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Es una demanda adicional para cubrir desvíos imprevistos respecto del producto esperado; los mismos elementos juegan de otra manera.",
+    "en": "It is an extra demand to cover unforeseen deviations from expected output; the same elements play differently."
+   },
+   "id": "mon-teoria-05-q1"
+  },
+  {
+   "q": {
+    "es": "En el modelo de conversión a títulos, ¿cuál es el volumen total de títulos que mantiene la empresa en el período?",
+    "en": "In the bond-conversion model, what is the firm's total bond holding over the period?"
+   },
+   "op": {
+    "es": [
+     "\\(s\\,Y\\,n\\)",
+     "\\(s\\,Y/n\\)",
+     "\\(\\tfrac{1}{2}\\,s\\,Y\\,(n-1)\\)",
+     "\\(s\\,Y\\,(n-1)\\,i_T\\)"
+    ],
+    "en": [
+     "\\(s\\,Y\\,n\\)",
+     "\\(s\\,Y/n\\)",
+     "\\(\\tfrac{1}{2}\\,s\\,Y\\,(n-1)\\)",
+     "\\(s\\,Y\\,(n-1)\\,i_T\\)"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Suma \\((n-1)/n + \\dots + 1/n\\) veces \\(s\\,Y\\), que da \\(\\tfrac{1}{2}\\,s\\,Y\\,(n-1)\\); \\(s\\,Y\\) son las tenencias para transacciones, \\(n\\) el número de subperíodos e \\(i_T\\) la tasa de los títulos.",
+    "en": "It sums \\((n-1)/n + \\dots + 1/n\\) times \\(s\\,Y\\), giving \\(\\tfrac{1}{2}\\,s\\,Y\\,(n-1)\\); \\(s\\,Y\\) is transactions holdings, \\(n\\) the number of subperiods and \\(i_T\\) the bond rate."
+   },
+   "id": "mon-teoria-05-q2"
+  },
+  {
+   "q": {
+    "es": "¿Por qué una tasa de interés más alta reduce la demanda de dinero para transacciones, según el capítulo?",
+    "en": "Why does a higher interest rate reduce transactions money demand, according to the chapter?"
+   },
+   "op": {
+    "es": [
+     "Porque baja el ingreso nacional",
+     "Porque sube el costo de cada operación con títulos",
+     "Porque los bancos racionan el crédito",
+     "Porque hace más rentable administrar el dinero y vence el costo de conversión para más empresas"
+    ],
+    "en": [
+     "Because national income falls",
+     "Because the cost of each bond operation rises",
+     "Because banks ration credit",
+     "Because it makes managing cash more profitable and overcomes the conversion cost for more firms"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Afecta los beneficios de la conversión y, si es suficientemente alta, supera la restricción de costos e incorpora más empresas al mercado de títulos.",
+    "en": "It affects the gains from conversion and, if high enough, overcomes the cost barrier and brings more firms into the bond market."
+   },
+   "id": "mon-teoria-05-q3"
+  },
+  {
+   "q": {
+    "es": "En la cota del costo de la reserva precautoria, \\(k\\,(s\\,Y)\\,i_T + \\tfrac{1}{2}k^{-2}(\\sigma_Y/\\bar{Y})^2 D\\), ¿qué representa \\(D\\)?",
+    "en": "In the bound on the cost of the precautionary reserve, \\(k\\,(s\\,Y)\\,i_T + \\tfrac{1}{2}k^{-2}(\\sigma_Y/\\bar{Y})^2 D\\), what does \\(D\\) represent?"
+   },
+   "op": {
+    "es": [
+     "Los depósitos a la vista de la empresa",
+     "El costo estimado de quedarse sin dinero y caer en cesación de pagos",
+     "La tasa de descuento de los títulos",
+     "El desvío estándar del ingreso"
+    ],
+    "en": [
+     "The firm's demand deposits",
+     "The estimated cost of running out of money and defaulting",
+     "The discount rate on bonds",
+     "The standard deviation of income"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "\\(D\\) es el perjuicio de la falta de dinero, que se supone medible y constante; \\(k\\) es la reserva adicional, \\(s\\,Y\\) las tenencias mínimas, \\(i_T\\) la tasa de los títulos y \\(\\sigma_Y/\\bar{Y}\\) la variabilidad relativa del ingreso.",
+    "en": "\\(D\\) is the harm from a cash shortfall, assumed measurable and constant; \\(k\\) is the extra reserve, \\(s\\,Y\\) minimum holdings, \\(i_T\\) the bond rate and \\(\\sigma_Y/\\bar{Y}\\) relative income variability."
+   },
+   "id": "mon-teoria-05-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué pasó en Argentina entre 1958 y fines de los sesenta, cuando la apertura de casas bancarias se volvió liberal?",
+    "en": "What happened in Argentina between 1958 and the late 1960s, when opening bank branches became liberal?"
+   },
+   "op": {
+    "es": [
+     "La relación moneda/depósitos a la vista bajó de cerca de 160% a alrededor de 115%",
+     "La relación moneda/depósitos subió del 70% al 160%",
+     "Las casas bancarias cayeron en doscientas",
+     "Los depósitos se nacionalizaron"
+    ],
+    "en": [
+     "The currency/demand-deposit ratio fell from about 160% to around 115%",
+     "The currency/deposit ratio rose from 70% to 160%",
+     "Bank branches fell by two hundred",
+     "Deposits were nationalized"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Con seiscientas casas más en diez años, la relación bajó a alrededor del 115%; la suba a 160% fue el período restrictivo, 1946-1958.",
+    "en": "With six hundred more branches in ten years the ratio fell to around 115%; the rise to 160% was the restrictive period, 1946-1958."
+   },
+   "id": "mon-teoria-05-q5"
+  },
+  {
+   "q": {
+    "es": "Según la gráfica de Newlyn, ¿qué hacen los intermediarios si la tasa vigente está por encima del margen normal?",
+    "en": "According to Newlyn's chart, what do intermediaries do if the current rate is above the normal band?"
+   },
+   "op": {
+    "es": [
+     "Venden títulos y acumulan dinero",
+     "No hacen nada",
+     "Compran títulos, y su demanda especulativa de dinero es negativa",
+     "Piden redescuento"
+    ],
+    "en": [
+     "Sell bonds and hoard money",
+     "Do nothing",
+     "Buy bonds, and their speculative money demand is negative",
+     "Ask for rediscounts"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Esperan que la tasa baje y los títulos suban, así que usan sus reservas para comprarlos antes.",
+    "en": "They expect the rate to fall and bonds to rise, so they use their reserves to buy them first."
+   },
+   "id": "mon-teoria-05-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué efecto tiene una inflación permanente, importante y esperada sobre la homogeneidad precio de la demanda de dinero?",
+    "en": "What effect does permanent, large and expected inflation have on the price homogeneity of money demand?"
+   },
+   "op": {
+    "es": [
+     "La deja exactamente en uno",
+     "Hace que la elasticidad respecto de los precios quede por debajo de uno",
+     "La vuelve mayor que uno",
+     "No la afecta porque el dinero no tiene riesgo"
+    ],
+    "en": [
+     "It keeps it at exactly one",
+     "It pushes the price elasticity below one",
+     "It makes it greater than one",
+     "It does not affect it because money has no risk"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "La sustitución contra el dinero, hacia activos reales y en menor medida financieros, hace que la demanda crezca menos que los precios; además, el riesgo del dinero pasa de nulo a positivo.",
+    "en": "Substitution away from money, toward real and to a lesser extent financial assets, makes demand grow less than prices; money's risk also turns from zero to positive."
+   },
+   "id": "mon-teoria-05-q7"
+  },
+  {
+   "q": {
+    "es": "¿Por qué la autoridad monetaria pone plazos, montos mínimos o un tratamiento impositivo especial a los depósitos en moneda extranjera?",
+    "en": "Why does the monetary authority impose terms, minimum amounts or special tax treatment on foreign-currency deposits?"
+   },
+   "op": {
+    "es": [
+     "Para financiar el déficit con ellos",
+     "Porque su riesgo de insolvencia es alto",
+     "Para que los bancos puedan prestar en dólares",
+     "Para evitar que dominen a los activos nacionales y fijen un piso a su rendimiento"
+    ],
+    "en": [
+     "To finance the deficit with them",
+     "Because their insolvency risk is high",
+     "So banks can lend in dollars",
+     "To keep them from dominating domestic assets and setting a floor on their return"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Pagan la tasa internacional con riesgo prácticamente nulo, así que dominarían a los activos nacionales de igual tasa; las disposiciones dificultan una sustitución perfecta.",
+    "en": "They pay the international rate at practically zero risk, so they would dominate domestic assets at the same rate; the rules prevent perfect substitution."
+   },
+   "id": "mon-teoria-05-q8"
+  }
+ ],
+ "palabras": 2199,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué tres motivos de demanda de dinero distingue la teoría y en qué se basa cada uno?",
+    "en": "What three motives for holding money does the theory distinguish, and what is each based on?"
+   },
+   "a": {
+    "es": "Transacciones (los intercambios usan dinero), precaución (desvíos imprevistos del ingreso) y especulación (incertidumbre sobre la tasa de interés). Arnaudo (1988, cap. V) trata la precaución como parte de las transacciones.",
+    "en": "Transactions (exchanges use money), precaution (unforeseen income deviations) and speculation (uncertainty about the interest rate). Arnaudo (1988, ch. V) treats precaution as part of transactions."
+   },
+   "id": "mon-teoria-05-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cuándo le conviene a una empresa pasar su dinero ocioso a títulos?",
+    "en": "When does it pay a firm to put its idle cash into bonds?"
+   },
+   "a": {
+    "es": "Cuando el interés que ganan los títulos comprados con el dinero que se usará más adelante supera el costo de la conversión, sea un costo fijo de administración o uno por cada compra y venta. Arnaudo (1988, cap. V), siguiendo a Tobin.",
+    "en": "When the interest earned on bonds bought with cash to be spent later exceeds the conversion cost, whether a fixed administration cost or one per purchase and sale. Arnaudo (1988, ch. V), following Tobin."
+   },
+   "id": "mon-teoria-05-t2"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué muestran los datos de empresas manufactureras argentinas de 1967 sobre la demanda de dinero?",
+    "en": "What do 1967 data on Argentine manufacturing firms show about money demand?"
+   },
+   "a": {
+    "es": "Que el dinero por unidad de ventas cae con el tamaño en seis sectores, con pendientes muy distintas: economías de escala en la administración financiera. Arnaudo (1988, cap. V, Gráfica V.1).",
+    "en": "That money per unit of sales falls with size in six sectors, with very different slopes: economies of scale in cash management. Arnaudo (1988, ch. V, Chart V.1)."
+   },
+   "id": "mon-teoria-05-t3"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿De qué depende el tamaño de la reserva precautoria de una empresa?",
+    "en": "What determines the size of a firm's precautionary cash reserve?"
+   },
+   "a": {
+    "es": "Cae con la tasa de los títulos y sube con la variabilidad del ingreso y con el costo de una cesación de pagos. Arnaudo (1988, cap. V).",
+    "en": "It falls with the bond rate and rises with income variability and the cost of defaulting. Arnaudo (1988, ch. V)."
+   },
+   "id": "mon-teoria-05-t4"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Cómo se relacionó en Argentina la apertura de casas bancarias con la composición del dinero?",
+    "en": "How was the opening of bank branches related to the composition of money in Argentina?"
+   },
+   "a": {
+    "es": "Con política restrictiva (1946-1958), la moneda pasó de algo más del 70% a cerca del 160% de los depósitos a la vista; con seiscientas casas más en diez años, bajó a alrededor del 115%. Arnaudo (1988, cap. V).",
+    "en": "Under a restrictive policy (1946-1958) currency went from just over 70% to about 160% of demand deposits; with six hundred more branches in ten years it fell to around 115%. Arnaudo (1988, ch. V)."
+   },
+   "id": "mon-teoria-05-t5"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Cuándo es positiva, negativa o nula la demanda especulativa de dinero?",
+    "en": "When is speculative money demand positive, negative or zero?"
+   },
+   "a": {
+    "es": "Positiva si la tasa vigente está por debajo del margen normal (se espera que suba), negativa si está por encima y nula dentro del margen. Arnaudo (1988, cap. V), con la gráfica de Newlyn.",
+    "en": "Positive if the current rate is below the normal band (it is expected to rise), negative if above, zero within the band. Arnaudo (1988, ch. V), using Newlyn's chart."
+   },
+   "id": "mon-teoria-05-t6"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué enseña la experiencia argentina de 1975-77 sobre la cartera financiera del público?",
+    "en": "What does Argentina's 1975-77 experience teach about the public's financial portfolio?"
+   },
+   "a": {
+    "es": "Que la suba de tasas nominales redujo moneda y depósitos a la vista, que el riesgo de los valores ajustables frenó su participación pese a su rendimiento y que la brecha de tasas llevó fondos de la caja de ahorro a los depósitos a plazo. Arnaudo (1988, cap. V, Gráfica V.3).",
+    "en": "That higher nominal rates cut currency and demand deposits, that the risk of indexed securities held back their share despite their return, and that the rate gap moved funds from savings to time deposits. Arnaudo (1988, ch. V, Chart V.3)."
+   },
+   "id": "mon-teoria-05-t7"
+  },
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Por qué la inflación persistente rompe la homogeneidad de la demanda de dinero respecto de los precios?",
+    "en": "Why does persistent inflation break the price homogeneity of money demand?"
+   },
+   "a": {
+    "es": "Porque crea una asimetría permanente contra el dinero, cuyo riesgo pasa de nulo a positivo, y la sustitución hacia activos reales deja la elasticidad precio por debajo de uno. Arnaudo (1988, cap. V).",
+    "en": "Because it creates a permanent asymmetry against money, whose risk turns from zero to positive, and substitution toward real assets leaves the price elasticity below one. Arnaudo (1988, ch. V)."
+   },
+   "id": "mon-teoria-05-t8"
+  }
+ ]
+}
