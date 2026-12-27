@@ -1,0 +1,463 @@
+{
+ "id": "mon-teoria-10",
+ "cat": "mon-teoria",
+ "orden": 1,
+ "minutos": 15,
+ "titulo": "Programa monetario de estabilización: ortodoxia y heterodoxia, shock y gradualismo",
+ "bajada": "El capítulo 10 y último de Economía monetaria de Arnaudo: qué parte de un plan de estabilización le toca a la política monetaria, cómo se distinguen las presiones inflacionarias de los mecanismos de propagación, por qué se fracasa con planes solo ortodoxos o solo heterodoxos, qué condiciones deben cumplir la base monetaria y los encajes, por qué los activos financieros y la tasa real suben al estabilizar, y qué muestran las experiencias argentinas de 1967, 1978 y 1985.",
+ "fuentes": [
+  1222
+ ],
+ "cita": "Aldo A. Arnaudo, Economía monetaria, 2.ª ed. revisada y actualizada (CEMLA, México, 1988), cap. X: «Programa monetario de estabilización»",
+ "intro": "El último capítulo del libro aplica todo lo anterior a un caso concreto: el programa monetario de un plan de estabilización de precios. Arnaudo observa que es improbable que se lance un plan así sin un desajuste en el sector externo, atribuido a la inflación o favorecido por ella; la estabilización del nivel de actividad y el crecimiento pasan a segundo plano, y no hay conclusiones empíricas firmes sobre si estabilizar cuesta producto o es condición para crecer. Con inflación alta e inestable, además, la política monetaria propiamente dicha casi no existe: si la tasa esperada de inflación difiere de la efectiva, no pueden calcularse metas en volumen real y la autoridad queda en una actitud pasiva, con una política que no pasa de una declaración retórica. De ahí la exigencia central del capítulo: todo plan necesita un diagnóstico correcto de cuánto pesan las presiones inflacionarias y cuánto los mecanismos de propagación, una distinción del capítulo 7 que la literatura de los países desarrollados suele ignorar. El autor trata solo el programa monetario y toma como datos las metas fiscales, cambiarias y de balanza comercial.",
+ "secciones": [
+  {
+   "t": "Ortodoxia y heterodoxia: presiones y propagación",
+   "p": [
+    "Arnaudo asocia lo ortodoxo con medidas contra las presiones inflacionarias y lo heterodoxo con medidas contra los mecanismos de propagación. Los planes solo ortodoxos tuvieron éxito frente a inflaciones agudas en las que no llegaron a formarse mecanismos de propagación, y por eso muchos economistas identifican inflación con presión inflacionaria. Pero una inflación prolongada crea inercia: aunque se elimine la presión que la inició, se perpetúa si la alimentan mecanismos de propagación que actúan sobre todo a través de las expectativas. En una nota cita a Ackley: los economistas de casi todas las escuelas acuerdan que la principal causa de la inflación es la inflación pasada. La simetría es la tesis del capítulo: un plan ortodoxo fracasa si hay propagación, y uno heterodoxo fracasa si subsisten las presiones.",
+    "La manifestación financiera de una presión inflacionaria es un aumento permanente de la base monetaria, lo que supone un régimen de dinero pasivo que convalida precios fijados fuera de la autoridad. Hay que mirar de qué componente viene. El más común es el déficit fiscal financiado por la autoridad monetaria: el gasto del Estado supera lo que dejan de gastar los privados al pagar impuestos o prestar, un exceso de demanda convalidado. Por eso la afirmación de que los déficits causan inflación solo es cierta con esa forma de financiamiento. El segundo es el redescuento permanente, que no podría existir con tasas libres pero sí cuando la autoridad fija la tasa por debajo del mercado y presta para hacerla efectiva; muchos lo consideran un subsidio a los prestatarios igual a un gasto público deficitario, argumento que el autor acepta a nivel global. El tercero es la compra permanente de divisas con un saldo neto exportador, también un exceso de demanda, que no aparecería con tipo de cambio flotante. Bajar los efectivos mínimos es una vía equivalente de convalidar presiones, con la diferencia de que el financiamiento del banco central puede hacerse a tasa tan baja como se quiera y el de los bancos debe competir con los préstamos al público.",
+    "La propagación existe en todas partes y explica, o aconseja, un aumento secular pequeño de precios. En una economía inflacionaria, las expectativas basadas en la experiencia generan la espiral precios-salarios-precios; contra eso se usaron el congelamiento y la política de ingresos. La variable crucial es el salario real de partida: fijarlo por encima del equilibrio desata una lucha distributiva, y si hay que bajarlo la reducción debe ser pequeña para ser implementable. Una presión eliminada desaparece para siempre; la propagación no: la hiperinflación alemana de 1923 terminó muy rápido al suprimirse las presiones, pero las cláusulas de indexación a valores estables en los contratos largos siguieron siendo frecuentes durante el quinquenio siguiente."
+   ]
+  },
+  {
+   "t": "Shock y gradualismo",
+   "p": [
+    "Un plan de shock destruye a la vez presiones y mecanismos de propagación; tras una adaptación de pocos meses se restablece la estabilidad. En el período de entreguerras y en la inmediata posguerra no se concebía otro tipo de plan efectivo. La realidad mostró que el paso a la estabilidad suele llevar bastante tiempo, y hubo que analizar la transición y exigir coherencia a cada variable: por ejemplo, las variaciones de la emisión deben tender a ser nulas, bajar a través del tiempo y apartarse de esa conducta solo transitoriamente. En algún sentido todo plan es de shock, porque fija las condiciones de la estabilidad aunque se alcance más tarde; si eliminar un déficit con impuestos nuevos se hace todo al principio o en forma progresiva no es un problema económico sino de factibilidad política y reacción social.",
+    "Los planes gradualistas anuncian desde el inicio las medidas futuras y su efecto sobre los precios; los más conocidos anunciaron el tipo de cambio de los meses siguientes, con la idea de que los precios internos lo seguirían en una economía abierta, corregido por la diferencia de inflación con el exterior. Arnaudo duda de que pueda pronosticarse así una economía, y menos una inflacionaria. Su salida intermedia es una sucesión de planes de shock de, digamos, un año o quince meses: al cabo de cada uno, si la meta se cumplió parcialmente, sigue otro. Admite que puede verse como un gradualismo a posteriori, pero sin la rigidez de una secuencia fijada de antemano."
+   ]
+  },
+  {
+   "t": "El esquema: qué debe cumplir el dinero de las empresas",
+   "p": [
+    "El instrumento último principal es el dinero en sentido estricto, la moneda y los depósitos a la vista de empresas y familias. Con la proporción entre moneda y depósitos constante, la ecuación cuantitativa del capítulo 7 dice que los precios son proporcionales a la moneda y los depósitos de las empresas, si además el nivel de transacciones y la velocidad de circulación no cambian. Entonces, para que los precios no varíen tampoco deben variar esos medios de pago.",
+    "Eso exige al menos tres requisitos. Primero, una política restrictiva, que en principio significa detener la emisión: si la autoridad concede redescuentos, los bancos tienen más capacidad de prestar o comprar títulos; si crecen los préstamos de bancos o de intermediarios, difícilmente quedan quietos el efectivo y los depósitos de las empresas, y si los bancos compran títulos que antes tenían las familias, aumentan el efectivo y los depósitos de estas. Aun con emisión nula, bajar los encajes reproduce el proceso con otra distribución de activos. Segundo, que las tenencias deseadas de moneda y depósitos de las familias aumenten al estabilizarse los precios, porque su costo, igual a la tasa de inflación, baja: la sustitución desde activos con interés hacia el dinero reduce la tenencia de las empresas y presiona los precios hacia abajo. Es la remonetización; es una condición cooperativa, no indispensable, y puede hacer compatible la estabilidad con algo de emisión. Tercero, una reacción positiva de los activos financieros a su rendimiento: al principio de los planes suelen subir las tasas reales, y siempre sube el rendimiento del dinero, de modo que el promedio sube. El autor distingue el reacomodo de la cartera entre activos de la suba del agregado por la tasa real: lo primero no implica lo segundo, aunque suelen darse juntos."
+   ],
+   "eq": [
+    "M_1 = {}^{E}E + {}^{F}E + {}^{E}D_V + {}^{F}D_V, \\qquad \\hat{p} = 0 \\;\\Rightarrow\\; d({}^{E}E + {}^{E}D_V) = 0",
+    "dP > 0,\\; dF > 0 \\;\\text{ o }\\; d({}^{B}T + {}^{N}T) > 0 \\text{ con } d\\,{}^{F}T < 0"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(M_1\\): dinero en sentido estricto, el instrumento último principal del programa.",
+      "en": "\\(M_1\\): narrow money, the programme's main ultimate instrument."
+     },
+     {
+      "es": "\\({}^{E}E, {}^{F}E\\): moneda (billetes y monedas) en poder de empresas y de familias; \\({}^{E}D_V, {}^{F}D_V\\): sus depósitos a la vista en bancos. Superíndice \\(E\\): empresas; \\(F\\): familias.",
+      "en": "\\({}^{E}E, {}^{F}E\\): currency (notes and coins) held by firms and households; \\({}^{E}D_V, {}^{F}D_V\\): their demand deposits at banks. Superscript \\(E\\): firms; \\(F\\): households."
+     },
+     {
+      "es": "\\(\\hat{p}\\): tasa de variación del nivel de precios; \\(d\\): cambio (diferencial). La implicación vale si las transacciones, la velocidad de circulación y la relación moneda-depósitos no cambian.",
+      "en": "\\(\\hat{p}\\): rate of change of the price level; \\(d\\): change (differential). The implication holds if transactions, velocity and the currency-deposit ratio do not change."
+     }
+    ],
+    [
+     {
+      "es": "\\(P\\): préstamos de los bancos; \\(F\\): préstamos de los intermediarios financieros no bancarios (en esta ecuación \\(F\\) sin superíndice no es «familias»).",
+      "en": "\\(P\\): bank loans; \\(F\\): loans by non-bank financial intermediaries (in this equation \\(F\\) without superscript is not 'households')."
+     },
+     {
+      "es": "\\({}^{B}T, {}^{N}T, {}^{F}T\\): títulos en poder de bancos, de intermediarios no bancarios y de familias. Que el sistema financiero compre títulos a costa de las familias aumenta el dinero de estas.",
+      "en": "\\({}^{B}T, {}^{N}T, {}^{F}T\\): securities held by banks, non-bank intermediaries and households. The financial system buying securities from households raises households' money."
+     },
+     {
+      "es": "La ecuación resume las vías por las que un redescuento o una baja de encajes termina aumentando los medios de pago; escribirla junta es lectura propia.",
+      "en": "The equation summarizes the routes by which a rediscount or a cut in reserve requirements ends up raising means of payment; writing it together is my own reading."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Base monetaria y efectivos mínimos",
+   "p": [
+    "La emisión nula puede lograrse con distintas combinaciones de sus tres fuentes: divisas, redescuentos y financiamiento al gobierno. Si la cuenta corriente es deficitaria y se financia con reservas, las divisas restan base; entonces la inflación previa no venía de ahí sino de redescuentos o déficits que superaban ese efecto contractivo, y la devaluación del plan busca equilibrar la cuenta a largo plazo, aunque por un tiempo convenga un saldo positivo para reconstituir reservas. Si entran capitales y se acumulan reservas, hay presión inflacionaria sin problema cambiario, y es poco probable que se lance un plan; así ocurrió a fines de los setenta y comienzos de los ochenta en países latinoamericanos que recibieron capitales especulativos atraídos por tasas internas superiores a las internacionales.",
+    "Un gobierno con deuda externa debe pagar sus servicios con superávit comercial, que primero aumenta las reservas. Si compra las divisas con impuestos o deuda con el público, no hay emisión; si usa capitales externos, la emisión es igual a la entrada, y la autoridad debe compensarla bajando redescuentos o financiamiento al Estado: fijar en cero el financiamiento al gobierno no alcanza para lograr emisión nula (un requisito que el autor atribuye a Rivas y Santángelo). Lo más común, sin embargo, es el financiamiento sistemático del déficit; también hay presión indirecta si el Estado compite en el mercado de crédito, la tasa sube y la autoridad intenta impedirlo con redescuentos o menores encajes. Los redescuentos suelen responder a una conducta pasiva que convalida su nivel real anterior. Arnaudo subraya una diferencia de responsabilidad: la autoridad puede comprometerse sobre el crédito interno (redescuentos y financiamiento al gobierno), pero no sobre las compras de divisas con tipo de cambio fijo, que dependen de factores que no gobierna.",
+    "La regla para los encajes es que la emisión nula vaya acompañada de coeficientes legales invariables, aunque es posible bajarlos gradualmente. El límite es cero, pero coeficientes por debajo de los técnicos (los que el sistema tendría sin exigencia legal) serían peligrosos. La alternativa inversa, emitir y subir encajes, tiene dos limitaciones: los encajes no pueden superar el 100 % y llevarlos ahí solo tendría sentido para depósitos que no pagan interés, como los a la vista; si no, hay que remunerar encajes o tolerar un margen mayor entre tasas activas y pasivas, un impuesto pagado en proporción desconocida por prestatarios y depositantes. En una nota agrega que otro requisito, como una exigencia de capital, puede ser el que limita al banco, y relajarlo es expansivo aunque los encajes no cambien."
+   ],
+   "eq": [
+    "dE = dV + dR + d\\,{}^{A}T = 0",
+    "da_V = da_P = 0"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(E\\): moneda emitida por la autoridad monetaria (base monetaria); \\(dE\\): emisión del período.",
+      "en": "\\(E\\): currency issued by the monetary authority (monetary base); \\(dE\\): issuance in the period."
+     },
+     {
+      "es": "\\(V\\): oro y divisas de la autoridad monetaria (reservas internacionales); \\(dV\\) son las compras netas de divisas.",
+      "en": "\\(V\\): gold and foreign exchange held by the monetary authority (international reserves); \\(dV\\) is net foreign-exchange purchases."
+     },
+     {
+      "es": "\\(R\\): redescuentos, préstamos del banco central al sistema financiero.",
+      "en": "\\(R\\): rediscounts, central bank loans to the financial system."
+     },
+     {
+      "es": "\\({}^{A}T\\): títulos públicos en poder de la autoridad monetaria; \\(d\\,{}^{A}T\\) es el financiamiento al gobierno. El libro nombra los tres componentes de \\(dE\\); escribir la suma explícita es lectura propia, coherente con el capítulo 3.",
+      "en": "\\({}^{A}T\\): government securities held by the monetary authority; \\(d\\,{}^{A}T\\) is financing to the government. The book names the three components of \\(dE\\); writing the sum explicitly is my own reading, consistent with chapter 3."
+     }
+    ],
+    [
+     {
+      "es": "\\(a_V, a_P\\): efectivos mínimos legales sobre depósitos a la vista y a plazo, como proporción de cada depósito; \\(d\\): cambio. La condición pide que no se bajen mientras la emisión es nula.",
+      "en": "\\(a_V, a_P\\): legal reserve requirements on demand and time deposits, as a share of each deposit; \\(d\\): change. The condition requires not cutting them while issuance is zero."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Por qué suben los activos financieros y la tasa real",
+   "p": [
+    "Al estabilizar, los activos financieros crecen por dos canales: la remonetización (más moneda y depósitos a la vista por unidad de producto, porque cuesta menos tenerlos) y la suba de los activos con interés por el aumento de la tasa real. En las familias es una recomposición de cartera; en las empresas, el rendimiento relativo de los títulos donde colocaban fondos ociosos baja. Una lectura apresurada diría que más dinero de las empresas sube los precios, pero la hipótesis de velocidad constante ya no vale: más dinero deseado por unidad de producto es una velocidad más baja, compatible con presión descendente sobre los precios.",
+    "La suba de la tasa real es menos clara. Puede venir de una decisión de la autoridad que libera tasas antes reguladas por debajo del mercado, y hay que distinguirla de la que provocan las condiciones de mercado. Para esta última Arnaudo da tres explicaciones no excluyentes. Una: si la tasa nominal es la real más la inflación esperada y las expectativas se forman mirando la inflación pasada, la inflación esperada supera a la efectiva y la tasa real observada sube, sin que haya cambiado la tasa real esperada; con expectativas racionales y un plan creíble eso no pasaría. Dos: la credibilidad, que está entre esos extremos, depende de factores no económicos y puede ganarse o perderse en el camino; el shock de confianza no lo asegura ni el plan mejor concebido. Tres: el programa restrictivo deja una cantidad real de activos financieros menor que la habitual, lo que empuja las tasas hacia arriba por un tiempo prolongado; la receta, que cita de Dornbusch, es política monetaria expansiva con una política fiscal muy dura que elimine el déficit."
+   ],
+   "eq": [
+    "i = r + \\pi^e"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(i\\): tasa de interés nominal, por período.",
+      "en": "\\(i\\): nominal interest rate, per period."
+     },
+     {
+      "es": "\\(r\\): tasa de interés real.",
+      "en": "\\(r\\): real interest rate."
+     },
+     {
+      "es": "\\(\\pi^e\\): inflación esperada para el período. Si se forma con la inflación pasada (expectativas adaptativas) queda por encima de la efectiva durante la desinflación y la tasa real medida ex post sube. El texto lo dice en palabras; los símbolos son lectura propia.",
+      "en": "\\(\\pi^e\\): expected inflation for the period. If formed from past inflation (adaptive expectations) it stays above actual inflation during disinflation and the ex post real rate rises. The text says this in words; the symbols are my own reading."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Tres experiencias argentinas y el plan Austral",
+   "p": [
+    "El trabajo empírico del capítulo es descriptivo, sin estimaciones. La gráfica X.1 compara tres estabilizaciones argentinas con credibilidad parecida: una gradualista (1967) y dos de shock (1978 y 1985). Muestra, en tasas mensuales promedio de cada trimestre, la inflación (ponderando por igual costo de vida y precios mayoristas), los medios de pago y los activos con interés durante los cuatro trimestres anteriores y los cuatro posteriores al plan. La inflación pasó del 2 % y el 4,5 % mensual en 1967 y 1978 a menos del 1 %, y en 1985 de más del 20 % a cerca del 2 %, la inflación que había justificado el plan de 1967. Según el autor, esas diferencias en el ritmo inflacionario previo explican que en 1967 los medios de pago crecieran más o menos como los precios, que eso fuera menos cierto en 1978 y que no ocurriera en 1985, cuando crecieron menos que los precios. Después de cada plan, los medios de pago y los activos con interés crecieron bastante más que los precios, es decir, en términos reales, con tasas que declinan a medida que se recomponen las tenencias.",
+    "El cuadro X.1 compara las metas trimestrales de las cartas de intención al FMI (junio de 1985, febrero de 1986, junio de 1986 y enero de 1987) con los valores efectivos del plan iniciado en junio de 1985. Algunas cifras: la meta de inflación pasó del congelamiento de precios y salarios a un 2 % mensual y luego a 2,8 %, y la inflación efectiva fue de 2,2 y 1,6 % mensual en los dos primeros trimestres y de 1,9 y 4,0 % en los dos primeros trimestres de 1986; el financiamiento al gobierno tuvo meta cero y valores efectivos levemente negativos; el déficit de Tesorería tuvo una meta de 0,8 a 2,0 % del producto y resultó de 2,4 y 2,3 %; los depósitos no regulados pasaron de 28,0 % del total en el tercer trimestre de 1985 a 40,4 % a fines de 1986. El autor no lo analiza en detalle: lo usa para mostrar que el programa monetario tuvo que adaptarse a los desajustes que aparecieron durante la ejecución.",
+    "Sobre el desenvolvimiento temporal, el capítulo pide tres condiciones mínimas a todo plan: coherencia entre las variables, realismo sobre lo que la autoridad puede manejar y movimiento de los instrumentos en la dirección adecuada. Los planes muy prolongados desalientan, se sustituyen prematuramente y terminan en la aceptación a regañadientes de la inflación; los de shock pueden ser costosos en desocupación. Y una advertencia final: la estabilización produce valores anormales, como el crecimiento real de los activos financieros y la tasa real alta, que convienen en el corto plazo pero son insostenibles si se vuelven permanentes; la política posterior debe corregirlos.",
+    "Lectura propia. La fuerza del capítulo es su diagnóstico simétrico: ni la ortodoxia sola ni la heterodoxia sola, una tesis que los planes de la década de 1980 en la región pusieron a prueba. El propio cuadro X.1 deja ver por qué el Austral terminó mal: la inflación efectiva superó la meta desde 1986 y el déficit de Tesorería quedó por encima de lo pactado, de modo que la presión fiscal no se eliminó del todo mientras se intentaba cortar la propagación con el congelamiento; la historia posterior, con la hiperinflación de 1989, queda fuera del libro. También es lectura propia notar que la comparación de la gráfica X.1 no aísla el efecto de la tasa real del de la menor inflación, algo que el autor reconoce. Finalmente, la propuesta de shocks sucesivos anticipa el problema de credibilidad que la literatura posterior formalizó: cada nuevo plan parcial puede leerse como señal de que el anterior no alcanzó."
+   ]
+  }
+ ],
+ "claves": [
+  "Un plan de estabilización necesita diagnosticar cuánto pesan las presiones inflacionarias y cuánto los mecanismos de propagación.",
+  "Ortodoxia ataca presiones; heterodoxia, propagación. Un plan solo ortodoxo fracasa si hay propagación y uno solo heterodoxo, si quedan presiones.",
+  "Las presiones se ven en la base monetaria: déficit financiado por el banco central, redescuentos con tasas reguladas bajas o compras de divisas con superávit; bajar encajes es equivalente.",
+  "Una presión eliminada desaparece; la propagación persiste, como la indexación alemana tras 1923.",
+  "Arnaudo propone shocks sucesivos de un año o quince meses en lugar de un gradualismo prefijado.",
+  "Para precios estables no deben crecer la moneda y los depósitos de las empresas: emisión nula, encajes invariables, remonetización de las familias.",
+  "Al estabilizar suben los activos financieros reales y la tasa real: expectativas adaptativas, credibilidad parcial y escasez real de activos.",
+  "En 1967, 1978 y 1985 los activos financieros crecieron más que los precios tras el plan; el Austral debió adaptar su programa monetario."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "Según Arnaudo, ¿por qué fracasaban planes ortodoxos que sí lograban eliminar las presiones inflacionarias?",
+    "en": "According to Arnaudo, why did orthodox plans that did remove inflationary pressures fail?"
+   },
+   "op": {
+    "es": [
+     "Porque la inflación se perpetuaba alimentada por mecanismos de propagación, sobre todo vía expectativas",
+     "Porque la presión fiscal reaparecía siempre",
+     "Porque el tipo de cambio se apreciaba",
+     "Porque el FMI imponía metas imposibles"
+    ],
+    "en": [
+     "Because inflation persisted, fed by propagation mechanisms, mainly through expectations",
+     "Because fiscal pressure always reappeared",
+     "Because the exchange rate appreciated",
+     "Because the IMF imposed impossible targets"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Una inflación prolongada crea inercia; eliminar las presiones no basta si no se destruyen los mecanismos de propagación.",
+    "en": "Prolonged inflation creates inertia; removing pressures is not enough unless propagation mechanisms are destroyed."
+   },
+   "id": "mon-teoria-10-q1"
+  },
+  {
+   "q": {
+    "es": "¿Cuándo es cierta, para el autor, la afirmación de que los déficits fiscales causan inflación?",
+    "en": "When is the claim that fiscal deficits cause inflation true, for the author?"
+   },
+   "op": {
+    "es": [
+     "Siempre",
+     "Solo si el déficit lo financia la autoridad monetaria",
+     "Solo si el déficit supera el 2 % del producto",
+     "Nunca, porque la inflación es solo propagación"
+    ],
+    "en": [
+     "Always",
+     "Only if the deficit is financed by the monetary authority",
+     "Only if the deficit exceeds 2% of output",
+     "Never, because inflation is only propagation"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Es esa forma de financiamiento la que convalida el exceso de demanda; la vía indirecta por el crédito al público es menos evidente.",
+    "en": "It is that form of financing that validates the excess demand; the indirect route through credit from the public is less clear."
+   },
+   "id": "mon-teoria-10-q2"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el redescuento permanente puede ser una presión inflacionaria?",
+    "en": "Why can permanent rediscounting be an inflationary pressure?"
+   },
+   "op": {
+    "es": [
+     "Porque baja la tasa de mercado",
+     "Porque reduce los encajes",
+     "Porque, con tasas reguladas por debajo del mercado, la autoridad presta a los bancos para hacerlas efectivas y eso equivale a un subsidio como un gasto deficitario",
+     "Porque aprecia la moneda"
+    ],
+    "en": [
+     "Because it lowers the market rate",
+     "Because it reduces reserve requirements",
+     "Because, with rates regulated below market, the authority lends to banks to make them effective, equivalent to a subsidy like deficit spending",
+     "Because it appreciates the currency"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Con tasas libres no habría redescuento permanente; aparece con tasas reguladas bajas o reales negativas.",
+    "en": "With free rates there would be no permanent rediscounting; it arises with low regulated or negative real rates."
+   },
+   "id": "mon-teoria-10-q3"
+  },
+  {
+   "q": {
+    "es": "¿Qué propone Arnaudo frente a la disyuntiva entre shock y gradualismo?",
+    "en": "What does Arnaudo propose regarding the choice between shock and gradualism?"
+   },
+   "op": {
+    "es": [
+     "Un gradualismo con tipo de cambio prefijado",
+     "Dejar que la inflación baje sola",
+     "Un único shock sin plazo",
+     "Una sucesión de planes de shock de un año o quince meses"
+    ],
+    "en": [
+     "Gradualism with a preannounced exchange rate",
+     "Letting inflation fall on its own",
+     "A single shock with no time limit",
+     "A succession of shock plans of a year or fifteen months"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Lo llama un posible gradualismo a posteriori, sin la rigidez de una secuencia fijada de antemano.",
+    "en": "He calls it a possible ex post gradualism, without the rigidity of a sequence fixed in advance."
+   },
+   "id": "mon-teoria-10-q4"
+  },
+  {
+   "q": {
+    "es": "En el esquema, ¿qué agregado debe mantenerse constante para que los precios no varíen?",
+    "en": "In the scheme, which aggregate must stay constant for prices not to change?"
+   },
+   "op": {
+    "es": [
+     "La moneda y los depósitos a la vista de las empresas",
+     "La base monetaria total",
+     "Los depósitos a plazo",
+     "Las reservas internacionales"
+    ],
+    "en": [
+     "Firms' currency and demand deposits",
+     "The total monetary base",
+     "Time deposits",
+     "International reserves"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Con transacciones y velocidad constantes, la ecuación cuantitativa del capítulo 7 hace a los precios proporcionales a \\({}^{E}E + {}^{E}D_V\\), la moneda (\\({}^{E}E\\)) y los depósitos a la vista (\\({}^{E}D_V\\)) de las empresas.",
+    "en": "With constant transactions and velocity, chapter 7's quantity equation makes prices proportional to \\({}^{E}E + {}^{E}D_V\\), firms' currency (\\({}^{E}E\\)) and demand deposits (\\({}^{E}D_V\\))."
+   },
+   "id": "mon-teoria-10-q5"
+  },
+  {
+   "q": {
+    "es": "Con emisión nula (\\(dE = 0\\), donde \\(E\\) es la base monetaria), ¿por qué igual pueden crecer los medios de pago?",
+    "en": "With zero issuance (\\(dE = 0\\), where \\(E\\) is the monetary base), why can means of payment still grow?"
+   },
+   "op": {
+    "es": [
+     "Porque suben las tasas reguladas",
+     "Porque las familias reducen su demanda de dinero",
+     "Porque una baja de los efectivos mínimos da a los bancos capacidad de prestar y comprar títulos",
+     "Porque cae la velocidad de circulación"
+    ],
+    "en": [
+     "Because regulated rates rise",
+     "Because households reduce their money demand",
+     "Because a cut in reserve requirements gives banks capacity to lend and buy securities",
+     "Because velocity falls"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La cantidad emitida no cambia, pero se redistribuyen los activos y aumentan los del sector no financiero; por eso la regla es emisión nula con encajes invariables.",
+    "en": "The amount issued does not change, but assets are redistributed and those of the non-financial sector rise; hence the rule of zero issuance with unchanged requirements."
+   },
+   "id": "mon-teoria-10-q6"
+  },
+  {
+   "q": {
+    "es": "¿Cuál NO es una de las tres explicaciones de Arnaudo para la suba de la tasa real durante una estabilización?",
+    "en": "Which is NOT one of Arnaudo's three explanations for the rise in the real rate during stabilization?"
+   },
+   "op": {
+    "es": [
+     "Expectativas adaptativas que sobrestiman la inflación futura",
+     "Credibilidad incompleta del plan",
+     "Una cantidad real de activos financieros menor que la habitual",
+     "El aumento de la productividad del capital"
+    ],
+    "en": [
+     "Adaptive expectations overestimating future inflation",
+     "Incomplete credibility of the plan",
+     "A real quantity of financial assets below the usual",
+     "A rise in the productivity of capital"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Las tres explicaciones son expectativas, credibilidad y escasez real de activos tras el programa restrictivo.",
+    "en": "The three explanations are expectations, credibility and the real scarcity of assets after the restrictive programme."
+   },
+   "id": "mon-teoria-10-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué muestra la gráfica X.1 para los cuatro trimestres posteriores a los planes de 1967, 1978 y 1985?",
+    "en": "What does chart X.1 show for the four quarters after the 1967, 1978 and 1985 plans?"
+   },
+   "op": {
+    "es": [
+     "Los activos financieros cayeron en términos reales",
+     "Los medios de pago y los activos con interés crecieron bastante más que los precios, con tasas declinantes",
+     "La inflación no cambió",
+     "Solo crecieron los activos con interés"
+    ],
+    "en": [
+     "Financial assets fell in real terms",
+     "Means of payment and interest-bearing assets grew well above prices, at declining rates",
+     "Inflation did not change",
+     "Only interest-bearing assets grew"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Hubo crecimiento real de ambos agregados, que se agota a medida que se recomponen las tenencias.",
+    "en": "Both aggregates grew in real terms, a growth that fades as holdings are rebuilt."
+   },
+   "id": "mon-teoria-10-q8"
+  }
+ ],
+ "palabras": 2499,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Qué distingue a un plan de estabilización ortodoxo de uno heterodoxo?",
+    "en": "What distinguishes an orthodox from a heterodox stabilization plan?"
+   },
+   "a": {
+    "es": "El ortodoxo ataca las presiones inflacionarias; el heterodoxo, los mecanismos de propagación. Ninguno alcanza solo: el ortodoxo fracasa si hay propagación y el heterodoxo si subsisten presiones. Arnaudo (1988, cap. X).",
+    "en": "The orthodox one attacks inflationary pressures; the heterodox one, propagation mechanisms. Neither suffices alone: orthodoxy fails if propagation exists and heterodoxy if pressures remain. Arnaudo (1988, ch. X)."
+   },
+   "id": "mon-teoria-10-t1"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿De qué fuentes de la base monetaria puede venir una presión inflacionaria?",
+    "en": "From which sources of the monetary base can inflationary pressure come?"
+   },
+   "a": {
+    "es": "Del déficit fiscal financiado por el banco central, de redescuentos permanentes con tasas reguladas bajas y de compras permanentes de divisas con superávit externo; bajar los encajes es una vía equivalente. Arnaudo (1988, cap. X).",
+    "en": "From fiscal deficits financed by the central bank, permanent rediscounting at low regulated rates and permanent FX purchases with an external surplus; cutting reserve requirements is an equivalent route. Arnaudo (1988, ch. X)."
+   },
+   "id": "mon-teoria-10-t2"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Desaparece la inercia inflacionaria cuando se elimina la presión que la originó?",
+    "en": "Does inflationary inertia vanish when the originating pressure is removed?"
+   },
+   "a": {
+    "es": "No necesariamente: la hiperinflación alemana de 1923 terminó rápido, pero las cláusulas de indexación en contratos largos siguieron siendo frecuentes cinco años más. Arnaudo (1988, cap. X).",
+    "en": "Not necessarily: the German hyperinflation of 1923 ended quickly, but indexation clauses in long contracts remained common for five more years. Arnaudo (1988, ch. X)."
+   },
+   "id": "mon-teoria-10-t3"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Cuál es el problema de un plan gradualista que anuncia el tipo de cambio futuro?",
+    "en": "What is the problem with a gradualist plan that preannounces the future exchange rate?"
+   },
+   "a": {
+    "es": "Supone que se puede pronosticar correctamente una economía, y más una inflacionaria; Arnaudo prefiere shocks sucesivos de un año o quince meses. Arnaudo (1988, cap. X).",
+    "en": "It assumes one can correctly forecast an economy, especially an inflationary one; Arnaudo prefers successive shocks of a year or fifteen months. Arnaudo (1988, ch. X)."
+   },
+   "id": "mon-teoria-10-t4"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Qué condiciones monetarias exige un plan para que los precios no suban?",
+    "en": "What monetary conditions does a plan require for prices not to rise?"
+   },
+   "a": {
+    "es": "Que no crezcan la moneda y los depósitos a la vista de las empresas: emisión nula, encajes invariables y, como ayuda, remonetización de las familias y respuesta positiva de los activos a su rendimiento. Arnaudo (1988, cap. X).",
+    "en": "That firms' currency and demand deposits do not grow: zero issuance, unchanged reserve requirements and, as a help, households' remonetization and a positive response of assets to their return. Arnaudo (1988, ch. X)."
+   },
+   "id": "mon-teoria-10-t5"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué es la remonetización durante una estabilización?",
+    "en": "What is remonetization during a stabilization?"
+   },
+   "a": {
+    "es": "El aumento de la moneda y los depósitos a la vista deseados por unidad de producto, porque baja su costo de tenencia (la inflación); equivale a una caída de la velocidad y presiona los precios hacia abajo. Arnaudo (1988, cap. X).",
+    "en": "The rise in desired currency and demand deposits per unit of output, as their holding cost (inflation) falls; it amounts to lower velocity and pushes prices down. Arnaudo (1988, ch. X)."
+   },
+   "id": "mon-teoria-10-t6"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué suele subir la tasa real al comienzo de una desinflación?",
+    "en": "Why does the real rate tend to rise at the start of a disinflation?"
+   },
+   "a": {
+    "es": "Porque las expectativas adaptativas sobrestiman la inflación, porque la credibilidad es parcial y porque el programa restrictivo deja pocos activos financieros reales; la receta de Dornbusch es dinero fácil con política fiscal dura. Arnaudo (1988, cap. X).",
+    "en": "Because adaptive expectations overestimate inflation, credibility is partial and the restrictive programme leaves few real financial assets; Dornbusch's recipe is easy money with tight fiscal policy. Arnaudo (1988, ch. X)."
+   },
+   "id": "mon-teoria-10-t7"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Qué pasó con los activos financieros en las estabilizaciones argentinas de 1967, 1978 y 1985?",
+    "en": "What happened to financial assets in Argentina's 1967, 1978 and 1985 stabilizations?"
+   },
+   "a": {
+    "es": "Tras cada plan, los medios de pago y los activos con interés crecieron más que los precios, con tasas declinantes; la inflación bajó a menos del 1 % mensual en 1967 y 1978 y a cerca del 2 % en 1985. Arnaudo (1988, cap. X, gráfica X.1).",
+    "en": "After each plan, means of payment and interest-bearing assets grew faster than prices, at declining rates; inflation fell below 1% a month in 1967 and 1978 and to about 2% in 1985. Arnaudo (1988, ch. X, chart X.1)."
+   },
+   "id": "mon-teoria-10-t8"
+  }
+ ]
+}

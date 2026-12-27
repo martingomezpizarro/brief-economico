@@ -1,0 +1,511 @@
+{
+ "id": "mon-teoria-09",
+ "cat": "mon-teoria",
+ "orden": 1,
+ "minutos": 15,
+ "titulo": "Política monetaria: metas, objeto, presupuestos monetarios, retardos e impactos sectoriales",
+ "bajada": "El capítulo 9 de Economía monetaria de Arnaudo: cómo se ordena la política en un modelo con instrumentos próximos, instrumentos últimos y metas, por qué el banco central apunta a los instrumentos últimos y no al producto o a los precios, cómo se arma un presupuesto monetario con multiplicadores financieros y reales, qué retardos separan la medida de su efecto (con la Argentina de 1960-68) y a quién discrimina una restricción del crédito.",
+ "fuentes": [
+  1222
+ ],
+ "cita": "Aldo A. Arnaudo, Economía monetaria, 2.ª ed. revisada y actualizada (CEMLA, México, 1988), cap. IX: «Política monetaria»",
+ "intro": "Después de ocho capítulos de teoría, Arnaudo dedica el noveno a ordenar la política monetaria propiamente dicha. Parte de las tres etapas de toda política económica: formular (conocer la situación, compararla con la deseada y enunciar alternativas), decidir (elegir la alternativa, algo para lo que en general no hay criterio económico, porque depende de la discrecionalidad de la autoridad y de los costos sociales) y ejecutar (mover los instrumentos próximos de control monetario). Esa descripción supone una racionalidad que en la práctica falta: muchas veces los instrumentos se fijan por tanteo y se corrigen según sus efectos, con el riesgo de usar a la vez instrumentos que actúan en sentidos opuestos. Además, entre la medida y su efecto pasa un tiempo que depende de mecanismos de transmisión distintos, y las metas agregadas esconden asimetrías entre industrias, tamaños de empresa y regiones. El capítulo encara esos problemas en orden: la política en un modelo formal, las metas, el objeto inmediato de la autoridad, los presupuestos monetarios, los retardos y los impactos sectoriales.",
+ "secciones": [
+  {
+   "t": "La política en un modelo: instrumentos, metas y la regla de Tinbergen",
+   "p": [
+    "Un modelo es un conjunto de relaciones entre variables explicadas (endógenas) y explicativas (exógenas), con tantas relaciones como endógenas. Arnaudo divide las exógenas en instrumentos próximos, que la autoridad maneja, y exógenas propiamente dichas, fuera de su control; si el análisis se restringe a la autoridad monetaria, la política fiscal o la cambiaria entran en esta segunda categoría. Las endógenas se dividen en instrumentos últimos (que se manejan a través de los próximos), metas de política (variables con influencia directa sobre el bienestar) y endógenas propiamente dichas: algunas no son metas pero actúan como restricción, como un desequilibrio insostenible de la balanza de pagos frente a la meta de producto, y otras no influyen en las decisiones. La clasificación no siempre puede hacerse a priori: la distribución del ingreso puede ser meta o quedar afuera según el plan.",
+    "Siguiendo a Tinbergen, en el modelo de política las relaciones son datos y las incógnitas son los valores de los instrumentos que permiten alcanzar metas fijadas de antemano; en la investigación corriente es al revés, los datos son las observaciones y las incógnitas, las relaciones. El modelo que subyace a todo el libro agrega dos cosas: separa el sector financiero del real y acepta una secuencia en un solo sentido, de los instrumentos próximos a los últimos y de estos a las metas, sin negar las interdependencias dentro de cada tramo.",
+    "Con el modelo lineal escrito en forma matricial, Arnaudo compara el número de metas con el de instrumentos próximos. Si son iguales, las metas se alcanzan con una única combinación de instrumentos y sin restricciones a sus valores; si hay más instrumentos que metas, se pueden combinar de varias maneras y sortear límites al uso de alguno; si hay más metas que instrumentos, no hay seguridad de lograrlas, que es el problema común de la política monetaria ambiciosa. Cada endógena que funciona como restricción (balanza de pagos equilibrada, superávit presupuestario) descuenta un instrumento. El autor agrega que el mero reglamentarismo, el control legal de aspectos financieros, no le da más poder a la autoridad si no actúa sobre instrumentos con relevancia efectiva."
+   ],
+   "eq": [
+    "\\begin{bmatrix} I^U \\\\ M^P \\\\ O^N \\end{bmatrix} = \\begin{bmatrix} a_{nn} & a_{n(l+s)} & a_{nm} & a_{nr} \\\\ a_{(l+s)n} & a_{(l+s)(l+s)} & a_{(l+s)m} & a_{(l+s)r} \\end{bmatrix} \\begin{bmatrix} I^U(n) \\\\ M^P(l) \\\\ O^N(s) \\\\ I^P(m) \\\\ O^X(r) \\end{bmatrix}",
+    "l \\le m - s"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(I^U\\): vector de instrumentos últimos (por ejemplo, el costo y la disponibilidad del crédito o la cantidad de dinero); son \\(n\\).",
+      "en": "\\(I^U\\): vector of ultimate instruments (for example, the cost and availability of credit or the quantity of money); there are \\(n\\) of them."
+     },
+     {
+      "es": "\\(M^P\\): vector de metas de política (producto, empleo, precios); son \\(l\\).",
+      "en": "\\(M^P\\): vector of policy targets (output, employment, prices); there are \\(l\\) of them."
+     },
+     {
+      "es": "\\(O^N\\): otras variables endógenas; son \\(s\\). \\(O^X\\): otras variables exógenas, fuera del control de la autoridad monetaria (incluye las políticas fiscal y cambiaria); son \\(r\\).",
+      "en": "\\(O^N\\): other endogenous variables; there are \\(s\\). \\(O^X\\): other exogenous variables beyond the monetary authority's control (including fiscal and exchange-rate policy); there are \\(r\\)."
+     },
+     {
+      "es": "\\(I^P\\): vector de instrumentos próximos (encajes, redescuento, mercado abierto); son \\(m\\). Los números entre paréntesis indican cuántas variables hay en cada grupo.",
+      "en": "\\(I^P\\): vector of proximate instruments (reserve requirements, rediscount, open market); there are \\(m\\). The numbers in parentheses give how many variables each group has."
+     },
+     {
+      "es": "\\(a_{jk}\\): bloque de la matriz conocida de coeficientes que vincula el grupo de filas \\(j\\) con el grupo de columnas \\(k\\); el subíndice \\((l+s)\\) junta metas y otras endógenas.",
+      "en": "\\(a_{jk}\\): block of the known coefficient matrix linking row group \\(j\\) to column group \\(k\\); the subscript \\((l+s)\\) groups targets and other endogenous variables."
+     }
+    ],
+    [
+     {
+      "es": "\\(l\\): número de metas; \\(m\\): número de instrumentos próximos; \\(s\\): número de endógenas que funcionan como restricción.",
+      "en": "\\(l\\): number of targets; \\(m\\): number of proximate instruments; \\(s\\): number of endogenous variables acting as constraints."
+     },
+     {
+      "es": "La desigualdad resume la comparación del texto: las metas pueden asegurarse cuando no superan los instrumentos disponibles una vez descontadas las restricciones. Escribirla como desigualdad es lectura propia; Arnaudo la plantea en palabras.",
+      "en": "The inequality summarizes the text's comparison: targets can be secured when they do not exceed the instruments available after netting out constraints. Writing it as an inequality is my own reading; Arnaudo states it in words."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Metas: corto plazo, producto potencial y precios",
+   "p": [
+    "Los fines más aceptados de la política económica son producto real máximo por persona, ocupación plena, estabilidad de precios y distribución equitativa. Desde la política monetaria hay dos preguntas: si sirve igual para todos y durante cuánto tiempo es eficaz. Una política de crecimiento rápido basada en más ahorro y menor costo del capital es de largo plazo; los modelos de expansión óptima del dinero para el crecimiento son demasiado simples y los estudios empíricos casi no existen, y además los rendimientos dependen de stocks de activos que cambian lentamente. Arnaudo concluye que no hay mayores posibilidades de una política monetaria de largo plazo y deja esas metas fuera del análisis.",
+    "Queda la estabilización de corto plazo del producto real y del nivel de precios, con tres aclaraciones. Estabilizar el producto no es buscar un punto medio entre recesiones y expansiones de un ciclo supuestamente intrínseco, sino mantenerlo lo más cerca posible de su nivel de plena capacidad, que crece con los factores y el progreso técnico; como el capital no suele ser limitativo, ese nivel guarda una relación bastante rígida con un empleo alto, de modo que las metas de producto y de ocupación no son independientes. Segundo, con más actividad aparecen excesos de demanda y presiones inflacionarias: si el producto fuera independiente de la tasa de cambio de los precios no habría que elegir, pero no lo es. Tercero, el horizonte es el trimestre, el semestre o el año siguiente; si la estabilización es correcta, conduce en el largo plazo al máximo crecimiento. El autor arriesga que en el corto plazo la política monetaria debe ser activa y en el largo, meramente permisiva."
+   ]
+  },
+  {
+   "t": "El objeto de la política: los instrumentos últimos y los indicadores",
+   "p": [
+    "Las metas orientan, pero no pueden ser el objeto de la política monetaria por tres razones: los instrumentos últimos no están unívocamente relacionados con un volumen de actividad o un nivel de precios; otras autoridades (fiscal, comercial, de ingresos) actúan sobre los mismos fines, y sin un acuerdo previo sobre la participación de cada una no hay un límite de referencia para la monetaria, y los retardos dificultan evaluar la reacción. Además, las metas globales rara vez se definen en cifras: suelen ser declaraciones cualitativas. Por eso el objeto de la autoridad son ciertos valores deseados de los instrumentos últimos, con una presunción más o menos fundada sobre sus efectos en las metas.",
+    "¿Y si los instrumentos últimos se mueven de manera contradictoria, por ejemplo suben a la vez la disponibilidad y el costo del crédito? Entonces hace falta un indicador para calificar la política como expansiva o contractiva. Puede ser uno de los instrumentos últimos, una variable más cercana a la meta (la inversión privada o las órdenes de compra en lugar del costo y la disponibilidad del crédito) o, si los retardos son largos, una más cercana a los instrumentos próximos (las reservas bancarias en exceso de las legales en lugar del crédito concedido). Si se usan varios, no hay criterio práctico para ponderarlos, y la liquidez como indicador agregado choca con la ambigüedad de ese concepto."
+   ]
+  },
+  {
+   "t": "Presupuestos monetarios: multiplicadores financieros y reales",
+   "p": [
+    "La política suele expresarse en dirección (más crédito ante la desocupación, menos ante perspectivas inflacionarias) y no en cifras. Con un modelo, parámetros estimados y metas cuantitativas, el problema pasa al campo de los presupuestos monetarios. El inconveniente serio es temporal: la autoridad mira lo que pasa en el mes o la semana, mientras que los modelos del sector real se formulan a lo sumo en trimestres, y nada garantiza que esas relaciones valgan para períodos más cortos.",
+    "El presupuesto monetario es un caso particular del modelo general que descansa en dos supuestos: las metas y las otras endógenas no explican a los instrumentos últimos, y los instrumentos próximos no afectan directamente a las metas. Arnaudo considera plausible el segundo, porque la relación entre el dinero y el producto es indirecta, pero acepta el primero solo de manera provisoria: las variables reales influyen sobre el sector financiero a través de las ofertas y demandas de instrumentos, aunque con un retardo que justifica separar los tramos. Con esos supuestos el modelo se parte en dos bloques independientes. El primero, limitado al sector financiero, liga los instrumentos próximos con los últimos y da los multiplicadores financieros, equivalentes a los del capítulo 4. El segundo liga los instrumentos últimos con el sector real y da los multiplicadores reales en sentido estricto.",
+    "El proceso queda en dos pasos lógicos, separados en el tiempo, con mecanismos de transmisión distintos. Por eso las oficinas técnicas de los bancos centrales estiman, explícita o implícitamente, los valores de los instrumentos próximos que hacen falta para lograr los objetivos monetarios últimos, con un grado de complejidad que depende de la información y del refinamiento técnico disponibles. Cuando se conocen a la vez los instrumentos últimos y las metas, los cambios en las metas pueden expresarse directamente en instrumentos próximos (multiplicadores reales del modelo general); pero esa situación, la más deseable, no es la más común."
+   ],
+   "eq": [
+    "a_{n(l+s)} = 0, \\qquad a_{(l+s)m} = 0",
+    "[I^U] = [I - a_{nn}]^{-1}[a_{nm}][I^P] + [I - a_{nn}]^{-1}[a_{nr}][O^X], \\qquad \\frac{D[I^U]}{D[I^P]} = [I - a_{nn}]^{-1}[a_{nm}]",
+    "\\begin{bmatrix} M^P \\\\ O^N \\end{bmatrix} = [I - a_{(l+s)(l+s)}]^{-1}\\,[a_{(l+s)n} \\;\\; a_{(l+s)r}] \\begin{bmatrix} I^U \\\\ O^X \\end{bmatrix}, \\qquad \\frac{D\\begin{bmatrix} M^P \\\\ O^N \\end{bmatrix}}{D[I^U]} = [I - a_{(l+s)(l+s)}]^{-1}[a_{(l+s)n}]"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(a_{n(l+s)}\\): coeficientes de las metas y las otras endógenas en las ecuaciones de los instrumentos últimos; que sea cero dice que el sector real no explica a los instrumentos últimos.",
+      "en": "\\(a_{n(l+s)}\\): coefficients of targets and other endogenous variables in the ultimate-instrument equations; setting it to zero says the real sector does not explain ultimate instruments."
+     },
+     {
+      "es": "\\(a_{(l+s)m}\\): coeficientes de los instrumentos próximos en las ecuaciones de las metas; que sea cero dice que los instrumentos próximos no actúan directamente sobre las metas.",
+      "en": "\\(a_{(l+s)m}\\): coefficients of proximate instruments in the target equations; setting it to zero says proximate instruments do not act directly on targets."
+     }
+    ],
+    [
+     {
+      "es": "\\(I^U, I^P, O^X\\): instrumentos últimos, instrumentos próximos y otras exógenas, como en la primera ecuación.",
+      "en": "\\(I^U, I^P, O^X\\): ultimate instruments, proximate instruments and other exogenous variables, as in the first equation."
+     },
+     {
+      "es": "\\(I\\) sin superíndice: matriz identidad (no confundir con los instrumentos); \\([\\cdot]^{-1}\\): matriz inversa.",
+      "en": "\\(I\\) without superscript: identity matrix (not to be confused with instruments); \\([\\cdot]^{-1}\\): matrix inverse."
+     },
+     {
+      "es": "\\(a_{nn}\\): interdependencias entre los instrumentos últimos; \\(a_{nm}\\): efecto directo de los instrumentos próximos sobre los últimos; \\(a_{nr}\\): efecto de las otras exógenas.",
+      "en": "\\(a_{nn}\\): interdependence among ultimate instruments; \\(a_{nm}\\): direct effect of proximate on ultimate instruments; \\(a_{nr}\\): effect of other exogenous variables."
+     },
+     {
+      "es": "\\(D[I^U]/D[I^P]\\): multiplicadores financieros, cuánto cambian los instrumentos últimos por unidad de cambio en los próximos a través de los mecanismos internos de transmisión.",
+      "en": "\\(D[I^U]/D[I^P]\\): financial multipliers, how much ultimate instruments change per unit change in proximate ones through internal transmission mechanisms."
+     }
+    ],
+    [
+     {
+      "es": "\\(M^P, O^N\\): metas y otras endógenas del sector real.",
+      "en": "\\(M^P, O^N\\): targets and other endogenous variables of the real sector."
+     },
+     {
+      "es": "\\(a_{(l+s)(l+s)}\\): interdependencias dentro del sector real; \\(a_{(l+s)n}\\): efecto de los instrumentos últimos sobre el sector real; \\(a_{(l+s)r}\\): efecto de las otras exógenas. \\(I\\): matriz identidad.",
+      "en": "\\(a_{(l+s)(l+s)}\\): interdependence within the real sector; \\(a_{(l+s)n}\\): effect of ultimate instruments on the real sector; \\(a_{(l+s)r}\\): effect of other exogenous variables. \\(I\\): identity matrix."
+     },
+     {
+      "es": "\\(D[\\cdot]/D[I^U]\\): multiplicadores reales en sentido estricto, cuánto cambian las metas por unidad de cambio en los instrumentos últimos (mecanismos externos de transmisión).",
+      "en": "\\(D[\\cdot]/D[I^U]\\): real multipliers in the strict sense, how much targets change per unit change in ultimate instruments (external transmission mechanisms)."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Retardos: reconocimiento, administrativo y operativo",
+   "p": [
+    "Los multiplicadores miden el efecto total, pero no cuánto tarda en llegar, y la eficacia de la política debe juzgarse tanto por el efecto potencial como por el retardo. El retardo total se descompone en tres. El de reconocimiento va desde que una variable toma un valor indeseado hasta que la autoridad lo advierte; tiene un piso fijado por la preparación de las estadísticas y depende sobre todo de las dificultades de interpretación cuando las series señalan tendencias heterogéneas. El administrativo va del reconocimiento a la decisión de mover los instrumentos; es relativamente corto y su problema es la sensibilidad de la autoridad, que debe ser suficiente para actuar a tiempo sin caer en correcciones frecuentes que desorientan. Estos dos dependen de arreglos institucionales de la autoridad. El operativo, en cambio, depende de la conducta de los sectores financiero y real, y se divide en interno (de los instrumentos próximos a los últimos) y externo (de los últimos a las metas).",
+    "Conocer los retardos operativos sirve para elegir entre políticas (los resultados deben llegar en el plazo más corto) y para atribuir correctamente la evolución de los indicadores a medidas tomadas en distintos momentos. También para elegir entre política monetaria y fiscal: la fiscal tiene un retardo operativo mucho más corto, porque el gasto público actúa directamente sobre la demanda global, pero un retardo administrativo bastante más largo. Si el de reconocimiento es el mismo, la comparación es entre las sumas del administrativo y el operativo. A favor de la monetaria juegan los efectos de anuncio, mucho menos frecuentes en la fiscal. En una nota, el autor define un multiplicador temporal como la suma de los efectos parciales de cada período."
+   ],
+   "eq": [
+    "L = L_R + L_A + L_O, \\qquad L_O = L_O^{int} + L_O^{ext}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(L\\): retardo total entre que una meta se aparta del valor deseado y la corrección. La notación es lectura propia: Arnaudo describe la descomposición en palabras.",
+      "en": "\\(L\\): total lag between a target departing from its desired value and the correction. The notation is my own reading: Arnaudo describes the decomposition in words."
+     },
+     {
+      "es": "\\(L_R\\): retardo de reconocimiento; \\(L_A\\): retardo administrativo (de la percepción a la decisión). Ambos dependen de arreglos institucionales de la autoridad.",
+      "en": "\\(L_R\\): recognition lag; \\(L_A\\): administrative lag (from perception to decision). Both depend on the authority's institutional arrangements."
+     },
+     {
+      "es": "\\(L_O\\): retardo operativo, que depende de la conducta de los sectores; \\(L_O^{int}\\): tramo interno, de los instrumentos próximos a los últimos; \\(L_O^{ext}\\): tramo externo, de los instrumentos últimos a las metas.",
+      "en": "\\(L_O\\): operational lag, which depends on sector behaviour; \\(L_O^{int}\\): internal leg, from proximate to ultimate instruments; \\(L_O^{ext}\\): external leg, from ultimate instruments to targets."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Impactos sectoriales de una restricción del crédito",
+   "p": [
+    "El efecto de los instrumentos próximos sobre los últimos es por lo común uniforme: un cambio del efectivo mínimo alcanza por igual a todos los bancos. Pero el reparto del ajuste entre los usuarios del crédito no lo es. El caso más estudiado es una política restrictiva: cuando se contrae el crédito bancario, la reducción no se reparte por igual sino que la deciden los bancos, con criterios de confianza, antigüedad, volumen de operaciones y calificación del deudor que sustituyen a la tasa de interés.",
+    "Las consecuencias son claras. No hay asignación eficiente, porque los proyectos que se hacen dependen de la disponibilidad de crédito y no del rendimiento: de dos empresas con inversiones similares, la más rentable puede quedarse sin crédito. Se favorece a las empresas existentes frente a las nuevas, que no tienen antecedentes. Con una reducción proporcional para todas, sufren más las que dependen más del crédito bancario y, si esa dependencia baja con el tamaño, la discriminación es inversamente proporcional al volumen de producción. Las perjudicadas recurren al crédito de proveedores o a adelantos de clientes, mucho más caro que el bancario, de modo que la discriminación equivale a una suba de la tasa (la diferencia puede no verse en la tasa nominal sino en un precio más alto de los bienes financiados). El mismo análisis vale para regiones, actividades y, en los intermediarios no bancarios, para el ingreso o la riqueza de quienes piden préstamos hipotecarios o para durables."
+   ]
+  },
+  {
+   "t": "La evidencia argentina de 1960-68 y lectura propia",
+   "p": [
+    "El capítulo no tiene estimaciones econométricas. Su única evidencia es la gráfica IX.1, con datos del Banco Central para la Argentina de 1960-1968, que ilustra los retardos operativos internos entre los cambios de los requisitos de efectivo mínimo (la política prevaleciente fue modificar los coeficientes de liquidez y liberar encaje con criterio selectivo) y las variaciones del dinero y del crédito bancario. Como el redescuento fue proporcionalmente reducido, el autor elimina la influencia de la base monetaria dividiendo los instrumentos últimos por ella, y marca en la gráfica los períodos de política expansiva y restrictiva identificados con cierta relatividad.",
+    "La conclusión, que Arnaudo mismo califica de poco clara, es que el volumen de préstamos reacciona con un retardo más largo que los medios de pago. Se ve bien en las políticas que duraron un lapso prudencial y no en los años de políticas muy cambiantes (1964-67), y hay que calificarla por episodios de sobrexpansión del crédito o excesos inusuales de efectivo de los bancos.",
+    "Lectura propia. El aporte del capítulo es de ordenamiento: la regla de contar metas e instrumentos, la distinción entre metas, objeto e indicadores y la descomposición de los retardos siguen siendo el vocabulario básico de la política monetaria. Lo que el texto no incorpora, escrito antes de que se difundieran, son la crítica de Lucas (los coeficientes del presupuesto monetario cambian cuando cambia la regla de política) y el problema de la inconsistencia temporal, que llevaron después a pensar la política como reglas creíbles y no como valores de instrumentos calculados período a período. También la evidencia es débil: una inspección visual de dos cocientes, sin control de otras influencias, no alcanza para medir retardos; el propio autor lo admite. En cambio, el análisis del racionamiento discrecional del crédito anticipa una idea que la literatura posterior sobre el canal del crédito desarrolló con más formalidad."
+   ],
+   "eq": [
+    "\\frac{{}^{E}E + {}^{F}E + {}^{E}D_V + {}^{F}D_V}{E}, \\qquad \\frac{P}{E}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(E\\) en la línea principal: moneda emitida por la autoridad monetaria (base monetaria).",
+      "en": "\\(E\\) on the main line: currency issued by the monetary authority (monetary base)."
+     },
+     {
+      "es": "\\({}^{E}E, {}^{F}E\\): moneda en poder de empresas y de familias; \\({}^{E}D_V, {}^{F}D_V\\): sus depósitos a la vista. El numerador es el dinero en sentido estricto (M1). Ojo: \\(E\\) como superíndice significa «empresas».",
+      "en": "\\({}^{E}E, {}^{F}E\\): currency held by firms and households; \\({}^{E}D_V, {}^{F}D_V\\): their demand deposits. The numerator is narrow money (M1). Note: \\(E\\) as a superscript means 'firms'."
+     },
+     {
+      "es": "\\(P\\): préstamos bancarios. Los dos cocientes miden el dinero y el crédito por unidad de base monetaria, para aislar el efecto de los encajes.",
+      "en": "\\(P\\): bank loans. The two ratios measure money and credit per unit of monetary base, to isolate the effect of reserve requirements."
+     }
+    ]
+   ]
+  }
+ ],
+ "claves": [
+  "Las exógenas se dividen en instrumentos próximos y exógenas propiamente dichas; las endógenas, en instrumentos últimos, metas y otras endógenas.",
+  "Regla de Tinbergen: con más metas que instrumentos no hay seguridad de lograrlas; cada restricción descuenta un instrumento.",
+  "La política monetaria de largo plazo no tiene mayores posibilidades: el análisis se limita a estabilizar producto y precios en el corto plazo.",
+  "Estabilizar el producto es mantenerlo cerca del potencial, no suavizar un ciclo; producto y empleo no son metas independientes.",
+  "El objeto de la autoridad son los instrumentos últimos, no las metas; si se mueven en sentidos opuestos hace falta un indicador.",
+  "El presupuesto monetario parte el modelo en dos bloques: multiplicadores financieros (próximos a últimos) y reales (últimos a metas).",
+  "Retardo total = reconocimiento + administrativo + operativo; la fiscal tiene operativo más corto y administrativo más largo.",
+  "Una restricción del crédito se raciona por criterios no de precio: castiga a empresas nuevas, pequeñas y dependientes del crédito bancario."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "En el esquema de Arnaudo, ¿qué lugar ocupa la política fiscal cuando se analiza solo la acción de la autoridad monetaria?",
+    "en": "In Arnaudo's scheme, where does fiscal policy fit when only the monetary authority's action is analysed?"
+   },
+   "op": {
+    "es": [
+     "Es un instrumento próximo",
+     "Es una meta de política",
+     "Es una variable exógena propiamente dicha",
+     "Es un instrumento último"
+    ],
+    "en": [
+     "It is a proximate instrument",
+     "It is a policy target",
+     "It is a pure exogenous variable",
+     "It is an ultimate instrument"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Restringido el análisis a la autoridad monetaria, los demás instrumentos de política (fiscal, de cambios) entran como exógenas puras.",
+    "en": "Restricting the analysis to the monetary authority, other policy instruments (fiscal, exchange rate) enter as pure exogenous variables."
+   },
+   "id": "mon-teoria-09-q1"
+  },
+  {
+   "q": {
+    "es": "Hay 3 metas, 4 instrumentos próximos y 2 endógenas que actúan como restricción. Según la comparación del capítulo, ¿qué pasa?",
+    "en": "There are 3 targets, 4 proximate instruments and 2 endogenous variables acting as constraints. According to the chapter's comparison, what happens?"
+   },
+   "op": {
+    "es": [
+     "No hay seguridad de alcanzar las metas, porque quedan 2 instrumentos efectivos para 3 metas",
+     "Las metas se alcanzan con una única combinación",
+     "Sobran instrumentos y se gana flexibilidad",
+     "Las restricciones no afectan la cuenta"
+    ],
+    "en": [
+     "There is no guarantee of reaching the targets, since 2 effective instruments remain for 3 targets",
+     "Targets are reached with a unique combination",
+     "There are spare instruments and flexibility is gained",
+     "Constraints do not affect the count"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Hay que comparar las metas con los instrumentos menos las restricciones: 4 − 2 = 2 < 3.",
+    "en": "Targets must be compared with instruments minus constraints: 4 − 2 = 2 < 3."
+   },
+   "id": "mon-teoria-09-q2"
+  },
+  {
+   "q": {
+    "es": "¿Por qué Arnaudo excluye las metas de largo plazo del análisis de la política monetaria?",
+    "en": "Why does Arnaudo exclude long-run targets from the analysis of monetary policy?"
+   },
+   "op": {
+    "es": [
+     "Porque el dinero es neutral en el largo plazo",
+     "Porque la inflación hace imposible cualquier meta",
+     "Porque las metas de largo plazo corresponden al FMI",
+     "Porque los modelos son demasiado simples, casi no hay estudios empíricos y los rendimientos dependen de stocks que cambian lentamente"
+    ],
+    "en": [
+     "Because money is neutral in the long run",
+     "Because inflation makes any target impossible",
+     "Because long-run targets belong to the IMF",
+     "Because the models are too simple, empirical studies barely exist and returns depend on slowly changing stocks"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Concluye que no hay mayores posibilidades de una política monetaria de largo plazo por esas tres razones; no invoca la neutralidad.",
+    "en": "He concludes there is little scope for long-run monetary policy for those three reasons; he does not invoke neutrality."
+   },
+   "id": "mon-teoria-09-q3"
+  },
+  {
+   "q": {
+    "es": "¿Qué es, para Arnaudo, el objeto inmediato de la política monetaria?",
+    "en": "What is, for Arnaudo, the immediate object of monetary policy?"
+   },
+   "op": {
+    "es": [
+     "El producto real y el nivel de precios",
+     "La tasa de desempleo",
+     "Ciertos valores deseados de los instrumentos últimos",
+     "El saldo de la balanza de pagos"
+    ],
+    "en": [
+     "Real output and the price level",
+     "The unemployment rate",
+     "Certain desired values of the ultimate instruments",
+     "The balance of payments"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Las metas orientan, pero por falta de inmediatez, otras autoridades y retardos, el objeto son los instrumentos últimos.",
+    "en": "Targets guide, but owing to lack of immediacy, other authorities and lags, the object is the ultimate instruments."
+   },
+   "id": "mon-teoria-09-q4"
+  },
+  {
+   "q": {
+    "es": "En el presupuesto monetario, ¿qué supuesto acepta Arnaudo solo de manera provisoria?",
+    "en": "In the monetary budget, which assumption does Arnaudo accept only provisionally?"
+   },
+   "op": {
+    "es": [
+     "Que los instrumentos próximos no afectan directamente a las metas",
+     "Que las metas y las otras endógenas no explican a los instrumentos últimos",
+     "Que las relaciones son lineales",
+     "Que las exógenas son conocidas"
+    ],
+    "en": [
+     "That proximate instruments do not directly affect targets",
+     "That targets and other endogenous variables do not explain ultimate instruments",
+     "That relations are linear",
+     "That exogenous variables are known"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "El sector real influye sobre el financiero vía ofertas y demandas de instrumentos; omitirlo es arriesgado, pero el retardo de esa realimentación justifica la separación.",
+    "en": "The real sector feeds back on the financial one through instrument supplies and demands; omitting it is risky, but the lag of that feedback justifies the split."
+   },
+   "id": "mon-teoria-09-q5"
+  },
+  {
+   "q": {
+    "es": "En la expresión del multiplicador financiero, ¿qué mide el término \\([I - a_{nn}]^{-1}\\)?",
+    "en": "In the financial multiplier, what does \\([I - a_{nn}]^{-1}\\) capture?"
+   },
+   "op": {
+    "es": [
+     "El efecto de las metas sobre los instrumentos",
+     "La ponderación de los indicadores",
+     "El retardo operativo externo",
+     "Las interdependencias entre los instrumentos últimos, que amplifican el efecto directo de los próximos"
+    ],
+    "en": [
+     "The effect of targets on instruments",
+     "The weighting of indicators",
+     "The external operational lag",
+     "Interdependence among ultimate instruments, which amplifies the direct effect of proximate ones"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "\\(I\\) es la matriz identidad y \\(a_{nn}\\) recoge cómo se afectan entre sí los instrumentos últimos; la inversa suma esas rondas de efectos al efecto directo \\(a_{nm}\\).",
+    "en": "\\(I\\) is the identity matrix and \\(a_{nn}\\) captures how ultimate instruments affect each other; the inverse adds those rounds of effects to the direct effect \\(a_{nm}\\)."
+   },
+   "id": "mon-teoria-09-q6"
+  },
+  {
+   "q": {
+    "es": "Comparadas con la política monetaria, ¿cómo son los retardos de la política fiscal según el capítulo?",
+    "en": "Compared with monetary policy, how are fiscal policy lags according to the chapter?"
+   },
+   "op": {
+    "es": [
+     "Operativo más corto y administrativo más largo",
+     "Más largos en todo",
+     "Operativo más largo y administrativo más corto",
+     "Iguales en todo"
+    ],
+    "en": [
+     "Shorter operational lag and longer administrative lag",
+     "Longer in every respect",
+     "Longer operational lag and shorter administrative lag",
+     "The same in every respect"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El gasto público actúa directamente sobre la demanda global, pero decidirlo lleva más tiempo; la elección depende de la suma de ambos.",
+    "en": "Public spending acts directly on aggregate demand, but deciding it takes longer; the choice depends on the sum of both."
+   },
+   "id": "mon-teoria-09-q7"
+  },
+  {
+   "q": {
+    "es": "Ante una contracción del crédito bancario, ¿por qué se asigna mal el crédito según Arnaudo?",
+    "en": "Faced with a contraction of bank credit, why is credit misallocated according to Arnaudo?"
+   },
+   "op": {
+    "es": [
+     "Porque los bancos suben la tasa a todos por igual",
+     "Porque los bancos racionan por confianza, antigüedad, volumen y calificación en lugar de la tasa, y el proyecto más rentable puede quedar sin crédito",
+     "Porque el banco central fija cupos por sector",
+     "Porque las empresas grandes dejan de pedir crédito"
+    ],
+    "en": [
+     "Because banks raise the rate equally for everyone",
+     "Because banks ration by trust, seniority, volume and rating instead of the rate, and the most profitable project may go unfunded",
+     "Because the central bank sets sectoral quotas",
+     "Because large firms stop borrowing"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Los criterios no de precio sustituyen a la tasa; además favorecen a las empresas existentes frente a las nuevas.",
+    "en": "Non-price criteria replace the rate; they also favour existing firms over new ones."
+   },
+   "id": "mon-teoria-09-q8"
+  }
+ ],
+ "palabras": 2176,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué distingue a un instrumento próximo de un instrumento último de política monetaria?",
+    "en": "What distinguishes a proximate from an ultimate monetary policy instrument?"
+   },
+   "a": {
+    "es": "El próximo es exógeno y lo maneja directamente la autoridad (encajes, redescuento, mercado abierto); el último es endógeno y se maneja a través de los próximos (costo y disponibilidad del crédito, cantidad de dinero). Arnaudo (1988, cap. IX).",
+    "en": "The proximate one is exogenous and directly set by the authority (reserve requirements, rediscount, open market); the ultimate one is endogenous and steered through the proximate ones (cost and availability of credit, money supply). Arnaudo (1988, ch. IX)."
+   },
+   "id": "mon-teoria-09-t1"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Qué pasa cuando una autoridad tiene más metas que instrumentos?",
+    "en": "What happens when an authority has more targets than instruments?"
+   },
+   "a": {
+    "es": "No hay seguridad de alcanzarlas; con igual número la combinación es única y con más instrumentos se gana flexibilidad. Cada endógena que es restricción descuenta un instrumento. Arnaudo (1988, cap. IX), siguiendo a Tinbergen.",
+    "en": "There is no guarantee of reaching them; with equal numbers the combination is unique and with more instruments flexibility is gained. Each endogenous constraint uses up an instrument. Arnaudo (1988, ch. IX), following Tinbergen."
+   },
+   "id": "mon-teoria-09-t2"
+  },
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Qué significa estabilizar el producto?",
+    "en": "What does stabilizing output mean?"
+   },
+   "a": {
+    "es": "Mantenerlo lo más cerca posible de su nivel de plena capacidad, creciente en el tiempo, y no buscar un punto medio entre recesiones y expansiones de un ciclo intrínseco. Arnaudo (1988, cap. IX).",
+    "en": "Keeping it as close as possible to its full-capacity level, rising over time, rather than seeking a midpoint between recessions and expansions of an intrinsic cycle. Arnaudo (1988, ch. IX)."
+   },
+   "id": "mon-teoria-09-t3"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué el banco central no toma como objeto directo el producto o los precios?",
+    "en": "Why doesn't the central bank target output or prices directly?"
+   },
+   "a": {
+    "es": "Porque los instrumentos últimos no se relacionan unívocamente con esas metas, otras autoridades actúan sobre ellas sin un reparto acordado y los retardos dificultan evaluar la reacción; por eso apunta a valores de los instrumentos últimos. Arnaudo (1988, cap. IX).",
+    "en": "Because ultimate instruments are not uniquely related to those targets, other authorities act on them without an agreed split, and lags make the response hard to assess; so it aims at values of ultimate instruments. Arnaudo (1988, ch. IX)."
+   },
+   "id": "mon-teoria-09-t4"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Qué son los multiplicadores financieros y los reales en un presupuesto monetario?",
+    "en": "What are financial and real multipliers in a monetary budget?"
+   },
+   "a": {
+    "es": "Los financieros miden el efecto de los instrumentos próximos sobre los últimos dentro del sector financiero; los reales, el de los instrumentos últimos sobre las metas del sector real. Arnaudo (1988, cap. IX).",
+    "en": "Financial multipliers measure the effect of proximate on ultimate instruments within the financial sector; real ones, that of ultimate instruments on real-sector targets. Arnaudo (1988, ch. IX)."
+   },
+   "id": "mon-teoria-09-t5"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿En qué retardos se descompone el tiempo entre un desvío de la meta y su corrección?",
+    "en": "Into which lags is the time between a target deviation and its correction decomposed?"
+   },
+   "a": {
+    "es": "Reconocimiento (advertir el desvío), administrativo (decidir la medida) y operativo (que la medida actúe, con un tramo interno y otro externo). Los dos primeros son institucionales; el operativo depende de la conducta de los sectores. Arnaudo (1988, cap. IX).",
+    "en": "Recognition (noticing the deviation), administrative (deciding the measure) and operational (the measure taking effect, with an internal and an external leg). The first two are institutional; the operational lag depends on sector behaviour. Arnaudo (1988, ch. IX)."
+   },
+   "id": "mon-teoria-09-t6"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué reacciona antes a los cambios de encaje, el dinero o el crédito bancario?",
+    "en": "Which reacts first to reserve-requirement changes, money or bank credit?"
+   },
+   "a": {
+    "es": "En la Argentina de 1960-68 los préstamos reaccionaron con un retardo más largo que los medios de pago, sobre todo en políticas que duraron un lapso prudencial y no en los años cambiantes de 1964-67. Arnaudo (1988, cap. IX, gráfica IX.1).",
+    "en": "In Argentina in 1960-68 loans reacted with a longer lag than means of payment, especially under policies that lasted a reasonable time and not in the shifting years of 1964-67. Arnaudo (1988, ch. IX, chart IX.1)."
+   },
+   "id": "mon-teoria-09-t7"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿A quién perjudica más una restricción del crédito bancario?",
+    "en": "Whom does a bank credit squeeze hurt most?"
+   },
+   "a": {
+    "es": "A las empresas nuevas, a las que dependen más del crédito bancario y, si esa dependencia baja con el tamaño, a las más chicas; recurren al crédito comercial, más caro, lo que equivale a una suba de tasa. Arnaudo (1988, cap. IX).",
+    "en": "New firms, those most dependent on bank credit and, if that dependence falls with size, the smaller ones; they turn to costlier trade credit, equivalent to a rate rise. Arnaudo (1988, ch. IX)."
+   },
+   "id": "mon-teoria-09-t8"
+  }
+ ]
+}
