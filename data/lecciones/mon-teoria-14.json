@@ -1,0 +1,685 @@
+{
+ "id": "mon-teoria-14",
+ "cat": "mon-teoria",
+ "orden": 2,
+ "minutos": 15,
+ "titulo": "Dinero y finanzas públicas: señoreaje, dominancia fiscal, teoría fiscal del nivel de precios e impuesto inflacionario óptimo",
+ "bajada": "El capítulo 4 de Monetary Theory and Policy de Walsh: cómo la restricción presupuestaria une la política monetaria y la fiscal, qué es y cuánto recauda el señoreaje, la aritmética monetarista desagradable, la curva de Laffer y las hiperinflaciones de Cagan, la teoría fiscal del nivel de precios y su evidencia, cuándo conviene gravar el dinero y por qué los impuestos no indexados encarecen la inflación.",
+ "fuentes": [
+  1271
+ ],
+ "cita": "Carl E. Walsh, Monetary Theory and Policy, 3.ª ed. (MIT Press, Cambridge, 2010), cap. 4: «Money and Public Finance»",
+ "intro": "Los capítulos anteriores trataron la inflación como una distorsión y dejaron de lado que también recauda. Este capítulo de Walsh pone en el centro la restricción presupuestaria del gobierno, que ata la política monetaria a la fiscal: el gasto se paga con impuestos, deuda o emisión, y lo que no se cubre de un modo debe cubrirse de otro, ahora o en el futuro. De ahí salen las preguntas del brief: cómo medir el señoreaje, cuándo un déficit termina en inflación, por qué la misma recaudación puede venir con inflación baja o altísima, si el presupuesto puede determinar por sí solo el nivel de precios y cuánto impuesto inflacionario conviene cobrar cuando los demás impuestos también distorsionan.",
+ "secciones": [
+  {
+   "t": "La inflación es un impuesto: el presupuesto consolidado",
+   "p": [
+    "Walsh abre con una frase: la inflación es un impuesto. Como tal, recauda y distorsiona. Los capítulos 2 y 3 miraron solo las distorsiones; este mira la recaudación, y con ella el vínculo entre política monetaria y fiscal que impone la restricción presupuestaria del gobierno. Si más inflación permite bajar otros impuestos distorsivos, eso entra en la cuenta de su costo; y las decisiones fiscales pueden obligar a emitir.",
+    "El Tesoro financia gasto e intereses con impuestos, deuda nueva y lo que le transfiere el banco central (en 2007 la Reserva Federal le giró al Tesoro 34,6 mil millones de dólares). El banco central compra deuda y recibe intereses emitiendo base monetaria, su pasivo. Consolidando ambos, la deuda en manos del banco central se cancela y queda la primera ecuación: el gasto más los intereses de la deuda en manos del público se pagan con impuestos, deuda nueva o emisión de dinero que no paga interés.",
+    "En términos reales, segunda ecuación, aparecen dos fuentes de recursos ligadas a los precios. Una es la inflación no anticipada, que licúa la deuda nominal: la inflación esperada ya está en la tasa nominal, así que la inflación por sí sola no alivia la carga de la deuda, solo la sorpresa. La otra es el señoreaje, el ingreso por emitir dinero."
+   ],
+   "eq": [
+    "G_t + i_{t-1} B_{t-1} = T_t + (B_t - B_{t-1}) + (H_t - H_{t-1})",
+    "g_t + r_{t-1} b_{t-1} = t_t + (b_t - b_{t-1}) + \\left(\\frac{\\pi_t - \\pi^e_t}{1 + \\pi_t}\\right)(1 + r_{t-1}) b_{t-1} + \\frac{H_t - H_{t-1}}{P_t}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(G_t\\): gasto nominal del gobierno en bienes, servicios y transferencias; \\(T_t\\): recaudación nominal de impuestos (sin contar la inflación).",
+      "en": "\\(G_t\\): nominal government spending on goods, services and transfers; \\(T_t\\): nominal tax revenue (excluding inflation)."
+     },
+     {
+      "es": "\\(B_t\\): deuda que paga interés en manos del público (total menos la del banco central), a un período; \\(i_{t-1}\\): tasa nominal que paga la deuda emitida en \\(t-1\\).",
+      "en": "\\(B_t\\): interest-bearing debt held by the public (total minus central bank holdings), one-period; \\(i_{t-1}\\): nominal rate on debt issued in \\(t-1\\)."
+     },
+     {
+      "es": "\\(H_t\\): base monetaria (circulante del público más reservas bancarias), pasivo del banco central que no paga interés.",
+      "en": "\\(H_t\\): monetary base (currency held by the public plus bank reserves), a non-interest-bearing central bank liability."
+     }
+    ],
+    [
+     {
+      "es": "Las minúsculas son las mismas variables divididas por el nivel de precios \\(P_t\\): \\(g_t\\), \\(t_t\\) (impuestos reales), \\(b_t\\) (deuda real).",
+      "en": "Lowercase letters are the same variables divided by the price level \\(P_t\\): \\(g_t\\), \\(t_t\\) (real taxes), \\(b_t\\) (real debt)."
+     },
+     {
+      "es": "\\(r_{t-1}\\): tasa real ex ante; \\(\\pi_t\\): inflación efectiva; \\(\\pi^e_t\\): inflación esperada, con \\(1 + i_{t-1} = (1 + r_{t-1})(1 + \\pi^e_t)\\).",
+      "en": "\\(r_{t-1}\\): ex ante real rate; \\(\\pi_t\\): actual inflation; \\(\\pi^e_t\\): expected inflation, with \\(1 + i_{t-1} = (1 + r_{t-1})(1 + \\pi^e_t)\\)."
+     },
+     {
+      "es": "El tercer término del lado derecho es lo que recauda la inflación no anticipada al licuar la deuda; el último, el señoreaje.",
+      "en": "The third term on the right is the revenue from unanticipated inflation eroding the debt; the last one is seigniorage."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Tres medidas del señoreaje",
+   "p": [
+    "El señoreaje tiene dos partes, primera ecuación: el aumento de los saldos reales de base que el público quiere tener, que se anula en el estado estacionario, y la parte que compensa la erosión de esos saldos por la inflación. En el estado estacionario, con la base creciendo a la tasa \\(\\theta\\), la inflación es \\(\\theta\\) y el señoreaje es aproximadamente la inflación, la alícuota, por la base real, la base imponible. Parece que sin inflación no habría recaudación, pero eso olvida que emitir base en vez de deuda ahorra intereses. Escribiendo el presupuesto en términos de los pasivos totales del gobierno, el señoreaje pasa a ser la segunda ecuación: la alícuota relevante es la tasa nominal. Con la regla de Friedman, tasa nominal cero, el gobierno no recauda nada por señoreaje y tiene que reemplazarlo con otros impuestos, más deuda o menos gasto.",
+    "Walsh compara tres medidas con datos de King y Plosser (1985) para Estados Unidos. Las transferencias del banco central al Tesoro fueron 0,02 % del PNB real en 1929-1952 y 0,15 % en 1952-1982, pero no son una buena medida: cambian con la tenencia de deuda del banco central sin que cambien las finanzas del Tesoro. El cambio real en la base, la primera medida, fue 1,37 % del PNB en 1929-1952 y 0,3 % en 1952-1982; en otros países fue mucho mayor: más de 6 % del PNB en la Argentina y más de 2 % en Italia. El ahorro de intereses, la segunda ecuación medida con la tasa de papeles comerciales de cuatro a seis meses, fue 0,2 % y 0,47 %. La diferencia entre las dos últimas refleja dos definiciones de política fiscal: fijar la senda del gasto y de la deuda que paga interés, o fijar la del gasto y de los pasivos totales y dejar a la política monetaria solo su composición."
+   ],
+   "eq": [
+    "s_t \\equiv \\frac{H_t - H_{t-1}}{P_t} = (h_t - h_{t-1}) + \\left(\\frac{\\pi_t}{1 + \\pi_t}\\right) h_{t-1}, \\qquad s^{ss} = \\left(\\frac{\\theta}{1 + \\theta}\\right) h",
+    "\\bar{s} = \\left(\\frac{i}{1 + \\pi}\\right) h"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(s_t\\): señoreaje real; \\(h_t = H_t/P_t\\): base monetaria real.",
+      "en": "\\(s_t\\): real seigniorage; \\(h_t = H_t/P_t\\): real monetary base."
+     },
+     {
+      "es": "\\(\\pi_t/(1+\\pi_t)\\): alícuota del impuesto inflacionario, aproximadamente la inflación; \\(h_{t-1}\\): base imponible.",
+      "en": "\\(\\pi_t/(1+\\pi_t)\\): inflation tax rate, approximately inflation; \\(h_{t-1}\\): tax base."
+     },
+     {
+      "es": "\\(\\theta\\): tasa de crecimiento de la base nominal; en el estado estacionario \\(\\pi = \\theta\\) y \\(h\\) es constante.",
+      "en": "\\(\\theta\\): growth rate of the nominal base; in the steady state \\(\\pi = \\theta\\) and \\(h\\) is constant."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\bar{s}\\): señoreaje medido como ahorro de intereses por emitir deuda que no paga interés en lugar de deuda que sí paga.",
+      "en": "\\(\\bar{s}\\): seigniorage measured as the interest saved by issuing non-interest-bearing rather than interest-bearing debt."
+     },
+     {
+      "es": "\\(i\\): tasa de interés nominal, la alícuota relevante sobre la base; \\(\\pi\\): inflación; \\(h\\): base real.",
+      "en": "\\(i\\): nominal interest rate, the relevant tax rate on the base; \\(\\pi\\): inflation; \\(h\\): real base."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Balance intertemporal, dominancia y la aritmética desagradable",
+   "p": [
+    "Período a período, la restricción no limita nada si el gobierno puede endeudarse sin fin. Lo que restringe es el balance intertemporal, la condición de no Ponzi: la deuda descontada debe tender a cero. Entonces la deuda actual con sus intereses debe igualar el valor presente de los superávits primarios futuros, impuestos más señoreaje menos gasto, primera ecuación. Para Buiter (2002) es una restricción sobre el gobierno que vale para cualquier nivel de precios, y es la perspectiva que adopta el capítulo; para Sims (1994), Woodford (1995; 2001) y Cochrane (1999) es una condición de equilibrio, idea que lleva a la teoría fiscal del nivel de precios.",
+    "Sobre esa base se distinguen regímenes. Con dominancia monetaria, la política fiscal es pasiva y ajusta para mantener el balance, mientras la monetaria fija el dinero o la tasa (Leeper, 1991): es el supuesto implícito de los capítulos 2 y 3. Con dominancia fiscal, el fisco fija gasto e impuestos sin mirar el balance y la política monetaria debe proveer el señoreaje que falte. Ambos son regímenes ricardianos en el sentido de Sargent (1982): impuestos o señoreaje siempre ajustan. Separando el superávit fiscal primario del señoreaje, segunda ecuación, aparece la «aritmética monetarista desagradable» de Sargent y Wallace (1981): dados los pasivos reales y el superávit fiscal, si el banco central baja hoy la inflación y el señoreaje, la deuda crece y tendrá que recaudar más señoreaje mañana, porque su valor presente no puede cambiar.",
+    "¿Los déficits llevaron a inflación? Joines (1985) halla que el dinero en Estados Unidos creció con el gasto de guerra pero no con otros déficits; Grier y Neiman (1987), que el déficit estructural sí ayuda a explicar el crecimiento del dinero, y King y Plosser (1985), que el déficit predice el señoreaje futuro, evidencia mixta de dominancia fiscal. Demopoulos, Katsimbris y Miller (1987) estiman funciones de reacción para ocho países de la OCDE: ninguna acomodación de la Reserva Federal y el Bundesbank, acomodación significativa del Banco de Italia y el Banco de los Países Bajos. Walsh objeta que regresiones simples o VAR sin restricciones ignoran que el balance intertemporal implica cointegración entre gasto, recaudación y deuda: el modelo adecuado es uno de corrección de errores, tercera ecuación. Bohn (1991) lo estimó con datos de Estados Unidos de 1800 a 1988, sin separar el señoreaje: entre la mitad y dos tercios de los déficits originados en caídas de la recaudación se eliminaron después con menos gasto, y cerca de un tercio de los shocks de gasto fueron permanentes y se cubrieron con impuestos. Bohn (2007) advierte, además, que las pruebas de cointegración no pueden rechazar el balance intertemporal."
+   ],
+   "eq": [
+    "(1 + r) b_{t-1} = -\\sum_{i=0}^{\\infty} \\frac{\\Delta_{t+i}}{(1 + r)^i}, \\qquad \\Delta = g - t - s",
+    "b_{t-1} = R^{-1} \\sum_{i=0}^{\\infty} R^{-i} s^f_{t+i} + R^{-1} \\sum_{i=0}^{\\infty} R^{-i} s_{t+i}",
+    "C(L)\\, \\Delta X_t = a\\, b' X_t + \\varepsilon_t, \\qquad X_t = (g_t\\ \\ T_t\\ \\ b_{t-1})', \\quad b' = (1\\ \\ {-1}\\ \\ r)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(b_{t-1}\\): deuda real que paga interés al comienzo de \\(t\\); \\(r\\): tasa real, supuesta constante y positiva.",
+      "en": "\\(b_{t-1}\\): real interest-bearing debt at the start of \\(t\\); \\(r\\): real rate, assumed constant and positive."
+     },
+     {
+      "es": "\\(\\Delta\\): déficit primario, gasto \\(g\\) menos impuestos \\(t\\) menos señoreaje \\(s\\) (sin intereses).",
+      "en": "\\(\\Delta\\): primary deficit, spending \\(g\\) minus taxes \\(t\\) minus seigniorage \\(s\\) (excluding interest)."
+     },
+     {
+      "es": "\\(\\sum_{i=0}^{\\infty}\\): suma sobre todos los períodos futuros, cada uno descontado por \\((1+r)^i\\).",
+      "en": "\\(\\sum_{i=0}^{\\infty}\\): sum over all future periods, each discounted by \\((1+r)^i\\)."
+     }
+    ],
+    [
+     {
+      "es": "\\(R = 1 + r\\): tasa real bruta.",
+      "en": "\\(R = 1 + r\\): gross real interest rate."
+     },
+     {
+      "es": "\\(s^f = t - g\\): superávit fiscal primario, impuestos menos gasto, sin intereses ni señoreaje; \\(s\\): señoreaje real.",
+      "en": "\\(s^f = t - g\\): primary fiscal surplus, taxes minus spending, excluding interest and seigniorage; \\(s\\): real seigniorage."
+     }
+    ],
+    [
+     {
+      "es": "\\(X_t\\): vector con gasto \\(g_t\\), recaudación total \\(T_t = t + s\\) (impuestos más señoreaje) y deuda \\(b_{t-1}\\); el apóstrofo indica vector transpuesto.",
+      "en": "\\(X_t\\): vector with spending \\(g_t\\), total receipts \\(T_t = t + s\\) (taxes plus seigniorage) and debt \\(b_{t-1}\\); the prime denotes a transposed vector."
+     },
+     {
+      "es": "\\(b'\\): vector de cointegración; \\(b'X_t = g_t - T_t + r b_{t-1}\\) es el déficit con intereses, que debe ser estacionario (aquí \\(b\\) no es la deuda: se reusa la letra).",
+      "en": "\\(b'\\): cointegrating vector; \\(b'X_t = g_t - T_t + r b_{t-1}\\) is the deficit including interest, which must be stationary (here \\(b\\) is not debt: the letter is reused)."
+     },
+     {
+      "es": "\\(\\Delta X_t\\): primera diferencia de \\(X_t\\) (aquí \\(\\Delta\\) es el operador diferencia, no el déficit); \\(C(L)\\): polinomio en el operador de rezagos \\(L\\); \\(a\\): velocidades de ajuste al desequilibrio; \\(\\varepsilon_t\\): errores.",
+      "en": "\\(\\Delta X_t\\): first difference of \\(X_t\\) (here \\(\\Delta\\) is the difference operator, not the deficit); \\(C(L)\\): polynomial in the lag operator \\(L\\); \\(a\\): speeds of adjustment to disequilibrium; \\(\\varepsilon_t\\): errors."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Cómo se respalda la deuda y qué determina los precios",
+   "p": [
+    "Metzler (1951) sostuvo que una compra de bonos en el mercado abierto sube los precios menos que proporcionalmente al dinero, porque cambia la composición de la cartera; Patinkin (1965) objetó que ignoraba los impuestos futuros. Siguiendo a Aiyagari y Gertler (1985), Walsh supone que el gobierno respalda con impuestos una fracción \\(\\psi\\) de su deuda y el resto con señoreaje. Si \\(\\psi = 1\\), régimen que Sargent llamó ricardiano, la deuda desaparece de la restricción del hogar y solo importa el dinero. Si \\(\\psi < 1\\), régimen no ricardiano tradicional, la deuda forma parte de la riqueza relevante. Con utilidad logarítmica en consumo y dinero, el nivel de precios de estado estacionario es la primera ecuación: depende del dinero y de la parte de la deuda no respaldada por impuestos. Una compra en el mercado abierto que cambia bonos por dinero sube los precios, pero menos que en proporción al dinero, porque los impuestos futuros del público bajan menos que su tenencia de bonos. Leeper (1991) agrega que, si ambas políticas son activas, la inflación y la deuda son inestables, y si ambas son pasivas, el nivel de precios queda indeterminado.",
+    "Aun con el dinero inicial fijado por el banco central, la política fiscal puede mover el nivel de precios. En un estado estacionario con gasto, impuestos y deuda constantes, el señoreaje debe cubrir el gasto más los intereses de la deuda menos los impuestos, segunda ecuación. Si el fisco fija esas tres variables, la ecuación determina la tasa nominal, y con ella la inflación y la demanda de dinero; el nivel de precios inicial es el dinero inicial dividido por esa demanda. Más gasto con impuestos y deuda dados exige más señoreaje, sube la tasa nominal, baja la demanda real de dinero y salta el nivel de precios aunque el dinero no haya cambiado (siempre que la economía esté en el tramo creciente de la curva de Laffer)."
+   ],
+   "eq": [
+    "P^{ss} = \\left(\\frac{\\beta r^{ss}}{\\delta y^{ss}}\\right)[M + (1 - \\psi) B]",
+    "g + \\left(\\frac{1}{\\beta} - 1\\right) b = t + \\left(\\frac{\\beta R^m - 1}{\\beta R^m}\\right) f(R^m), \\qquad P_0 = \\frac{M_0}{f(R^m)}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(P^{ss}\\): nivel de precios de estado estacionario; \\(M\\): dinero nominal; \\(B\\): deuda nominal que paga interés.",
+      "en": "\\(P^{ss}\\): steady-state price level; \\(M\\): nominal money; \\(B\\): nominal interest-bearing debt."
+     },
+     {
+      "es": "\\(\\psi\\): fracción de la deuda respaldada por impuestos, \\(0 \\le \\psi \\le 1\\); el resto, \\(1 - \\psi\\), se respalda con señoreaje.",
+      "en": "\\(\\psi\\): fraction of debt backed by taxes, \\(0 \\le \\psi \\le 1\\); the rest, \\(1 - \\psi\\), is backed by seigniorage."
+     },
+     {
+      "es": "\\(\\beta\\): factor de descuento; \\(r^{ss}\\): tasa real de estado estacionario; \\(y^{ss}\\): dotación (producto) de estado estacionario.",
+      "en": "\\(\\beta\\): discount factor; \\(r^{ss}\\): steady-state real rate; \\(y^{ss}\\): steady-state endowment (output)."
+     },
+     {
+      "es": "\\(\\delta\\): peso del dinero en la utilidad \\(\\ln c + \\delta \\ln m\\) (no es una depreciación).",
+      "en": "\\(\\delta\\): weight of money in the utility \\(\\ln c + \\delta \\ln m\\) (not a depreciation rate)."
+     }
+    ],
+    [
+     {
+      "es": "\\(g\\), \\(t\\), \\(b\\): gasto, impuestos y deuda reales constantes; \\(1/\\beta - 1\\): tasa real de estado estacionario.",
+      "en": "\\(g\\), \\(t\\), \\(b\\): constant real spending, taxes and debt; \\(1/\\beta - 1\\): steady-state real rate."
+     },
+     {
+      "es": "\\(R^m = 1 + i\\): tasa nominal bruta, igual a \\((1 + \\pi)/\\beta\\); \\((\\beta R^m - 1)/(\\beta R^m) = \\pi/(1+\\pi)\\), la alícuota del impuesto inflacionario.",
+      "en": "\\(R^m = 1 + i\\): gross nominal rate, equal to \\((1 + \\pi)/\\beta\\); \\((\\beta R^m - 1)/(\\beta R^m) = \\pi/(1+\\pi)\\), the inflation tax rate."
+     },
+     {
+      "es": "\\(f(R^m)\\): demanda de saldos reales, decreciente en la tasa nominal; \\(M_0\\), \\(P_0\\): dinero y nivel de precios iniciales.",
+      "en": "\\(f(R^m)\\): demand for real balances, decreasing in the nominal rate; \\(M_0\\), \\(P_0\\): initial money and price level."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "La curva de Laffer del señoreaje y el modelo de Cagan",
+   "p": [
+    "Más inflación sube la alícuota pero achica la base, porque baja la demanda de dinero, así que una misma recaudación puede lograrse con una inflación baja o con una alta. Calvo y Leiderman (1992) derivan, de una utilidad del tipo Sidrauski, una demanda de dinero exponencial en el costo de oportunidad, como la que Cagan (1956) postuló directamente: el señoreaje primero sube con la inflación y después baja. Walsh advierte que la curva de Laffer depende de la utilidad: con la CES del capítulo 2, el señoreaje crece siempre con la tasa.",
+    "Cagan estudió las hiperinflaciones en tiempo continuo. Con la demanda de base de la primera ecuación, el déficit que se financia emitiendo es el crecimiento del dinero por la base real, segunda ecuación, que vale cero sin emisión, alcanza un máximo cuando el crecimiento del dinero es la inversa de la semielasticidad y después cae. Cualquier déficit menor que ese máximo puede financiarse con dos inflaciones. Cuál rige depende de la dinámica: con expectativas adaptativas, tercera ecuación, el equilibrio de inflación baja es estable si las expectativas se ajustan despacio, y el de inflación alta es inestable. Un aumento del déficit sube la inflación de inmediato y, a medida que la esperada la alcanza, la economía converge a una inflación más alta. Las expectativas adaptativas cayeron con la revolución de las expectativas racionales, que además choca con la condición de ajuste lento; Bruno y Fischer (1990) mostraron que un ajuste lento de los saldos reales cumple un papel parecido.",
+    "Las cifras dan escala: desde 1970 el índice de precios al consumidor de Estados Unidos se multiplicó algo más de 5,5 veces (de 38,8 a 216,6 en mayo de 2008); en Hungría, el índice mayorista pasó de 38.500 en enero de 1923 a 1.026.000 en enero de 1924, 27 veces en un año. Hay dos explicaciones fiscales: un shock que lleva a la economía más allá del equilibrio inestable, o un déficit que supera el máximo financiable, con el gobierno emitiendo cada vez más para recaudar cada vez menos. La mayoría ocurrió después de guerras, en el bando perdedor, y terminó con una reforma fiscal; tras estabilizar, el dinero suele seguir creciendo rápido porque se recompone la demanda real, lo que complica la credibilidad. Walsh menciona a Zimbabue como el caso de entonces. La alternativa son las burbujas: con una demanda de Cagan en logaritmos, además de la solución fundamental hay soluciones con un componente que crece a la tasa \\(1/\\alpha\\), y la inflación puede superar con creces el crecimiento del dinero sin déficit que la explique (Obstfeld y Rogoff, 1983; 1986)."
+   ],
+   "eq": [
+    "h = \\exp(-\\alpha \\pi^e)",
+    "\\Delta^f = \\theta e^{-\\alpha(\\theta - \\mu)}, \\qquad \\theta^{max} = \\frac{1}{\\alpha}, \\qquad \\Delta^{*} = \\frac{1}{\\alpha}\\exp(\\alpha\\mu - 1)",
+    "\\dot{\\pi}^e = \\eta(\\pi - \\pi^e) \\ \\Rightarrow\\ \\dot{\\pi}^e = \\frac{\\eta(\\theta - \\mu - \\pi^e)}{1 - \\alpha\\eta}, \\quad \\text{estable si } \\alpha\\eta < 1"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(h\\): base monetaria real como proporción del ingreso; \\(\\pi^e\\): inflación esperada.",
+      "en": "\\(h\\): real monetary base as a share of income; \\(\\pi^e\\): expected inflation."
+     },
+     {
+      "es": "\\(\\alpha\\): semielasticidad de la demanda de dinero a la inflación esperada (cuánto cae en proporción por cada punto de inflación esperada).",
+      "en": "\\(\\alpha\\): semi-elasticity of money demand with respect to expected inflation (proportional fall per point of expected inflation)."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\Delta^f\\): déficit fiscal real per cápita, como proporción del ingreso, que se financia con emisión.",
+      "en": "\\(\\Delta^f\\): real per capita fiscal deficit, as a share of income, financed by money creation."
+     },
+     {
+      "es": "\\(\\theta\\): tasa de crecimiento del dinero; \\(\\mu\\): tasa de crecimiento del ingreso real; en el estado estacionario \\(\\pi^e = \\pi = \\theta - \\mu\\).",
+      "en": "\\(\\theta\\): money growth rate; \\(\\mu\\): real income growth rate; in the steady state \\(\\pi^e = \\pi = \\theta - \\mu\\)."
+     },
+     {
+      "es": "\\(\\theta^{max}\\): crecimiento del dinero que maximiza el señoreaje; \\(\\Delta^{*}\\): déficit máximo financiable con emisión.",
+      "en": "\\(\\theta^{max}\\): money growth that maximizes seigniorage; \\(\\Delta^{*}\\): maximum deficit that can be financed by money creation."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\dot{\\pi}^e\\): cambio de la inflación esperada en el tiempo (derivada temporal).",
+      "en": "\\(\\dot{\\pi}^e\\): change in expected inflation over time (time derivative)."
+     },
+     {
+      "es": "\\(\\eta\\): velocidad de ajuste de las expectativas; un \\(\\eta\\) bajo significa expectativas que reaccionan despacio a los errores de pronóstico.",
+      "en": "\\(\\eta\\): speed of adjustment of expectations; a low \\(\\eta\\) means expectations respond slowly to forecast errors."
+     },
+     {
+      "es": "\\(\\pi\\): inflación efectiva; \\(\\alpha\\), \\(\\theta\\), \\(\\mu\\), como arriba.",
+      "en": "\\(\\pi\\): actual inflation; \\(\\alpha\\), \\(\\theta\\), \\(\\mu\\) as above."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "La teoría fiscal del nivel de precios",
+   "p": [
+    "La teoría cuantitativa no siempre alcanza para fijar los precios: aun con el dinero nominal constante, la condición de equilibrio del mercado de dinero admite, además del nivel de precios constante, sendas de hiperinflación especulativa en que los saldos reales tienden a cero. La teoría fiscal del nivel de precios (Leeper, 1991; Sims, 1994; Woodford, 1995; Cochrane, 1999) propone que la condición que falta la aporta el presupuesto. Su supuesto central es que la restricción intertemporal del gobierno no se cumple para cualquier nivel de precios: es una condición de equilibrio. Combinando la restricción del hogar con el equilibrio de bienes y de dinero, en equilibrio los pasivos nominales del gobierno divididos por el nivel de precios deben igualar el valor presente de los superávits, primera ecuación.",
+    "Bajo políticas ricardianas esa ecuación no agrega nada, porque los impuestos ajustan. Bajo políticas no ricardianas, con los pasivos nominales heredados y los superávits futuros dados, la única variable libre es el nivel de precios, que debe ajustar. Si el banco central fija la tasa de interés, el señoreaje queda fijo, la ecuación da el nivel de precios, segunda ecuación, y la demanda de dinero da la cantidad de dinero. Un cambio en el gasto o los impuestos mueve los precios aunque el señoreaje no cambie, y el nivel de precios queda determinado con una tasa fija, al revés de la conclusión estándar de indeterminación. Si el gobierno baja impuestos de forma permanente sin bajar el gasto, los precios suben hasta que el valor real de la deuda iguale los superávits más bajos. Bassetto (2002) señala que la disposición del público a prestar limita esos déficits, y Daniel (2007) responde a Niepelt (2004), que había objetado que la teoría falla sin deuda inicial.",
+    "¿Qué dicen los datos? Si solo se observan equilibrios, las dos teorías son indistinguibles; como dijo Sims, la determinación de los precios depende de lo que el público cree que haría el gobierno en situaciones que nunca se observan. Canzoneri, Cumby y Diba (2001) estimaron un VAR para Estados Unidos: un aumento del superávit se asocia con menores pasivos reales actuales y futuros, y el superávit no tiene correlación serial negativa, lo que juzgan inconsistente con un régimen no ricardiano; Cochrane objeta que ambas ecuaciones se cumplen en equilibrio y cuesta derivar restricciones que distingan los regímenes. Bohn (1999) halla que el superávit primario responde positivamente al cociente deuda-PIB, lo suficiente para mantener el balance: el fisco parece actuar de forma ricardiana."
+   ],
+   "eq": [
+    "\\frac{D_t}{P_t} = \\sum_{i=0}^{\\infty} \\lambda_{t,t+i}\\, [t_{t+i} + s_{t+i} - g_{t+i}]",
+    "P^{*}_t = \\frac{D_t}{\\sum_{i=0}^{\\infty} \\lambda_{t,t+i}\\, [t_{t+i} + \\bar{s}_{t+i} - g_{t+i}]}, \\qquad M_t = P^{*}_t f(1 + \\bar{\\imath})"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(D_t\\): pasivos nominales del gobierno al comienzo de \\(t\\) (dinero más deuda con sus intereses), heredados del pasado.",
+      "en": "\\(D_t\\): government's nominal liabilities at the start of \\(t\\) (money plus debt with interest), inherited from the past."
+     },
+     {
+      "es": "\\(\\lambda_{t,t+i}\\): factor de descuento real entre \\(t\\) y \\(t+i\\), producto de \\(1/(1+r)\\) de los períodos intermedios (aquí \\(\\lambda\\) no es un multiplicador de Lagrange).",
+      "en": "\\(\\lambda_{t,t+i}\\): real discount factor between \\(t\\) and \\(t+i\\), the product of \\(1/(1+r)\\) over intervening periods (here \\(\\lambda\\) is not a Lagrange multiplier)."
+     },
+     {
+      "es": "\\(t\\), \\(g\\): impuestos y gasto reales; \\(s = i\\,m/(1+i)\\): señoreaje real.",
+      "en": "\\(t\\), \\(g\\): real taxes and spending; \\(s = i\\,m/(1+i)\\): real seigniorage."
+     }
+    ],
+    [
+     {
+      "es": "\\(P^{*}_t\\): nivel de precios de equilibrio que surge de la condición fiscal.",
+      "en": "\\(P^{*}_t\\): equilibrium price level implied by the fiscal condition."
+     },
+     {
+      "es": "\\(\\bar{\\imath}\\): tasa nominal fijada por el banco central; \\(\\bar{s}\\): el señoreaje que resulta de ella.",
+      "en": "\\(\\bar{\\imath}\\): nominal rate pegged by the central bank; \\(\\bar{s}\\): the resulting seigniorage."
+     },
+     {
+      "es": "\\(M_t\\): dinero nominal, que se acomoda a la demanda real \\(f(1+\\bar{\\imath})\\).",
+      "en": "\\(M_t\\): nominal money, which adjusts to real demand \\(f(1+\\bar{\\imath})\\)."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "¿Cuánto señoreaje? Impuestos óptimos y la regla de Friedman",
+   "p": [
+    "Phelps (1973) observó que, si todos los impuestos disponibles son distorsivos, conviene igualar el costo marginal por peso recaudado entre todos, y eso incluye algo de impuesto inflacionario. Walsh lo muestra en un modelo de equilibrio parcial: el gobierno minimiza el valor presente de distorsiones cuadráticas de los impuestos y del señoreaje sujeto a su restricción intertemporal, y la condición de primer orden, primera ecuación, iguala los costos marginales entre instrumentos y en el tiempo. Si los shocks a esos costos tienen raíz unitaria, impuestos y señoreaje siguen martingalas, como en el suavizamiento de impuestos de Barro (1979), y deberían moverse juntos y estar cointegrados.",
+    "La evidencia es mayormente negativa. Mankiw (1987) leyó la casi caminata aleatoria de las tasas nominales de Estados Unidos como consistente con esta idea, pero Poterba y Rotemberg (1990) hallan la relación positiva entre impuestos e inflación solo en Estados Unidos y Japón, negativa en Francia, Alemania y el Reino Unido, y Trehan y Walsh (1990) rechazan la cointegración para Estados Unidos: el señoreaje se parece más a la deuda que a la recaudación. Calvo y Leiderman (1992), con una demanda de dinero microfundada, no rechazan su modelo para la Argentina y Brasil, pero sí para Israel. Calvo y Guidotti (1993) muestran que, si el gobierno puede comprometer la inflación esperada, conviene que la no anticipada absorba los shocks inesperados, porque actúa como un impuesto de suma fija; es lo que hizo Estados Unidos en las guerras, cuando se endeudó y subió el señoreaje.",
+    "En equilibrio general, la conclusión de Phelps no se sostiene siempre. En un problema de Ramsey, Chari, Christiano y Kehoe (1996) muestran que si la utilidad es homotética en consumo y dinero y separable del ocio, el impuesto óptimo al dinero es cero, una aplicación de Atkinson y Stiglitz (1972); Mulligan y Sala-i-Martin (1997) dan la condición general y casos en que conviene gravar el dinero. En un modelo de efectivo por adelantado, la inflación es redundante si ya hay un impuesto al trabajo, y con bienes de efectivo y de crédito la tasa nominal es la cuña entre ambos, segunda ecuación: con preferencias homotéticas conviene que sea cero. Si el dinero es un insumo intermedio, Kimbrough y Faig, siguiendo a Diamond y Mirrlees (1971), sugieren no gravarlo; Correia y Teles (1996) prueban que la regla de Friedman es óptima en cualquier modelo de tiempo de compras homogéneo, porque el dinero es un bien primario que se produce gratis. Correia y Teles (1999) hallan que, aun cuando no se cumplen esas condiciones, la tasa nominal óptima queda cerca de cero; Walsh insiste en que las restricciones sobre las preferencias son fuertes."
+   ],
+   "eq": [
+    "E_t(t_{t+i} + f_{t+i}) = E_t(s_{t+i} + e_{t+i}) = \\lambda, \\quad i \\ge 0",
+    "\\frac{U_1(c_{1,t}, c_{2,t}, l_t)}{U_2(c_{1,t}, c_{2,t}, l_t)} = 1 + i_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(t\\): recaudación de impuestos distintos del señoreaje; \\(s\\): señoreaje.",
+      "en": "\\(t\\): revenue from taxes other than seigniorage; \\(s\\): seigniorage."
+     },
+     {
+      "es": "\\(f\\), \\(e\\): shocks aleatorios a los costos marginales de distorsión de cada fuente (las distorsiones son \\((t+f)^2/2\\) y \\((s+e)^2/2\\)); aquí \\(f\\) no es una función de producción.",
+      "en": "\\(f\\), \\(e\\): random shocks to the marginal distortion cost of each source (distortions are \\((t+f)^2/2\\) and \\((s+e)^2/2\\)); here \\(f\\) is not a production function."
+     },
+     {
+      "es": "\\(\\lambda\\): multiplicador de la restricción intertemporal, el costo marginal común; sube con las necesidades de recaudación. \\(E_t\\): expectativa con información de \\(t\\).",
+      "en": "\\(\\lambda\\): multiplier on the intertemporal constraint, the common marginal cost; it rises with revenue needs. \\(E_t\\): expectation given information at \\(t\\)."
+     }
+    ],
+    [
+     {
+      "es": "\\(c_1\\): bien de efectivo (requiere dinero); \\(c_2\\): bien de crédito; \\(l\\): ocio.",
+      "en": "\\(c_1\\): cash good (requires money); \\(c_2\\): credit good; \\(l\\): leisure."
+     },
+     {
+      "es": "\\(U_1\\), \\(U_2\\): utilidades marginales de cada bien; su cociente es la tasa marginal de sustitución, que con igual costo de producción debería ser 1.",
+      "en": "\\(U_1\\), \\(U_2\\): marginal utilities of each good; their ratio is the marginal rate of substitution, which with equal production costs should be 1."
+     },
+     {
+      "es": "\\(i_t\\): tasa nominal, la cuña que el efectivo introduce entre los dos bienes.",
+      "en": "\\(i_t\\): nominal rate, the wedge cash introduces between the two goods."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Impuestos no indexados: el costo que más pesa",
+   "p": [
+    "Casi ningún sistema tributario está indexado, y la interacción entre inflación e impuestos puede pesar más que el efecto recaudatorio. Si se grava el interés nominal, el rendimiento real después de impuestos baja con la inflación, primera ecuación. En el modelo con dinero en la utilidad del capítulo 2, con un impuesto sobre el ingreso nominal que incluye las ganancias de capital nominales, el capital de estado estacionario baja con la inflación, segunda ecuación, porque la inflación sube la tasa efectiva sobre el capital; y la tasa nominal sube más que proporcionalmente con la inflación. Feldstein (1998) estimó que bajar la inflación de 2 % a cero eleva el bienestar neto entre 0,63 % y 1,01 % del PIB por año, según una pérdida de eficiencia de 40 centavos a 1,50 dólares por dólar recaudado y una elasticidad del ahorro de 0,4; los canales clave son la depreciación y el subsidio a la vivienda por la deducción de intereses hipotecarios nominales.",
+    "La síntesis de Walsh: la restricción presupuestaria une la política monetaria y la fiscal. En regímenes ricardianos, un cambio del dinero exige ajustar impuestos, gasto o deuda; con dominancia fiscal, cambios fiscales exigen inflación; en regímenes no ricardianos, la deuda mueve los precios aunque la política monetaria sea exógena. Ignorar el presupuesto, como hace gran parte de la economía monetaria, es válido con impuestos de suma fija o con deuda plenamente respaldada por impuestos.",
+    "Lectura propia. Para un lector argentino el capítulo es casi un manual: la cifra de King y Plosser, señoreaje de más de 6 % del PNB, la curva de Laffer, la dinámica de Cagan y la remonetización después de estabilizar son hechos conocidos. La contribución es separar lo que es contabilidad (el presupuesto consolidado y la aritmética de Sargent y Wallace) de lo que es teoría discutida (la teoría fiscal del nivel de precios, cuya evidencia para Estados Unidos favorece un fisco ricardiano, lo que no dice nada sobre economías con dominancia fiscal). También muestra que la regla de Friedman sobrevive en el plano normativo con supuestos fuertes, mientras que en el positivo el impuesto inflacionario se explica mejor por necesidades fiscales que por optimización."
+   ],
+   "eq": [
+    "r^a = (1 - \\tau) i - \\pi = (1 - \\tau) r - \\tau \\pi",
+    "f_k(k^{ss}) = \\left(\\frac{1}{1 - \\tau}\\right)\\left\\{\\frac{1}{\\beta} - \\left[\\frac{1 + (1 - \\tau)\\pi}{1 + \\pi}\\right](1 - \\delta)\\right\\}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(r^a\\): rendimiento real después de impuestos; \\(\\tau\\): alícuota sobre el ingreso nominal.",
+      "en": "\\(r^a\\): after-tax real return; \\(\\tau\\): tax rate on nominal income."
+     },
+     {
+      "es": "\\(i = r + \\pi\\): rendimiento nominal; \\(r\\): rendimiento real antes de impuestos; \\(\\pi\\): inflación.",
+      "en": "\\(i = r + \\pi\\): nominal return; \\(r\\): pre-tax real return; \\(\\pi\\): inflation."
+     }
+    ],
+    [
+     {
+      "es": "\\(f_k(k^{ss})\\): producto marginal del capital de estado estacionario.",
+      "en": "\\(f_k(k^{ss})\\): steady-state marginal product of capital."
+     },
+     {
+      "es": "\\(\\beta\\): factor de descuento; \\(\\delta\\): tasa de depreciación (aquí sí es depreciación); \\(\\tau\\), \\(\\pi\\), como arriba.",
+      "en": "\\(\\beta\\): discount factor; \\(\\delta\\): depreciation rate (here it is depreciation); \\(\\tau\\), \\(\\pi\\) as above."
+     },
+     {
+      "es": "Como \\([1 + (1-\\tau)\\pi]/(1+\\pi)\\) baja con la inflación, el lado derecho sube y \\(k^{ss}\\) cae.",
+      "en": "Since \\([1 + (1-\\tau)\\pi]/(1+\\pi)\\) falls with inflation, the right side rises and \\(k^{ss}\\) falls."
+     }
+    ]
+   ]
+  }
+ ],
+ "claves": [
+  "La restricción presupuestaria consolidada une las políticas monetaria y fiscal: gasto e intereses se pagan con impuestos, deuda o emisión de base.",
+  "Solo la inflación no anticipada licúa la deuda; la anticipada ya está en la tasa nominal. El señoreaje, medido como ahorro de intereses, tiene como alícuota la tasa nominal.",
+  "Con dominancia fiscal rige la aritmética monetarista desagradable: menos señoreaje hoy implica más mañana si el fisco no ajusta.",
+  "Si una parte de la deuda no está respaldada por impuestos, la deuda también determina el nivel de precios, y una compra de bonos sube los precios menos que en proporción al dinero.",
+  "El señoreaje tiene una curva de Laffer: un mismo déficit puede financiarse con inflación baja o alta, y en el modelo de Cagan el equilibrio bajo es estable si las expectativas se ajustan despacio.",
+  "La teoría fiscal del nivel de precios trata el balance intertemporal como condición de equilibrio; la evidencia para Estados Unidos (Bohn, Canzoneri, Cumby y Diba) sugiere un fisco ricardiano, aunque los regímenes son difíciles de distinguir.",
+  "Phelps sugirió cobrar algo de impuesto inflacionario, pero con preferencias homotéticas o dinero como insumo intermedio la regla de Friedman sigue siendo óptima; los impuestos no indexados agregan costos grandes a la inflación."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Qué tipo de inflación reduce la carga real de la deuda del gobierno que paga interés?",
+    "en": "What kind of inflation reduces the real burden of interest-bearing government debt?"
+   },
+   "op": {
+    "es": [
+     "Cualquier inflación, anticipada o no",
+     "Solo la inflación anticipada",
+     "Solo la inflación no anticipada, porque la anticipada ya está incorporada en la tasa nominal",
+     "Ninguna: la deuda está indexada por definición"
+    ],
+    "en": [
+     "Any inflation, anticipated or not",
+     "Only anticipated inflation",
+     "Only unanticipated inflation, because anticipated inflation is already built into the nominal rate",
+     "None: debt is indexed by definition"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "En la restricción real, el término que licúa la deuda es proporcional a \\(\\pi_t - \\pi^e_t\\). La base monetaria, en cambio, pierde valor con cualquier inflación porque no paga interés. Donde: \\(\\pi_t\\) es la inflación efectiva y \\(\\pi^e_t\\), la esperada.",
+    "en": "In the real budget constraint, the term that erodes the debt is proportional to \\(\\pi_t - \\pi^e_t\\). The monetary base, by contrast, loses value with any inflation because it pays no interest. Where: \\(\\pi_t\\) is actual inflation and \\(\\pi^e_t\\), expected inflation."
+   },
+   "id": "mon-teoria-14-q1"
+  },
+  {
+   "q": {
+    "es": "Si se mide el señoreaje como ahorro de intereses por emitir base en vez de deuda, ¿cuál es la alícuota relevante?",
+    "en": "If seigniorage is measured as the interest saved by issuing base rather than debt, what is the relevant tax rate?"
+   },
+   "op": {
+    "es": [
+     "La tasa de interés nominal",
+     "La tasa de inflación",
+     "La tasa real",
+     "El crecimiento del producto"
+    ],
+    "en": [
+     "The nominal interest rate",
+     "The inflation rate",
+     "The real rate",
+     "Output growth"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "\\(\\bar{s} = [i/(1+\\pi)]\\,h\\): aun con inflación cero el gobierno recauda la tasa real sobre la base; con la regla de Friedman, tasa nominal cero, no recauda nada. Donde: \\(\\bar{s}\\) es el señoreaje como ahorro de intereses; \\(i\\), la tasa nominal; \\(\\pi\\), la inflación; \\(h\\), la base monetaria real.",
+    "en": "\\(\\bar{s} = [i/(1+\\pi)]\\,h\\): even with zero inflation the government collects the real rate on the base; with the Friedman rule, a zero nominal rate, it collects nothing. Where: \\(\\bar{s}\\) is seigniorage as interest saved; \\(i\\), the nominal rate; \\(\\pi\\), inflation; \\(h\\), the real monetary base."
+   },
+   "id": "mon-teoria-14-q2"
+  },
+  {
+   "q": {
+    "es": "¿Qué afirma la «aritmética monetarista desagradable» de Sargent y Wallace?",
+    "en": "What does Sargent and Wallace's 'unpleasant monetarist arithmetic' state?"
+   },
+   "op": {
+    "es": [
+     "Que la inflación siempre baja el déficit",
+     "Que la política monetaria no afecta los precios",
+     "Que con dominancia monetaria el fisco no puede endeudarse",
+     "Que con dominancia fiscal, bajar hoy el señoreaje obliga a más señoreaje e inflación en el futuro"
+    ],
+    "en": [
+     "That inflation always lowers the deficit",
+     "That monetary policy does not affect prices",
+     "That under monetary dominance the treasury cannot borrow",
+     "That under fiscal dominance, lowering seigniorage today forces more seigniorage and inflation in the future"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Dados los pasivos reales y el superávit fiscal, el valor presente del señoreaje está fijo: si baja hoy, la deuda crece y debe subir después.",
+    "en": "Given real liabilities and the fiscal surplus, the present value of seigniorage is fixed: if it falls today, debt grows and it must rise later."
+   },
+   "id": "mon-teoria-14-q3"
+  },
+  {
+   "q": {
+    "es": "En el modelo con deuda respaldada en una fracción \\(\\psi\\) por impuestos, ¿qué efecto tiene una compra de bonos en el mercado abierto si \\(0 < \\psi < 1\\)?",
+    "en": "In the model with debt backed by taxes in a fraction \\(\\psi\\), what is the effect of an open market purchase of bonds if \\(0 < \\psi < 1\\)?"
+   },
+   "op": {
+    "es": [
+     "Ninguno sobre los precios",
+     "Sube el nivel de precios, pero menos que en proporción al aumento del dinero",
+     "Sube los precios exactamente en proporción al dinero",
+     "Baja el nivel de precios"
+    ],
+    "en": [
+     "No effect on prices",
+     "It raises the price level, but less than in proportion to the increase in money",
+     "It raises prices exactly in proportion to money",
+     "It lowers the price level"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Con \\(P^{ss}\\) proporcional a \\(M + (1-\\psi)B\\), cambiar bonos por dinero sube los precios, pero los impuestos futuros del público caen menos que sus bonos y la suba no es proporcional al dinero. Donde: \\(\\psi\\) es la fracción de la deuda respaldada por impuestos; \\(P^{ss}\\), el nivel de precios de estado estacionario; \\(M\\), el dinero nominal; \\(B\\), la deuda nominal que paga interés.",
+    "en": "With \\(P^{ss}\\) proportional to \\(M + (1-\\psi)B\\), swapping bonds for money raises prices, but the public's future taxes fall by less than its bonds, so the rise is not proportional to money. Where: \\(\\psi\\) is the fraction of debt backed by taxes; \\(P^{ss}\\), the steady-state price level; \\(M\\), nominal money; \\(B\\), nominal interest-bearing debt."
+   },
+   "id": "mon-teoria-14-q4"
+  },
+  {
+   "q": {
+    "es": "En el modelo de Cagan, ¿por qué un mismo déficit puede financiarse con dos tasas de inflación?",
+    "en": "In Cagan's model, why can the same deficit be financed at two inflation rates?"
+   },
+   "op": {
+    "es": [
+     "Porque hay dos bancos centrales",
+     "Porque las expectativas son racionales",
+     "Porque más inflación sube la alícuota pero achica la base, y el señoreaje primero sube y después baja",
+     "Porque el producto real crece"
+    ],
+    "en": [
+     "Because there are two central banks",
+     "Because expectations are rational",
+     "Because higher inflation raises the tax rate but shrinks the base, so seigniorage first rises and then falls",
+     "Because real output grows"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Con \\(\\Delta^f = \\theta e^{-\\alpha(\\theta-\\mu)}\\), la recaudación es máxima en \\(\\theta = 1/\\alpha\\); cualquier déficit menor se alcanza con una inflación baja o una alta. Con expectativas adaptativas, la baja es estable si \\(\\alpha\\eta < 1\\). Donde: \\(\\Delta^f\\) es el déficit financiado con emisión; \\(\\theta\\), el crecimiento del dinero; \\(\\mu\\), el crecimiento del ingreso real; \\(\\alpha\\), la semielasticidad de la demanda de dinero a la inflación esperada; \\(\\eta\\), la velocidad de ajuste de las expectativas.",
+    "en": "With \\(\\Delta^f = \\theta e^{-\\alpha(\\theta-\\mu)}\\), revenue peaks at \\(\\theta = 1/\\alpha\\); any smaller deficit can be reached with low or high inflation. With adaptive expectations, the low one is stable if \\(\\alpha\\eta < 1\\). Where: \\(\\Delta^f\\) is the deficit financed by money creation; \\(\\theta\\), money growth; \\(\\mu\\), real income growth; \\(\\alpha\\), the semi-elasticity of money demand to expected inflation; \\(\\eta\\), the speed of adjustment of expectations."
+   },
+   "id": "mon-teoria-14-q5"
+  },
+  {
+   "q": {
+    "es": "¿Cuál es el supuesto distintivo de la teoría fiscal del nivel de precios?",
+    "en": "What is the distinctive assumption of the fiscal theory of the price level?"
+   },
+   "op": {
+    "es": [
+     "Que la restricción intertemporal del gobierno es una condición de equilibrio que se cumple solo al nivel de precios de equilibrio, no para cualquier nivel",
+     "Que el banco central fija la cantidad de dinero",
+     "Que no existe deuda pública",
+     "Que los impuestos son de suma fija y siempre ajustan"
+    ],
+    "en": [
+     "That the government's intertemporal budget constraint is an equilibrium condition holding only at the equilibrium price level, not for any level",
+     "That the central bank sets the quantity of money",
+     "That there is no public debt",
+     "That taxes are lump-sum and always adjust"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Bajo políticas no ricardianas, dados los pasivos nominales y los superávits, el nivel de precios ajusta para que \\(D_t/P_t\\) iguale el valor presente de los superávits; con una tasa fijada, el nivel de precios queda determinado. Donde: \\(D_t\\) son los pasivos nominales heredados del gobierno y \\(P_t\\), el nivel de precios.",
+    "en": "Under non-Ricardian policies, given nominal liabilities and surpluses, the price level adjusts so that \\(D_t/P_t\\) equals the present value of surpluses; with a pegged rate, the price level is determined. Where: \\(D_t\\) are the government's inherited nominal liabilities and \\(P_t\\), the price level."
+   },
+   "id": "mon-teoria-14-q6"
+  },
+  {
+   "q": {
+    "es": "¿Qué encontró Bohn (1999) sobre la política fiscal de Estados Unidos?",
+    "en": "What did Bohn (1999) find about US fiscal policy?"
+   },
+   "op": {
+    "es": [
+     "Que el superávit no responde a la deuda",
+     "Que la deuda creció sin límite",
+     "Que el señoreaje financió la mayor parte del déficit",
+     "Que el superávit primario responde positivamente al cociente deuda-PIB, como en un régimen ricardiano"
+    ],
+    "en": [
+     "That the surplus does not respond to debt",
+     "That debt grew without bound",
+     "That seigniorage financed most of the deficit",
+     "That the primary surplus responds positively to the debt-to-GDP ratio, as in a Ricardian regime"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La respuesta alcanza para mantener el balance intertemporal: es evidencia de que el fisco actúa de manera ricardiana, aunque Cochrane advierte que los regímenes son difíciles de distinguir con datos de equilibrio.",
+    "en": "The response is enough to keep intertemporal balance: evidence that the treasury acts in a Ricardian way, though Cochrane warns regimes are hard to tell apart with equilibrium data."
+   },
+   "id": "mon-teoria-14-q7"
+  },
+  {
+   "q": {
+    "es": "Según Chari, Christiano y Kehoe (1996), ¿cuándo es óptima la regla de Friedman aunque no haya impuestos de suma fija?",
+    "en": "According to Chari, Christiano and Kehoe (1996), when is the Friedman rule optimal even without lump-sum taxes?"
+   },
+   "op": {
+    "es": [
+     "Siempre que la inflación sea baja",
+     "Cuando la utilidad es homotética en consumo y dinero y separable del ocio",
+     "Cuando el dinero y el consumo son sustitutos",
+     "Cuando la utilidad es separable en consumo y dinero"
+    ],
+    "en": [
+     "Whenever inflation is low",
+     "When utility is homothetic in consumption and money and separable from leisure",
+     "When money and consumption are substitutes",
+     "When utility is separable in consumption and money"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Es una aplicación de Atkinson y Stiglitz: con preferencias homotéticas conviene gravar igual los bienes, y como el dinero cuesta cero de producir, su impuesto, la tasa nominal, debe ser cero. Con utilidad separable o sustitutos, en cambio, conviene gravar el dinero.",
+    "en": "It applies Atkinson and Stiglitz: with homothetic preferences goods should be taxed equally, and since money costs nothing to produce, its tax, the nominal rate, should be zero. With separable utility or substitutes, by contrast, money should be taxed."
+   },
+   "id": "mon-teoria-14-q8"
+  }
+ ],
+ "palabras": 3047,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Por qué se dice que la inflación es un impuesto?",
+    "en": "Why is inflation said to be a tax?"
+   },
+   "a": {
+    "es": "Porque erosiona el valor real de la base monetaria, que no paga interés, y le permite al gobierno obtener recursos emitiendo; recauda y a la vez distorsiona la demanda de dinero y otras decisiones. Walsh (2010, cap. 4).",
+    "en": "Because it erodes the real value of the monetary base, which pays no interest, letting the government obtain resources by printing money; it raises revenue and distorts money demand and other choices. Walsh (2010, ch. 4)."
+   },
+   "id": "mon-teoria-14-t1"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto recaudó el señoreaje en Estados Unidos y en la Argentina según King y Plosser (1985)?",
+    "en": "How much did seigniorage raise in the US and Argentina according to King and Plosser (1985)?"
+   },
+   "a": {
+    "es": "Medido como cambio real en la base, 1,37 % del PNB en Estados Unidos en 1929-1952 y 0,3 % en 1952-1982; más de 6 % del PNB en la Argentina y más de 2 % en Italia. Citado por Walsh (2010, cap. 4).",
+    "en": "Measured as the real change in the base, 1.37% of GNP in the US in 1929-1952 and 0.3% in 1952-1982; more than 6% of GNP in Argentina and more than 2% in Italy. Cited in Walsh (2010, ch. 4)."
+   },
+   "id": "mon-teoria-14-t2"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué con dominancia fiscal un banco central no puede bajar la inflación de forma duradera?",
+    "en": "Why, under fiscal dominance, can a central bank not lower inflation durably?"
+   },
+   "a": {
+    "es": "Porque el valor presente del señoreaje está fijado por la deuda y los superávits fiscales: menos señoreaje hoy aumenta la deuda y exige más señoreaje e inflación mañana. Sargent y Wallace (1981), en Walsh (2010, cap. 4).",
+    "en": "Because the present value of seigniorage is pinned down by debt and fiscal surpluses: less seigniorage today raises debt and requires more seigniorage and inflation tomorrow. Sargent and Wallace (1981), in Walsh (2010, ch. 4)."
+   },
+   "id": "mon-teoria-14-t3"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Cuál es el déficit máximo que puede financiarse con emisión en el modelo de Cagan?",
+    "en": "What is the maximum deficit that can be financed by money creation in Cagan's model?"
+   },
+   "a": {
+    "es": "El que se obtiene con un crecimiento del dinero igual a la inversa de la semielasticidad de la demanda de dinero, \\(\\Delta^{*} = (1/\\alpha)\\exp(\\alpha\\mu - 1)\\); por encima de ese crecimiento, emitir más recauda menos. Walsh (2010, cap. 4). Donde: \\(\\Delta^{*}\\) es el déficit máximo financiable; \\(\\alpha\\), la semielasticidad de la demanda de dinero a la inflación esperada; \\(\\mu\\), el crecimiento del ingreso real.",
+    "en": "The one obtained with money growth equal to the inverse of the semi-elasticity of money demand, \\(\\Delta^{*} = (1/\\alpha)\\exp(\\alpha\\mu - 1)\\); above that growth rate, printing more raises less. Walsh (2010, ch. 4). Where: \\(\\Delta^{*}\\) is the maximum financeable deficit; \\(\\alpha\\), the semi-elasticity of money demand to expected inflation; \\(\\mu\\), real income growth."
+   },
+   "id": "mon-teoria-14-t4"
+  },
+  {
+   "tipo": "aplicacion",
+   "q": {
+    "es": "¿Por qué el dinero suele seguir creciendo rápido después de terminar una hiperinflación?",
+    "en": "Why does money often keep growing fast after a hyperinflation ends?"
+   },
+   "a": {
+    "es": "Porque al caer la inflación esperada baja el costo de tener dinero y sube la demanda real de saldos; esa remonetización puede confundirse con un abandono de la desinflación y complica la credibilidad. Walsh (2010, cap. 4).",
+    "en": "Because as expected inflation falls the cost of holding money drops and real demand for balances rises; that remonetization can be mistaken for abandoning disinflation and complicates credibility. Walsh (2010, ch. 4)."
+   },
+   "id": "mon-teoria-14-t5"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Cómo determina el presupuesto el nivel de precios según la teoría fiscal?",
+    "en": "How does the budget determine the price level according to the fiscal theory?"
+   },
+   "a": {
+    "es": "Con políticas no ricardianas, los pasivos nominales heredados divididos por el nivel de precios deben igualar el valor presente de los superávits; el nivel de precios ajusta, incluso con la tasa de interés fijada. Sims, Woodford y Cochrane, en Walsh (2010, cap. 4).",
+    "en": "With non-Ricardian policies, inherited nominal liabilities divided by the price level must equal the present value of surpluses; the price level adjusts, even with a pegged interest rate. Sims, Woodford and Cochrane, in Walsh (2010, ch. 4)."
+   },
+   "id": "mon-teoria-14-t6"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Por qué una regresión simple de crecimiento del dinero sobre déficits no basta para estudiar la dominancia fiscal?",
+    "en": "Why is a simple regression of money growth on deficits not enough to study fiscal dominance?"
+   },
+   "a": {
+    "es": "Porque el balance intertemporal implica cointegración entre gasto, recaudación (con señoreaje) y deuda, y el modelo adecuado es uno de corrección de errores; aun así, Bohn (2007) muestra que esas pruebas no pueden rechazar el balance. Walsh (2010, cap. 4).",
+    "en": "Because intertemporal balance implies cointegration among spending, receipts (including seigniorage) and debt, so the right model is an error-correction one; even so, Bohn (2007) shows such tests cannot reject balance. Walsh (2010, ch. 4)."
+   },
+   "id": "mon-teoria-14-t7"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto vale bajar la inflación de 2 % a cero con un sistema tributario no indexado?",
+    "en": "How much is it worth to lower inflation from 2% to zero with a non-indexed tax system?"
+   },
+   "a": {
+    "es": "Feldstein (1998) estimó una ganancia neta de bienestar de 0,63 % a 1,01 % del PIB por año, sobre todo por la tributación del capital y el subsidio a la vivienda vía intereses hipotecarios nominales. Citado por Walsh (2010, cap. 4).",
+    "en": "Feldstein (1998) estimated a net welfare gain of 0.63% to 1.01% of GDP per year, mainly through capital taxation and the housing subsidy via nominal mortgage interest. Cited in Walsh (2010, ch. 4)."
+   },
+   "id": "mon-teoria-14-t8"
+  }
+ ]
+}

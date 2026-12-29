@@ -1,0 +1,606 @@
+{
+ "id": "mon-teoria-13",
+ "cat": "mon-teoria",
+ "orden": 2,
+ "minutos": 15,
+ "titulo": "Dinero y transacciones: tiempo de compras, cash in advance y modelos de búsqueda",
+ "bajada": "El capítulo 3 de Monetary Theory and Policy de Walsh: cómo se le da valor al dinero por su papel en las transacciones, por qué la tasa nominal actúa como un impuesto al consumo, qué cambia respecto del dinero en la utilidad cuando la inflación grava el consumo y empuja al ocio, y qué agregan los modelos de búsqueda sobre por qué se acepta un papel sin valor intrínseco.",
+ "fuentes": [
+  1271
+ ],
+ "cita": "Carl E. Walsh, Monetary Theory and Policy, 3.ª ed. (MIT Press, Cambridge, 2010), cap. 3: «Money and Transactions»",
+ "intro": "Poner el dinero en la utilidad, como en el capítulo anterior, funciona pero esconde para qué sirve el dinero. Este capítulo de Walsh toma el camino de las transacciones: el dinero vale porque permite comprar. Hay tres maneras de modelarlo. Se puede suponer que comprar insume tiempo o bienes y que el dinero los ahorra; se puede exigir que ciertas compras se paguen con efectivo tenido de antemano; o se puede partir de un mundo de encuentros al azar donde el trueque es difícil y preguntar cuándo la gente acepta un papel. Las tres llevan a resultados parecidos sobre el costo de oportunidad del dinero y la regla de Friedman, pero difieren en cuánto importa un shock monetario y en cuánto cuesta la inflación, y eso es lo que el brief recorre.",
+ "secciones": [
+  {
+   "t": "Los bienes no compran bienes",
+   "p": [
+    "El capítulo 2 le dio valor al dinero metiéndolo en la utilidad. Pero el dinero suele valorarse por su uso, no por sí mismo: sirve para hacer transacciones que dan acceso a los bienes que sí dan utilidad. Walsh lo resume con la fórmula de Clower (1967): los bienes compran dinero y el dinero compra bienes, pero los bienes no compran bienes. Un medio de cambio que facilita las transacciones da utilidad de manera indirecta, porque permite transacciones que de otro modo no ocurrirían o porque abarata su costo, y entonces la demanda de dinero depende de la tecnología de transacciones de la economía.",
+    "Los primeros modelos formales de este tipo fueron los de Baumol (1952) y Tobin (1956), y Niehans (1978) armó una teoría del dinero centrada en los costos de transacción; todos eran de equilibrio parcial. El capítulo busca lo mismo en equilibrio general y recorre tres familias. En la primera, las compras requieren servicios de transacción que se producen con dinero y con tiempo o bienes. En la segunda, la restricción de efectivo por adelantado (cash in advance, CIA), las compras de ciertos bienes directamente no pueden hacerse sin dinero. En la tercera, los modelos de búsqueda, se intenta explicar desde el proceso de intercambio por qué algo funciona como dinero."
+   ],
+   "eq": [],
+   "donde": []
+  },
+  {
+   "t": "Tiempo de compras: el dinero ahorra tiempo",
+   "p": [
+    "En el modelo de tiempo de compras, consumir requiere servicios de transacción que se producen con saldos reales y con horas dedicadas a comprar, primera ecuación. Más dinero reduce el tiempo de compras y deja más ocio. Como el hogar valora consumo y ocio, y el ocio es lo que queda después de trabajar y de comprar, se puede definir una función de utilidad que depende del consumo, el trabajo y el dinero, segunda ecuación: el modelo justifica el dinero en la utilidad y, además, ayuda a saber qué signo tienen sus derivadas.",
+    "La derivada cruzada entre consumo y dinero, tercera ecuación, que en el capítulo 2 se suponía positiva, depende ahora de cómo el ocio afecta la utilidad marginal del consumo y de cómo el consumo afecta la productividad del dinero para ahorrar tiempo. Wang y Yip (1992) llaman versión de servicios de transacción al caso en que es positiva: más inflación esperada baja los saldos reales y la utilidad marginal del consumo, y caen consumo, trabajo y producto. Si consumo y ocio son sustitutos fuertes, la derivada puede ser negativa (versión de sustitución de activos) y una inyección monetaria que sube la inflación esperada aumenta consumo, empleo y producto.",
+    "En el problema dinámico, la utilidad marginal del consumo es la utilidad marginal de la riqueza más el valor del tiempo de compras que exige consumir una unidad más, medido al salario. Y el dinero se tiene hasta que el valor del tiempo ahorrado, el salario por la productividad marginal del dinero, iguala el costo de oportunidad de tenerlo, cuarta ecuación. Como producir dinero no cuesta nada a la sociedad, lo óptimo es llevar a cero su producto marginal privado, y eso ocurre si y solo si la tasa nominal es cero: reaparece la regla de Friedman. Walsh advierte que es otro atajo: la función de producción de transacciones se postula, y no explica por qué ciertos papeles verdes facilitan transacciones y otros amarillos no."
+   ],
+   "eq": [
+    "\\psi = \\psi(m, n^s) = c, \\qquad n^s = g(c, m), \\quad g_c > 0,\\ g_m \\le 0",
+    "u(c, m, n) \\equiv v[c,\\ 1 - n - g(c, m)]",
+    "u_{cm} = (v_{ll}\\, g_c - v_{cl})\\, g_m - v_l\\, g_{cm}",
+    "-w_t\\, g_m = \\frac{i_t}{1 + i_t}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\psi\\): servicios de transacción; hacen falta \\(\\psi = c\\) para consumir \\(c\\).",
+      "en": "\\(\\psi\\): transaction services; \\(\\psi = c\\) are needed to consume \\(c\\)."
+     },
+     {
+      "es": "\\(m\\): saldos reales, \\(M/P\\); \\(n^s\\): tiempo dedicado a comprar, como fracción del tiempo total (normalizado a 1).",
+      "en": "\\(m\\): real balances, \\(M/P\\); \\(n^s\\): shopping time, as a fraction of total time (normalized to 1)."
+     },
+     {
+      "es": "\\(g(c, m)\\): tiempo de compras necesario para consumir \\(c\\) teniendo \\(m\\); \\(g_c\\), \\(g_m\\): sus derivadas (más consumo exige más tiempo; más dinero, menos).",
+      "en": "\\(g(c, m)\\): shopping time needed to consume \\(c\\) holding \\(m\\); \\(g_c\\), \\(g_m\\): its derivatives (more consumption takes more time; more money, less)."
+     }
+    ],
+    [
+     {
+      "es": "\\(v(c, l)\\): utilidad del hogar en función del consumo y del ocio \\(l\\).",
+      "en": "\\(v(c, l)\\): household utility as a function of consumption and leisure \\(l\\)."
+     },
+     {
+      "es": "\\(n\\): tiempo de trabajo en el mercado; el ocio es \\(l = 1 - n - n^s\\).",
+      "en": "\\(n\\): market work time; leisure is \\(l = 1 - n - n^s\\)."
+     },
+     {
+      "es": "\\(u(c, m, n)\\): utilidad expresada en consumo, dinero y trabajo; la notación \\(\\equiv\\) indica que se define así.",
+      "en": "\\(u(c, m, n)\\): utility expressed in terms of consumption, money and work; \\(\\equiv\\) means it is defined this way."
+     }
+    ],
+    [
+     {
+      "es": "\\(u_{cm}\\): efecto de más dinero sobre la utilidad marginal del consumo.",
+      "en": "\\(u_{cm}\\): effect of more money on the marginal utility of consumption."
+     },
+     {
+      "es": "\\(v_l\\): utilidad marginal del ocio; \\(v_{ll}\\): su derivada respecto del ocio (negativa con utilidad marginal decreciente); \\(v_{cl}\\): efecto del ocio sobre la utilidad marginal del consumo.",
+      "en": "\\(v_l\\): marginal utility of leisure; \\(v_{ll}\\): its derivative with respect to leisure (negative with diminishing marginal utility); \\(v_{cl}\\): effect of leisure on the marginal utility of consumption."
+     },
+     {
+      "es": "\\(g_{cm}\\): efecto del consumo sobre la productividad del dinero para ahorrar tiempo de compras.",
+      "en": "\\(g_{cm}\\): effect of consumption on the productivity of money in saving shopping time."
+     }
+    ],
+    [
+     {
+      "es": "\\(w_t\\): salario real, igual al producto marginal del trabajo \\(f_n\\); \\(-w_t g_m\\) es el valor, en bienes, del tiempo de compras que ahorra una unidad más de saldos reales.",
+      "en": "\\(w_t\\): real wage, equal to the marginal product of labor \\(f_n\\); \\(-w_t g_m\\) is the value, in goods, of the shopping time saved by one more unit of real balances."
+     },
+     {
+      "es": "\\(i_t\\): tasa de interés nominal; \\(i_t/(1+i_t)\\): costo de oportunidad de tener dinero.",
+      "en": "\\(i_t\\): nominal interest rate; \\(i_t/(1+i_t)\\): opportunity cost of holding money."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Costos en bienes y la equivalencia con el dinero en la utilidad",
+   "p": [
+    "Otra versión supone que transaccionar consume bienes, no tiempo (Brock, 1974): a la restricción presupuestaria se le suma un costo de transacción que crece con el volumen de compras y baja con los saldos reales. Feenstra (1986) mostró que muchas formulaciones llevan a una función de ese tipo con propiedades intuitivas: costo nulo si no se consume, costos que crecen a tasa creciente con el consumo y un dinero con productividad positiva pero decreciente para reducirlos. Si además el costo marginal tiende a infinito cuando el dinero tiende a cero, el dinero es esencial y siempre se tiene algo.",
+    "Feenstra probó también una equivalencia funcional: el problema con costos de transacción en bienes y el problema con dinero en la utilidad tienen la misma solución si se redefine el consumo como consumo más costos de transacción, como en la ecuación. Lo que se concluye en un marco vale en el otro. Walsh marca el límite: la equivalencia se consigue redefiniendo variables, así que el «consumo» que entra en la utilidad no es independiente del dinero, y hay que cuidar esa definición al llevar cualquiera de los dos modelos a las series macroeconómicas. Mulligan y Sala-i-Martin (1997) mostraron que, con impuestos distorsivos, la equivalencia puede depender de si los impuestos se pagan con dinero."
+   ],
+   "eq": [
+    "\\max U(c)\\ \\text{s.a.}\\ c + \\Upsilon(c, m) + b + m = y \\iff \\max V(x, m)\\ \\text{s.a.}\\ x + b + m = y, \\quad x = c + \\Upsilon(c, m)"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\Upsilon(c, m)\\): costo de transacción en bienes; crece con el consumo \\(c\\) y baja con los saldos reales \\(m\\).",
+      "en": "\\(\\Upsilon(c, m)\\): transaction cost in goods; it rises with consumption \\(c\\) and falls with real balances \\(m\\)."
+     },
+     {
+      "es": "\\(U(c)\\): utilidad del consumo; \\(V(x, m) = U[W(x, m)]\\): utilidad equivalente con dinero en la utilidad, donde \\(W\\) recupera el consumo neto a partir de \\(x\\) y \\(m\\).",
+      "en": "\\(U(c)\\): utility of consumption; \\(V(x, m) = U[W(x, m)]\\): the equivalent money-in-the-utility function, where \\(W\\) recovers net consumption from \\(x\\) and \\(m\\)."
+     },
+     {
+      "es": "\\(x\\): gasto total, consumo más costos de transacción; \\(b\\): bonos reales; \\(y\\): ingreso (modelo estático, sin capital).",
+      "en": "\\(x\\): total spending, consumption plus transaction costs; \\(b\\): real bonds; \\(y\\): income (static model, no capital)."
+     },
+     {
+      "es": "«s.a.»: sujeto a; \\(\\iff\\): los dos problemas tienen la misma solución.",
+      "en": "\\(\\text{s.a.}\\): subject to; \\(\\iff\\): both problems have the same solution."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Cash in advance: sin dinero no hay compra",
+   "p": [
+    "El enfoque más directo, propuesto por Clower (1967) y formalizado por Grandmont y Younes (1972) y Lucas (1980), exige que ciertas compras se paguen con dinero tenido de antemano. Equivale a un tiempo de compras nulo si los saldos alcanzan para el consumo e infinito si no. Importan qué compras quedan sujetas (consumo, inversión o solo algunos bienes), qué cuenta como efectivo y el orden de los mercados. En Lucas (1982) abre primero el mercado de activos y el hogar lleva al mercado de bienes justo el dinero que va a gastar; en Svensson (1985) abre primero el de bienes y solo se gasta el dinero traído del período anterior, como en la primera ecuación. Sin incertidumbre, la restricción se cumple con igualdad con cualquier orden mientras la tasa nominal sea positiva.",
+    "Las condiciones de primer orden dan tres resultados. Uno: el costo descontado de tener una unidad más de dinero es la tasa nominal sobre uno más la tasa, el mismo que en el modelo con dinero en la utilidad. Dos: el dinero se valúa como cualquier activo; su valor en utilidad es el valor presente de los servicios de liquidez que rinde en el futuro, medidos por el multiplicador de la restricción, segunda ecuación. Si la restricción no se cumpliera con igualdad, esos servicios valdrían cero y el dinero también. Tres: la tasa nominal es positiva si y solo si el dinero rinde servicios de liquidez, y la utilidad marginal del consumo supera a la de la riqueza en el factor uno más la tasa nominal, tercera ecuación. Aunque la tecnología transforma producto en consumo uno a uno, el «precio» del consumo es uno más la tasa nominal, porque hay que tener dinero para comprar: la tasa nominal actúa como un impuesto al consumo.",
+    "Un costo del atajo: con la restricción activa y las transferencias que reparten el dinero nuevo, el consumo es igual a los saldos reales y la velocidad de circulación del dinero es siempre 1. Para que varíe, como en los datos, hay que agregar incertidumbre (si los saldos se eligen antes de conocer los shocks, puede sobrar efectivo) o limitar la restricción a una parte de los bienes."
+   ],
+   "eq": [
+    "c_t \\le \\frac{m_{t-1}}{1 + \\pi_t} + \\tau_t",
+    "\\frac{\\lambda_t}{P_t} = \\sum_{i=1}^{\\infty} \\beta^i\\, \\frac{\\mu_{t+i}}{P_{t+i}}",
+    "i_t = \\frac{\\mu_{t+1}}{\\lambda_{t+1}}, \\qquad u_c = \\lambda (1 + i) \\ge \\lambda"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(c_t\\): consumo real en el período \\(t\\).",
+      "en": "\\(c_t\\): real consumption in period \\(t\\)."
+     },
+     {
+      "es": "\\(m_{t-1} = M_{t-1}/P_{t-1}\\): saldos reales elegidos en \\(t-1\\) y llevados a \\(t\\); al dividirlos por \\(1 + \\pi_t\\) se miden a los precios de \\(t\\).",
+      "en": "\\(m_{t-1} = M_{t-1}/P_{t-1}\\): real balances chosen in \\(t-1\\) and carried into \\(t\\); dividing by \\(1 + \\pi_t\\) measures them at period-\\(t\\) prices."
+     },
+     {
+      "es": "\\(\\pi_t = P_t/P_{t-1} - 1\\): tasa de inflación; \\(\\tau_t = T_t/P_t\\): transferencia real de suma fija del gobierno.",
+      "en": "\\(\\pi_t = P_t/P_{t-1} - 1\\): inflation rate; \\(\\tau_t = T_t/P_t\\): real lump-sum government transfer."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\lambda_t\\): multiplicador de la restricción presupuestaria, la utilidad marginal de la riqueza; \\(\\lambda_t/P_t\\) es el valor en utilidad de una unidad de dinero.",
+      "en": "\\(\\lambda_t\\): multiplier on the budget constraint, the marginal utility of wealth; \\(\\lambda_t/P_t\\) is the utility value of one unit of money."
+     },
+     {
+      "es": "\\(\\mu_t\\): multiplicador de la restricción de efectivo por adelantado, el valor de los servicios de liquidez del dinero.",
+      "en": "\\(\\mu_t\\): multiplier on the cash-in-advance constraint, the value of money's liquidity services."
+     },
+     {
+      "es": "\\(\\beta\\): factor de descuento, \\(0 < \\beta < 1\\); \\(P_t\\): nivel de precios.",
+      "en": "\\(\\beta\\): discount factor, \\(0 < \\beta < 1\\); \\(P_t\\): price level."
+     }
+    ],
+    [
+     {
+      "es": "\\(i_t\\): tasa de interés nominal entre \\(t\\) y \\(t+1\\).",
+      "en": "\\(i_t\\): nominal interest rate between \\(t\\) and \\(t+1\\)."
+     },
+     {
+      "es": "\\(u_c\\): utilidad marginal del consumo; \\(\\lambda\\) y \\(\\mu\\), como arriba.",
+      "en": "\\(u_c\\): marginal utility of consumption; \\(\\lambda\\) and \\(\\mu\\) as above."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Estado estacionario y costo de la inflación",
+   "p": [
+    "En el estado estacionario, la condición de Euler fija el rendimiento real en la inversa del descuento menos uno, y el capital resuelve la condición de la ecuación: depende solo del descuento, la depreciación y la función de producción, no de la inflación. Como en el modelo de Sidrauski, hay superneutralidad, y el consumo, el producto menos la reposición del capital, tampoco depende de la inflación. La inflación de estado estacionario es igual al crecimiento del dinero. El cociente entre el valor de la liquidez y la utilidad marginal del consumo es la tasa nominal sobre uno más la tasa, igual que en el modelo con dinero en la utilidad. Una diferencia: como el consumo es igual a los saldos reales, los saldos de estado estacionario tampoco dependen de la inflación.",
+    "En el modelo básico no hay una inflación óptima: la utilidad depende solo del consumo, que no cambia con la inflación, y el bienestar de estado estacionario es la utilidad de ese consumo dividida por uno menos el descuento; cualquier inflación da lo mismo. (Con dinero en la utilidad, en cambio, la inflación óptima estaba definida aun con superneutralidad, porque los saldos reales entran en la utilidad.) El resultado no es robusto. Si se agrega la elección entre trabajo y ocio, y el ocio se «compra» sin dinero, la inflación cambia la tasa marginal de sustitución entre consumo y ocio y hay una inflación óptima. Lucas y Stokey (1983; 1987) separan bienes de efectivo y bienes de crédito: la restricción abre una cuña entre sus utilidades marginales, como un impuesto igual a la tasa nominal sobre los bienes de efectivo, y la velocidad puede variar con la inflación esperada; el límite es que la clasificación de los bienes es exógena. Si la restricción alcanza también a la inversión, más inflación baja la relación capital-trabajo de estado estacionario (Stockman, 1981).",
+    "La conclusión normativa coincide con la del capítulo 2: la inflación grava los bienes o actividades que requieren efectivo y abre una cuña entre las tasas marginales de transformación y de sustitución. Como en el modelo no hay ninguna ineficiencia que justifique gravar esas actividades y el gobierno puede recaudar con impuestos de suma fija, lo óptimo es un impuesto inflacionario nulo, es decir, tasa nominal cero."
+   ],
+   "eq": [
+    "f_k(k^{ss}) = r^{ss} + \\delta = \\frac{1}{\\beta} - 1 + \\delta, \\qquad \\pi^{ss} = \\theta^{ss}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(f_k\\): producto marginal del capital; \\(k^{ss}\\): capital per cápita de estado estacionario (el superíndice \\(ss\\) marca el estado estacionario).",
+      "en": "\\(f_k\\): marginal product of capital; \\(k^{ss}\\): steady-state per capita capital (superscript \\(ss\\) marks the steady state)."
+     },
+     {
+      "es": "\\(r^{ss}\\): tasa de interés real de estado estacionario, \\(1/\\beta - 1\\); \\(\\delta\\): tasa de depreciación.",
+      "en": "\\(r^{ss}\\): steady-state real interest rate, \\(1/\\beta - 1\\); \\(\\delta\\): depreciation rate."
+     },
+     {
+      "es": "\\(\\pi^{ss}\\): inflación de estado estacionario; \\(\\theta^{ss}\\): tasa de crecimiento del dinero nominal (\\(T_t = \\theta M_{t-1}\\)).",
+      "en": "\\(\\pi^{ss}\\): steady-state inflation; \\(\\theta^{ss}\\): growth rate of nominal money (\\(T_t = \\theta M_{t-1}\\))."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Un modelo estocástico: la inflación como impuesto al trabajo",
+   "p": [
+    "Para medir los efectos de la inflación hace falta un modelo de equilibrio general que pueda simularse. El primero fue el de Cooley y Hansen (1989; 1991), sobre la base de Lucas y Stokey, con capital, elección entre trabajo y ocio, el consumo como bien de efectivo y la inversión y el ocio como bienes de crédito. La inflación grava el consumo, desplaza la demanda hacia el ocio y baja la oferta de trabajo, y con ella el producto, el consumo, la inversión y el capital. Con una inflación del 10 %, el costo en bienestar es 0,387 % del producto si la restricción de efectivo rige a intervalos trimestrales y 0,112 % si rige mensualmente; con una inflación anual de 400 % y restricción mensual, sube a 2,137 % del producto.",
+    "Walsh arma su propia versión para compararla con la del capítulo 2: misma utilidad, pero sin dinero en ella; abre primero el mercado de activos; productividad AR(1) y un crecimiento del dinero que puede responder a la productividad. Calibra con los valores del capítulo anterior (participación del capital 0,36, descuento 0,989, depreciación 0,019), utilidad logarítmica en el ocio, un parámetro del ocio de 1,34 para que el trabajo de estado estacionario sea 0,31 del tiempo, y aversión relativa del consumo igual a 2. Los cocientes de estado estacionario entre producto, consumo y capital son los mismos que con dinero en la utilidad y no dependen del crecimiento del dinero; lo que sí depende de él es el trabajo: más inflación lo baja, porque grava el consumo y empuja al ocio.",
+    "Linealizado, el modelo comparte con el del capítulo 2 la producción, la restricción de recursos, la condición trabajo-ocio, el producto marginal del capital y la de Euler. Las diferencias son las ecuaciones de esta sección: la tasa nominal aparece como impuesto al consumo, un peso de ingreso extra recién puede gastarse en consumo en el período siguiente y el consumo es igual a los saldos reales. Combinadas, dan la ecuación de Fisher. A diferencia del modelo con dinero en la utilidad, aun con utilidad logarítmica en el consumo la dinámica real depende del proceso del dinero, aunque solo a través del crecimiento esperado del dinero: una sorpresa que no cambia lo esperado solo mueve la inflación corriente. Si el dinero responde a la productividad con un coeficiente de \\(-0,15\\), 0 o 0,15, el desvío estándar del producto pasa de 1,57 a 1,50 y a 1,43: efectos chicos. Pero un shock al crecimiento del dinero con persistencia 0,75 sube la inflación esperada y la tasa nominal y baja el empleo 7 %, un efecto real mucho mayor que con dinero en la utilidad."
+   ],
+   "eq": [
+    "-\\Phi \\hat{c}_t = \\hat{\\lambda}_t + \\hat{\\imath}_t, \\qquad \\hat{\\lambda}_t = -\\Phi E_t \\hat{c}_{t+1} - E_t \\hat{\\pi}_{t+1}, \\qquad \\hat{c}_t = \\hat{m}_t",
+    "\\hat{m}_t = \\hat{m}_{t-1} - \\hat{\\pi}_t + u_t, \\qquad u_t = \\rho_u u_{t-1} + \\phi z_{t-1} + \\varphi_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "El sombrero \\(\\hat{x}\\) indica desvío porcentual respecto del estado estacionario; en las tasas \\(\\hat{\\imath}\\), \\(\\hat{\\pi}\\) y \\(\\hat{r}\\), desvío en puntos.",
+      "en": "A hat \\(\\hat{x}\\) denotes the percentage deviation from the steady state; for the rates \\(\\hat{\\imath}\\), \\(\\hat{\\pi}\\) and \\(\\hat{r}\\), the deviation in points."
+     },
+     {
+      "es": "\\(\\Phi\\): coeficiente de aversión relativa al riesgo del consumo (la utilidad del consumo es \\(c^{1-\\Phi}/(1-\\Phi)\\)); \\(-\\Phi \\hat{c}_t\\) es el desvío de la utilidad marginal del consumo.",
+      "en": "\\(\\Phi\\): coefficient of relative risk aversion of consumption (utility of consumption is \\(c^{1-\\Phi}/(1-\\Phi)\\)); \\(-\\Phi \\hat{c}_t\\) is the deviation of the marginal utility of consumption."
+     },
+     {
+      "es": "\\(\\lambda_t\\): utilidad marginal del ingreso; \\(i_t\\): tasa nominal; \\(E_t\\): expectativa con la información de \\(t\\).",
+      "en": "\\(\\lambda_t\\): marginal utility of income; \\(i_t\\): nominal rate; \\(E_t\\): expectation given information at \\(t\\)."
+     },
+     {
+      "es": "\\(c_t\\), \\(m_t\\): consumo y saldos reales.",
+      "en": "\\(c_t\\), \\(m_t\\): consumption and real balances."
+     }
+    ],
+    [
+     {
+      "es": "\\(u_t\\): desvío del crecimiento del dinero respecto de su promedio; \\(\\rho_u\\): su persistencia (0,75 en el ejercicio del texto).",
+      "en": "\\(u_t\\): deviation of money growth from its average; \\(\\rho_u\\): its persistence (0.75 in the text's exercise)."
+     },
+     {
+      "es": "\\(z_t\\): shock de productividad, AR(1); \\(\\phi\\): respuesta del crecimiento del dinero a la productividad.",
+      "en": "\\(z_t\\): productivity shock, AR(1); \\(\\phi\\): response of money growth to productivity."
+     },
+     {
+      "es": "\\(\\varphi_t\\): innovación de ruido blanco del crecimiento del dinero.",
+      "en": "\\(\\varphi_t\\): white-noise innovation to money growth."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Búsqueda: por qué se acepta un papel",
+   "p": [
+    "Ni el dinero en la utilidad ni la restricción de efectivo dicen qué papel exacto cumple el dinero. Los modelos de búsqueda parten del intercambio: los agentes se encuentran al azar y comercian si les conviene, y el trueque exige la doble coincidencia de deseos, que escasea cuando la producción está especializada. En el modelo de Kiyotaki y Wright (1989; 1993), el intercambio directo de bienes cuesta y existe un dinero fiduciario que se cambia sin costo. Con comercio anónimo no hay crédito: nadie acepta un pagaré de alguien a quien no podrá encontrar. Que un agente acepte dinero depende de la probabilidad que asigna a poder cambiarlo después por un bien, y hay tres equilibrios: uno sin valor para el dinero (si con él es menos probable comerciar que con un bien), uno en que todos lo aceptan y uno mixto. El valor del dinero es social: se acepta si se espera que otros lo acepten.",
+    "En Kiyotaki y Wright el dinero se cambia uno a uno por bienes; la literatura posterior endogeneizó ese precio con negociación (Trejos y Wright, 1995; Shi, 1997). Lagos y Wright (2005) dividen cada período en un día, con encuentros bilaterales y negociación, y una noche, con un mercado centralizado y competitivo. Como la utilidad es lineal en el trabajo nocturno, todos salen de la noche con el mismo dinero, lo que mantiene un agente representativo. De día, si el comprador no tiene dinero suficiente para la cantidad eficiente, entrega todo y la restricción de efectivo se activa; esto ocurre siempre que la inflación supera la de la regla de Friedman. En el estado estacionario se obtiene la ecuación: la tasa nominal grava el consumo, pero el impuesto depende ahora de la frecuencia de los encuentros con coincidencia simple, que hacen útil al dinero.",
+    "La diferencia con los modelos anteriores está en la eficiencia. Con tasa nominal cero, el equilibrio de Lagos y Wright sigue siendo ineficiente salvo que el comprador se quede con todo el excedente de la negociación (la condición de Hosios). Entonces apartarse de la regla de Friedman tiene efectos de primer orden sobre el bienestar, y al calibrar encontraron costos de la inflación mucho mayores que otros autores. Rocheteau y Wright (2005) compararon negociación, mercados competitivos y precios anunciados, y agregaron un margen extensivo (cuántos participan) además del intensivo. Shi (2005) explicó por qué conviven el dinero y bonos con interés: si solo el dinero compra bonos y hay barreras entre mercados, los bonos se venden con descuento y la tasa nominal es positiva."
+   ],
+   "eq": [
+    "\\frac{u'(q)}{z'(q)} = 1 + \\frac{i}{\\alpha \\sigma}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(q\\): cantidad del bien diurno intercambiada en un encuentro con coincidencia simple.",
+      "en": "\\(q\\): quantity of the day good traded in a single-coincidence meeting."
+     },
+     {
+      "es": "\\(u'(q)\\): utilidad marginal de consumir \\(q\\); \\(z'(q)\\): costo marginal, en términos del valor del dinero entregado, de comprarlo (\\(z(q)\\) es el pago real que surge de la negociación).",
+      "en": "\\(u'(q)\\): marginal utility of consuming \\(q\\); \\(z'(q)\\): marginal cost, in terms of the value of money handed over, of buying it (\\(z(q)\\) is the real payment from the bargain)."
+     },
+     {
+      "es": "\\(i\\): tasa nominal de estado estacionario, \\(\\beta^{-1}(1 + \\tau) - 1\\), con \\(\\tau\\) el crecimiento del dinero e inflación (lectura propia: aquí \\(\\tau\\) no es una transferencia).",
+      "en": "\\(i\\): steady-state nominal rate, \\(\\beta^{-1}(1 + \\tau) - 1\\), with \\(\\tau\\) money growth and inflation (own reading: here \\(\\tau\\) is not a transfer)."
+     },
+     {
+      "es": "\\(\\alpha\\): probabilidad de encontrar a otro agente; \\(\\sigma\\): probabilidad de que en el encuentro uno consuma lo que el otro produce y no al revés; \\(\\alpha\\sigma\\), probabilidad de ser comprador en un encuentro con coincidencia simple.",
+      "en": "\\(\\alpha\\): probability of meeting another agent; \\(\\sigma\\): probability that in the meeting one consumes what the other produces but not vice versa; \\(\\alpha\\sigma\\), the probability of being a buyer in a single-coincidence meeting."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Lo común a todos los enfoques",
+   "p": [
+    "Con precios flexibles, los cuatro enfoques (dinero en la utilidad, tiempo de compras, cash in advance y búsqueda) llegan a conclusiones parecidas. El valor del dinero, uno sobre el nivel de precios, se comporta como el precio de un activo; lo que cambia es cómo se mide su rendimiento: la utilidad marginal del dinero, el multiplicador de la restricción de efectivo, el tiempo ahorrado valuado al salario o la probabilidad de encontrar con quién comerciar. Y la inflación óptima es la que lleva la tasa nominal a cero, porque el costo social de producir dinero es nulo y el privado, la tasa nominal, debe igualarlo. Walsh aclara que dejó de lado dos cosas que trata el capítulo 4: el efecto de la inflación sobre la recaudación del gobierno y su interacción con impuestos no indexados.",
+    "Lectura propia. El capítulo deja claro que la elección del atajo no es inocua para la política: el mismo shock monetario tiene efectos reales chicos con dinero en la utilidad y grandes con efectivo por adelantado, y el costo de apartarse de la regla de Friedman es de segundo orden en los modelos clásicos y de primer orden con negociación bilateral. La velocidad igual a uno del modelo CIA básico y la clasificación exógena de bienes de efectivo y de crédito muestran que estos modelos sirven más para pensar el impuesto inflacionario que para ajustar datos; los de búsqueda dan microfundamentos, pero a costa de supuestos fuertes sobre el entorno de comercio."
+   ],
+   "eq": [],
+   "donde": []
+  }
+ ],
+ "claves": [
+  "El dinero vale por su uso en las transacciones: los bienes compran dinero y el dinero compra bienes, pero los bienes no compran bienes (Clower).",
+  "El modelo de tiempo de compras justifica el dinero en la utilidad y vincula el signo de sus derivadas con la tecnología de transacciones; el dinero se tiene hasta que el tiempo ahorrado, valuado al salario, iguala el costo de oportunidad.",
+  "Con costos de transacción en bienes hay una equivalencia funcional con el dinero en la utilidad, pero solo redefiniendo el consumo.",
+  "En el modelo de cash in advance el dinero se valúa como un activo, la tasa nominal es positiva solo si la restricción de efectivo se cumple con igualdad y actúa como un impuesto al consumo.",
+  "El modelo CIA básico es superneutral, tiene velocidad igual a uno y no tiene una inflación óptima; con ocio, bienes de crédito o inversión sujeta a efectivo, la inflación tiene costos reales.",
+  "En Cooley y Hansen la inflación grava el consumo y empuja al ocio: con 10 % de inflación el costo es 0,387 % del producto con restricción trimestral y 0,112 % con restricción mensual.",
+  "En los modelos de búsqueda el valor del dinero depende de la frecuencia de los encuentros útiles, y con negociación bilateral apartarse de la regla de Friedman tiene costos de primer orden."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "En el modelo de tiempo de compras, ¿hasta qué punto se tiene dinero?",
+    "en": "In the shopping-time model, up to what point is money held?"
+   },
+   "op": {
+    "es": [
+     "Hasta que el tiempo de compras sea cero",
+     "Hasta que el valor del tiempo de compras ahorrado, valuado al salario real, iguale la tasa nominal sobre uno más la tasa",
+     "Hasta que el salario real iguale la tasa de inflación",
+     "Hasta que el consumo iguale los saldos reales"
+    ],
+    "en": [
+     "Until shopping time is zero",
+     "Until the value of the shopping time saved, valued at the real wage, equals the nominal rate over one plus the rate",
+     "Until the real wage equals the inflation rate",
+     "Until consumption equals real balances"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "La condición es \\(-w_t g_m = i_t/(1+i_t)\\): el tiempo ahorrado por una unidad más de saldos, por el salario, iguala el costo de oportunidad del dinero. Solo con tasa nominal cero se lleva a cero la productividad marginal del dinero. Donde: \\(w_t\\) es el salario real; \\(g_m\\), la reducción del tiempo de compras por una unidad más de saldos reales (negativa); \\(i_t\\), la tasa nominal.",
+    "en": "The condition is \\(-w_t g_m = i_t/(1+i_t)\\): the time saved by one more unit of balances, times the wage, equals money's opportunity cost. Only a zero nominal rate drives the marginal productivity of money to zero. Where: \\(w_t\\) is the real wage; \\(g_m\\), the reduction in shopping time from one more unit of real balances (negative); \\(i_t\\), the nominal rate."
+   },
+   "id": "mon-teoria-13-q1"
+  },
+  {
+   "q": {
+    "es": "¿Qué limita la equivalencia funcional de Feenstra entre costos de transacción y dinero en la utilidad?",
+    "en": "What limits Feenstra's functional equivalence between transaction costs and money in the utility function?"
+   },
+   "op": {
+    "es": [
+     "Que solo vale con inflación cero",
+     "Que exige que el dinero no sea esencial",
+     "Que se obtiene redefiniendo el consumo como consumo más costos de transacción, que depende del dinero",
+     "Que solo vale en tiempo continuo"
+    ],
+    "en": [
+     "It only holds with zero inflation",
+     "It requires money not to be essential",
+     "It is obtained by redefining consumption as consumption plus transaction costs, which depends on money",
+     "It only holds in continuous time"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "La variable que entra en la utilidad es \\(x = c + \\Upsilon(c, m)\\), que no es independiente del dinero; al llevar el modelo a los datos hay que cuidar qué se mide como consumo. Donde: \\(x\\) es el gasto total; \\(c\\), el consumo; \\(\\Upsilon(c, m)\\), el costo de transacción en bienes, que depende del consumo y de los saldos reales \\(m\\).",
+    "en": "The variable that enters utility is \\(x = c + \\Upsilon(c, m)\\), which is not independent of money; when taking the model to data, what is measured as consumption matters. Where: \\(x\\) is total spending; \\(c\\), consumption; \\(\\Upsilon(c, m)\\), the transaction cost in goods, which depends on consumption and real balances \\(m\\)."
+   },
+   "id": "mon-teoria-13-q2"
+  },
+  {
+   "q": {
+    "es": "En el modelo de cash in advance, ¿por qué la tasa nominal actúa como un impuesto al consumo?",
+    "en": "In the cash-in-advance model, why does the nominal rate act as a tax on consumption?"
+   },
+   "op": {
+    "es": [
+     "Porque el gobierno cobra un impuesto proporcional a la tasa",
+     "Porque para consumir hay que tener dinero, que rinde menos que los bonos, y la utilidad marginal del consumo pasa a ser \\(\\lambda(1+i)\\)",
+     "Porque la inflación reduce el producto marginal del capital",
+     "Porque los bancos cobran comisiones por cada compra"
+    ],
+    "en": [
+     "Because the government levies a tax proportional to the rate",
+     "Because consuming requires holding money, which yields less than bonds, so the marginal utility of consumption becomes \\(\\lambda(1+i)\\)",
+     "Because inflation lowers the marginal product of capital",
+     "Because banks charge fees on each purchase"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Aunque la tecnología transforma producto en consumo uno a uno, el precio efectivo del consumo es \\(1 + i\\), porque exige tener dinero, cuyo costo de oportunidad es la tasa nominal. Donde: \\(\\lambda\\) es la utilidad marginal de la riqueza (multiplicador de la restricción presupuestaria) e \\(i\\), la tasa nominal.",
+    "en": "Although technology turns output into consumption one for one, the effective price of consumption is \\(1 + i\\), because it requires holding money, whose opportunity cost is the nominal rate. Where: \\(\\lambda\\) is the marginal utility of wealth (multiplier on the budget constraint) and \\(i\\), the nominal rate."
+   },
+   "id": "mon-teoria-13-q3"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el modelo CIA básico, con utilidad solo del consumo, no tiene una inflación óptima?",
+    "en": "Why does the basic CIA model, with utility only from consumption, have no optimal inflation rate?"
+   },
+   "op": {
+    "es": [
+     "Porque la tasa nominal es siempre cero",
+     "Porque el dinero entra en la utilidad",
+     "Porque la velocidad varía con la inflación",
+     "Porque hay superneutralidad y el consumo, único argumento de la utilidad, no depende de la inflación"
+    ],
+    "en": [
+     "Because the nominal rate is always zero",
+     "Because money enters the utility function",
+     "Because velocity varies with inflation",
+     "Because there is superneutrality and consumption, the only argument of utility, does not depend on inflation"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "El bienestar de estado estacionario es \\(u(c^{ss})/(1-\\beta)\\) y \\(c^{ss}\\) no cambia con la inflación; con ocio, bienes de crédito o inversión sujeta a efectivo el resultado desaparece. Donde: \\(u(\\cdot)\\) es la utilidad del período; \\(c^{ss}\\), el consumo de estado estacionario; \\(\\beta\\), el factor de descuento.",
+    "en": "Steady-state welfare is \\(u(c^{ss})/(1-\\beta)\\) and \\(c^{ss}\\) does not change with inflation; with leisure, credit goods or investment subject to cash the result disappears. Where: \\(u(\\cdot)\\) is per-period utility; \\(c^{ss}\\), steady-state consumption; \\(\\beta\\), the discount factor."
+   },
+   "id": "mon-teoria-13-q4"
+  },
+  {
+   "q": {
+    "es": "En el modelo de Cooley y Hansen, ¿por qué la inflación reduce el producto?",
+    "en": "In the Cooley-Hansen model, why does inflation reduce output?"
+   },
+   "op": {
+    "es": [
+     "Porque grava el consumo, que requiere efectivo, desplaza la demanda hacia el ocio y baja la oferta de trabajo",
+     "Porque destruye capital por los costos de menú",
+     "Porque baja la tasa nominal y desalienta el ahorro",
+     "Porque reduce el señoreaje del gobierno"
+    ],
+    "en": [
+     "Because it taxes consumption, which requires cash, shifts demand toward leisure and lowers labor supply",
+     "Because it destroys capital through menu costs",
+     "Because it lowers the nominal rate and discourages saving",
+     "Because it reduces government seigniorage"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El consumo es el bien de efectivo y el ocio y la inversión son bienes de crédito; con 10 % de inflación el costo es 0,387 % del producto con restricción trimestral y 0,112 % con restricción mensual.",
+    "en": "Consumption is the cash good and leisure and investment are credit goods; with 10% inflation the cost is 0.387% of output with a quarterly constraint and 0.112% with a monthly one."
+   },
+   "id": "mon-teoria-13-q5"
+  },
+  {
+   "q": {
+    "es": "En el modelo CIA linealizado de Walsh, ¿qué parte del proceso del dinero tiene efectos reales?",
+    "en": "In Walsh's linearized CIA model, which part of the money process has real effects?"
+   },
+   "op": {
+    "es": [
+     "Solo el nivel del dinero",
+     "Ninguna, porque los precios son flexibles",
+     "Solo los cambios en el crecimiento esperado del dinero; una sorpresa que no cambia lo esperado solo mueve la inflación",
+     "Solo las sorpresas monetarias no anticipadas"
+    ],
+    "en": [
+     "Only the level of money",
+     "None, because prices are flexible",
+     "Only changes in expected money growth; a surprise that leaves expectations unchanged only moves inflation",
+     "Only unanticipated monetary surprises"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "El crecimiento corriente del dinero y la inflación entran como \\(u_t - \\hat{\\pi}_t\\); lo que mueve el trabajo es la inflación esperada. Con persistencia 0,75 un shock baja el empleo 7 %, mucho más que con dinero en la utilidad. Donde: \\(u_t\\) es el desvío del crecimiento del dinero respecto de su promedio y \\(\\hat{\\pi}_t\\), el desvío de la inflación respecto del estado estacionario.",
+    "en": "Current money growth and inflation enter as \\(u_t - \\hat{\\pi}_t\\); what moves labor is expected inflation. With persistence 0.75 a shock lowers employment by 7%, far more than with money in the utility function. Where: \\(u_t\\) is the deviation of money growth from its average and \\(\\hat{\\pi}_t\\), the deviation of inflation from the steady state."
+   },
+   "id": "mon-teoria-13-q6"
+  },
+  {
+   "q": {
+    "es": "En el modelo de Kiyotaki y Wright, ¿cuándo el dinero no tiene valor en equilibrio?",
+    "en": "In the Kiyotaki-Wright model, when does money have no value in equilibrium?"
+   },
+   "op": {
+    "es": [
+     "Cuando con dinero es menos probable concretar un intercambio que con un bien, y nadie lo acepta",
+     "Cuando la tasa nominal es cero",
+     "Cuando hay doble coincidencia de deseos en todos los encuentros",
+     "Cuando el gobierno respalda el dinero con oro"
+    ],
+    "en": [
+     "When holding money makes a trade less likely than holding a good, so nobody accepts it",
+     "When the nominal rate is zero",
+     "When every meeting has a double coincidence of wants",
+     "When the government backs money with gold"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Hay tres equilibrios: uno sin valor para el dinero, uno en que todos lo aceptan y uno mixto. El valor del dinero depende de que se espere que otros lo acepten.",
+    "en": "There are three equilibria: one where money has no value, one where everyone accepts it and a mixed one. Money's value depends on expecting others to accept it."
+   },
+   "id": "mon-teoria-13-q7"
+  },
+  {
+   "q": {
+    "es": "Según Lagos y Wright (2005), ¿por qué apartarse de la regla de Friedman puede costar más que en los modelos clásicos?",
+    "en": "According to Lagos and Wright (2005), why can deviating from the Friedman rule cost more than in classic models?"
+   },
+   "op": {
+    "es": [
+     "Porque la inflación destruye el capital",
+     "Porque el dinero entra en la producción",
+     "Porque los precios son rígidos",
+     "Porque con negociación bilateral el equilibrio con tasa nominal cero no es plenamente eficiente salvo que el comprador se quede con todo el excedente, y los desvíos tienen efectos de primer orden"
+    ],
+    "en": [
+     "Because inflation destroys capital",
+     "Because money enters production",
+     "Because prices are sticky",
+     "Because with bilateral bargaining the zero-nominal-rate equilibrium is not fully efficient unless the buyer gets all the surplus, so deviations have first-order effects"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "En los modelos clásicos el equilibrio con \\(i = 0\\) es eficiente y desviarse cuesta poco (argumento de la envolvente); en Lagos y Wright, con \\(\\theta < 1\\), no, y calibrando hallan costos de la inflación mucho mayores. Donde: \\(i\\) es la tasa nominal y \\(\\theta\\), la parte del excedente de la negociación que se lleva el comprador (entre 0 y 1).",
+    "en": "In classic models the \\(i = 0\\) equilibrium is efficient and deviating costs little (envelope argument); in Lagos and Wright, with \\(\\theta < 1\\), it is not, and calibrating they find much larger costs of inflation. Where: \\(i\\) is the nominal rate and \\(\\theta\\), the buyer's share of the bargaining surplus (between 0 and 1)."
+   },
+   "id": "mon-teoria-13-q8"
+  }
+ ],
+ "palabras": 2741,
+ "tarjetas": [
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Por qué un medio de cambio tiene valor aunque no dé utilidad directa?",
+    "en": "Why does a medium of exchange have value even if it yields no direct utility?"
+   },
+   "a": {
+    "es": "Porque los bienes no compran bienes: el dinero permite transacciones que de otro modo no ocurrirían o abarata su costo, y así da utilidad de manera indirecta. Walsh (2010, cap. 3), siguiendo a Clower (1967).",
+    "en": "Because goods do not buy goods: money allows transactions that would not otherwise happen or makes them cheaper, so it yields utility indirectly. Walsh (2010, ch. 3), following Clower (1967)."
+   },
+   "id": "mon-teoria-13-t1"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Cómo justifica el modelo de tiempo de compras poner el dinero en la utilidad?",
+    "en": "How does the shopping-time model justify putting money in the utility function?"
+   },
+   "a": {
+    "es": "Más saldos reales reducen el tiempo necesario para comprar y dejan más ocio; reemplazando el ocio, la utilidad queda en función de consumo, trabajo y dinero, y sus derivadas dependen de la tecnología de transacciones. Walsh (2010, cap. 3).",
+    "en": "More real balances reduce the time needed to shop and leave more leisure; substituting leisure, utility becomes a function of consumption, work and money, and its derivatives depend on the transaction technology. Walsh (2010, ch. 3)."
+   },
+   "id": "mon-teoria-13-t2"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Por qué en un modelo de cash in advance la tasa nominal es positiva solo si la restricción de efectivo se cumple con igualdad?",
+    "en": "Why, in a cash-in-advance model, is the nominal rate positive only if the cash constraint binds?"
+   },
+   "a": {
+    "es": "Porque la tasa nominal es igual al valor de los servicios de liquidez del dinero relativo a la utilidad marginal de la riqueza; si la restricción no se cumpliera con igualdad, esos servicios y el dinero valdrían cero. Walsh (2010, cap. 3).",
+    "en": "Because the nominal rate equals the value of money's liquidity services relative to the marginal utility of wealth; if the constraint did not bind, those services and money would be worth zero. Walsh (2010, ch. 3)."
+   },
+   "id": "mon-teoria-13-t3"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Qué implica para la velocidad del dinero el modelo de cash in advance básico?",
+    "en": "What does the basic cash-in-advance model imply for the velocity of money?"
+   },
+   "a": {
+    "es": "Con tasa nominal positiva el consumo es igual a los saldos reales y la velocidad es siempre 1; para que varíe hay que agregar incertidumbre o limitar la restricción a algunos bienes. Walsh (2010, cap. 3).",
+    "en": "With a positive nominal rate consumption equals real balances and velocity is always 1; to make it vary one must add uncertainty or restrict the constraint to some goods. Walsh (2010, ch. 3)."
+   },
+   "id": "mon-teoria-13-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto cuesta en bienestar una inflación del 10 % en el modelo de Cooley y Hansen?",
+    "en": "What is the welfare cost of 10% inflation in the Cooley-Hansen model?"
+   },
+   "a": {
+    "es": "0,387 % del producto si la restricción de efectivo rige trimestralmente y 0,112 % si rige mensualmente; con 400 % anual y restricción mensual, 2,137 %. Cooley y Hansen (1989), citados por Walsh (2010, cap. 3).",
+    "en": "0.387% of output if the cash constraint applies quarterly and 0.112% if monthly; with 400% annual inflation and a monthly constraint, 2.137%. Cooley and Hansen (1989), cited in Walsh (2010, ch. 3)."
+   },
+   "id": "mon-teoria-13-t5"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué un shock monetario persistente tiene más efectos reales con cash in advance que con dinero en la utilidad?",
+    "en": "Why does a persistent monetary shock have larger real effects with cash in advance than with money in the utility function?"
+   },
+   "a": {
+    "es": "Porque eleva la inflación esperada y, con ella, el impuesto al consumo, lo que lleva a sustituir hacia el ocio: con persistencia 0,75 el empleo cae 7 % en el modelo calibrado. Walsh (2010, cap. 3).",
+    "en": "Because it raises expected inflation and thus the tax on consumption, which leads to substitution toward leisure: with persistence 0.75 employment falls 7% in the calibrated model. Walsh (2010, ch. 3)."
+   },
+   "id": "mon-teoria-13-t6"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿De qué depende el valor del dinero en un modelo de búsqueda?",
+    "en": "What does the value of money depend on in a search model?"
+   },
+   "a": {
+    "es": "De la frecuencia de los encuentros con coincidencia simple de deseos, en los que el dinero permite comprar, y de que se espere que otros lo acepten; si esos encuentros son raros, el dinero vale poco. Walsh (2010, cap. 3), sobre Kiyotaki y Wright y Lagos y Wright.",
+    "en": "On how frequent single-coincidence meetings are, in which money allows a purchase, and on expecting others to accept it; if such meetings are rare, money is worth little. Walsh (2010, ch. 3), on Kiyotaki-Wright and Lagos-Wright."
+   },
+   "id": "mon-teoria-13-t7"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Por qué la elección entre dinero en la utilidad y cash in advance no es inocua?",
+    "en": "Why is the choice between money in the utility function and cash in advance not innocuous?"
+   },
+   "a": {
+    "es": "Porque ambos llevan a la regla de Friedman pero difieren en cuánto afecta la inflación al trabajo y al producto, y los modelos de búsqueda dan costos de la inflación aún mayores. Lectura propia sobre Walsh (2010, cap. 3).",
+    "en": "Because both lead to the Friedman rule but differ in how much inflation affects labor and output, and search models give even larger costs of inflation. Own reading of Walsh (2010, ch. 3)."
+   },
+   "id": "mon-teoria-13-t8"
+  }
+ ]
+}
