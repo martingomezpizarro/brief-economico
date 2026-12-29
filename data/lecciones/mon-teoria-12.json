@@ -1,0 +1,697 @@
+{
+ "id": "mon-teoria-12",
+ "cat": "mon-teoria",
+ "orden": 2,
+ "minutos": 15,
+ "titulo": "El dinero en la función de utilidad: el modelo de Sidrauski, superneutralidad y costo de la inflación",
+ "bajada": "El capítulo 2 de Monetary Theory and Policy de Walsh: cómo se le da valor al dinero poniéndolo en la utilidad, qué dicen las condiciones de primer orden sobre la tasa nominal y la demanda de dinero, por qué el capital de estado estacionario no depende de la inflación, cuánto cuesta en bienestar una tasa nominal positiva, qué pasa al pagar interés sobre el dinero o al sumar el ocio, y cómo responde una versión linealizada y calibrada a los shocks monetarios.",
+ "fuentes": [
+  1271
+ ],
+ "cita": "Carl E. Walsh, Monetary Theory and Policy, 3.ª ed. (MIT Press, Cambridge, 2010), cap. 2: «Money-in-the-Utility Function»",
+ "intro": "El modelo neoclásico de crecimiento de Ramsey y Solow, base de los modelos de equilibrio general dinámico estocástico, no tiene dinero: hay intercambios pero ningún medio de cambio, ni un activo de rendimiento nominal cero dominado por otros. Para estudiar cuestiones monetarias hay que darle al dinero un papel que haga que los agentes quieran tenerlo, porque sin demanda positiva su valor en equilibrio sería cero. Walsh repasa tres caminos: poner el dinero en la utilidad (Sidrauski, 1967), imponer costos de transacción (capítulo 3) o tratarlo como un activo para trasladar recursos en el tiempo, como en los modelos de generaciones superpuestas. Todos son atajos; lo importante es distinguir qué conclusiones sobreviven a la forma del atajo, como la relación entre dinero e inflación, y cuáles no, como el efecto de la inflación sobre el capital de estado estacionario. Este capítulo desarrolla el primero.",
+ "secciones": [
+  {
+   "t": "El atajo: dinero que da utilidad",
+   "p": [
+    "La utilidad del hogar representativo depende del consumo y de los servicios del dinero. Lo que entra no puede ser la cantidad de pesos, sino su poder de compra: Walsh iguala esos servicios a los saldos reales per cápita. Supone utilidad creciente y estrictamente cóncava en ambos argumentos y que la utilidad marginal del dinero tiende a infinito cuando los saldos tienden a cero, lo que garantiza una demanda positiva. A veces se agrega que la utilidad marginal del dinero se vuelve negativa con saldos muy altos, algo útil para la existencia del estado estacionario pero no necesario: la forma logarítmica no lo cumple.",
+    "La utilidad total es la suma descontada de la primera ecuación. Walsh reconoce lo raro del supuesto: con el consumo fijo, tener más dinero aumenta la utilidad aunque nunca se gaste, cuando en realidad la demanda de dinero es instrumental. Es un atajo para generar demanda de dinero, y modelos donde el dinero ahorra tiempo de compras pueden representarse así. El hogar tiene dinero, bonos que pagan una tasa nominal y capital; recibe transferencias del gobierno y reparte sus recursos entre consumo, inversión, dinero y bonos. La segunda ecuación es la restricción per cápita, con la convención de que dan utilidad los saldos de fin de período, la que Carlstrom y Fuerst (2001) criticaron.",
+    "El problema se resuelve con una función de valor. Las condiciones de primer orden dicen que cada uso de los recursos iniciales debe rendir lo mismo en el margen. Para el dinero, el beneficio marginal tiene dos partes: la utilidad directa y el aumento de recursos del período siguiente, que vale la utilidad marginal del consumo de ese período, descontada y deflactada por la inflación y el crecimiento de la población."
+   ],
+   "eq": [
+    "W = \\sum_{t=0}^{\\infty} \\beta^t\\, u(c_t, m_t), \\qquad m_t = \\frac{M_t}{P_t N_t}",
+    "\\omega_t \\equiv f\\!\\left(\\frac{k_{t-1}}{1+n}\\right) + \\tau_t + \\left(\\frac{1-\\delta}{1+n}\\right)k_{t-1} + \\frac{(1+i_{t-1})\\,b_{t-1} + m_{t-1}}{(1+\\pi_t)(1+n)} = c_t + k_t + m_t + b_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(W\\): utilidad total del hogar representativo.",
+      "en": "\\(W\\): total utility of the representative household."
+     },
+     {
+      "es": "\\(\\beta\\): factor subjetivo de descuento, \\(0 < \\beta < 1\\).",
+      "en": "\\(\\beta\\): subjective discount factor, \\(0 < \\beta < 1\\)."
+     },
+     {
+      "es": "\\(u(c_t, m_t)\\): utilidad del período, creciente y estrictamente cóncava.",
+      "en": "\\(u(c_t, m_t)\\): period utility, increasing and strictly concave."
+     },
+     {
+      "es": "\\(c_t\\): consumo per cápita en \\(t\\).",
+      "en": "\\(c_t\\): per capita consumption at \\(t\\)."
+     },
+     {
+      "es": "\\(m_t\\): saldos monetarios reales per cápita: dinero nominal \\(M_t\\) dividido por el nivel de precios \\(P_t\\) y la población \\(N_t\\).",
+      "en": "\\(m_t\\): real per capita money balances: nominal money \\(M_t\\) divided by the price level \\(P_t\\) and population \\(N_t\\)."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\omega_t\\): recursos iniciales per cápita del hogar en \\(t\\) (la variable de estado); \\(\\equiv\\) indica definición.",
+      "en": "\\(\\omega_t\\): household's initial per capita resources at \\(t\\) (the state variable); \\(\\equiv\\) denotes a definition."
+     },
+     {
+      "es": "\\(f(\\cdot)\\): producción per cápita, función del capital per cápita del período anterior; \\(k_{t-1}\\), ese capital.",
+      "en": "\\(f(\\cdot)\\): per capita output, a function of last period's per capita capital; \\(k_{t-1}\\), that capital."
+     },
+     {
+      "es": "\\(n\\): tasa de crecimiento de la población (constante).",
+      "en": "\\(n\\): population growth rate (constant)."
+     },
+     {
+      "es": "\\(\\tau_t\\): transferencias reales per cápita del gobierno (o impuestos de suma fija si son negativas).",
+      "en": "\\(\\tau_t\\): real per capita lump-sum government transfers (taxes if negative)."
+     },
+     {
+      "es": "\\(\\delta\\): tasa de depreciación del capital.",
+      "en": "\\(\\delta\\): depreciation rate of capital."
+     },
+     {
+      "es": "\\(i_{t-1}\\): tasa de interés nominal de los bonos comprados en \\(t-1\\); \\(b_t\\), bonos reales per cápita.",
+      "en": "\\(i_{t-1}\\): nominal interest rate on bonds bought at \\(t-1\\); \\(b_t\\), real per capita bonds."
+     },
+     {
+      "es": "\\(\\pi_t\\): tasa de inflación en \\(t\\).",
+      "en": "\\(\\pi_t\\): inflation rate at \\(t\\)."
+     },
+     {
+      "es": "\\(k_t\\), \\(m_t\\), \\(b_t\\): capital, dinero y bonos con que el hogar termina el período.",
+      "en": "\\(k_t\\), \\(m_t\\), \\(b_t\\): capital, money and bonds the household ends the period with."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "El precio del dinero es la tasa nominal",
+   "p": [
+    "Combinando las condiciones de primer orden se llega al resultado central del capítulo, la primera ecuación: la tasa marginal de sustitución entre dinero y consumo se iguala al costo de oportunidad de tener dinero. Como en cualquier problema de elección, si se maximiza la utilidad sujeta a un presupuesto, el cociente de utilidades marginales es el precio relativo; aquí ese precio es \\(\\Upsilon_t\\). La lógica: el hogar puede tener una unidad menos de dinero y comprar un bono que rinde \\(i\\); el valor real de ese pago es \\(i/(1+\\pi)\\) y, como llega en el período siguiente, su valor presente es \\(i/(1+i)\\). Con precios estables el costo es el rendimiento real del capital; con inflación positiva se suma la pérdida de poder de compra del dinero.",
+    "La segunda ecuación es la relación de Fisher: la tasa nominal bruta es el rendimiento real bruto del capital por uno más la inflación esperada, que para valores chicos se aproxima como \\(i_t = r_t + \\pi_{t+1}\\). Walsh aclara que si dieran utilidad los saldos de principio de período, la tasa marginal de sustitución se igualaría directamente a \\(i_t\\)."
+   ],
+   "eq": [
+    "\\frac{u_m(c_t, m_t)}{u_c(c_t, m_t)} = \\frac{i_t}{1+i_t} \\equiv \\Upsilon_t",
+    "1 + i_t = \\left[f_k(k_t) + 1 - \\delta\\right](1+\\pi_{t+1}) = (1+r_t)(1+\\pi_{t+1})"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(u_m\\), \\(u_c\\): utilidades marginales de los saldos reales y del consumo.",
+      "en": "\\(u_m\\), \\(u_c\\): marginal utilities of real balances and of consumption."
+     },
+     {
+      "es": "\\(i_t\\): tasa de interés nominal de los bonos entre \\(t\\) y \\(t+1\\).",
+      "en": "\\(i_t\\): nominal interest rate on bonds between \\(t\\) and \\(t+1\\)."
+     },
+     {
+      "es": "\\(\\Upsilon_t\\): costo de oportunidad de tener dinero, en valor presente; Walsh lo llama, por simplicidad, el precio relativo del dinero en términos de consumo.",
+      "en": "\\(\\Upsilon_t\\): opportunity cost of holding money, in present value; Walsh treats it as the relative price of money in terms of consumption."
+     }
+    ],
+    [
+     {
+      "es": "\\(f_k(k_t)\\): producto marginal del capital.",
+      "en": "\\(f_k(k_t)\\): marginal product of capital."
+     },
+     {
+      "es": "\\(\\delta\\): tasa de depreciación.",
+      "en": "\\(\\delta\\): depreciation rate."
+     },
+     {
+      "es": "\\(r_t\\): rendimiento real neto del capital, definido por \\(1 + r_t \\equiv f_k(k_t) + 1 - \\delta\\).",
+      "en": "\\(r_t\\): net real return on capital, defined by \\(1 + r_t \\equiv f_k(k_t) + 1 - \\delta\\)."
+     },
+     {
+      "es": "\\(\\pi_{t+1}\\): inflación entre \\(t\\) y \\(t+1\\), conocida en el modelo sin incertidumbre.",
+      "en": "\\(\\pi_{t+1}\\): inflation between \\(t\\) and \\(t+1\\), known in the model without uncertainty."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Neutralidad y superneutralidad",
+   "p": [
+    "En el estado estacionario, con población constante y el dinero nominal creciendo a la tasa \\(\\theta\\), los saldos reales son constantes y la inflación iguala al crecimiento del dinero. En las condiciones de equilibrio el dinero aparece solo como saldos reales: un cambio del nivel del dinero acompañado por igual de los precios no cambia nada real. Es la neutralidad. La condición de Euler en el estado estacionario da la primera ecuación: el producto marginal del capital depende solo del descuento y de la depreciación. Con una función Cobb-Douglas, el capital tiene la forma explícita de la segunda ecuación.",
+    "Como las transferencias reales de suma fija devuelven el señoreaje, la restricción del hogar se reduce a la del conjunto de la economía: el consumo es el producto menos la reposición del capital, tercera ecuación. Capital, producto y consumo de estado estacionario son independientes del crecimiento del dinero: el modelo de Sidrauski exhibe superneutralidad. La intuición: si el capital estuviera por debajo de su nivel estacionario, su producto marginal superaría a \\(1/\\beta\\) y convendría posponer consumo para acumular, hasta igualarlos; una inflación más alta que indujera más capital bajaría el producto marginal y llevaría a los hogares a desacumular. Lo que sí cambia con la inflación es la tasa nominal, que en el estado estacionario es \\((1+\\theta)/\\beta - 1\\) y se mueve casi uno a uno con la inflación.",
+    "Walsh trata también la existencia del estado estacionario. Con utilidad separable, la dinámica de los saldos reales forma una ecuación en diferencias con dos soluciones, una positiva y una en cero. Las trayectorias explosivas hacia la derecha, con precios que tienden a cero, violan la condición de transversalidad si el dinero no decrece, aunque Benhabib, Schmitt-Grohé y Uribe advierten que la cota cero de la tasa nominal puede impedir descartarlas. Las de la izquierda pueden llevar a una hiperinflación especulativa sin causa en los fundamentos; Obstfeld y Rogoff mostraron que descartarlas exige que la utilidad tienda a menos infinito sin dinero, o que el gobierno respalde parte del circulante con recursos reales. Reis (2007) muestra además que, con utilidad no separable, una política de tasas nominales decrecientes puede sostener consumo y producto por encima de los que daría una tasa de crecimiento del dinero constante."
+   ],
+   "eq": [
+    "f_k(k^{ss}) = \\frac{1}{\\beta} - 1 + \\delta",
+    "k^{ss} = \\left[\\frac{\\alpha\\beta}{1 + \\beta(\\delta - 1)}\\right]^{1/(1-\\alpha)}",
+    "c^{ss} = f(k^{ss}) - \\delta k^{ss}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(\\theta\\): tasa de crecimiento del dinero nominal; en el estado estacionario la inflación es igual a \\(\\theta\\) y la tasa nominal, \\((1+\\theta)/\\beta - 1\\).",
+      "en": "\\(\\theta\\): nominal money growth rate; in the steady state inflation equals \\(\\theta\\) and the nominal rate is \\((1+\\theta)/\\beta - 1\\)."
+     },
+     {
+      "es": "\\(k^{ss}\\): capital per cápita (relación capital-trabajo) de estado estacionario; el superíndice \\(ss\\) marca valores de estado estacionario.",
+      "en": "\\(k^{ss}\\): steady-state per capita capital (capital-labor ratio); superscript \\(ss\\) marks steady-state values."
+     },
+     {
+      "es": "\\(f_k\\): producto marginal del capital.",
+      "en": "\\(f_k\\): marginal product of capital."
+     },
+     {
+      "es": "\\(\\beta\\): factor de descuento; \\(\\delta\\): tasa de depreciación.",
+      "en": "\\(\\beta\\): discount factor; \\(\\delta\\): depreciation rate."
+     }
+    ],
+    [
+     {
+      "es": "Vale para la función de producción \\(f(k) = k^{\\alpha}\\).",
+      "en": "It holds for the production function \\(f(k) = k^{\\alpha}\\)."
+     },
+     {
+      "es": "\\(\\alpha\\): elasticidad del producto respecto del capital, \\(0 < \\alpha \\le 1\\).",
+      "en": "\\(\\alpha\\): elasticity of output with respect to capital, \\(0 < \\alpha \\le 1\\)."
+     },
+     {
+      "es": "\\(\\beta\\), \\(\\delta\\): como en la ecuación anterior. No aparece ningún parámetro de la utilidad salvo \\(\\beta\\), ni la inflación.",
+      "en": "\\(\\beta\\), \\(\\delta\\): as in the previous equation. No utility parameter other than \\(\\beta\\) appears, nor inflation."
+     }
+    ],
+    [
+     {
+      "es": "\\(c^{ss}\\): consumo per cápita de estado estacionario.",
+      "en": "\\(c^{ss}\\): steady-state per capita consumption."
+     },
+     {
+      "es": "\\(f(k^{ss})\\): producto per cápita; \\(\\delta k^{ss}\\): inversión de reposición.",
+      "en": "\\(f(k^{ss})\\): per capita output; \\(\\delta k^{ss}\\): replacement investment."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "La demanda de dinero y su elasticidad",
+   "p": [
+    "La condición del precio del dinero es, en rigor, una demanda de dinero. Con una utilidad de elasticidad de sustitución constante entre consumo y saldos reales, toma la forma de la ecuación de esta sección: depende negativamente del costo de oportunidad y positivamente del consumo, con elasticidad unitaria respecto del consumo y elasticidad \\(1/b\\) respecto de \\(\\Upsilon\\), que Walsh llama, por simplicidad, elasticidad interés. Con \\(b = 1\\) la utilidad es Cobb-Douglas y ambas elasticidades valen 1. El parámetro \\(a\\) fija el nivel: cuanto mayor, menos peso tiene el dinero en la utilidad y menor es la relación entre dinero y consumo. En el límite, cuando \\(b\\) tiende a infinito, el dinero iguala al consumo, como en los modelos de cash-in-advance.",
+    "La evidencia es dispar. Ball, con datos de 1946 a 1996, halla una elasticidad ingreso de M1 cercana a 0,5 y una semielasticidad interés cercana a 0,5. Teles y Zhou, con MZM (dinero de vencimiento cero), estiman una elasticidad interés de 0,24; Holman, con datos anuales de 1889 a 1991, un \\(b\\) cercano a 0,1, es decir una elasticidad de 10, imprecisa en muestras cortas; Chari, Kehoe y McGrattan, 0,39, que implica \\(b\\) del orden de 2,6; Lucas (2000), 0,5. Ireland obtiene 0,19 antes de 1979 y 0,12 después (\\(b\\) de 5,26 y 8,33), y Reynard encuentra que la elasticidad subió de 0,065 en 1949-1969 a 0,134 en 1977-1999 con la mayor participación en los mercados financieros. Mulligan y Sala-i-Martin, con datos de hogares, muestran que la elasticidad es baja con tasas bajas porque muchos hogares no tienen activos con interés.",
+    "Walsh agrega su propia estimación por mínimos cuadrados con datos trimestrales de Estados Unidos de 1984:1 a 2007:2, un período en que la Reserva Federal fijaba la tasa y no los agregados, de modo que la simultaneidad no debería ser grave. Con MZM y consumo real, la elasticidad interés es 0,09 en la especificación estática (con elasticidad consumo de 1,357, mayor que 1) y 0,144 de largo plazo en la dinámica, lo que implica valores de \\(b\\) de poco menos de 7 a más de 11."
+   ],
+   "eq": [
+    "m_t = \\left(\\frac{1-a}{a}\\right)^{1/b} \\left(\\frac{i_t}{1+i_t}\\right)^{-1/b} c_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "Sale de la utilidad CES \\(u = [a c_t^{1-b} + (1-a) m_t^{1-b}]^{1/(1-b)}\\).",
+      "en": "It comes from the CES utility \\(u = [a c_t^{1-b} + (1-a) m_t^{1-b}]^{1/(1-b)}\\)."
+     },
+     {
+      "es": "\\(a\\): peso del consumo en la utilidad, \\(0 < a < 1\\) (aquí \\(a\\) no es un coeficiente de regresión).",
+      "en": "\\(a\\): weight of consumption in utility, \\(0 < a < 1\\) (here \\(a\\) is not a regression coefficient)."
+     },
+     {
+      "es": "\\(b\\): parámetro de curvatura, \\(b > 0\\) y \\(b \\neq 1\\); \\(1/b\\) es la elasticidad de sustitución entre consumo y dinero y la elasticidad de la demanda respecto de \\(i/(1+i)\\).",
+      "en": "\\(b\\): curvature parameter, \\(b > 0\\) and \\(b \\neq 1\\); \\(1/b\\) is the elasticity of substitution between consumption and money and the demand elasticity with respect to \\(i/(1+i)\\)."
+     },
+     {
+      "es": "\\(m_t\\), \\(c_t\\), \\(i_t\\): saldos reales, consumo y tasa nominal, como antes.",
+      "en": "\\(m_t\\), \\(c_t\\), \\(i_t\\): real balances, consumption and the nominal rate, as before."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Cuánto cuesta la inflación: la regla de Friedman y el triángulo de Bailey",
+   "p": [
+    "Como el dinero da utilidad y la inflación reduce los saldos reales, la inflación genera una pérdida de bienestar. Bailey (1956) y Friedman (1969) razonaron que el costo social de imprimir dinero es casi nulo mientras el costo privado de tenerlo es la tasa nominal; la brecha desaparece con una tasa nominal cero, lo que exige una deflación aproximadamente igual al rendimiento real del capital. En el modelo, como el consumo estacionario no depende de la inflación, maximizar la utilidad estacionaria equivale a pedir \\(u_m = 0\\), es decir \\(i = 0\\): la regla de Friedman. Phelps (1973) objetó que el señoreaje es un impuesto y que, si solo hay impuestos distorsivos, reemplazar el impuesto inflacionario puede costar más; ese debate queda para el capítulo 4.",
+    "El costo se mide desde Bailey como el área bajo la curva de demanda de dinero. Lucas (1994) propuso una medida en consumo: el porcentaje de consumo estacionario que habría que darle al hogar para que le sea indiferente una tasa nominal \\(i\\) frente a una tasa cero. Con su función de utilidad y una demanda que cae con la raíz del costo de oportunidad, la medida es la de la primera ecuación. Con su estimación de \\(B\\) de 0,0018 (Estados Unidos, 1900-1985), una tasa nominal de 10 % cuesta 0,013, algo más del 1 % del consumo. Walsh lo lleva a dólares: con el consumo de 1980, de 2447,1 miles de millones, son unos 32 mil millones por año, con un valor presente de 1632 mil millones al 2 % real o 832 mil millones al 4 %. Comparado con el costo de la desinflación de los ochenta según el sacrificio de Ball, 2,4 % del producto por punto, unos 17 % del PIB o 642 mil millones, el costo anual parece chico, pero no tanto frente a su valor presente. Gillman ubica el costo entre 0,85 % y 3 % del PNB por punto de tasa nominal sobre cero.",
+    "La forma de la demanda decide la cuenta. Con la especificación doble logarítmica (segunda ecuación), la demanda explota cuando la tasa se acerca a cero; con la semilogarítmica (tercera) tiene un límite finito. Lucas estimó 0,5 para la elasticidad y 7 para la semielasticidad. Con una tasa real de 3 %, una inflación de 2 % cuesta algo más del 1 % del ingreso con la primera y solo 0,25 % con la segunda. Ireland halló que los datos desde 1980 favorecen la semilogarítmica con una semielasticidad menor que 2, lo que lleva el costo de una inflación de 2 % por debajo de 0,04 % del ingreso."
+   ],
+   "eq": [
+    "w(\\Upsilon) = \\sqrt{B\\,\\Upsilon}",
+    "\\ln(m) = \\ln(A) - \\eta \\ln(i)",
+    "\\ln(m) = \\ln(B) - \\xi\\, i"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(w(\\Upsilon)\\): costo de bienestar de la inflación, como fracción del consumo estacionario (normalizado en 1) que compensa tener un costo de oportunidad \\(\\Upsilon\\) en vez de cero.",
+      "en": "\\(w(\\Upsilon)\\): welfare cost of inflation, as the fraction of steady-state consumption (normalized to 1) that compensates for an opportunity cost \\(\\Upsilon\\) instead of zero."
+     },
+     {
+      "es": "\\(\\Upsilon = i/(1+i)\\): costo de oportunidad del dinero.",
+      "en": "\\(\\Upsilon = i/(1+i)\\): opportunity cost of money."
+     },
+     {
+      "es": "\\(B\\): constante positiva de la función de utilidad de Lucas, \\(u = \\frac{1}{1-\\sigma}\\{[c\\,\\varphi(m/c)]^{1-\\sigma} - 1\\}\\) con \\(\\varphi(x) = (1 + B x^{-1})^{-1}\\); implica la demanda \\(m = B^{0,5}\\Upsilon^{-0,5}\\). Aquí \\(\\sigma\\) es un parámetro de curvatura y \\(\\varphi\\) una función auxiliar, y \\(B = A^2\\) si la demanda se escribe \\(m = A i^{-0,5}\\).",
+      "en": "\\(B\\): positive constant of Lucas's utility function, \\(u = \\frac{1}{1-\\sigma}\\{[c\\,\\varphi(m/c)]^{1-\\sigma} - 1\\}\\) with \\(\\varphi(x) = (1 + B x^{-1})^{-1}\\); it implies the demand \\(m = B^{0.5}\\Upsilon^{-0.5}\\). Here \\(\\sigma\\) is a curvature parameter and \\(\\varphi\\) an auxiliary function, and \\(B = A^2\\) if demand is written \\(m = A i^{-0.5}\\)."
+     }
+    ],
+    [
+     {
+      "es": "\\(m\\): saldos reales; \\(i\\): tasa nominal.",
+      "en": "\\(m\\): real balances; \\(i\\): nominal rate."
+     },
+     {
+      "es": "\\(A\\): constante de escala.",
+      "en": "\\(A\\): scale constant."
+     },
+     {
+      "es": "\\(\\eta\\): elasticidad de la demanda de dinero respecto de la tasa nominal (Lucas estimó 0,5). En esta ecuación, \\(\\eta\\) no es el parámetro del ocio de la sección de dinámica.",
+      "en": "\\(\\eta\\): elasticity of money demand with respect to the nominal rate (Lucas estimated 0.5). Here \\(\\eta\\) is not the leisure parameter of the dynamics section."
+     }
+    ],
+    [
+     {
+      "es": "\\(B\\): constante de escala de la forma semilogarítmica (con otro significado que en la primera ecuación); \\(\\ln(B)\\) es el límite de la demanda cuando \\(i\\) tiende a cero.",
+      "en": "\\(B\\): scale constant of the semi-log form (a different meaning from the first equation); \\(\\ln(B)\\) is the limit of demand as \\(i\\) goes to zero."
+     },
+     {
+      "es": "\\(\\xi\\): semielasticidad de la demanda respecto del nivel de la tasa nominal (Lucas, 7; Ireland, menos de 2).",
+      "en": "\\(\\xi\\): semi-elasticity of demand with respect to the level of the nominal rate (Lucas, 7; Ireland, below 2)."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Interés sobre el dinero y fuentes de no superneutralidad",
+   "p": [
+    "Pagar interés sobre el dinero es una alternativa a la deflación. Si el gobierno paga una tasa nominal sobre los saldos y la financia con impuestos de suma fija, el costo de oportunidad pasa a depender de la brecha entre el rendimiento de los bonos y el del dinero, como muestra la ecuación de esta sección. La cantidad óptima de dinero se alcanza con brecha cero, cualquiera sea la inflación: con inflación cero bastaría pagar sobre el dinero la tasa real. El resultado depende de que el interés se financie con impuestos de suma fija y no emitiendo más dinero.",
+    "¿Qué tan robusta es la superneutralidad? Barro (1995) encuentra que la inflación reduce el crecimiento, aunque la relación puede no ser causal. Un canal es el ocio: si la utilidad depende también del tiempo libre, la elección entre consumo y ocio iguala el cociente de utilidades marginales al producto marginal del trabajo, y si ese cociente depende de los saldos reales la inflación mueve la oferta de trabajo y, con ella, el capital, el producto y el consumo. La superneutralidad reaparece cuando la utilidad es una función de consumo y ocio multiplicada por una función del dinero, lo que cumplen las Cobb-Douglas. Otro canal es poner el dinero en la producción (Fischer, 1974): si dinero y capital son complementarios, más inflación baja el capital, lo opuesto del efecto Tobin, según el cual la inflación lleva a sustituir dinero por capital. Walsh considera que la razón probablemente más importante en las economías reales son los impuestos no indexados sobre ganancias nominales."
+   ],
+   "eq": [
+    "\\frac{u_m(c_t, m_t)}{u_c(c_t, m_t)} = \\frac{i_t - i^m_t}{1 + i_t}"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(i^m_t\\): tasa nominal que el gobierno paga sobre el dinero, financiada con impuestos de suma fija.",
+      "en": "\\(i^m_t\\): nominal rate the government pays on money, financed with lump-sum taxes."
+     },
+     {
+      "es": "\\(i_t\\): tasa nominal de los bonos; \\(i_t - i^m_t\\), costo de oportunidad de tener dinero.",
+      "en": "\\(i_t\\): nominal bond rate; \\(i_t - i^m_t\\), the opportunity cost of holding money."
+     },
+     {
+      "es": "\\(u_m\\), \\(u_c\\): utilidades marginales del dinero y del consumo.",
+      "en": "\\(u_m\\), \\(u_c\\): marginal utilities of money and consumption."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Dinámica: el modelo linealizado y calibrado",
+   "p": [
+    "Para estudiar los ciclos, Walsh agrega ocio, un shock de productividad y shocks a la tasa de crecimiento del dinero, y linealiza alrededor del estado estacionario. La producción es Cobb-Douglas y la utilidad combina una CES de consumo y dinero, con aversión relativa \\(\\Phi\\), y un término separable en ocio. En el estado estacionario la relación capital-trabajo sigue dependiendo solo del descuento y la depreciación; si la utilidad no es separable en dinero, la inflación cambia la oferta de trabajo y mueve en la misma proporción el producto, el consumo y el capital. Si dinero y consumo son complementarios en el sentido de Edgeworth, más inflación baja la utilidad marginal del consumo, los hogares prefieren ocio y caen el empleo y el producto.",
+    "Las ecuaciones de esta sección resumen lo esencial. La utilidad marginal del consumo depende del dinero solo si \\(b \\neq \\Phi\\); si son iguales, el lado real se resuelve sin el dinero y hay superneutralidad también en la transición, mientras la inflación y los saldos reales se determinan aparte. Cuando el dinero importa, importan solo sus cambios anticipados: si el crecimiento del dinero no tiene persistencia, una sorpresa sube los precios en la misma proporción y no cambia nada real. Con persistencia, una suba del crecimiento del dinero eleva la inflación esperada y la tasa nominal, y los saldos reales caen: no hay efecto liquidez, porque los precios son flexibles.",
+    "La calibración, trimestral, toma de Cooley y Prescott la participación del capital (0,36), el descuento (0,989) y la persistencia de la productividad (0,95), con una depreciación de 0,019 de Cooley y Hansen. El crecimiento medio de M1 de 1984 a 2007 fue 4,1 % anual (7,2 % para MZM), por lo que \\(1 + \\theta^{ss} = 1,01\\); un AR(1) para M1 da persistencia 0,75 y desvío 0,9. Se usan \\(a = 0,99\\), \\(b = 3\\), \\(\\Phi = 2\\) y \\(\\eta = 1\\), con un tercio del tiempo trabajado y una elasticidad de la oferta de trabajo de 2. Como \\(b > \\Phi\\), más inflación esperada baja empleo y producto. Las simulaciones muestran efectos chicos de un shock monetario sobre el producto y el empleo, mayores cuanto más persistente es el crecimiento del dinero. Si el dinero responde a la productividad, cambia sobre todo la correlación entre inflación y producto: negativa si no responde o responde en contra, positiva si responde a favor.",
+    "Lectura propia. El capítulo muestra la fuerza y el límite del atajo: deja calcular bienestar y deriva la regla de Friedman, pero los resultados no robustos, como el signo del efecto de la inflación sobre el empleo, dependen de derivadas cruzadas de la utilidad que la teoría no restringe. Y con precios flexibles el modelo no reproduce la joroba ni el efecto liquidez del capítulo 1, lo que anticipa la necesidad de rigideces. Un detalle del texto: el resumen de resultados dice que la persistencia de base del crecimiento del dinero es 0,5, cuando la calibración usa 0,75."
+   ],
+   "eq": [
+    "\\hat{\\lambda}_t = \\Omega_1 \\hat{c}_t + \\Omega_2 \\hat{m}_t, \\qquad \\Omega_1 = (b - \\Phi)\\gamma - b, \\quad \\Omega_2 = (b - \\Phi)(1 - \\gamma)",
+    "\\hat{m}_t - \\hat{c}_t = -\\left(\\frac{1}{b}\\right)\\left(\\frac{1}{i^{ss}}\\right)\\hat{\\imath}_t, \\qquad \\hat{m}_t = \\hat{m}_{t-1} - \\hat{\\pi}_t + u_t",
+    "u_t = \\rho_u u_{t-1} + \\phi z_{t-1} + \\varphi_t, \\qquad z_t = \\rho_z z_{t-1} + e_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "El sombrero indica desvío porcentual respecto del estado estacionario, salvo en tasas e inflación, donde es la diferencia simple.",
+      "en": "The hat denotes percentage deviation from the steady state, except for interest rates and inflation, where it is the simple difference."
+     },
+     {
+      "es": "\\(\\hat{\\lambda}_t\\): desvío de la utilidad marginal del consumo.",
+      "en": "\\(\\hat{\\lambda}_t\\): deviation of the marginal utility of consumption."
+     },
+     {
+      "es": "\\(\\hat{c}_t\\), \\(\\hat{m}_t\\): desvíos del consumo y de los saldos reales per cápita.",
+      "en": "\\(\\hat{c}_t\\), \\(\\hat{m}_t\\): deviations of consumption and of real per capita balances."
+     },
+     {
+      "es": "\\(b\\): curvatura de la CES entre consumo y dinero (como en la demanda de dinero).",
+      "en": "\\(b\\): curvature of the CES between consumption and money (as in money demand)."
+     },
+     {
+      "es": "\\(\\Phi\\): inversa de la elasticidad de sustitución intertemporal.",
+      "en": "\\(\\Phi\\): inverse of the intertemporal elasticity of substitution."
+     },
+     {
+      "es": "\\(\\gamma\\): peso del consumo en el agregado CES en el estado estacionario, \\(a(c^{ss})^{1-b}/[a(c^{ss})^{1-b} + (1-a)(m^{ss})^{1-b}]\\).",
+      "en": "\\(\\gamma\\): steady-state weight of consumption in the CES aggregate, \\(a(c^{ss})^{1-b}/[a(c^{ss})^{1-b} + (1-a)(m^{ss})^{1-b}]\\)."
+     },
+     {
+      "es": "\\(\\Omega_1\\), \\(\\Omega_2\\): elasticidades de la utilidad marginal respecto del consumo y del dinero; con \\(b = \\Phi\\), \\(\\Omega_2 = 0\\).",
+      "en": "\\(\\Omega_1\\), \\(\\Omega_2\\): elasticities of marginal utility with respect to consumption and money; with \\(b = \\Phi\\), \\(\\Omega_2 = 0\\)."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\hat{\\imath}_t\\): desvío de la tasa nominal; \\(i^{ss}\\), tasa nominal de estado estacionario.",
+      "en": "\\(\\hat{\\imath}_t\\): deviation of the nominal rate; \\(i^{ss}\\), steady-state nominal rate."
+     },
+     {
+      "es": "\\(\\hat{\\pi}_t\\): desvío de la inflación.",
+      "en": "\\(\\hat{\\pi}_t\\): deviation of inflation."
+     },
+     {
+      "es": "\\(u_t\\): desvío del crecimiento del dinero nominal respecto de su media, \\(u_t \\equiv \\theta_t - \\theta^{ss}\\), con \\(\\theta_t\\) la tasa de crecimiento del dinero.",
+      "en": "\\(u_t\\): deviation of nominal money growth from its mean, \\(u_t \\equiv \\theta_t - \\theta^{ss}\\), with \\(\\theta_t\\) the money growth rate."
+     },
+     {
+      "es": "La primera igualdad es la demanda de dinero linealizada; la segunda, la evolución de los saldos reales.",
+      "en": "The first equality is the linearized money demand; the second, the law of motion of real balances."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\rho_u\\): persistencia del crecimiento del dinero, \\(|\\rho_u| < 1\\).",
+      "en": "\\(\\rho_u\\): persistence of money growth, \\(|\\rho_u| < 1\\)."
+     },
+     {
+      "es": "\\(\\phi\\): respuesta del crecimiento del dinero al shock de productividad rezagado (aquí \\(\\phi\\) no es el del VAR del capítulo 1).",
+      "en": "\\(\\phi\\): response of money growth to the lagged productivity shock."
+     },
+     {
+      "es": "\\(\\varphi_t\\): ruido blanco, la innovación monetaria.",
+      "en": "\\(\\varphi_t\\): white noise, the monetary innovation."
+     },
+     {
+      "es": "\\(z_t\\): shock de productividad total de los factores; \\(\\rho_z\\), su persistencia, \\(|\\rho_z| < 1\\); \\(e_t\\), innovación de media cero sin correlación serial. El libro escribe junto a esta ecuación «\\(0 \\le \\gamma < 1\\)», que no define: lectura propia, probablemente una errata.",
+      "en": "\\(z_t\\): total factor productivity shock; \\(\\rho_z\\), its persistence, \\(|\\rho_z| < 1\\); \\(e_t\\), a zero-mean serially uncorrelated innovation. The book writes \"\\(0 \\le \\gamma < 1\\)\" next to this equation without defining it: own reading, probably a typo."
+     }
+    ]
+   ]
+  }
+ ],
+ "claves": [
+  "Poner los saldos reales en la utilidad es un atajo para que el dinero tenga demanda y valor; no explica por qué un papel sin respaldo da utilidad.",
+  "En el óptimo, la tasa marginal de sustitución entre dinero y consumo es la tasa nominal dividida por uno más la tasa nominal: el precio del dinero es la tasa nominal.",
+  "El modelo de Sidrauski es neutral y superneutral: el capital, el producto y el consumo de estado estacionario no dependen del crecimiento del dinero; la tasa nominal se mueve casi uno a uno con la inflación.",
+  "Con utilidad CES la demanda de dinero tiene elasticidad unitaria respecto del consumo y una elasticidad respecto del costo de oportunidad igual a la inversa de la curvatura de la utilidad; las estimaciones van de valores cercanos a 0,1 a más de 0,5.",
+  "La regla de Friedman, tasa nominal cero, maximiza el bienestar estacionario; Phelps objetó que el señoreaje sustituye impuestos distorsivos.",
+  "El costo de la inflación depende de la forma de la demanda: algo más del 1 % del ingreso con la doble logarítmica y bastante menos con la semilogarítmica.",
+  "En la dinámica, el dinero tiene efectos reales solo si la utilidad no es separable y solo por sus cambios anticipados; con precios flexibles no hay efecto liquidez."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "En el modelo MIU, ¿a qué se iguala la tasa marginal de sustitución entre saldos reales y consumo?",
+    "en": "In the MIU model, what is the marginal rate of substitution between real balances and consumption equal to?"
+   },
+   "op": {
+    "es": [
+     "A la tasa de inflación",
+     "Al rendimiento real del capital",
+     "Al costo de oportunidad de tener dinero: la tasa nominal dividida por uno más la tasa nominal",
+     "A cero"
+    ],
+    "en": [
+     "The inflation rate",
+     "The real return on capital",
+     "The opportunity cost of holding money: the nominal rate divided by one plus the nominal rate",
+     "Zero"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Renunciar a una unidad de dinero permite comprar un bono que paga la tasa nominal; en valor presente eso vale la tasa dividida por uno más la tasa.",
+    "en": "Giving up one unit of money buys a bond paying the nominal rate; in present value that is the rate divided by one plus the rate."
+   },
+   "id": "mon-teoria-12-q1"
+  },
+  {
+   "q": {
+    "es": "¿De qué depende el capital de estado estacionario en el modelo de Sidrauski?",
+    "en": "What does steady-state capital depend on in the Sidrauski model?"
+   },
+   "op": {
+    "es": [
+     "Solo de la tecnología, la depreciación y el descuento",
+     "Del crecimiento del dinero",
+     "De la elasticidad de la demanda de dinero",
+     "De la tasa nominal"
+    ],
+    "en": [
+     "Only on technology, depreciation and discounting",
+     "On money growth",
+     "On the elasticity of money demand",
+     "On the nominal rate"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "La condición de Euler fija el producto marginal del capital con solo el descuento y la depreciación; ni la inflación ni otros parámetros de la utilidad entran: es la superneutralidad.",
+    "en": "The Euler condition pins down the marginal product of capital with only discounting and depreciation; neither inflation nor other utility parameters enter: that is superneutrality."
+   },
+   "id": "mon-teoria-12-q2"
+  },
+  {
+   "q": {
+    "es": "Con la utilidad CES de Walsh, ¿cuál es la elasticidad de la demanda de dinero respecto del consumo?",
+    "en": "With Walsh's CES utility, what is the consumption elasticity of money demand?"
+   },
+   "op": {
+    "es": [
+     "La inversa del parámetro de curvatura",
+     "Cero",
+     "Depende de la inflación",
+     "Uno"
+    ],
+    "en": [
+     "The inverse of the curvature parameter",
+     "Zero",
+     "It depends on inflation",
+     "One"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La demanda es proporcional al consumo; la inversa del parámetro de curvatura es la elasticidad respecto del costo de oportunidad. En la estimación de Walsh con MZM, la elasticidad consumo resulta mayor que 1.",
+    "en": "Demand is proportional to consumption; the inverse of the curvature parameter is the elasticity with respect to the opportunity cost. In Walsh's MZM estimate, the consumption elasticity turns out above 1."
+   },
+   "id": "mon-teoria-12-q3"
+  },
+  {
+   "q": {
+    "es": "¿Qué tasa de inflación implica la regla de Friedman?",
+    "en": "What inflation rate does the Friedman rule imply?"
+   },
+   "op": {
+    "es": [
+     "Inflación cero",
+     "Una deflación aproximadamente igual al rendimiento real",
+     "Inflación igual al crecimiento del producto",
+     "La que maximiza el señoreaje"
+    ],
+    "en": [
+     "Zero inflation",
+     "A deflation roughly equal to the real return",
+     "Inflation equal to output growth",
+     "The one that maximizes seigniorage"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Tasa nominal cero exige una deflación casi igual a la tasa real; la inflación cero todavía deja un costo privado positivo, la tasa real.",
+    "en": "A zero nominal rate requires a deflation almost equal to the real rate; zero inflation still leaves a positive private cost, the real rate."
+   },
+   "id": "mon-teoria-12-q4"
+  },
+  {
+   "q": {
+    "es": "Según el cálculo de Lucas que reproduce Walsh, ¿cuánto cuesta una tasa nominal de 10 %?",
+    "en": "According to the Lucas calculation reproduced by Walsh, how much does a 10% nominal rate cost?"
+   },
+   "op": {
+    "es": [
+     "Algo más del 1 % del consumo",
+     "El 17 % del PIB",
+     "Menos del 0,04 % del ingreso",
+     "Nada, por la superneutralidad"
+    ],
+    "en": [
+     "Just over 1% of consumption",
+     "17% of GDP",
+     "Less than 0.04% of income",
+     "Nothing, because of superneutrality"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Con el parámetro que estimó Lucas, 0,0018, el costo es la raíz cuadrada de ese parámetro por el costo de oportunidad de una tasa de 10 %: 0,013. El 17 % del PIB es el costo de la desinflación de los ochenta según Ball.",
+    "en": "With Lucas's estimated parameter, 0.0018, the cost is the square root of that parameter times the opportunity cost of a 10% rate: 0.013. The 17% of GDP is the cost of the 1980s disinflation per Ball."
+   },
+   "id": "mon-teoria-12-q5"
+  },
+  {
+   "q": {
+    "es": "¿Por qué la forma semilogarítmica de la demanda de dinero da costos de la inflación mucho menores que la doble logarítmica?",
+    "en": "Why does the semi-log money demand give much smaller inflation costs than the log-log form?"
+   },
+   "op": {
+    "es": [
+     "Porque tiene mayor elasticidad ingreso",
+     "Porque supone precios rígidos",
+     "Porque la demanda tiene un límite finito cuando la tasa tiende a cero, y el área bajo la curva es menor",
+     "Porque excluye el consumo"
+    ],
+    "en": [
+     "Because it has a higher income elasticity",
+     "Because it assumes sticky prices",
+     "Because demand has a finite limit as the rate goes to zero, so the area under the curve is smaller",
+     "Because it excludes consumption"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Con la doble logarítmica la demanda explota cerca de cero; con 2 % de inflación y 3 % real el costo es algo más del 1 % frente a 0,25 %.",
+    "en": "With the log-log form demand explodes near zero; with 2% inflation and a 3% real rate the cost is just over 1% versus 0.25%."
+   },
+   "id": "mon-teoria-12-q6"
+  },
+  {
+   "q": {
+    "es": "¿Cuándo deja de cumplirse la superneutralidad al agregar el ocio?",
+    "en": "When does superneutrality fail once leisure is added?"
+   },
+   "op": {
+    "es": [
+     "Siempre",
+     "Nunca",
+     "Solo con producción Cobb-Douglas",
+     "Cuando el cociente entre las utilidades marginales del ocio y del consumo depende de los saldos reales"
+    ],
+    "en": [
+     "Always",
+     "Never",
+     "Only with Cobb-Douglas production",
+     "When the ratio of the marginal utilities of leisure and consumption depends on real balances"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Entonces la inflación mueve la oferta de trabajo; si la utilidad es una función de consumo y ocio multiplicada por una función del dinero, como las Cobb-Douglas, la superneutralidad reaparece.",
+    "en": "Then inflation moves labor supply; if utility is a function of consumption and leisure times a function of money, like Cobb-Douglas, superneutrality reappears."
+   },
+   "id": "mon-teoria-12-q7"
+  },
+  {
+   "q": {
+    "es": "En el modelo linealizado con precios flexibles, ¿qué hace una suba persistente del crecimiento del dinero?",
+    "en": "In the linearized model with flexible prices, what does a persistent rise in money growth do?"
+   },
+   "op": {
+    "es": [
+     "Baja la tasa nominal por el efecto liquidez",
+     "Sube la inflación esperada y la tasa nominal, y caen los saldos reales",
+     "No tiene ningún efecto",
+     "Aumenta los saldos reales y el empleo"
+    ],
+    "en": [
+     "Lowers the nominal rate through the liquidity effect",
+     "Raises expected inflation and the nominal rate, and real balances fall",
+     "Has no effect",
+     "Raises real balances and employment"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Los precios saltan de inmediato; con la calibración de base, la caída de saldos reales baja la utilidad marginal del consumo y también el empleo, aunque poco.",
+    "en": "Prices jump immediately; under the baseline calibration, the fall in real balances lowers the marginal utility of consumption and employment too, though slightly."
+   },
+   "id": "mon-teoria-12-q8"
+  }
+ ],
+ "palabras": 2526,
+ "tarjetas": [
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué significa que el dinero sea superneutral?",
+    "en": "What does it mean for money to be superneutral?"
+   },
+   "a": {
+    "es": "Que cambiar la tasa de crecimiento del dinero no altera el capital, el producto ni el consumo de estado estacionario, además de ser neutral en niveles. El modelo de Sidrauski lo cumple. Walsh (2010, cap. 2).",
+    "en": "That changing the money growth rate does not alter steady-state capital, output or consumption, on top of neutrality in levels. The Sidrauski model satisfies it. Walsh (2010, ch. 2)."
+   },
+   "id": "mon-teoria-12-t1"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Cuál es el costo de oportunidad de tener dinero en un modelo con dinero en la utilidad?",
+    "en": "What is the opportunity cost of holding money in a money-in-the-utility model?"
+   },
+   "a": {
+    "es": "La tasa nominal dividida por uno más la tasa nominal: el valor presente del interés de un bono comprado en lugar del dinero; con inflación se suma la pérdida de poder de compra al rendimiento real. Walsh (2010, cap. 2).",
+    "en": "The nominal rate divided by one plus the nominal rate: the present value of the interest on a bond bought instead of money; with inflation, the loss of purchasing power adds to the real return. Walsh (2010, ch. 2)."
+   },
+   "id": "mon-teoria-12-t2"
+  },
+  {
+   "tipo": "modelo",
+   "q": {
+    "es": "¿Qué forma tiene la demanda de dinero con una utilidad CES entre consumo y saldos reales?",
+    "en": "What form does money demand take with a CES utility over consumption and real balances?"
+   },
+   "a": {
+    "es": "Es proporcional al consumo (elasticidad uno) y cae con el costo de oportunidad, con elasticidad igual a la inversa del parámetro de curvatura; si ese parámetro vale uno, la utilidad es Cobb-Douglas. Walsh (2010, cap. 2).",
+    "en": "It is proportional to consumption (elasticity one) and falls with the opportunity cost, with elasticity equal to the inverse of the curvature parameter; if that parameter equals one, utility is Cobb-Douglas. Walsh (2010, ch. 2)."
+   },
+   "id": "mon-teoria-12-t3"
+  },
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Por qué la regla de Friedman pide una tasa nominal cero?",
+    "en": "Why does the Friedman rule call for a zero nominal rate?"
+   },
+   "a": {
+    "es": "Porque imprimir dinero no cuesta casi nada y el costo privado de tenerlo es la tasa nominal; igualarlos elimina la ineficiencia. Bailey (1956) y Friedman (1969), en Walsh (2010, cap. 2); Phelps objetó el papel fiscal del señoreaje.",
+    "en": "Because printing money costs almost nothing while holding it privately costs the nominal rate; equalizing them removes the inefficiency. Bailey (1956) and Friedman (1969), in Walsh (2010, ch. 2); Phelps objected on fiscal grounds."
+   },
+   "id": "mon-teoria-12-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cuánto cuesta en bienestar una tasa nominal de 10 % en Estados Unidos?",
+    "en": "What is the welfare cost of a 10% nominal rate in the United States?"
+   },
+   "a": {
+    "es": "Algo más del 1 % del consumo (0,013), unos 32 mil millones de dólares por año con el consumo de 1980. Lucas (1994), en Walsh (2010, cap. 2).",
+    "en": "Just over 1% of consumption (0.013), about 32 billion dollars a year at 1980 consumption. Lucas (1994), in Walsh (2010, ch. 2)."
+   },
+   "id": "mon-teoria-12-t5"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Qué elasticidad interés de la demanda de dinero estima Walsh para Estados Unidos en 1984-2007?",
+    "en": "What interest elasticity of money demand does Walsh estimate for the United States in 1984-2007?"
+   },
+   "a": {
+    "es": "Con MZM y consumo, 0,09 en la regresión estática y 0,144 de largo plazo, con elasticidad consumo mayor que 1; implica un parámetro de curvatura de entre casi 7 y más de 11. Walsh (2010, cap. 2, cuadro 2.1).",
+    "en": "With MZM and consumption, 0.09 in the static regression and 0.144 in the long run, with consumption elasticity above 1; it implies a curvature parameter between almost 7 and over 11. Walsh (2010, ch. 2, table 2.1)."
+   },
+   "id": "mon-teoria-12-t6"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Por qué el costo de la inflación medido con el área bajo la demanda de dinero es tan variable?",
+    "en": "Why is the inflation cost measured by the area under money demand so variable?"
+   },
+   "a": {
+    "es": "Porque depende de la forma de la demanda cerca de tasa cero: la doble logarítmica da más del 1 % del ingreso con 2 % de inflación y la semilogarítmica, 0,25 % o menos. Lucas (2000) e Ireland (2009), en Walsh (2010, cap. 2).",
+    "en": "Because it depends on the shape of demand near a zero rate: the log-log form gives over 1% of income at 2% inflation and the semi-log 0.25% or less. Lucas (2000) and Ireland (2009), in Walsh (2010, ch. 2)."
+   },
+   "id": "mon-teoria-12-t7"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Cuándo tiene efectos reales un shock monetario en un modelo con dinero en la utilidad y precios flexibles?",
+    "en": "When does a monetary shock have real effects in a money-in-the-utility model with flexible prices?"
+   },
+   "a": {
+    "es": "Solo si la utilidad no es separable en dinero y el shock cambia la inflación esperada (crecimiento del dinero persistente o que responde a la productividad); aun así el efecto es chico. Walsh (2010, cap. 2).",
+    "en": "Only if utility is non-separable in money and the shock changes expected inflation (persistent money growth or a response to productivity); even then the effect is small. Walsh (2010, ch. 2)."
+   },
+   "id": "mon-teoria-12-t8"
+  }
+ ]
+}

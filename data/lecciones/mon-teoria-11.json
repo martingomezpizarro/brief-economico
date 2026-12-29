@@ -1,0 +1,561 @@
+{
+ "id": "mon-teoria-11",
+ "cat": "mon-teoria",
+ "orden": 2,
+ "minutos": 15,
+ "titulo": "Evidencia empírica sobre dinero, precios y producto: correlaciones, causalidad y VAR",
+ "bajada": "El capítulo 1 de Monetary Theory and Policy de Walsh: qué hechos de largo y corto plazo tiene que explicar cualquier teoría monetaria, por qué las correlaciones no prueban causalidad, cómo la crítica de Lucas desarma las reglas sacadas de una regresión, cómo se identifican los shocks de política en un VAR, qué son los acertijos del producto y de los precios, y qué aportan los índices narrativos y los estudios de desinflaciones.",
+ "fuentes": [
+  1271
+ ],
+ "cita": "Carl E. Walsh, Monetary Theory and Policy, 3.ª ed. (MIT Press, Cambridge, 2010), cap. 1: «Empirical Evidence on Money, Prices, and Output»",
+ "intro": "Antes de construir modelos, Walsh fija los hechos contra los que hay que juzgarlos. El capítulo tiene dos propósitos: resumir las regularidades de largo y de corto plazo entre dinero, inflación, tasas de interés y producto, y repasar los métodos con que los economistas monetarios intentaron medir el efecto del dinero y de la política monetaria sobre la actividad real. El eje es la tensión que Lucas describió en su conferencia Nobel, presente desde Hume: el dinero parece neutral en el largo plazo, un simple cambio de unidad, pero en el corto plazo mueve el empleo y la producción en la misma dirección. El capítulo dedica la mayor parte del espacio a los vectores autorregresivos (VAR), la herramienta principal de la literatura, junto con sus críticas, y cierra con dos alternativas: los índices narrativos y los estudios de casos de desinflación.",
+ "secciones": [
+  {
+   "t": "Largo plazo: inflación con dinero, producto sin dinero",
+   "p": [
+    "El resumen de largo plazo viene de McCandless y Weber (1995), que miraron 30 años de datos de 110 países con varias definiciones de dinero. Su primera conclusión es que la correlación entre la inflación y el crecimiento del dinero es casi 1: entre 0,92 y 0,96 según el agregado. Es lo que predice la teoría cuantitativa, para la cual un cambio en el crecimiento del dinero induce un cambio igual en la inflación. Lucas encontró con datos de Estados Unidos de 1955 a 1975 una relación floja en los datos crudos y mucho más fuerte al filtrar la volatilidad de corto plazo; Berentsen, Menzio y Wright repitieron el ejercicio hasta 2005 con un filtro de Hodrick-Prescott cuyo parámetro de suavizado llevaron de 0 a 160.000, con el mismo resultado. Haldane, en cambio, halló una correlación bastante menor que 1 entre países de inflación baja.",
+    "Walsh insiste en que la correlación no dice nada sobre causalidad: es igual de compatible con un dinero exógeno que causa inflación que con otros factores que generan inflación mientras el banco central deja crecer el dinero. Lo que sí descarta es cualquier modelo que no produzca una relación de largo plazo aproximadamente uno a uno. La segunda conclusión de McCandless y Weber es que no hay correlación entre la inflación o el crecimiento del dinero y el crecimiento del producto, un resultado menos robusto: en una submuestra de la OCDE aparece una correlación positiva con el dinero. Barro encontró una correlación negativa entre inflación y crecimiento, y Bullard y Keating, con 58 países de posguerra, poca evidencia de efectos permanentes sobre el nivel del producto, algo positivos en países de inflación baja y nulos o negativos en los de inflación alta. El consenso, citando a Taylor, es que no hay un intercambio de largo plazo entre inflación y desempleo.",
+    "La ecuación de Fisher completa el cuadro: si la tasa nominal es el rendimiento real más la inflación esperada, las tasas nominales deberían moverse con la inflación media y, por lo tanto, con el crecimiento del dinero. Monnet y Weber, con 31 países entre 1961 y 1998, encontraron una correlación de 0,87 entre crecimiento del dinero y tasas de largo plazo: 0,70 en los países desarrollados y 0,84 en los en desarrollo, que baja a 0,66 sin Venezuela, cuyo dinero creció en promedio más del 28 % anual."
+   ]
+  },
+  {
+   "t": "Corto plazo: quién anticipa a quién",
+   "p": [
+    "Las correlaciones de corto plazo reflejan a la vez cómo responden los agentes privados a los shocks y cómo responde la autoridad monetaria, y por eso cambian entre países y períodos. Walsh las muestra con datos trimestrales de Estados Unidos de 1967:1 a 2008:2, en logaritmos sin tendencia (filtro HP), y para el subperíodo desde 1984, la etapa de mayor estabilidad hasta la crisis de 2007. Distingue tres agregados: la base monetaria (M0, reservas más circulante), M1 (circulante, cheques de viajero y depósitos a la vista) y M2 (M1 más cajas de ahorro, plazos fijos chicos y fondos de mercado monetario minoristas).",
+    "En la muestra completa, M1 y M2 se correlacionan positivamente con el producto futuro y negativamente con el pasado: un PIB alto suele venir precedido por dinero alto. Ese patrón de adelanto fue central en la Historia monetaria de Friedman y Schwartz. Pero M2 es endógeno, porque depende de los bancos y del público, y el patrón se invierte después de 1984, aunque M1 sigue adelantando al producto. Las tasas de interés bajas tienden a anticipar el producto y una suba del producto suele seguirse de tasas más altas. El deflactor del PIB está por debajo de su tendencia cuando el producto está por encima; Kydland y Prescott leyeron eso como prueba de shocks de oferta, pero con precios rígidos un shock de demanda puede dar el mismo signo negativo, y Den Haan encontró correlaciones positivas a horizontes cortos y negativas a horizontes largos, compatibles con demanda en el corto plazo y oferta en el largo."
+   ]
+  },
+  {
+   "t": "Friedman y Schwartz, la ecuación de St. Louis y la causalidad inversa",
+   "p": [
+    "La evidencia más influyente de que el dinero importa sigue siendo la de Friedman y Schwartz (1963), basada en casi 100 años de datos y en patrones de sincronización: las desaceleraciones del dinero preceden a las recesiones, con rezagos largos y variables. El gráfico de Walsh muestra ese adelanto hasta comienzos de los ochenta y su debilitamiento después de 1982. El problema es que el dinero responde a la economía: si el banco central fija una tasa de interés, una expansión lleva a los bancos a prestar más y el dinero crece sin que haya cambiado la política. Tobin (1970) formalizó esa causalidad inversa y King y Plosser (1984) mostraron que el dinero interno (pasivos de los bancos) se correlaciona con el producto más que el externo (pasivos de la Reserva Federal).",
+    "El primer intento econométrico fue el de Friedman y Meiselman (1963), que buscaron si el ingreso nominal dependía más del dinero o del gasto autónomo, y la Reserva Federal de St. Louis popularizó esas regresiones. La primera ecuación las resume. Friedman y Meiselman no pudieron rechazar que los coeficientes del gasto autónomo fueran cero, mientras los del dinero salían siempre significativos. La respuesta de Modigliani y Ando y de De Prano y Mayer fue que la ecuación está mal especificada si el dinero es endógeno: si el banco central compensara casi perfectamente los shocks, el ingreso nominal solo reflejaría errores de control, el dinero y el ingreso podrían no correlacionarse y los mínimos cuadrados serían inconsistentes.",
+    "Sims (1972) llevó la discusión a la causalidad de Granger: \\(X\\) causa en sentido de Granger a \\(Y\\) si los valores pasados de \\(X\\) mejoran el pronóstico de \\(Y\\). La segunda ecuación es la regresión que se usa para probarlo. Sims encontró que el dinero causaba en ese sentido al PIB nominal, pero en 1980 la fracción de la variación del producto explicada por el dinero cayó mucho al agregar una tasa de interés. Stock y Watson (1989) concluyeron que el dinero ayuda a predecir el producto aun con precios y tasas; Bernanke y Blinder encontraron que la tasa de fondos federales domina al dinero como predictor, y Friedman y Kuttner que la relación se deterioró en los noventa."
+   ],
+   "eq": [
+    "y^{n}_t \\equiv y_t + p_t = y^{n}_0 + \\sum_{i=0} a_i A_{t-i} + \\sum_{i=0} b_i m_{t-i} + \\sum_{i=0} h_i z_{t-i} + u_t",
+    "y_t = y_0 + \\sum_{i=1} a_i m_{t-i} + \\sum_{i=1} b_i y_{t-i} + \\sum_{i=1} c_i z_{t-i} + e_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(y^{n}_t\\): logaritmo del ingreso nominal en el período \\(t\\); el símbolo \\(\\equiv\\) indica que es, por definición, la suma de \\(y_t\\) (logaritmo del producto real) y \\(p_t\\) (logaritmo del nivel de precios).",
+      "en": "\\(y^{n}_t\\): log of nominal income in period \\(t\\); \\(\\equiv\\) means it is, by definition, the sum of \\(y_t\\) (log real output) and \\(p_t\\) (log price level)."
+     },
+     {
+      "es": "\\(y^{n}_0\\): constante de la regresión.",
+      "en": "\\(y^{n}_0\\): regression constant."
+     },
+     {
+      "es": "\\(A_{t-i}\\): medida del gasto autónomo, rezagada \\(i\\) períodos; \\(a_i\\), su coeficiente.",
+      "en": "\\(A_{t-i}\\): measure of autonomous expenditure, lagged \\(i\\) periods; \\(a_i\\), its coefficient."
+     },
+     {
+      "es": "\\(m_{t-i}\\): agregado monetario (en logaritmos) rezagado \\(i\\) períodos; \\(b_i\\), su coeficiente.",
+      "en": "\\(m_{t-i}\\): monetary aggregate (in logs) lagged \\(i\\) periods; \\(b_i\\), its coefficient."
+     },
+     {
+      "es": "\\(z_{t-i}\\): vector de otras variables relevantes para el ingreso nominal; \\(h_i\\), sus coeficientes.",
+      "en": "\\(z_{t-i}\\): vector of other variables relevant for nominal income; \\(h_i\\), their coefficients."
+     },
+     {
+      "es": "\\(u_t\\): término de error. Walsh aclara que Friedman y Meiselman estimaron en niveles y usaron el consumo como dependiente; la versión en logaritmos es la práctica moderna. El libro no indica el límite superior de las sumas.",
+      "en": "\\(u_t\\): error term. Walsh notes Friedman and Meiselman estimated in levels and used consumption as the dependent variable; the log version is modern practice. The book does not give the upper limit of the sums."
+     }
+    ],
+    [
+     {
+      "es": "\\(y_t\\): logaritmo del producto real en \\(t\\); \\(y_0\\), constante.",
+      "en": "\\(y_t\\): log real output at \\(t\\); \\(y_0\\), a constant."
+     },
+     {
+      "es": "\\(a_i\\): coeficientes del dinero rezagado \\(m_{t-i}\\) (ahora con otro significado que en la ecuación anterior); probar causalidad de Granger es probar que todos son cero.",
+      "en": "\\(a_i\\): coefficients on lagged money \\(m_{t-i}\\) (a different meaning from the previous equation); testing Granger causality means testing that all are zero."
+     },
+     {
+      "es": "\\(b_i\\): coeficientes del producto rezagado \\(y_{t-i}\\).",
+      "en": "\\(b_i\\): coefficients on lagged output \\(y_{t-i}\\)."
+     },
+     {
+      "es": "\\(z_{t-i}\\) y \\(c_i\\): otras variables de control (por ejemplo, precios y una tasa de interés) y sus coeficientes.",
+      "en": "\\(z_{t-i}\\) and \\(c_i\\): other controls (for example prices and an interest rate) and their coefficients."
+     },
+     {
+      "es": "\\(e_t\\): error de pronóstico. Las sumas empiezan en \\(i=1\\): solo entran rezagos.",
+      "en": "\\(e_t\\): forecast error. The sums start at \\(i=1\\): only lags enter."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "¿Sirve una regresión para diseñar la política? La crítica de Lucas",
+   "p": [
+    "Walsh pregunta si una regresión del producto contra el dinero alcanza para fijar una regla de política; si alcanzara, sobraría la teoría del resto del libro. Supongamos que la estimación da la primera ecuación de esta sección. Si el objetivo es minimizar la varianza del producto alrededor de \\(y_0\\), basta con fijar el dinero según la segunda ecuación, una regla de retroalimentación cuyos parámetros salen de los coeficientes estimados (suponiendo que el pronóstico de \\(z_t\\) es cero). Con esa regla, el producto queda en \\(y_0\\) más los shocks no controlables.",
+    "Sargent (1976) mostró que ese razonamiento puede fallar. Supongamos que en verdad solo importan las sorpresas monetarias, como en el modelo de Lucas (1972): el modelo verdadero es la tercera ecuación. Sustituyendo la sorpresa por su definición se obtiene la cuarta, que tiene exactamente la misma forma que la primera y el mismo error. Las dos son observacionalmente equivalentes: ajustan igual los datos. Y los coeficientes de la cuarta dependen de los parámetros de la regla: si la política cambia, cambian los coeficientes estimados. Es un ejemplo de la crítica de Lucas (1976), según la cual las relaciones empíricas no son invariantes a los cambios de régimen.",
+    "La simetría también corre al revés: si la primera ecuación fuera la estructura verdadera, la expresión en términos de sorpresas tendría coeficientes que cambian con la regla. Las dos hipótesis se distinguen en el ejemplo solo porque se impusieron a priori los rezagos. La lección de Walsh es que no se puede diseñar la política sin una teoría de cómo el dinero afecta a la economía, aunque los datos de varios regímenes de política distintos podrían ayudar a identificar cuál relación es invariante."
+   ],
+   "eq": [
+    "y_t = y_0 + a_0 m_t + a_1 m_{t-1} + c_1 z_t + c_2 z_{t-1} + u_t",
+    "m_t = -\\frac{a_1}{a_0}\\,m_{t-1} - \\frac{c_2}{a_0}\\,z_{t-1} + v_t = \\pi_1 m_{t-1} + \\pi_2 z_{t-1} + v_t",
+    "y_t = y_0 + d_0 v_t + d_1 z_t + d_2 z_{t-1} + u_t",
+    "y_t = y_0 + d_0 m_t - d_0 \\pi_1 m_{t-1} + d_1 z_t + (d_2 - d_0 \\pi_2)\\,z_{t-1} + u_t"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(y_t\\): logaritmo del producto real en \\(t\\); \\(y_0\\), su nivel de referencia (constante).",
+      "en": "\\(y_t\\): log real output at \\(t\\); \\(y_0\\), its reference level (constant)."
+     },
+     {
+      "es": "\\(m_t\\), \\(m_{t-1}\\): oferta de dinero actual y del período anterior; \\(a_0\\), \\(a_1\\), sus coeficientes estimados.",
+      "en": "\\(m_t\\), \\(m_{t-1}\\): current and previous-period money supply; \\(a_0\\), \\(a_1\\), their estimated coefficients."
+     },
+     {
+      "es": "\\(z_t\\), \\(z_{t-1}\\): otra variable que afecta al producto, actual y rezagada; \\(c_1\\), \\(c_2\\), sus coeficientes.",
+      "en": "\\(z_t\\), \\(z_{t-1}\\): another variable affecting output, current and lagged; \\(c_1\\), \\(c_2\\), its coefficients."
+     },
+     {
+      "es": "\\(u_t\\): shock al producto que la política no controla.",
+      "en": "\\(u_t\\): output shock that policy does not control."
+     }
+    ],
+    [
+     {
+      "es": "\\(\\pi_1 = -a_1/a_0\\) y \\(\\pi_2 = -c_2/a_0\\): parámetros de la regla de dinero (aquí \\(\\pi\\) no es la inflación).",
+      "en": "\\(\\pi_1 = -a_1/a_0\\) and \\(\\pi_2 = -c_2/a_0\\): parameters of the money rule (here \\(\\pi\\) is not inflation)."
+     },
+     {
+      "es": "\\(v_t\\): error de control de la autoridad al fijar el dinero; es la parte no anticipada de \\(m_t\\).",
+      "en": "\\(v_t\\): the authority's control error in setting money; it is the unanticipated part of \\(m_t\\)."
+     }
+    ],
+    [
+     {
+      "es": "\\(d_0\\): efecto de la sorpresa monetaria \\(v_t\\) sobre el producto.",
+      "en": "\\(d_0\\): effect of the money surprise \\(v_t\\) on output."
+     },
+     {
+      "es": "\\(d_1\\), \\(d_2\\): efectos de \\(z_t\\) y \\(z_{t-1}\\) en el modelo de sorpresas.",
+      "en": "\\(d_1\\), \\(d_2\\): effects of \\(z_t\\) and \\(z_{t-1}\\) in the surprise model."
+     },
+     {
+      "es": "\\(y_t\\), \\(y_0\\), \\(z\\), \\(u_t\\): como en la primera ecuación.",
+      "en": "\\(y_t\\), \\(y_0\\), \\(z\\), \\(u_t\\): as in the first equation."
+     }
+    ],
+    [
+     {
+      "es": "Resulta de reemplazar \\(v_t = m_t - (\\pi_1 m_{t-1} + \\pi_2 z_{t-1})\\) en la ecuación anterior; los coeficientes de \\(m_{t-1}\\) y \\(z_{t-1}\\), \\(-d_0\\pi_1\\) y \\(d_2 - d_0\\pi_2\\), cambian si cambia la regla.",
+      "en": "It results from substituting \\(v_t = m_t - (\\pi_1 m_{t-1} + \\pi_2 z_{t-1})\\) into the previous equation; the coefficients on \\(m_{t-1}\\) and \\(z_{t-1}\\), \\(-d_0\\pi_1\\) and \\(d_2 - d_0\\pi_2\\), change if the rule changes."
+     },
+     {
+      "es": "Símbolos restantes: como en las ecuaciones anteriores.",
+      "en": "Remaining symbols: as in the previous equations."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "El enfoque VAR y el problema de identificación",
+   "p": [
+    "Sims impulsó los VAR, que pasaron de dos variables (1972) a tres (1980) y a sistemas cada vez mayores. Walsh explica el problema con un sistema de dos variables: el logaritmo del producto \\(y_t\\) y una medida de la política \\(x_t\\), sea un agregado o una tasa de interés corta. Cada variable depende de los rezagos de ambas más una innovación, y las innovaciones son combinaciones de shocks estructurales independientes de producto y de política, como muestra la primera ecuación. El error de pronóstico de la variable de política mezcla el shock de política con el de producto, salvo que \\(\\phi = 0\\). Estimando el VAR se obtienen los rezagos y la matriz de covarianzas de las innovaciones, pero no la matriz \\(B\\): con dos variables hay tres momentos (dos varianzas y una covarianza) para cuatro incógnitas.",
+    "En el ejemplo concreto que propone Walsh, la variable de política es puro ruido y el producto depende de su rezago y de la política rezagada. Si uno tomara la innovación de \\(x\\) como shock de política, la respuesta del producto sería \\(0, a_2, a_1 a_2, \\dots\\); la respuesta verdadera al shock estructural es la de la segunda ecuación, que depende de \\(\\theta\\) y no se identifica sin más supuestos. Hay dos salidas. Una restringe \\(B\\): suponer \\(\\phi = 0\\) (la política no reacciona en el mismo período al producto, lo que equivale a una descomposición de Choleski con la política primero) o \\(\\theta = 0\\) (la política no afecta al producto en el mismo período, con el producto primero), más creíble en datos mensuales que anuales. La otra impone restricciones de largo plazo: la neutralidad de largo plazo exige que la respuesta acumulada del producto sea nula, lo que en el ejemplo da \\(\\theta = -a_2\\), como en Blanchard y Quah; Faust y Leeper criticaron este enfoque.",
+    "Con más variables los supuestos se vuelven menos defendibles: la política puede no responder en el mes al desempleo, pero sí a las tasas de mercado, que a su vez reaccionan de inmediato a la política. Y no hay una elección obvia de la variable de política: depende de los procedimientos operativos del banco central."
+   ],
+   "eq": [
+    "\\begin{bmatrix} u_{yt} \\\\ u_{xt} \\end{bmatrix} = \\begin{bmatrix} e_{yt} + \\theta e_{xt} \\\\ \\phi e_{yt} + e_{xt} \\end{bmatrix} = \\begin{bmatrix} 1 & \\theta \\\\ \\phi & 1 \\end{bmatrix} \\begin{bmatrix} e_{yt} \\\\ e_{xt} \\end{bmatrix} = B \\begin{bmatrix} e_{yt} \\\\ e_{xt} \\end{bmatrix}, \\qquad \\Sigma_u = B\\,\\Sigma_e B'",
+    "\\theta,\\; a_1\\theta + a_2,\\; a_1(a_1\\theta + a_2),\\; a_1^2(a_1\\theta + a_2),\\; \\dots"
+   ],
+   "donde": [
+    [
+     {
+      "es": "\\(u_{yt}\\), \\(u_{xt}\\): innovaciones del VAR (errores de pronóstico a un período) del producto y de la variable de política; son serialmente independientes.",
+      "en": "\\(u_{yt}\\), \\(u_{xt}\\): VAR innovations (one-period forecast errors) of output and the policy variable; serially independent."
+     },
+     {
+      "es": "\\(e_{yt}\\), \\(e_{xt}\\): shocks estructurales independientes al producto y a la política.",
+      "en": "\\(e_{yt}\\), \\(e_{xt}\\): independent structural shocks to output and to policy."
+     },
+     {
+      "es": "\\(\\theta\\): efecto del mismo período del shock de política sobre la innovación del producto.",
+      "en": "\\(\\theta\\): same-period effect of the policy shock on the output innovation."
+     },
+     {
+      "es": "\\(\\phi\\): respuesta del mismo período de la variable de política al shock de producto.",
+      "en": "\\(\\phi\\): same-period response of the policy variable to the output shock."
+     },
+     {
+      "es": "\\(B\\): matriz que vincula innovaciones y shocks estructurales; \\(B'\\), su transpuesta.",
+      "en": "\\(B\\): matrix linking innovations and structural shocks; \\(B'\\), its transpose."
+     },
+     {
+      "es": "\\(\\Sigma_u\\): matriz de varianzas y covarianzas de las innovaciones (2×2); \\(\\Sigma_e\\): matriz diagonal de varianzas de los shocks estructurales.",
+      "en": "\\(\\Sigma_u\\): 2×2 variance-covariance matrix of the innovations; \\(\\Sigma_e\\): diagonal variance matrix of the structural shocks."
+     }
+    ],
+    [
+     {
+      "es": "Es la respuesta de \\(y_t, y_{t+1}, y_{t+2}, \\dots\\) a un shock de política \\(e_{xt}\\) en el VAR del ejemplo, \\(y_t = a_1 y_{t-1} + u_{yt} + a_2 u_{xt-1}\\) y \\(x_t = u_{xt}\\).",
+      "en": "It is the response of \\(y_t, y_{t+1}, y_{t+2}, \\dots\\) to a policy shock \\(e_{xt}\\) in the example VAR, \\(y_t = a_1 y_{t-1} + u_{yt} + a_2 u_{xt-1}\\) and \\(x_t = u_{xt}\\)."
+     },
+     {
+      "es": "\\(a_1\\): persistencia del producto, con \\(0 < a_1 < 1\\).",
+      "en": "\\(a_1\\): output persistence, with \\(0 < a_1 < 1\\)."
+     },
+     {
+      "es": "\\(a_2\\): efecto de la innovación de política rezagada sobre el producto.",
+      "en": "\\(a_2\\): effect of the lagged policy innovation on output."
+     },
+     {
+      "es": "\\(\\theta\\): como en la ecuación anterior; con \\(\\theta = 0\\) la respuesta coincide con la de la innovación observada.",
+      "en": "\\(\\theta\\): as in the previous equation; with \\(\\theta = 0\\) the response coincides with that to the observed innovation."
+     }
+    ]
+   ]
+  },
+  {
+   "t": "Lo que encontraron los VAR: la joroba y los acertijos",
+   "p": [
+    "Sims (1992) estimó VAR para Francia, Alemania, Japón, el Reino Unido y Estados Unidos con producción industrial, precios, una tasa corta (ordenada primero), dinero, tipo de cambio y precios de materias primas. En los cinco países, un shock monetario contractivo produce una respuesta del producto con forma de joroba: el efecto negativo crece durante varios meses y después se disipa. Eichenbaum (1992) mostró que la elección de la medida de política importa. Si se toman los shocks a M1 como política, una expansión de M1 viene seguida de una tasa más alta y menos producto: el acertijo de la liquidez, que alimentó una literatura sobre el efecto liquidez (Gordon y Leeper hallaron lo mismo con las reservas).",
+    "Si se usa la tasa de fondos federales, desaparece el problema del producto pero surge el acertijo de los precios: tras un shock contractivo, el nivel de precios sube, poco y transitoriamente. La explicación más aceptada es que el VAR no contiene toda la información de la Reserva Federal: si sube la tasa cuando prevé inflación y no alcanza a evitarla, la suba de tasa precede a la de precios. Incluir precios de materias primas, sensibles a la inflación esperada, achica el acertijo, aunque no siempre lo elimina. Barth y Ramey (2002) ofrecen otra lectura, el canal de costos: una tasa más alta encarece mantener inventarios y actúa como shock de oferta.",
+    "Sobre cuánto importaron estos shocks en los ciclos, Leeper, Sims y Zha (1996) concluyeron que poco. Christiano, Eichenbaum y Evans (1999), con la tasa de fondos como medida, atribuyen a los shocks de política el 21 % de la varianza del error de pronóstico del PIB a cuatro trimestres y el 38 % a doce trimestres, con efectos menores si se mide la política con agregados y casi nada para los precios."
+   ]
+  },
+  {
+   "t": "Críticas a los VAR y modelos estructurales",
+   "p": [
+    "Las críticas que recoge Walsh son varias. Algunas respuestas contradicen las creencias previas, aunque declarar mal especificado un VAR porque da resultados raros ya presupone cuáles son los correctos; Eichenbaum llegó a decir que se usan las tasas como shocks porque dan las respuestas esperadas. Los residuos que se interpretan como shocks se parecen poco a la historia de la política y cambian según la especificación: Rudebusch encontró correlaciones bajas entre sus shocks, basados en futuros de tasas, y los de Bernanke y Mihov. Sims responde que, igual que en un modelo de oferta y demanda, se pueden estimar bien las respuestas aunque los residuos difieran. Además, los VAR usan datos revisados, no los que tenía el banco central en tiempo real.",
+    "La crítica de fondo es que el VAR solo identifica los shocks, mientras la mayor parte de la variación de los instrumentos responde al estado de la economía. Si la política fuera una regla pura sin shocks, el VAR concluiría que la política no importa, aunque la respuesta de la economía a los shocks no monetarios dependa de esa regla. Cochrane (1998) agrega que no se sabe si importa el dinero anticipado o el no anticipado: si importa el anticipado, la joroba podría deberse a que los shocks vienen seguidos de movimientos sistemáticos persistentes.",
+    "Los modelos econométricos estructurales de los sesenta y setenta permitían simular reglas alternativas, pero suponían parámetros invariantes a la regla, el supuesto que la crítica de Lucas demolió, sobre todo por sus expectativas adaptativas. Les siguieron modelos chicos con expectativas racionales y, más recientemente, modelos de equilibrio general dinámico estocástico (DSGE) con fundamentos neokeynesianos, estimados con métodos bayesianos o igualando respuestas de VAR, que muchos bancos centrales construyeron, como los de Suecia y Brasil."
+   ]
+  },
+  {
+   "t": "Índices narrativos y desinflaciones",
+   "p": [
+    "La alternativa narrativa mide la orientación de la política leyendo los documentos. Boschen y Mills construyeron un índice mensual de enteros entre −2 (fuerte énfasis en bajar la inflación) y +2 (fuerte énfasis en el crecimiento) a partir de las directivas y actas del FOMC; sus innovaciones expansivas vienen seguidas de más dinero y una tasa de fondos más baja, lo que respalda usar esa tasa como indicador. Romer y Romer identificaron seis meses de giro contractivo para bajar la inflación: octubre de 1947, septiembre de 1955, diciembre de 1968, abril de 1974, agosto de 1978 y octubre de 1979. Leeper sostuvo que equivalen a una variable binaria de grandes shocks de tasa, y Hoover y Pérez que coinciden con shocks petroleros. Estos índices miden mejor la orientación neta, pero mezclan shocks con respuestas endógenas.",
+    "El estudio de casos más influyente es el de Sargent (1986) sobre el fin de las hiperinflaciones de entreguerras en Austria, Alemania, Hungría y Polonia. En Austria los precios se multiplicaron por más de 20 entre diciembre de 1921 y agosto de 1922, una inflación anual de más del 8800 %, se detuvieron en septiembre y bajaron más de 10 % en lo que quedaba del año. Sargent concluyó que el costo en producto fue menor porque el fin vino de un cambio de régimen creíble, monetario y fiscal, que cortó el financiamiento inflacionario; con la caída del costo de tener dinero, la cantidad de dinero siguió creciendo después de estabilizarse los precios. Walsh advierte que esos cambios de reglas de juego no son comparables con los shocks dentro de un régimen que miden los VAR.",
+    "Ball (1993), con 65 desinflaciones de la OCDE en datos anuales, calculó un coeficiente de sacrificio promedio de 0,77: cada punto de inflación menos costó 0,77 % del producto respecto de la tendencia, con Estados Unidos entre los mayores, 2,3 %. Los coeficientes son menores donde los salarios nominales son más flexibles y mayores cuando la desinflación es más gradual. Brayton y Tinsley, con el modelo FRB/US, obtienen entre 2,6 y 1,3 puntos de desempleo acumulado por punto de inflación según la credibilidad, con expectativas de VAR, y 2,3 o 1,7 con expectativas del modelo. Pero también aquí hay un problema de identificación: si el efecto depende de si la política fue anticipada y creíble, promediar episodios distintos dice poco del costo de una desinflación concreta.",
+    "La síntesis de Walsh: en el largo plazo, el dinero y la inflación tienen correlación cercana a 1 y la relación con el crecimiento es casi nula, quizás algo positiva con inflación baja y negativa con inflación alta; en el corto plazo, los shocks de política producen respuestas con forma de joroba que alcanzan su pico tras varios trimestres, a veces dos o tres años. Lectura propia: el capítulo deja abierta justo la pregunta que más interesa a un banco central, el efecto de la parte sistemática de la política, que los VAR no identifican y que el resto del libro aborda con modelos. Una pequeña inconsistencia: este capítulo da 2,3 % para el sacrificio de Estados Unidos según Ball, y el capítulo 2 cita 2,4 %."
+   ]
+  }
+ ],
+ "claves": [
+  "En el largo plazo, la inflación y el crecimiento del dinero tienen correlación de 0,92 a 0,96 entre 110 países, y el crecimiento del producto no se correlaciona con ninguna de las dos.",
+  "La correlación no prueba causalidad: el dinero puede responder a la economía (causalidad inversa, dinero interno) en vez de causarla.",
+  "Una regla sacada de una regresión del producto contra el dinero falla si solo importan las sorpresas: los dos modelos son observacionalmente equivalentes y los coeficientes cambian con la regla (crítica de Lucas).",
+  "Un VAR identifica los shocks de política solo con supuestos: que la política no responda en el período al producto, que no lo afecte en el período, o que el dinero sea neutral en el largo plazo.",
+  "Ante un shock monetario contractivo el producto cae con forma de joroba y toca fondo tras varios trimestres; con la tasa como medida aparece el acertijo de los precios.",
+  "Los VAR no dicen nada de la parte sistemática de la política, que explica la mayor parte de la variación de los instrumentos.",
+  "El fin de las hiperinflaciones de entreguerras fue abrupto y poco costoso porque cambió el régimen fiscal y monetario; las desinflaciones moderadas de la OCDE costaron en promedio 0,77 % de producto por punto."
+ ],
+ "preguntas": [
+  {
+   "q": {
+    "es": "¿Qué concluyeron McCandless y Weber sobre la relación de largo plazo entre crecimiento del dinero e inflación?",
+    "en": "What did McCandless and Weber conclude about the long-run relation between money growth and inflation?"
+   },
+   "op": {
+    "es": [
+     "Correlación cercana a cero",
+     "Correlación de entre 0,92 y 0,96 según el agregado",
+     "Correlación negativa en países de inflación alta",
+     "Correlación de 0,5 en promedio"
+    ],
+    "en": [
+     "Correlation close to zero",
+     "Correlation between 0.92 and 0.96 depending on the aggregate",
+     "Negative correlation in high-inflation countries",
+     "Correlation of 0.5 on average"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "Con 30 años de datos de 110 países la correlación es casi 1, como predice la teoría cuantitativa, aunque eso no prueba causalidad.",
+    "en": "With 30 years of data from 110 countries the correlation is almost 1, as the quantity theory predicts, though that does not prove causality."
+   },
+   "id": "mon-teoria-11-q1"
+  },
+  {
+   "q": {
+    "es": "¿Por qué el patrón de adelanto del dinero sobre el producto no prueba que el dinero cause el ciclo?",
+    "en": "Why does money leading output not prove that money causes the cycle?"
+   },
+   "op": {
+    "es": [
+     "Porque el adelanto desaparece en todos los países",
+     "Porque el producto se mide con error",
+     "Porque el dinero puede responder a la economía, por ejemplo vía el crédito bancario",
+     "Porque el dinero es siempre exógeno"
+    ],
+    "en": [
+     "Because the lead disappears in every country",
+     "Because output is measured with error",
+     "Because money can respond to the economy, e.g. through bank lending",
+     "Because money is always exogenous"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Es la causalidad inversa de Tobin y de King y Plosser: una expansión lleva a los bancos a prestar más y el dinero crece sin cambio de política.",
+    "en": "It is the reverse causation of Tobin and of King and Plosser: an expansion leads banks to lend more and money grows without a policy change."
+   },
+   "id": "mon-teoria-11-q2"
+  },
+  {
+   "q": {
+    "es": "En el ejemplo de Sargent, ¿por qué una regla derivada de la regresión del producto contra el dinero puede no funcionar?",
+    "en": "In Sargent's example, why may a rule derived from the regression of output on money not work?"
+   },
+   "op": {
+    "es": [
+     "Porque el modelo de sorpresas genera la misma forma reducida y sus coeficientes dependen de la regla",
+     "Porque la regresión tiene demasiados rezagos",
+     "Porque el banco central no puede fijar el dinero",
+     "Porque el error de la regresión está autocorrelacionado"
+    ],
+    "en": [
+     "Because the surprise model yields the same reduced form and its coefficients depend on the rule",
+     "Because the regression has too many lags",
+     "Because the central bank cannot set money",
+     "Because the regression error is autocorrelated"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "Las dos especificaciones son observacionalmente equivalentes; si solo importan las sorpresas, cambiar la regla cambia los coeficientes estimados (crítica de Lucas).",
+    "en": "The two specifications are observationally equivalent; if only surprises matter, changing the rule changes the estimated coefficients (Lucas critique)."
+   },
+   "id": "mon-teoria-11-q3"
+  },
+  {
+   "q": {
+    "es": "En el VAR bivariado de Walsh, ¿qué supone ordenar la variable de política primero en una descomposición de Choleski?",
+    "en": "In Walsh's bivariate VAR, what does ordering the policy variable first in a Cholesky decomposition assume?"
+   },
+   "op": {
+    "es": [
+     "Que la política no afecta al producto en el mismo período",
+     "Que el dinero es neutral en el largo plazo",
+     "Que los shocks están correlacionados",
+     "Que la política no responde en el mismo período al shock de producto"
+    ],
+    "en": [
+     "That policy does not affect output in the same period",
+     "That money is neutral in the long run",
+     "That the shocks are correlated",
+     "That policy does not respond in the same period to the output shock"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "Así la innovación de política es el shock de política, y el efecto del mismo período de la política sobre el producto se estima regresando la innovación del producto sobre ella.",
+    "en": "Then the policy innovation equals the policy shock, and the same-period effect of policy on output is estimated by regressing the output innovation on it."
+   },
+   "id": "mon-teoria-11-q4"
+  },
+  {
+   "q": {
+    "es": "¿Qué es el acertijo de los precios?",
+    "en": "What is the price puzzle?"
+   },
+   "op": {
+    "es": [
+     "Que los precios caen tras una expansión monetaria",
+     "Que tras una suba contractiva de la tasa de interés el nivel de precios sube",
+     "Que los precios no responden nunca a la política",
+     "Que la inflación y el dinero no se correlacionan"
+    ],
+    "en": [
+     "That prices fall after a monetary expansion",
+     "That after a contractionary interest-rate rise the price level goes up",
+     "That prices never respond to policy",
+     "That inflation and money are uncorrelated"
+    ]
+   },
+   "ok": 1,
+   "exp": {
+    "es": "La explicación más aceptada es que el VAR omite información de la Reserva Federal; incluir precios de materias primas lo reduce. Barth y Ramey lo leen como canal de costos.",
+    "en": "The most accepted explanation is that the VAR omits Fed information; adding commodity prices reduces it. Barth and Ramey read it as a cost channel."
+   },
+   "id": "mon-teoria-11-q5"
+  },
+  {
+   "q": {
+    "es": "Según Christiano, Eichenbaum y Evans (1999), ¿qué parte de la varianza del error de pronóstico del PIB a doce trimestres explican los shocks de política medidos con la tasa de fondos?",
+    "en": "According to Christiano, Eichenbaum and Evans (1999), what share of the 12-quarter-ahead GDP forecast error variance do funds-rate policy shocks explain?"
+   },
+   "op": {
+    "es": [
+     "21 %",
+     "Casi nada",
+     "38 %",
+     "Más del 70 %"
+    ],
+    "en": [
+     "21%",
+     "Almost nothing",
+     "38%",
+     "Over 70%"
+    ]
+   },
+   "ok": 2,
+   "exp": {
+    "es": "Es el 38 % a doce trimestres y el 21 % a cuatro; con agregados monetarios el efecto es menor, y casi nulo para los precios.",
+    "en": "It is 38% at twelve quarters and 21% at four; with monetary aggregates the effect is smaller, and almost nil for prices."
+   },
+   "id": "mon-teoria-11-q6"
+  },
+  {
+   "q": {
+    "es": "¿Cuál es la crítica de fondo de Walsh a los VAR como guía de política?",
+    "en": "What is Walsh's fundamental criticism of VARs as a policy guide?"
+   },
+   "op": {
+    "es": [
+     "Que usan pocas variables",
+     "Que solo sirven con datos anuales",
+     "Que no permiten calcular respuestas al impulso",
+     "Que solo identifican los shocks, no el efecto de la parte sistemática de la política"
+    ],
+    "en": [
+     "That they use few variables",
+     "That they only work with annual data",
+     "That they do not allow impulse responses",
+     "That they identify only shocks, not the effect of the systematic part of policy"
+    ]
+   },
+   "ok": 3,
+   "exp": {
+    "es": "La mayor parte de la variación de los instrumentos es respuesta endógena; con una regla pura sin shocks, un VAR concluiría que la política no importa.",
+    "en": "Most variation in instruments is endogenous response; with a pure rule and no shocks, a VAR would conclude policy does not matter."
+   },
+   "id": "mon-teoria-11-q7"
+  },
+  {
+   "q": {
+    "es": "¿Qué coeficiente de sacrificio promedio obtuvo Ball (1993) en 65 desinflaciones de la OCDE?",
+    "en": "What average sacrifice ratio did Ball (1993) find in 65 OECD disinflations?"
+   },
+   "op": {
+    "es": [
+     "0,77 % del producto por punto de inflación",
+     "2,3 % del producto por punto de inflación",
+     "Cero, porque eran creíbles",
+     "8800 %"
+    ],
+    "en": [
+     "0.77% of output per point of inflation",
+     "2.3% of output per point of inflation",
+     "Zero, because they were credible",
+     "8800%"
+    ]
+   },
+   "ok": 0,
+   "exp": {
+    "es": "El promedio es 0,77; Estados Unidos está entre los mayores, con 2,3. Los coeficientes bajan con salarios flexibles y suben con desinflaciones graduales.",
+    "en": "The average is 0.77; the United States is among the largest, at 2.3. Ratios fall with flexible wages and rise with gradual disinflations."
+   },
+   "id": "mon-teoria-11-q8"
+  }
+ ],
+ "palabras": 2914,
+ "tarjetas": [
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Qué relación de largo plazo hay entre crecimiento del dinero, inflación y crecimiento del producto?",
+    "en": "What is the long-run relation between money growth, inflation and output growth?"
+   },
+   "a": {
+    "es": "Inflación y dinero tienen correlación de 0,92 a 0,96 en 110 países; ninguno se correlaciona con el crecimiento del producto. McCandless y Weber (1995), según Walsh (2010, cap. 1).",
+    "en": "Inflation and money have a correlation of 0.92 to 0.96 across 110 countries; neither correlates with output growth. McCandless and Weber (1995), per Walsh (2010, ch. 1)."
+   },
+   "id": "mon-teoria-11-t1"
+  },
+  {
+   "tipo": "concepto",
+   "q": {
+    "es": "¿Qué significa que el dinero cause a otra variable en sentido de Granger?",
+    "en": "What does it mean for money to Granger-cause another variable?"
+   },
+   "a": {
+    "es": "Que sus valores pasados mejoran el pronóstico de esa variable; se prueba con la nulidad de los coeficientes del dinero rezagado. Sims (1972) lo llevó al debate monetario, según Walsh (2010, cap. 1).",
+    "en": "That its past values improve the forecast of that variable; it is tested by the joint nullity of lagged money coefficients. Sims (1972) brought it to the monetary debate, per Walsh (2010, ch. 1)."
+   },
+   "id": "mon-teoria-11-t2"
+  },
+  {
+   "tipo": "critica",
+   "q": {
+    "es": "¿Por qué no se puede diseñar una regla monetaria solo con una regresión del producto contra el dinero?",
+    "en": "Why can't a monetary rule be designed from a regression of output on money alone?"
+   },
+   "a": {
+    "es": "Porque un modelo donde solo importan las sorpresas da la misma forma reducida, con coeficientes que cambian con la regla: hace falta teoría. Sargent (1976) y la crítica de Lucas, en Walsh (2010, cap. 1).",
+    "en": "Because a model where only surprises matter yields the same reduced form, with coefficients that change with the rule: theory is needed. Sargent (1976) and the Lucas critique, in Walsh (2010, ch. 1)."
+   },
+   "id": "mon-teoria-11-t3"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cómo se identifican los shocks de política en un VAR?",
+    "en": "How are policy shocks identified in a VAR?"
+   },
+   "a": {
+    "es": "Con restricciones sobre la matriz que liga innovaciones y shocks (que la política no reaccione o no afecte en el período, vía Choleski) o con restricciones de largo plazo como la neutralidad. Walsh (2010, cap. 1).",
+    "en": "With restrictions on the matrix linking innovations and shocks (policy not reacting or not affecting within the period, via Cholesky) or long-run restrictions such as neutrality. Walsh (2010, ch. 1)."
+   },
+   "id": "mon-teoria-11-t4"
+  },
+  {
+   "tipo": "resultado",
+   "q": {
+    "es": "¿Cómo responde el producto a un shock monetario contractivo según los VAR?",
+    "en": "How does output respond to a contractionary monetary shock according to VARs?"
+   },
+   "a": {
+    "es": "Con forma de joroba: cae durante varios meses, toca fondo tras varios trimestres y se disipa; Sims (1992) lo halló en cinco países. Walsh (2010, cap. 1).",
+    "en": "Hump-shaped: it falls for several months, bottoms out after several quarters and dies out; Sims (1992) found it in five countries. Walsh (2010, ch. 1)."
+   },
+   "id": "mon-teoria-11-t5"
+  },
+  {
+   "tipo": "mecanismo",
+   "q": {
+    "es": "¿Por qué una suba de tasas puede venir seguida de más inflación en un VAR?",
+    "en": "Why can a rate hike be followed by higher inflation in a VAR?"
+   },
+   "a": {
+    "es": "Porque el banco central sube la tasa cuando prevé inflación con información que el VAR no tiene; o por el canal de costos de Barth y Ramey (2002). Walsh (2010, cap. 1).",
+    "en": "Because the central bank raises rates when it foresees inflation, using information the VAR lacks; or through Barth and Ramey's (2002) cost channel. Walsh (2010, ch. 1)."
+   },
+   "id": "mon-teoria-11-t6"
+  },
+  {
+   "tipo": "idea",
+   "q": {
+    "es": "¿Por qué el fin de las hiperinflaciones de entreguerras costó poco producto?",
+    "en": "Why did ending the interwar hyperinflations cost little output?"
+   },
+   "a": {
+    "es": "Porque fue un cambio de régimen creíble, monetario y fiscal, que cortó el financiamiento inflacionario; en Austria los precios se frenaron de golpe en septiembre de 1922. Sargent (1986), en Walsh (2010, cap. 1).",
+    "en": "Because it was a credible regime change, monetary and fiscal, that ended inflationary finance; in Austria prices stopped abruptly in September 1922. Sargent (1986), in Walsh (2010, ch. 1)."
+   },
+   "id": "mon-teoria-11-t7"
+  },
+  {
+   "tipo": "econometria",
+   "q": {
+    "es": "¿Cuánto cuesta bajar un punto de inflación moderada en la OCDE?",
+    "en": "How much does it cost to cut one point of moderate inflation in the OECD?"
+   },
+   "a": {
+    "es": "En promedio 0,77 % del producto respecto de la tendencia (2,3 % en Estados Unidos), menos con salarios flexibles y más con desinflaciones graduales. Ball (1993), en Walsh (2010, cap. 1).",
+    "en": "On average 0.77% of output relative to trend (2.3% in the United States), less with flexible wages and more with gradual disinflations. Ball (1993), in Walsh (2010, ch. 1)."
+   },
+   "id": "mon-teoria-11-t8"
+  }
+ ]
+}
